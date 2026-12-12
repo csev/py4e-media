@@ -108,7 +108,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   01-Intro/01-Intro-A.m4v:
     logical_key: 01_Intro_01_Intro_A
-    title: 'PY 01.01 Why Program - Part 1 (12:31)'
+    title: 'Why Program - Part 1 (12:31)'
     title_ai: 'Programming for Everybody: Understanding Computers and Data (12:31)'
     tags: programming, python, textanalysis, py4e, py4e-lecture
     tags_ai: programming, computer, data, problem solving, Python, software, code, instruction, hardware, algorithm, py4e, py4e-lecture
@@ -131,7 +131,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   01-Intro/01-Intro-B.m4v:
     logical_key: 01_Intro_01_Intro_B
-    title: 'PY 01.02 Why Program - Part 2 (12:16)'
+    title: 'Why Program - Part 2 (12:16)'
     title_ai: 'Understanding Computer Hardware Architecture (12:16)'
     tags: cpu, main_memory, secondary_storage, motherboard, hard_disk, flash_storage, machine_language, python, py4e, py4e-lecture
     tags_ai: central processing unit, main memory, secondary storage, motherboard, hardware architecture, computer components, microprocessing unit, storage, memory, computer science, py4e, py4e-lecture
@@ -154,7 +154,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   01-Intro/01-Intro-C.m4v:
     logical_key: 01_Intro_01_Intro_C
-    title: 'PY 01.03 Why Program - Part 3 (7:48)'
+    title: 'Why Program - Part 3 (7:48)'
     title_ai: 'Python and the Slytherin Connection (7:48)'
     tags: python, syntax, errors, interactive, shell, py4e, py4e-lecture
     tags_ai: Python, programming language, Monty Python, Guido Van Rossum, syntax errors, programming, software development, Pythonista, programming syntax, programming history, py4e, py4e-lecture
@@ -177,7 +177,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   01-Intro/01-Intro-D.m4v:
     logical_key: 01_Intro_01_Intro_D
-    title: 'PY 01.04 Why Program - Part 4 (12:35)'
+    title: 'Why Program - Part 4 (12:35)'
     title_ai: 'Python Basics: Vocabulary, Sentences, and Programs (12:35)'
     tags: python, reserved, statements, sequential, conditional, repeated, loop, py4e, py4e-lecture
     tags_ai: python, reserved words, variables, statements, conditionals, loops, syntax, programming, vocabulary, control structures, py4e, py4e-lecture
@@ -200,7 +200,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   01-Intro/01-Intro-Q-EX-hello.mp4:
     logical_key: 01_Intro_01_Intro_Q_EX_hello
-    title: 'PY 01.05 Writing ''hello world'' in the Autograder (5:13)'
+    title: 'Writing ''hello world'' in the Autograder (5:13)'
     title_ai: 'Using the Autograder for Hello World in Python for Everybody (5:13)'
     tags: hello_world, autograder, sculpt, learning_tools_interoperability, py4e, py4e-lecture
     tags_ai: autograder, hello world, python course, print statement, learning management system, syntax error, grade book, programming assignment, python for everybody, sculpt technology, py4e, py4e-lecture
@@ -223,7 +223,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   02-Expressions/02-Expressions-A.m4v:
     logical_key: 02_Expressions_02_Expressions_A
-    title: 'PY 02.01 Variables, Expressions and Statements - Part 1 (9:41)'
+    title: 'Variables, Expressions and Statements - Part 1 (9:41)'
     title_ai: 'Python Constants, Reserved Words, and Variables (9:41)'
     tags: constants, variables, assignment, python, reserved, py4e, py4e-lecture
     tags_ai: constants, reserved words, variables, Python syntax, variable names, programming basics, code readability, assignment statements, data manipulation, py4e, py4e-lecture
@@ -246,7 +246,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   02-Expressions/02-Expressions-B.m4v:
     logical_key: 02_Expressions_02_Expressions_B
-    title: 'PY 02.02 Variables, Expressions and Statements - Part 2 (19:53)'
+    title: 'Variables, Expressions and Statements - Part 2 (19:53)'
     title_ai: 'Python Operators and Expressions (19:53)'
     tags: expressions, operators, precedence, integers, floats, strings, py4e, py4e-lecture
     tags_ai: operators, expressions, operator precedence, addition, subtraction, multiplication, division, modulo, type conversion, integer, float, string, py4e, py4e-lecture
@@ -269,7 +269,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   02-Expressions/02-Expressions-Q-EX-02-02.mp4:
     logical_key: 02_Expressions_02_Expressions_Q_EX_02_02
-    title: 'PY 02.03 Worked Exercise: 2.2 (6:11)'
+    title: 'Worked Exercise: 2.2 (6:11)'
     title_ai: 'Python for Everybody: Exercise 2.2 Walkthrough (6:11)'
     tags: input, print, terminal, file, python, py4e, py4e-lecture
     tags_ai: Python, terminal, file management, input, output, variable, syntax, directory structure, command line, programming basics, py4e, py4e-lecture
@@ -292,7 +292,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   02-Expressions/02-Expressions-R-EX-02-03.mp4:
     logical_key: 02_Expressions_02_Expressions_R_EX_02_03
-    title: 'PY 02.04 Worked Exercise: 2.3 (7:48)'
+    title: 'Worked Exercise: 2.3 (7:48)'
     title_ai: 'Running Exercise 2.3 in Python (7:48)'
     tags: terminal, python, exercise, type, conversion, input, float, py4e, py4e-lecture
     tags_ai: Python, variables, input, float, traceback, syntax, error handling, autograder, terminal, code execution, py4e, py4e-lecture
@@ -315,7 +315,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   03-Conditional/03-Conditional-A.m4v:
     logical_key: 03_Conditional_03_Conditional_A
-    title: 'PY 03.01 Conditional Execution - Part 1 (11:07)'
+    title: 'Conditional Execution - Part 1 (11:07)'
     title_ai: 'Conditional Execution in Python (11:07)'
     tags: conditional, execution, else, indentation, comparison, operators, nested, py4e, py4e-lecture
     tags_ai: if statement, comparison operators, indentation, conditional execution, code blocks, Python syntax, logical operators, decision making, code structure, nested blocks, py4e, py4e-lecture
@@ -338,7 +338,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   03-Conditional/03-Conditional-B.m4v:
     logical_key: 03_Conditional_03_Conditional_B
-    title: 'PY 03.02 Conditional Execution - Part 2 (13:52)'
+    title: 'Conditional Execution - Part 2 (13:52)'
     title_ai: 'Python Conditional Statements and Error Handling (13:52)'
     tags: elif, else, try, except, exception, py4e, py4e-lecture
     tags_ai: if statements, elif, else, conditional branches, try except, error handling, code execution order, exception handling, logical conditions, py4e, py4e-lecture
@@ -361,7 +361,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   03-Conditional/03-Conditional-Q-EX-03-01.mp4:
     logical_key: 03_Conditional_03_Conditional_Q_EX_03_01
-    title: 'PY 03.03 Worked Exercise 3.1 Overtime Pay (12:07)'
+    title: 'Worked Exercise 3.1 (12:07)'
     title_ai: 'Python for Everybody: Pay Calculation with Overtime (12:07)'
     tags: overtime, conditional, floating_point, user_input, py4e, py4e-lecture
     tags_ai: python, pay calculation, overtime, floating point, if else, variables, code logic, programming, programming error, rate calculation, py4e, py4e-lecture
@@ -384,7 +384,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   03-Conditional/03-Conditional-R-EX-03-02.mp4:
     logical_key: 03_Conditional_03_Conditional_R_EX_03_02
-    title: 'PY 03.04 Worked Exercise 3.2 (9:26)'
+    title: 'Worked Exercise 3.2 (9:26)'
     title_ai: 'Error Handling with Try and Except in Python (9:26)'
     tags: try, except, error, handling, input, sanity, py4e, py4e-lecture
     tags_ai: try except, error handling, string to float, traceback, input validation, python programming, file handling, command line, programming basics, py4e, py4e-lecture
@@ -407,7 +407,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   04-Functions/04-Functions-A.m4v:
     logical_key: 04_Functions_04_Functions_A
-    title: 'PY 04.01 Functions - Part 1 (10:29)'
+    title: 'Functions - Part 1 (10:29)'
     title_ai: 'Understanding Functions in Python (10:29)'
     tags: store, reuse, function, definition, call, py4e, py4e-lecture
     tags_ai: functions, python, define, invoke, reuse, store, max, min, return, arguments, built-in, py4e, py4e-lecture
@@ -430,7 +430,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   04-Functions/04-Functions-B.m4v:
     logical_key: 04_Functions_04_Functions_B
-    title: 'PY 04.02 Functions - Part 2 (12:35)'
+    title: 'Functions - Part 2 (12:35)'
     title_ai: 'Building Functions in Python (12:35)'
     tags: function, def, invocation, parameters, arguments, return, py4e, py4e-lecture
     tags_ai: function definition, parameters, function invocation, return statement, function reuse, variable scope, code structure, programming concepts, Python syntax, function parameters, py4e, py4e-lecture
@@ -453,7 +453,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   04-Functions/04-Functions-Q-EX-04-06.mp4:
     logical_key: 04_Functions_04_Functions_Q_EX_04_06
-    title: 'PY 04.03 Worked Exercise 4.6 (10:08)'
+    title: 'Worked Exercise 4.6 (10:08)'
     title_ai: 'Python for Everybody: Refactoring Code with Functions (10:08)'
     tags: python, functions, overtime, pay, refactoring, py4e, py4e-lecture
     tags_ai: function definition, code refactoring, variable passing, input handling, debugging, python functions, code organization, exception handling, code structure, parameter passing, py4e, py4e-lecture
@@ -476,7 +476,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   05-Iterations/05-Iterations-A.m4v:
     logical_key: 05_Iterations_05_Iterations_A
-    title: 'PY 05.01 Loops and Iteration - Part 1 (9:59)'
+    title: 'Loops and Iteration - Part 1 (9:59)'
     title_ai: 'Understanding While Loops in Python (9:59)'
     tags: while, loop, iteration, break, continue, py4e, py4e-lecture
     tags_ai: while loop, iteration variable, loop control, conditional execution, infinite loop, break statement, loop structure, iteration, loop termination, loop control statements, py4e, py4e-lecture
@@ -499,7 +499,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   05-Iterations/05-Iterations-B.m4v:
     logical_key: 05_Iterations_05_Iterations_B
-    title: 'PY 05.02 Loops and Iteration - Part 2 (6:51)'
+    title: 'Loops and Iteration - Part 2 (6:51)'
     title_ai: 'Python for Everybody: Definite Loops (6:51)'
     tags: for_loop, iteration_variable, set_iteration, python, list, string, definite_loop, py4e, py4e-lecture
     tags_ai: for loop, iteration variable, definite loop, Python syntax, loop syntax, iteration variable assignment, loop control, list iteration, string iteration, loop structure, py4e, py4e-lecture
@@ -522,7 +522,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   05-Iterations/05-Iterations-C.m4v:
     logical_key: 05_Iterations_05_Iterations_C
-    title: 'PY 05.03 Loops and Iteration - Part 3 (8:43)'
+    title: 'Loops and Iteration - Part 3 (8:43)'
     title_ai: 'Loop Idioms and Patterns in Python (8:43)'
     tags: loop, idiom, iteration, variable, largest, list, py4e, py4e-lecture
     tags_ai: loop idioms, loop patterns, loop mechanics, variable initialization, data processing, loop structure, iteration variables, problem solving, loop patterns in python, loop control, py4e, py4e-lecture
@@ -545,7 +545,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   05-Iterations/05-Iterations-D.m4v:
     logical_key: 05_Iterations_05_Iterations_D
-    title: 'PY 05.04 Loops and Iteration - Part 4 (18:48)'
+    title: 'Loops and Iteration - Part 4 (18:48)'
     title_ai: 'Loop Patterns in Python (18:48)'
     tags: loop, patterns, counting, running, total, boolean, checks, none, py4e, py4e-lecture
     tags_ai: count, sum, average, loop, boolean, variable, iteration, list, for loop, if statement, py4e, py4e-lecture
@@ -568,7 +568,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   05-Iterations/05-Iterations-Q-EX-05-01.mp4:
     logical_key: 05_Iterations_05_Iterations_Q_EX_05_01
-    title: 'PY 05.05 Worked Exercise: 5.1 (8:30)'
+    title: 'Worked Exercise: 5.1 (8:30)'
     title_ai: 'Python for Everybody: Chapter 5 Exercise 1 (8:30)'
     tags: python, input, loop, error, handling, validation, try, except, py4e, py4e-lecture
     tags_ai: loop, input validation, accumulator pattern, error checking, infinite loop, string comparison, floating point conversion, count total average, py4e, py4e-lecture
@@ -591,7 +591,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   06-Strings/06-Strings-A.m4v:
     logical_key: 06_Strings_06_Strings_A
-    title: 'PY 06.01 Strings - Part 1 (10:43)'
+    title: 'Strings - Part 1 (10:43)'
     title_ai: 'String Indexing and Looping in Python (10:43)'
     tags: string_indexing, python_for_loop, string_length, string_operations, character_indexing, py4e, py4e-lecture
     tags_ai: string indexing, index operator, string length, for loop, while loop, string manipulation, Python programming, string conversion, data extraction, py4e, py4e-lecture
@@ -614,7 +614,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   06-Strings/06-Strings-B.m4v:
     logical_key: 06_Strings_06_Strings_B
-    title: 'PY 06.02 Strings - Part 2 (18:44)'
+    title: 'Strings - Part 2 (18:44)'
     title_ai: 'String Slicing and Manipulation in Python (18:44)'
     tags: string, slicing, methods, concatenation, membership, py4e, py4e-lecture
     tags_ai: string slicing, substring extraction, string indexing, up to but not including, string concatenation, string methods, lower method, upper method, find method, replace method, strip method, string comparison, Unicode characters, Python 2 vs Python 3, py4e, py4e-lecture
@@ -637,7 +637,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   06-Strings/06-Strings-Q-EX-06-05.mp4:
     logical_key: 06_Strings_06_Strings_Q_EX_06_05
-    title: 'PY 06.03 Worked Exercise: 6.5 (8:26)'
+    title: 'Worked Exercise: 6.5 (8:26)'
     title_ai: 'Parsing Strings for Floating Point Numbers (8:26)'
     tags: string, parsing, python, float, substring, slicing, py4e, py4e-lecture
     tags_ai: string parsing, floating point number, text extraction, string manipulation, programming concepts, py4e, py4e-lecture
@@ -660,7 +660,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   07-Files/07-Files-A.m4v:
     logical_key: 07_Files_07_Files_A
-    title: 'PY 07.01 Reading Files - Part 1 (7:55)'
+    title: 'Reading Files - Part 1 (7:55)'
     title_ai: 'Reading Files in Python (7:55)'
     tags: file, handle, open, read, newline, utf8, py4e, py4e-lecture
     tags_ai: file handle, newline character, open function, text files, Python, py4e, py4e-lecture
@@ -683,7 +683,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   07-Files/07-Files-B.m4v:
     logical_key: 07_Files_07_Files_B
-    title: 'PY 07.02 Reading Files - Part 2 (13:46)'
+    title: 'Reading Files - Part 2 (13:46)'
     title_ai: 'Reading Files in Python (13:46)'
     tags: for loop, file handle, line processing, rstrip, try except, py4e, py4e-lecture
     tags_ai: for loop, file handle, line counting, string reading, file searching, error handling, file opening, string manipulation, file processing, text parsing, py4e, py4e-lecture
@@ -706,7 +706,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   07-Files/07-Files-Q-EX-07-01.mp4:
     logical_key: 07_Files_07_Files_Q_EX_07_01
-    title: 'PY 07.03 Worked Exercise: 7.1 (9:44)'
+    title: 'Worked Exercise: 7.1 (9:44)'
     title_ai: 'Reading and Processing Files in Python (9:44)'
     tags: file, open, read, loop, string, uppercase, strip, py4e, py4e-lecture
     tags_ai: file handling, text processing, string methods, file reading, loop structures, Python programming, file operations, file handling in Python, text manipulation, py4e, py4e-lecture
@@ -729,7 +729,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   08-Lists/08-Lists-A.m4v:
     logical_key: 08_Lists_08_Lists_A
-    title: 'PY 08.01 Lists - Part 1 (10:57)'
+    title: 'Lists - Part 1 (10:57)'
     title_ai: 'Introducing Lists in Python (10:57)'
     tags: lists, data_structures, indexing, mutability, len, range, py4e, py4e-lecture
     tags_ai: lists, data structure, python, iteration, for loop, mutable, string, integer, floating point, range, len, py4e, py4e-lecture
@@ -752,7 +752,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   08-Lists/08-Lists-B.m4v:
     logical_key: 08_Lists_08_Lists_B
-    title: 'PY 08.02 Lists - Part 2 (9:37)'
+    title: 'Lists - Part 2 (9:37)'
     title_ai: 'Python List Operations and Methods (9:37)'
     tags: list, concatenation, slicing, methods, append, py4e, py4e-lecture
     tags_ai: concatenation, slicing, append, extend, index, insert, pop, remove, reverse, sort, len, max, min, sum, average, list methods, list operations, py4e, py4e-lecture
@@ -775,7 +775,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   08-Lists/08-Lists-C.m4v:
     logical_key: 08_Lists_08_Lists_C
-    title: 'PY 08.03 Lists - Part 3 (8:02)'
+    title: 'Lists - Part 3 (8:02)'
     title_ai: 'Strings and Lists: Splitting Data in Python (8:02)'
     tags: split, strings, lists, delimiter, py4e, py4e-lecture
     tags_ai: split function, string list, data parsing, delimiter, white space, list processing, string manipulation, text analysis, data structure, string splitting, py4e, py4e-lecture
@@ -798,7 +798,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   08-Lists/08-Lists-Q-EX.mov:
     logical_key: 08_Lists_08_Lists_Q_EX
-    title: 'PY 08.04 Lists, Files and the Guardian Pattern (11:34)'
+    title: 'Lists, Files and the Guardian Pattern (11:34)'
     title_ai: 'Debugging Python Code for Email Parsing (11:34)'
     tags: python, debugging, guardian, indexerror, shortcircuit, py4e, py4e-lecture
     tags_ai: debugging, email parsing, list index, guardian pattern, error handling, file reading, string splitting, code analysis, py4e, py4e-lecture
@@ -821,7 +821,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   09-Dictionaries/09-Dictionaries-A.m4v:
     logical_key: 09_Dictionaries_09_Dictionaries_A
-    title: 'PY 09.01 Dictionaries - Part 1 (9:51)'
+    title: 'Dictionaries - Part 1 (9:51)'
     title_ai: 'Python Dictionaries: Organizing Data Efficiently (9:51)'
     tags: dictionary, key_value, insertion_order, hash_table, py4e, py4e-lecture
     tags_ai: dictionaries, key-value pairs, data collection, hash table, insertion order, Python 3.7, list comparison, hash maps, data organization, dictionary operations, py4e, py4e-lecture
@@ -844,7 +844,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   09-Dictionaries/09-Dictionaries-B.m4v:
     logical_key: 09_Dictionaries_09_Dictionaries_B
-    title: 'PY 09.02 Dictionaries - Part 2 (9:26)'
+    title: 'Dictionaries - Part 2 (9:26)'
     title_ai: 'Using Dictionaries to Count Name Frequencies (9:26)'
     tags: python, dictionary, frequency, counting, histogram, py4e, py4e-lecture
     tags_ai: dictionary, counting, frequency, histogram, name, key, value, iteration, data, python, py4e, py4e-lecture
@@ -867,7 +867,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   09-Dictionaries/09-Dictionaries-C.m4v:
     logical_key: 09_Dictionaries_09_Dictionaries_C
-    title: 'PY 09.03 Dictionaries - Part 3 (11:23)'
+    title: 'Dictionaries - Part 3 (11:23)'
     title_ai: 'Looping Through Files and Counting Words with Python (11:23)'
     tags: dictionary, python, file, words, count, loop, py4e, py4e-lecture
     tags_ai: dictionary, file, loop, count, word, histogram, text, split, iterate, key, value, py4e, py4e-lecture
@@ -890,7 +890,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   09-Dictionaries/09-Dictionaries-Q-EX.m4v:
     logical_key: 09_Dictionaries_09_Dictionaries_Q_EX
-    title: 'PY 09.04 Counting Word Frequency using a Dictionary (26:25)'
+    title: 'Counting Word Frequency using a Dictionary (26:25)'
     title_ai: 'Python for Everybody: Counting Words in Files (26:25)'
     tags: dictionary, file, string, split, counting, py4e, py4e-lecture
     tags_ai: file handling, dictionary, word counting, input processing, text analysis, Python programming, file reading, data processing, loop structures, string manipulation, py4e, py4e-lecture
@@ -913,7 +913,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   10-Tuples/10-Tuples-A.m4v:
     logical_key: 10_Tuples_10_Tuples_A
-    title: 'PY 10.01 Tuples - Part 1 (9:48)'
+    title: 'Tuples - Part 1 (9:48)'
     title_ai: 'Tuples in Python: Immutable Collections (9:48)'
     tags: tuples, lists, immutable, efficiency, unpacking, dictionaries, py4e, py4e-lecture
     tags_ai: tuples, lists, immutable, Python, syntax, efficiency, dictionaries, assignment, comparison, py4e, py4e-lecture
@@ -936,7 +936,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   10-Tuples/10-Tuples-B.m4v:
     logical_key: 10_Tuples_10_Tuples_B
-    title: 'PY 10.02 Tuples - Part 2 (12:20)'
+    title: 'Tuples - Part 2 (12:20)'
     title_ai: 'Sorting Dictionaries with Tuples in Python (12:20)'
     tags: python, dictionaries, tuples, sorting, list, key, value, sorted, py4e, py4e-lecture
     tags_ai: dictionary, tuple, sorted, list, key, value, sorting, Python, data structure, list comprehension, py4e, py4e-lecture
@@ -959,7 +959,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   10-Tuples/10-Tuples-Q-EX.m4v:
     logical_key: 10_Tuples_10_Tuples_Q_EX
-    title: 'PY 10.03 Sorting a Dictionary Using Tuples (12:42)'
+    title: 'Sorting a Dictionary Using Tuples (12:42)'
     title_ai: 'Sorting Tuples in Python (12:42)'
     tags: python, dictionary, tuples, sorting, values, top5, py4e, py4e-lecture
     tags_ai: tuple sorting, dictionary items, key value pairs, sorted function, tuple comparison, py4e, py4e-lecture
@@ -982,7 +982,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   11-RegEx/11-RegEx-A.m4v:
     logical_key: 11_RegEx_11_RegEx_A
-    title: 'PY 11.01 Regular Expressions - Part 1 (10:47)'
+    title: 'Regular Expressions - Part 1 (10:47)'
     title_ai: 'Regular Expressions in Python (10:47)'
     tags: python, regex, pattern, matching, special_chars, py4e, py4e-lecture
     tags_ai: regular expressions, python, search, extract, text, pattern matching, re.search, re.findall, string manipulation, programming, regex, programming language, syntax, matching, searching, text processing, py4e, py4e-lecture
@@ -1005,7 +1005,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   11-RegEx/11-RegEx-B.m4v:
     logical_key: 11_RegEx_11_RegEx_B
-    title: 'PY 11.02 Regular Expressions - Part 2 (8:47)'
+    title: 'Regular Expressions - Part 2 (8:47)'
     title_ai: 'Finding and Extracting with Regular Expressions (8:47)'
     tags: regex, findall, greedy, nongreedy, capturing, py4e, py4e-lecture
     tags_ai: regular expression, find all, greedy matching, non-greedy matching, parentheses, extraction, matching, pattern, string, python, re module, py4e, py4e-lecture
@@ -1028,7 +1028,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   11-RegEx/11-RegEx-C.m4v:
     logical_key: 11_RegEx_11_RegEx_C
-    title: 'PY 11.03 Regular Expressions - Part 3 (8:52)'
+    title: 'Regular Expressions - Part 3 (8:52)'
     title_ai: 'Regular Expressions for Email Host Extraction (8:52)'
     tags: regex, greedy, escape, character, set, py4e, py4e-lecture
     tags_ai: regex, email, host, extraction, matching, greedy, split, pattern, string, regex syntax, data processing, py4e, py4e-lecture
@@ -1051,7 +1051,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-A.mov:
     logical_key: 12_HTTP_12_HTTP_A
-    title: 'PY 12.01 Networks and Packets - Part 1 (7:44)'
+    title: 'Networks and Packets - Part 1 (7:44)'
     title_ai: 'Networking with Python (7:44)'
     tags: socket, port, python, tcp, http, network, py4e, py4e-lecture
     tags_ai: networking, sockets, port numbers, transport layer, internet, Python, socket programming, network communication, layered architecture, TCP, py4e, py4e-lecture
@@ -1074,7 +1074,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-B.m4v:
     logical_key: 12_HTTP_12_HTTP_B
-    title: 'PY 12.02 Servers and Protocols - Part 2 (9:20)'
+    title: 'Servers and Protocols - Part 2 (9:20)'
     title_ai: 'Understanding Sockets and HTTP Protocols (9:20)'
     tags: sockets, http, request_response, ietf, rfc, web_server, browser, url, py4e, py4e-lecture
     tags_ai: socket, connect, port, HTTP, protocol, URL, web server, browser, request, response, HTTP request, HTTP response, RFC, IETF, hypertext transfer protocol, py4e, py4e-lecture
@@ -1097,7 +1097,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-C.mov:
     logical_key: 12_HTTP_12_HTTP_C
-    title: 'PY 12.03 Using HTTP in Python - Part 3 (4:36)'
+    title: 'Using HTTP in Python - Part 3 (4:36)'
     title_ai: 'Writing a Web Browser in Python (4:36)'
     tags: socket, http, get, headers, browser, py4e, py4e-lecture
     tags_ai: socket programming, http request, web server, network communication, data encoding, client-server, socket connection, http headers, data decoding, internet communication, py4e, py4e-lecture
@@ -1120,7 +1120,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-D.mov:
     logical_key: 12_HTTP_12_HTTP_D
-    title: 'PY 12.04 Characters, ASCII, and Unicode - Part 4 (11:14)'
+    title: 'Characters, ASCII, and Unicode - Part 4 (11:14)'
     title_ai: 'Text Processing and Character Sets in Python (11:14)'
     tags: ascii, unicode, utf8, python, string, bytes, encoding, py4e, py4e-lecture
     tags_ai: ASCII, Unicode, UTF-8, encoding, decoding, character set, byte, string, network, Python, UTF-16, UTF-32, Python 2, Python 3, bytes, socket, data, py4e, py4e-lecture
@@ -1143,7 +1143,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-E.mov:
     logical_key: 12_HTTP_12_HTTP_E
-    title: 'PY 12.05 Using urllib in Python - Part 5 (5:30)'
+    title: 'Using urllib in Python - Part 5 (5:30)'
     title_ai: 'Using urllib to Simplify Web Browser Code in Python (5:30)'
     tags: python, urllib, html, webcrawler, py4e, py4e-lecture
     tags_ai: urllib, web browser, python, sockets, network resources, data retrieval, html parsing, regular expressions, web pages, programming concepts, py4e, py4e-lecture
@@ -1166,7 +1166,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-F.mov:
     logical_key: 12_HTTP_12_HTTP_F
-    title: 'PY 12.06 Beautiful Soup in Python - Part 6 (6:39)'
+    title: 'Beautiful Soup in Python - Part 6 (6:39)'
     title_ai: 'Web Scraping with Python and Beautiful Soup (6:39)'
     tags: python, beautifulsoup, html, webscraping, py4e, py4e-lecture
     tags_ai: web scraping, html parsing, beautiful soup, python programming, web links, http protocol, data extraction, broken html, web pages, programming concepts, py4e, py4e-lecture
@@ -1189,7 +1189,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-Q-EX-socket1.mov:
     logical_key: 12_HTTP_12_HTTP_Q_EX_socket1
-    title: 'PY 12.07 Worked Example: Sockets (6:12)'
+    title: 'Worked Example: Sockets (6:12)'
     title_ai: 'Python Socket Programming for HTTP Communication (6:12)'
     tags: python, socket, http, get, tcp, port, utf8, encoding, py4e, py4e-lecture
     tags_ai: socket, HTTP, Python, telnet, data.pr4e.org, port 80, Unicode, UTF-8, RFC, network programming, py4e, py4e-lecture
@@ -1212,7 +1212,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-R-EX-urllib.mov:
     logical_key: 12_HTTP_12_HTTP_R_EX_urllib
-    title: 'PY 12.08 Worked Example: Urllib (3:40)'
+    title: 'Worked Example: Urllib (3:40)'
     title_ai: 'Python for Everybody: Using urllib for URL Communications (3:40)'
     tags: python, urllib, http, url, wordcount, py4e, py4e-lecture
     tags_ai: urllib, socket, HTTP, decode, URL, Python, string, dictionary, count, file, network, programming, py4e, py4e-lecture
@@ -1235,7 +1235,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-S-EX-urllinks.mov:
     logical_key: 12_HTTP_12_HTTP_S_EX_urllinks
-    title: 'PY 12.09 Worked Example: BeautifulSoup (9:21)'
+    title: 'Worked Example: BeautifulSoup (9:21)'
     title_ai: 'Using Beautiful Soup with Python for Web Scraping (9:21)'
     tags: beautifulsoup, urllib, html, ssl, py4e, py4e-lecture
     tags_ai: beautiful soup, python, html parsing, ssl errors, urllib, web scraping, http, https, web pages, hyperlink extraction, py4e, py4e-lecture
@@ -1258,7 +1258,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-A.mov:
     logical_key: 13_Web_Services_13_Web_Services_A
-    title: 'PY 13.01 Web Services - Part 1 (2:49)'
+    title: 'Web Services - Part 1 (2:49)'
     title_ai: 'Web Services and Data Formats (2:49)'
     tags: serialization, xml, json, wireprotocol, py4e, py4e-lecture
     tags_ai: xml, json, serialization, wire protocol, data exchange, web services, programming languages, request-response cycle, py4e, py4e-lecture
@@ -1281,7 +1281,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-B.mov:
     logical_key: 13_Web_Services_13_Web_Services_B
-    title: 'PY 13.02 Web Services - XML - Part 2 (5:43)'
+    title: 'Web Services - XML - Part 2 (5:43)'
     title_ai: 'Understanding XML Basics (5:43)'
     tags: xml, extensible-markup-language, tags, attributes, hierarchical, nodes, text-content, self-closing, serialization, deserialization, py4e, py4e-lecture
     tags_ai: XML, markup language, tags, attributes, serialization, deserialization, hierarchical structure, parent-child relationships, XML document, XML syntax, py4e, py4e-lecture
@@ -1304,7 +1304,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-C.mov:
     logical_key: 13_Web_Services_13_Web_Services_C
-    title: 'PY 13.03 Web Services - XML Schema - Part 3 (14:08)'
+    title: 'Web Services - XML Schema - Part 3 (14:08)'
     title_ai: 'XML Schema Validation in Python (14:08)'
     tags: xml_schema, xsd, xml_validation, element_tree, complex_type, data_types, date_format, time_zone, min_occurs, max_occurs, py4e, py4e-lecture
     tags_ai: XML Schema, XML validation, XML document, XML schema contract, XML validator, XML elements, XML attributes, XML data types, XML structure, Python XML, py4e, py4e-lecture
@@ -1327,7 +1327,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-D.mov:
     logical_key: 13_Web_Services_13_Web_Services_D
-    title: 'PY 13.04 Web Services - JSON - Part 4 (6:28)'
+    title: 'Web Services - JSON - Part 4 (6:28)'
     title_ai: 'JSON vs XML: Simplified Data Serialization (6:28)'
     tags: json, serialization, python, parsing, py4e, py4e-lecture
     tags_ai: JSON, XML, Python, serialization, data exchange, dictionaries, lists, parsing, JSON.org, Douglas Crockford, py4e, py4e-lecture
@@ -1350,7 +1350,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-E.mov:
     logical_key: 13_Web_Services_13_Web_Services_E
-    title: 'PY 13.05 Web Services - SOA - Part 5 (2:01)'
+    title: 'Web Services - SOA - Part 5 (2:01)'
     title_ai: 'Service-Oriented Architecture in Software Development (2:01)'
     tags: distributed, service, architecture, contracts, standards, interfaces, py4e, py4e-lecture
     tags_ai: serviceoriented architecture, internet services, application coordination, data contracts, software standards, py4e, py4e-lecture
@@ -1373,7 +1373,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-F.m4v:
     logical_key: 13_Web_Services_13_Web_Services_F
-    title: 'PY 13.06 Web Services - GeoJSON - Part 6 (8:46)'
+    title: 'Web Services - GeoJSON - Part 6 (8:46)'
     title_ai: 'Using APIs to Retrieve Geolocation Data (8:46)'
     tags: api, json, url, geocoding, rate_limiting, py4e, py4e-lecture
     tags_ai: API, JSON, geocoding, URL encoding, web services, rate limiting, documentation, structured data, Python, Google Maps API, py4e, py4e-lecture
@@ -1396,7 +1396,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-Q-EX-XML.mov:
     logical_key: 13_Web_Services_13_Web_Services_Q_EX_XML
-    title: 'PY 13.07 Worked Example: XML (6:06)'
+    title: 'Worked Example: XML (6:06)'
     title_ai: 'Parsing XML with Python''s Element Tree (6:06)'
     tags: xml, python, elementtree, parsing, py4e, py4e-lecture
     tags_ai: XML parsing, Element Tree, XML string, tag text, tag attribute, XML structure, Python code, XML elements, XML parsing example, XML data, py4e, py4e-lecture
@@ -1419,7 +1419,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-R-EX-JSON.mov:
     logical_key: 13_Web_Services_13_Web_Services_R_EX_JSON
-    title: 'PY 13.08 Worked Example: JSON (5:50)'
+    title: 'Worked Example: JSON (5:50)'
     title_ai: 'JSON in Python for Data Structures (5:50)'
     tags: json, python, dictionary, list, parsing, py4e, py4e-lecture
     tags_ai: JSON parsing, Python dictionaries, XML comparison, data structures, JSON objects, Python lists, JSON syntax, structured data, JSON load, JSON examples, py4e, py4e-lecture
@@ -1442,7 +1442,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-S-EX-OpenGeo.m4v:
     logical_key: 13_Web_Services_13_Web_Services_S_EX_OpenGeo
-    title: 'PY 13.09 Worked Example: opengeo.py (20:08)'
+    title: 'Worked Example: opengeo.py (20:08)'
     title_ai: 'Geocoding with Python and OpenStreetMap (20:08)'
     tags: geocoding, openstreetmap, python, api, urlencoding, json, utf8, py4e, py4e-lecture
     tags_ai: geocoding, python, openstreetmap, api, json, coordinates, latitude, longitude, url encoding, http, proxy, open data, py4e, py4e-lecture
@@ -1465,7 +1465,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   14-Objects/14-Objects-A.mov:
     logical_key: 14_Objects_14_Objects_A
-    title: 'PY 14.01 Objects - Introduction - Part 1 (10:40)'
+    title: 'Objects - Introduction - Part 1 (10:40)'
     title_ai: 'Python Objects Terminology (10:40)'
     tags: Python, Objects, Classes, Methods, Attributes, Inheritance, py4e, py4e-lecture
     tags_ai: object-oriented programming, methods, variables, inheritance, classes, py4e, py4e-lecture
@@ -1488,7 +1488,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   14-Objects/14-Objects-B.m4v:
     logical_key: 14_Objects_14_Objects_B
-    title: 'PY 14.02 Objects - A Sample Class - Part 2 (8:21)'
+    title: 'Objects - A Sample Class - Part 2 (8:21)'
     title_ai: 'Understanding Classes and Objects in Python (8:21)'
     tags: class, object, instance, self, method, attribute, dir, py4e, py4e-lecture
     tags_ai: class, object, method, constructor, self, instance, dir, type, attribute, inheritance, py4e, py4e-lecture
@@ -1511,7 +1511,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   14-Objects/14-Objects-C.m4v:
     logical_key: 14_Objects_14_Objects_C
-    title: 'PY 14.03 Objects - Lifecycle - Part 3 (6:09)'
+    title: 'Objects - Lifecycle - Part 3 (6:09)'
     title_ai: 'Understanding Object Lifecycle in Python (6:09)'
     tags: constructor, destructor, instancevariables, objectlifecycle, py4e, py4e-lecture
     tags_ai: object lifecycle, constructor, destructor, instance variables, Python, class methods, object creation, object destruction, inheritance, py4e, py4e-lecture
@@ -1534,7 +1534,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   14-Objects/14-Objects-D.m4v:
     logical_key: 14_Objects_14_Objects_D
-    title: 'PY 14.04 Objects - Inheritance - Part 4 (7:34)'
+    title: 'Objects - Inheritance - Part 4 (7:34)'
     title_ai: 'Inheritance in Object-Oriented Programming (7:34)'
     tags: inheritance, class, object, method, parent, child, subclass, py4e, py4e-lecture
     tags_ai: inheritance, object-oriented, code reuse, parent-child, class extension, method inheritance, data inheritance, object hierarchy, subclassing, py4e, py4e-lecture
@@ -1557,7 +1557,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-A.mov:
     logical_key: 15_Databases_15_Databases_A
-    title: 'PY 15.01 Databases - Part 1 (15:41)'
+    title: 'Databases - Part 1 (15:41)'
     title_ai: 'Introduction to Databases and SQL (15:41)'
     tags: databases, sql, relational, sqlite, data, modeling, py4e, py4e-lecture
     tags_ai: databases, storage, SQL, SQLite, relational databases, data modeling, data processing, data management, database administration, py4e, py4e-lecture
@@ -1580,7 +1580,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-B.mov:
     logical_key: 15_Databases_15_Databases_B
-    title: 'PY 15.02 Databases - Single Table SQL - Part 2 (10:07)'
+    title: 'Databases - Single Table SQL - Part 2 (10:07)'
     title_ai: 'SQLite Database Basics (10:07)'
     tags: sqlite, sql, database, table, crud, py4e, py4e-lecture
     tags_ai: sqlite, database, sql, table, insert, delete, update, select, create, email, name, users, data, commands, sql browser, database management, py4e, py4e-lecture
@@ -1603,7 +1603,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-C.mov:
     logical_key: 15_Databases_15_Databases_C
-    title: 'PY 15.03 Databases - Complex Models - Part 3 (8:44)'
+    title: 'Databases - Complex Models - Part 3 (8:44)'
     title_ai: 'Database Design and Normalization (8:44)'
     tags: SQL, Database, Normalization, Tables, Relationships, Data Duplication, MusicApplication, py4e, py4e-lecture
     tags_ai: database design, normalization, tables, relationships, sql, data modeling, database structure, data replication, music management, database normalization, py4e, py4e-lecture
@@ -1626,7 +1626,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-D.mov:
     logical_key: 15_Databases_15_Databases_D
-    title: 'PY 15.04 Databases - Relationships - Part 4 (4:05)'
+    title: 'Databases - Relationships - Part 4 (4:05)'
     title_ai: 'Database Normalization and Key Concepts (4:05)'
     tags: database, primary_key, foreign_key, logical_key, normalization, py4e, py4e-lecture
     tags_ai: database normalization, primary key, foreign key, logical key, integer keys, data replication, database relationships, py4e, py4e-lecture
@@ -1649,7 +1649,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-E.mov:
     logical_key: 15_Databases_15_Databases_E
-    title: 'PY 15.05 Databases - Foreign Keys - Part 5 (11:32)'
+    title: 'Databases - Foreign Keys - Part 5 (11:32)'
     title_ai: 'Creating Database Tables with Keys (11:32)'
     tags: primary_key, foreign_key, database, sql, table, auto_increment, integer, py4e, py4e-lecture
     tags_ai: database tables, primary key, foreign key, logical key, SQL, create table, data model, relationship, table structure, data insertion, py4e, py4e-lecture
@@ -1672,7 +1672,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-F.mov:
     logical_key: 15_Databases_15_Databases_F
-    title: 'PY 15.06 Databases - JOIN - Part 6 (10:30)'
+    title: 'Databases - JOIN - Part 6 (10:30)'
     title_ai: 'Relational Databases and JOIN Operations (10:30)'
     tags: relational_database, join, foreign_key, primary_key, on_clause, py4e, py4e-lecture
     tags_ai: JOIN, relational databases, SQL, tables, foreign keys, primary keys, data reconstruction, database modeling, data relationships, many-to-many relationships, py4e, py4e-lecture
@@ -1695,7 +1695,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-G.mov:
     logical_key: 15_Databases_15_Databases_G
-    title: 'PY 15.07 Databases - Many-to-Many - Part 7 (13:13)'
+    title: 'Databases - Many-to-Many - Part 7 (13:13)'
     title_ai: 'Many-to-Many Relationships in Databases (13:13)'
     tags: many-to-many, junction tables, connector tables, foreign keys, database relationships, relational databases, py4e, py4e-lecture
     tags_ai: connector table, foreign key, many-to-many relationship, primary key, SQL, database modeling, uniqueness constraint, relational database, data normalization, table joins, py4e, py4e-lecture
@@ -1718,7 +1718,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-Q-EX-Email.mov:
     logical_key: 15_Databases_15_Databases_Q_EX_Email
-    title: 'PY 15.08 Worked Example: Emaildb.py (13:39)'
+    title: 'Worked Example: Emaildb.py (13:39)'
     title_ai: 'SQLite Database Basics with Python (13:39)'
     tags: sqlite3, database, cursor, parameterized, update, py4e, py4e-lecture
     tags_ai: sqlite3, database connection, cursor, table creation, sql injection, database transaction, data insertion, data update, database query, email counting, py4e, py4e-lecture
@@ -1741,7 +1741,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-R-EX-Tracks-CSV.m4v:
     logical_key: 15_Databases_15_Databases_R_EX_Tracks_CSV
-    title: 'PY 15.09 Worked Example: Tracks.py - (7:56)'
+    title: 'Worked Example: Tracks.py - (7:56)'
     title_ai: 'CSV to Database with Normalization (7:56)'
     tags: csv, sqlite, database, normalization, foreignkey, primarykey, py4e, py4e-lecture
     tags_ai: CSV parsing, database normalization, foreign keys, SQLite, artist table, album table, track table, py4e, py4e-lecture
@@ -1764,7 +1764,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-S-EX-Roster.mov:
     logical_key: 15_Databases_15_Databases_S_EX_Roster
-    title: 'PY 15.10 Worked Example: Roster.py (11:26)'
+    title: 'Worked Example: Roster.py (11:26)'
     title_ai: 'Creating Many-to-Many Tables in Python with SQLite (11:26)'
     tags: sqlite, python, manytomany, composite_primary_key, insert_or_ignore, py4e, py4e-lecture
     tags_ai: SQLite, Python, many_to_many, unique constraint, insert or ignore, primary key, foreign key, database connection, SQL, data insertion, py4e, py4e-lecture
@@ -1787,7 +1787,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-A.mov:
     logical_key: 16_viz_16_Viz_A
-    title: 'PY 16.01 Visualization - Geodata - Part 1 (6:43)'
+    title: 'Visualization - Geodata - Part 1 (6:43)'
     title_ai: 'Data Mining with Python: Retrieving and Visualizing Data (6:43)'
     tags: databases, webservices, ratelimited, datacleaning, geocoding, py4e, py4e-lecture
     tags_ai: data mining, geocoding, API, database, visualization, Python, web services, web scraping, HTML, JavaScript, rate limiting, data cleaning, py4e, py4e-lecture
@@ -1810,7 +1810,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-B.mov:
     logical_key: 16_viz_16_Viz_B
-    title: 'PY 16.02 Visualization - Page Rank - Part 2 (11:25)'
+    title: 'Visualization - Page Rank - Part 2 (11:25)'
     title_ai: 'Web Crawler and PageRank Algorithm (11:25)'
     tags: crawler, pagerank, sqlite, robots, d3js, index, visualization, py4e, py4e-lecture
     tags_ai: web crawler, page rank, database, web browser, page importance, link analysis, web indexing, network crawling, graph visualization, algorithm convergence, py4e, py4e-lecture
@@ -1833,7 +1833,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-C.mov:
     logical_key: 16_viz_16_Viz_C
-    title: 'PY 16.03 Visualization - Gmane (Email) Part 3 (6:58)'
+    title: 'Visualization - Gmane (Email) Part 3 (6:58)'
     title_ai: 'Crawling Mailing Lists and Data Visualization in Python (6:58)'
     tags: database, normalization, visualization, wordcloud, activity, mailinglist, py4e, py4e-lecture
     tags_ai: crawling, visualization, data processing, email data, server caching, database normalization, web scraping, data analysis, word cloud, activity visualization, py4e, py4e-lecture
@@ -1856,7 +1856,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-Q-EX-OpenGeo.m4v:
     logical_key: 16_viz_16_Viz_Q_EX_OpenGeo
-    title: 'PY 16.04 Worked Example: OpenGeo (18:46)'
+    title: 'Worked Example: OpenGeo (18:46)'
     title_ai: 'Restartable Geocoding with Python and OpenStreetMap (18:46)'
     tags: Python, OpenStreetMap, SQLite, API, JSON, Geocoding, Restartable, py4e, py4e-lecture
     tags_ai: Python, SQLite, OpenStreetMap, API proxy, geocoding, restartable process, JSON parsing, database insertion, API rate limits, geolocation, OpenGeo, py4e, py4e-lecture
@@ -1879,7 +1879,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-R-EX-Page-Spider.mov:
     logical_key: 16_viz_16_Viz_R_EX_Page_Spider
-    title: 'PY 16.05 Worked Example: Page Rank - Spidering (17:25)'
+    title: 'Worked Example: Page Rank - Spidering (17:25)'
     title_ai: 'PageRank Code Walkthrough in Python (17:25)'
     tags: python, beautifulsoup, sqlite, pagerank, web_crawling, py4e, py4e-lecture
     tags_ai: PageRank, BeautifulSoup, SQLite, web scraping, HTML parsing, database, Python, spider.py, web pages, link parsing, web crawling, py4e, py4e-lecture
@@ -1902,7 +1902,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-S-EX-Page-Rank.mov:
     logical_key: 16_viz_16_Viz_S_EX_Page_Rank
-    title: 'PY 16.06 Worked Example: Page Rank - Computation (15:37)'
+    title: 'Worked Example: Page Rank - Computation (15:37)'
     title_ai: 'PageRank Algorithm in Python for Everybody (15:37)'
     tags: pagerank, sqlite, graph_theory, strongly_connected_component, python, page_rank_algorithm, py4e, py4e-lecture
     tags_ai: PageRank, algorithm, Python, SQLite, spider, ranking, links, web pages, graph theory, data retrieval, py4e, py4e-lecture
@@ -1925,7 +1925,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-T-EX-Page-Viz.mov:
     logical_key: 16_viz_16_Viz_T_EX_Page_Viz
-    title: 'PY 16.07 Worked Example: Page Rank - Visualization (6:43)'
+    title: 'Worked Example: Page Rank - Visualization (6:43)'
     title_ai: 'Visualizing PageRank with Python and D3.js (6:43)'
     tags: PageRank, Python, SQL, JavaScript, D3js, visualization, py4e, py4e-lecture
     tags_ai: PageRank, D3.js, Python, visualization, data normalization, SQL query, JavaScript, web scraping, web visualization, data analysis, py4e, py4e-lecture
@@ -1948,7 +1948,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-U-EX-Gmane-Spider.mov:
     logical_key: 16_viz_16_Viz_U_EX_Gmane_Spider
-    title: 'PY 16.08 Worked Example: Gmane - Spider (17:00)'
+    title: 'Worked Example: Gmane - Spider (17:00)'
     title_ai: 'Email Data Retrieval and Visualization in Python (17:00)'
     tags: sqlite, regular_expressions, email_parsing, python, gmain, api, database, py4e, py4e-lecture
     tags_ai: email parsing, SQLite database, network requests, data retrieval, regular expressions, error handling, date parsing, message ID, data visualization, Python programming, py4e, py4e-lecture
@@ -1971,7 +1971,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-V-EX-Gmane-Model.mov:
     logical_key: 16_viz_16_Viz_V_EX_Gmane_Model
-    title: 'PY 16.09 Worked Example: Gmane - Model (12:56)'
+    title: 'Worked Example: Gmane - Model (12:56)'
     title_ai: 'Python Email Data Cleaning and Modeling (12:56)'
     tags: python, sqlite, email, cleaning, normalization, regex, py4e, py4e-lecture
     tags_ai: compression, email cleaning, database normalization, regular expressions, SQLite, data modeling, email parsing, database foreign keys, data normalization, email address mapping, py4e, py4e-lecture
@@ -1994,7 +1994,7 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-W-EX-Gmane-Viz.mov:
     logical_key: 16_viz_16_Viz_W_EX_Gmane_Viz
-    title: 'PY 16.10 Worked Example: Gmane - Visualization (13:32)'
+    title: 'Worked Example: Gmane - Visualization (13:32)'
     title_ai: 'Python Data Analysis with SQLite and Visualization (13:32)'
     tags: python, sqlite, d3js, wordcloud, linechart, visualization, py4e, py4e-lecture
     tags_ai: SQLite, Python, dictionary, data analysis, visualization, D3.js, word count, data cleaning, data processing, JavaScript, py4e, py4e-lecture
@@ -2017,23 +2017,23 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   00-Install/00-Install-U-Udemy.mp4:
     logical_key: 00_Install_00_Install_U_Udemy
-    title: '00-Install-U-Udemy (5:30)'
-    title_ai: 'Python Autograder Exercise Walk-Through (5:30)'
+    title: '00-Install-U-Udemy (5:31)'
+    title_ai: 'Python Autograder Exercise Walk-Through (5:31)'
     tags: autograder, Python, print function, Hello world, Udemy, course, code execution, programming, debugging, file system, shell commands, py4e, py4e-lecture
     size: 10507865
     sha256: c8645be2d219b301d894820157862ee21d51f35f0539ee546a35b8bb906255d4
-    duration: 330
-    duration_text: '05:30'
+    duration: 331
+    duration_text: '05:31'
     description_ai: |
       This video demonstrates how to use the Python autograder in the Python for Everybody course, focusing on writing a simple 'Hello, world' program and understanding the basic structure of the autograder system.
   extras/Udemy-Promo-01.m4v:
     logical_key: extras_Udemy_Promo_01
-    title: 'Udemy-Promo-01 (1:42)'
-    title_ai: 'Introduction to Python Programming (1:42)'
+    title: 'Udemy-Promo-01 (1:43)'
+    title_ai: 'Introduction to Python Programming (1:43)'
     tags: python, programming, variables, expressions, conditionals, functions, loops, strings, data structures, files, py4e, py4e-lecture
     size: 129405337
     sha256: 4b4a0b49ee621031fa872f9e077e53df53d22b90c0338b4e981b6b00a8f6e061
-    duration: 102
-    duration_text: '01:42'
+    duration: 103
+    duration_text: '01:43'
     description_ai: |
       Dr. Charles Severance introduces an introductory Python course for beginners, emphasizing understanding programming concepts rather than just code typing. The course covers variables, expressions, conditionals, functions, loops, strings, data structures, and files, aiming to build confidence in programming fundamentals.
