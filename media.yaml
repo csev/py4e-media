@@ -1,29 +1,36 @@
+course_hint: Python for Everybody, PY4E, Python, Dr. Chuck, Chuck Severance
+collection: PY4E
 course_root: /Users/csev/htdocs/py4e
 media_root: /Users/csev/Desktop/teach/py4e-media
 whisper_root: /Users/csev/Desktop/teach/py4e-media/whisper
 youtube_dir: /Users/csev/htdocs/py4e/youtube
-youtube_playlist: https://www.youtube.com/playlist?list=PLlRFEj9H3Oj7Bp8-DfGpfAfDBiblRfl5p
+youtube_playlist: 'https://www.youtube.com/playlist?list=PLlRFEj9H3Oj7Bp8-DfGpfAfDBiblRfl5p'
 kaltura_partner_id: null
 kaltura_service_url: null
 kaltura_category_id: null
 kaltura_playlist_id: null
-course_hint: Python for Everybody, PY4E, Python, Dr. Chuck, Chuck Severance
 title_prefix: PY
 title_ordinal_start: 0
 extra_tags: py4e, py4e-lecture
-extra_description: For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+extra_description: 'For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.'
 entries:
   00-Install/00-Install-Q-EX-Windows.m4v:
-    title: PY 00.01 00 Install Q EX Windows (6:16)
-    ai_title: PY 00.01 Python 3.14 Installation on Windows with Hello World (6:16)
+    logical_key: 00_Install_00_Install_Q_EX_Windows
+    title: 'PY 00.01 00 Install Q EX Windows (6:16)'
+    title_ai: 'Installing Python on Windows for Beginners (6:16)'
+    tags: python, windows, installation, terminal, hello_world, text_editor, py4e, py4e-lecture
+    tags_ai: python installation, windows, python 3.14, text editor, terminal, command line, python for everybody, programming setup, py4e, py4e-lecture
+    size: 156627061
+    sha256: 64eef3fc177c282b1df6fbc64863e0e7a6ee98a7c85423c469f4e570447bdc2d
+    duration: 376
+    duration_text: '06:16'
+    ai_title: 'PY 00.01 Python 3.14 Installation on Windows with Hello World (6:16)'
     youtube_id: null
     kaltura_id: null
-    size: 156627061
     md5: c5fb67fcef50381b6448e15dba2a93e8
-    duration: 376
-    duration_text: 06:16
     container_creation: '2026-02-22T21:28:29Z'
-    tags: python, windows, installation, terminal, hello_world, text_editor, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to install Python on a Windows machine, including downloading the installer, running the installation process, and setting up a text editor for coding in Python.
     description: |
       This lecture covers installing Python 3.14 on Windows by downloading the installer from python.org and running the setup. It verifies the installation by opening the terminal and executing a basic Python command.
 
@@ -31,16 +38,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   00-Install/00-Install-R-EX-MacOS.m4v:
-    title: PY 00.02 00 Install R EX MacOS (10:10)
-    ai_title: PY 00.02 Python 3.14 Installation on macOS for Python for Everybody (10:10)
+    logical_key: 00_Install_00_Install_R_EX_MacOS
+    title: 'PY 00.02 00 Install R EX MacOS (10:10)'
+    title_ai: 'Installing Python for Python for Everybody (10:10)'
+    tags: macos, python, terminal, thonny, py4e, py4e-lecture
+    tags_ai: Python, Macintosh, Terminal, Python3, Installation, Thonny, Programming Environment, PythonVersion, MacOS, py4e, py4e-lecture
+    size: 392823844
+    sha256: 1cfde7424f144c451c9f5cb96ed2cc34ccf9c5c6d059fe99be1b98f0f6e5f19d
+    duration: 610
+    duration_text: '10:10'
+    ai_title: 'PY 00.02 Python 3.14 Installation on macOS for Python for Everybody (10:10)'
     youtube_id: null
     kaltura_id: null
-    size: 392823844
     md5: ef1d0ceda57a5843fb911040abd2da16
-    duration: 610
-    duration_text: 10:10
     container_creation: '2026-02-23T20:29:36Z'
-    tags: macos, python, terminal, thonny, py4e, py4e-lecture
+    description_ai: |
+      This video walks through the process of installing Python on a Macintosh, including checking existing versions, installing a new version, and setting up a programming environment with Thonny.
     description: |
       This lecture walks through installing Python 3.14 on macOS for the Python for Everybody course. It checks pre-installed Python versions in the terminal, installs Python 3.14 (newer than the default Python 3.9), and configures SSL certificates. The instructor then installs Thonny, a free and open-source Python IDE with a built-in interpreter.
 
@@ -48,16 +61,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   00-Install/00-Install-S-EX-win-project.mp4:
-    title: PY 00.03 00 Install S EX win project (8:17)
-    ai_title: PY 00.03 Install Python 3 on Windows and Write First Program (8:17)
+    logical_key: 00_Install_00_Install_S_EX_win_project
+    title: 'PY 00.03 00 Install S EX win project (8:17)'
+    title_ai: 'Installing Python and Setting Up a Programming Environment (8:17)'
+    tags: python, windows, commandline, texteditor, installation, py4e, py4e-lecture
+    tags_ai: Python installation, text editor, Windows, Python 3, command line, programming environment, Python 3.5.2, file association, programming editor, py4e, py4e-lecture
+    size: 76785429
+    sha256: 98a254d10e57ee08bf81255bb203f775e4b361db94c0ea74fd63a0289f8e2bda
+    duration: 497
+    duration_text: '08:17'
+    ai_title: 'PY 00.03 Install Python 3 on Windows and Write First Program (8:17)'
     youtube_id: null
     kaltura_id: null
-    size: 76785429
     md5: 585c2fc998dc3c6fd52795892badd896
-    duration: 497
-    duration_text: 08:17
     container_creation: '2017-04-24T19:03:12Z'
-    tags: python, windows, commandline, texteditor, installation, py4e, py4e-lecture
+    description_ai: |
+      This video walks through the process of installing Python 3 on Windows, selecting a suitable text editor, and verifying the installation by running a simple Python command and writing a basic program.
     description: |
       This lecture details the installation of Python 3 on Windows and the selection of a programmer text editor. The instructor specifies that the text editor must be a dedicated programming editor (not Word or TextEdit) and provides examples including Atom, Notepad++, and J-Edit.
 
@@ -65,16 +84,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   00-Install/00-Install-T-EX-Python3-Mac.mov:
-    title: PY 00.04 00 Install T EX Python3 Mac (4:22)
-    ai_title: PY 00.04 Install Python 3 on macOS (4:22)
+    logical_key: 00_Install_00_Install_T_EX_Python3_Mac
+    title: 'PY 00.04 00 Install T EX Python3 Mac (4:22)'
+    title_ai: 'Installing Python 3 on a Macintosh (4:22)'
+    tags: macos, python3, terminal, hello_world, py4e, py4e-lecture
+    tags_ai: Python installation, Macintosh, Python 3, python.org, terminal, print function, version check, py4e, py4e-lecture
+    size: 47456609
+    sha256: 47581f375fcd156da45c263979064670d92b6710bfad8c98b2cbdf51bd560f80
+    duration: 262
+    duration_text: '04:22'
+    ai_title: 'PY 00.04 Install Python 3 on macOS (4:22)'
     youtube_id: null
     kaltura_id: null
-    size: 47456609
     md5: 5936c9f28029bdc28fef8961a4b84c98
-    duration: 262
-    duration_text: 04:22
     container_creation: '2016-12-30T21:42:50Z'
-    tags: macos, python3, terminal, hello_world, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to download and install Python 3 from python.org on a Macintosh, including steps to verify the installation and run a simple Python program.
     description: |
       This lecture details installing Python 3.6 from python.org on macOS. The user creates a "Hello, world" program using the Adam editor and verifies the installation in the terminal.
 
@@ -82,16 +107,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   01-Intro/01-Intro-A.m4v:
-    title: PY 01.01 Why Program - Part 1 (12:31)
+    logical_key: 01_Intro_01_Intro_A
+    title: 'PY 01.01 Why Program - Part 1 (12:31)'
+    title_ai: 'Programming for Everybody: Understanding Computers and Data (12:31)'
+    tags: programming, python, textanalysis, py4e, py4e-lecture
+    tags_ai: programming, computer, data, problem solving, Python, software, code, instruction, hardware, algorithm, py4e, py4e-lecture
+    size: 931462354
+    sha256: 6b548e529270823de769df644520efcf595ab5a0947e54e9ed975702475b804e
+    duration: 751
+    duration_text: '12:31'
     ai_title: 'PY 01.01 Python Programming Fundamentals: Text Analysis (12:31)'
     youtube_id: fvhNadKjE8g
     kaltura_id: null
-    size: 931462354
     md5: 4fa94aa3147e52418e8960f1e87dce1f
-    duration: 751
-    duration_text: 12:31
     container_creation: '2026-07-31T13:31:08Z'
-    tags: programming, python, textanalysis, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the basics of programming and explains why learning to program is important. The instructor, Dr. Chuck Severance, highlights the role of computers in our lives and how programming allows us to control and solve problems using computers. The video also covers the difference between using computers as tools and creating programs to solve our own problems.
     description: |
       This lecture introduces the fundamental purpose of programming: to instruct computers to solve problems by writing sequences of instructions for hardware resources such as the CPU, memory, and disk. The course begins with a practical text analysis task, counting the most common word in a text file, to demonstrate how programming can automate problem-solving.
 
@@ -99,16 +130,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   01-Intro/01-Intro-B.m4v:
-    title: PY 01.02 Why Program - Part 2 (12:16)
+    logical_key: 01_Intro_01_Intro_B
+    title: 'PY 01.02 Why Program - Part 2 (12:16)'
+    title_ai: 'Understanding Computer Hardware Architecture (12:16)'
+    tags: cpu, main_memory, secondary_storage, motherboard, hard_disk, flash_storage, machine_language, python, py4e, py4e-lecture
+    tags_ai: central processing unit, main memory, secondary storage, motherboard, hardware architecture, computer components, microprocessing unit, storage, memory, computer science, py4e, py4e-lecture
+    size: 911797080
+    sha256: aa2663a458310cdb15bff7a5fd81cf16f9b69126d245bc09b697af0a20c52a54
+    duration: 736
+    duration_text: '12:16'
     ai_title: 'PY 01.02 Hardware Architecture Fundamentals: CPU, Memory, and Storage (12:16)'
     youtube_id: VQZTZsXk8sA
     kaltura_id: null
-    size: 911797080
     md5: 36cd883b6c449630a22d7d18b0c4b3f7
-    duration: 736
-    duration_text: 12:16
     container_creation: '2026-07-31T13:33:46Z'
-    tags: cpu, main_memory, secondary_storage, motherboard, hard_disk, flash_storage, machine_language, python, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the fundamental components of a computer's hardware architecture, including the central processing unit, main memory, secondary storage, and the role of the motherboard. It explains how these parts work together and their importance in computing, setting the stage for learning programming with Python.
     description: |
       This lecture covers the fundamental hardware components: central processing unit (CPU), main memory, and secondary storage. Main memory is volatile and loses data when powered off, while secondary storage provides persistent data storage.
 
@@ -116,16 +153,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   01-Intro/01-Intro-C.m4v:
-    title: PY 01.03 Why Program - Part 3 (7:48)
+    logical_key: 01_Intro_01_Intro_C
+    title: 'PY 01.03 Why Program - Part 3 (7:48)'
+    title_ai: 'Python and the Slytherin Connection (7:48)'
+    tags: python, syntax, errors, interactive, shell, py4e, py4e-lecture
+    tags_ai: Python, programming language, Monty Python, Guido Van Rossum, syntax errors, programming, software development, Pythonista, programming syntax, programming history, py4e, py4e-lecture
+    size: 574344622
+    sha256: 4a40a583c4ed2d7209b046ade420ef766f66a6c5bd403af77bbfdc3db08ec363
+    duration: 468
+    duration_text: '07:48'
     ai_title: 'PY 01.03 Python Language: History, Syntax, and Interactive Shell (7:48)'
     youtube_id: LLzFNlCjTSo
     kaltura_id: null
-    size: 574344622
     md5: cbbe03281b1b79996cef47f852c9bec6
-    duration: 468
-    duration_text: 07:48
     container_creation: '2026-07-31T13:41:34Z'
-    tags: python, syntax, errors, interactive, shell, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the history and inspiration behind the Python programming language, highlighting its name origin from Monty Python's Flying Circus and its characteristics as a fun, approachable, and powerful programming language. The speaker, Dr. Chuck Severance, shares a personal anecdote about his connection to the Slytherin house from Harry Potter, relating it to his role as a Python instructor.
     description: |
       Python was created by Guido Van Rossum approximately 20 years ago and named after Monty Python's Flying Circus, not Harry Potter. The language was designed to be both powerful and easy to learn, balancing simplicity with functionality.
 
@@ -133,16 +176,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   01-Intro/01-Intro-D.m4v:
-    title: PY 01.04 Why Program - Part 4 (12:35)
+    logical_key: 01_Intro_01_Intro_D
+    title: 'PY 01.04 Why Program - Part 4 (12:35)'
+    title_ai: 'Python Basics: Vocabulary, Sentences, and Programs (12:35)'
+    tags: python, reserved, statements, sequential, conditional, repeated, loop, py4e, py4e-lecture
+    tags_ai: python, reserved words, variables, statements, conditionals, loops, syntax, programming, vocabulary, control structures, py4e, py4e-lecture
+    size: 936590699
+    sha256: 6303efcb6e513c61c8306a341dbbc5c4db4767fe61968b3c43c0745856160b16
+    duration: 755
+    duration_text: '12:35'
     ai_title: 'PY 01.04 Python Programming: Reserved Words, Statements, and Basic Structures (12:35)'
     youtube_id: hBkDRKBJj9k
     kaltura_id: null
-    size: 936590699
     md5: b61d8eb2dc65b251db807fd781da098b
-    duration: 755
-    duration_text: 12:35
     container_creation: '2026-07-31T13:35:54Z'
-    tags: python, reserved, statements, sequential, conditional, repeated, loop, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the fundamental concepts of the Python programming language, including reserved words, basic syntax, and how to structure simple programs. It covers the basics of variables, statements, and control structures like conditionals and loops, setting the foundation for more advanced topics in the course.
     description: |
       This lecture covers the introductory concepts of Python programming, including reserved words, assignment statements, and print statements. It explains that a Python program consists of sequential lines of code that execute in order.
 
@@ -150,16 +199,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   01-Intro/01-Intro-Q-EX-hello.mp4:
-    title: PY 01.05 Writing 'hello world' in the Autograder (5:13)
-    ai_title: PY 01.05 Python Hello World Assignment Autograder Tutorial (5:13)
+    logical_key: 01_Intro_01_Intro_Q_EX_hello
+    title: 'PY 01.05 Writing ''hello world'' in the Autograder (5:13)'
+    title_ai: 'Using the Autograder for Hello World in Python for Everybody (5:13)'
+    tags: hello_world, autograder, sculpt, learning_tools_interoperability, py4e, py4e-lecture
+    tags_ai: autograder, hello world, python course, print statement, learning management system, syntax error, grade book, programming assignment, python for everybody, sculpt technology, py4e, py4e-lecture
+    size: 64930990
+    sha256: fcba88ac1c29ca759f92c85de3065a48e20305a5d3b9f28311c16f6ebf597a80
+    duration: 313
+    duration_text: '05:13'
+    ai_title: 'PY 01.05 Python Hello World Assignment Autograder Tutorial (5:13)'
     youtube_id: aDwb41EMEQQ
     kaltura_id: null
-    size: 64930990
     md5: fde34aeeb7d05d2993978ba82b07d4d3
-    duration: 313
-    duration_text: 05:13
     container_creation: '2016-09-14T11:50:08Z'
-    tags: hello_world, autograder, sculpt, learning_tools_interoperability, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to complete the Hello World assignment using the autograder in the Python for Everybody course. It explains the interface, the grading system, and how to write a correct Python program that matches the expected output exactly.
     description: |
       This lecture demonstrates completing the Hello World assignment using the autograder for the Python for Everybody course. The autograder provides a browser-based Python interpreter based on the Sculpt technology, designed for the first 10 chapters of the course.
 
@@ -167,16 +222,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   02-Expressions/02-Expressions-A.m4v:
-    title: PY 02.01 Variables, Expressions and Statements - Part 1 (9:41)
+    logical_key: 02_Expressions_02_Expressions_A
+    title: 'PY 02.01 Variables, Expressions and Statements - Part 1 (9:41)'
+    title_ai: 'Python Constants, Reserved Words, and Variables (9:41)'
+    tags: constants, variables, assignment, python, reserved, py4e, py4e-lecture
+    tags_ai: constants, reserved words, variables, Python syntax, variable names, programming basics, code readability, assignment statements, data manipulation, py4e, py4e-lecture
+    size: 716358738
+    sha256: 31092b60cdf0763c7ae6804f958854ef1ecf17ef3dfff98ce0ccd8767e31c019
+    duration: 581
+    duration_text: '09:41'
     ai_title: 'PY 02.01 Python: Constants, Reserved Words, and Variables (9:41)'
     youtube_id: yf95LLCbmLs
     kaltura_id: null
-    size: 716358738
     md5: 9a26415fe5b2e47030b5a4bf911d26aa
-    duration: 581
-    duration_text: 09:41
     container_creation: '2026-07-31T13:37:35Z'
-    tags: constants, variables, assignment, python, reserved, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the basics of Python programming, focusing on constants, reserved words, and variables. It explains how constants are used in calculations, the role of reserved words in Python syntax, and how variables store and manipulate data. The video also discusses naming conventions and the importance of meaningful variable names for code readability.
     description: |
       This lecture covers the foundational building blocks of Python: constants, reserved words, and variables. Constants are fixed values that do not change during execution, such as numbers (e.g., 123) and strings (e.g., "hello"). Reserved words are special keywords with predefined meanings in Python, like if and print.
 
@@ -184,16 +245,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   02-Expressions/02-Expressions-B.m4v:
-    title: PY 02.02 Variables, Expressions and Statements - Part 2 (19:53)
-    ai_title: PY 02.02 Python Expressions, Operators, and Types (19:53)
+    logical_key: 02_Expressions_02_Expressions_B
+    title: 'PY 02.02 Variables, Expressions and Statements - Part 2 (19:53)'
+    title_ai: 'Python Operators and Expressions (19:53)'
+    tags: expressions, operators, precedence, integers, floats, strings, py4e, py4e-lecture
+    tags_ai: operators, expressions, operator precedence, addition, subtraction, multiplication, division, modulo, type conversion, integer, float, string, py4e, py4e-lecture
+    size: 1491423018
+    sha256: 546b399d46d220c614b8d495d839a789160e612b4275d5f9585e19994fb4ed9d
+    duration: 1193
+    duration_text: '19:53'
+    ai_title: 'PY 02.02 Python Expressions, Operators, and Types (19:53)'
     youtube_id: kefrGMAglGs
     kaltura_id: null
-    size: 1491423018
     md5: 47d312c4f66957845e98ca12e50801c1
-    duration: 1193
-    duration_text: 19:53
     container_creation: '2026-07-31T13:39:04Z'
-    tags: expressions, operators, precedence, integers, floats, strings, py4e, py4e-lecture
+    description_ai: |
+      This video introduces Python operators and expressions, explaining how they work in calculations and assignments. It covers basic operators like addition, subtraction, multiplication, division, and modulo, as well as operator precedence and type conversions between integers, floats, and strings.
     description: |
       The lecture covers Python expressions and operators, including arithmetic operators such as addition (+), subtraction (-), multiplication (*), division (/), exponentiation (**), and modulo (%). It explains operator precedence, which dictates the order of evaluation: parentheses first, followed by exponentiation, then multiplication and division (left to right), and finally addition.
 
@@ -201,16 +268,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   02-Expressions/02-Expressions-Q-EX-02-02.mp4:
+    logical_key: 02_Expressions_02_Expressions_Q_EX_02_02
     title: 'PY 02.03 Worked Exercise: 2.2 (6:11)'
+    title_ai: 'Python for Everybody: Exercise 2.2 Walkthrough (6:11)'
+    tags: input, print, terminal, file, python, py4e, py4e-lecture
+    tags_ai: Python, terminal, file management, input, output, variable, syntax, directory structure, command line, programming basics, py4e, py4e-lecture
+    size: 78882439
+    sha256: e530394b56f98966069522ca4352f21315a05b7c5dcd0e61a59fa4cb1cb4f247
+    duration: 371
+    duration_text: '06:11'
     ai_title: 'PY 02.03 Python Exercise 2.2: User Name Input and Greeting (6:11)'
     youtube_id: _b-nVJrl02M
     kaltura_id: null
-    size: 78882439
     md5: 3616b02a094d284ee971e11b42c2cf83
-    duration: 371
-    duration_text: 06:11
     container_creation: '2016-09-13T17:37:57Z'
-    tags: input, print, terminal, file, python, py4e, py4e-lecture
+    description_ai: |
+      This video walks through exercise 2.2 of the Python for Everybody course, demonstrating how to create a simple Python program that prompts for a user's name and outputs a welcome message. The instructor covers file management, terminal navigation, and basic Python syntax.
     description: |
       This lecture covers exercise 2.2 from the Python for Everybody course, where the student writes a program that prompts for a user's name using the input function and prints a greeting.
 
@@ -218,16 +291,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   02-Expressions/02-Expressions-R-EX-02-03.mp4:
+    logical_key: 02_Expressions_02_Expressions_R_EX_02_03
     title: 'PY 02.04 Worked Exercise: 2.3 (7:48)'
+    title_ai: 'Running Exercise 2.3 in Python (7:48)'
+    tags: terminal, python, exercise, type, conversion, input, float, py4e, py4e-lecture
+    tags_ai: Python, variables, input, float, traceback, syntax, error handling, autograder, terminal, code execution, py4e, py4e-lecture
+    size: 96428372
+    sha256: da6e3019cc57af63f51a1c681273d01e9dabb4425f2c2f7d4fee179dd84c25b0
+    duration: 468
+    duration_text: '07:48'
     ai_title: 'PY 02.04 Python Exercise 2.3: Terminal Execution and Type Conversion (7:48)'
     youtube_id: DVmspDooG2c
     kaltura_id: null
-    size: 96428372
     md5: 0fd9b0e5712bb61f3b36b1c6b8b9af3b
-    duration: 468
-    duration_text: 07:48
     container_creation: '2016-09-13T17:31:32Z'
-    tags: terminal, python, exercise, type, conversion, input, float, py4e, py4e-lecture
+    description_ai: |
+      This video explains how to run exercise 2.3 of the Python for Everybody course, focusing on prompting for hours and rate, calculating pay, and handling potential errors in Python.
     description: |
       This lecture demonstrates the process of running Python exercise 2.3 in the terminal. It covers creating a directory structure, writing a script that prompts for hours and rate inputs, and attempting to multiply these values without type conversion.
 
@@ -235,16 +314,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   03-Conditional/03-Conditional-A.m4v:
-    title: PY 03.01 Conditional Execution - Part 1 (11:07)
+    logical_key: 03_Conditional_03_Conditional_A
+    title: 'PY 03.01 Conditional Execution - Part 1 (11:07)'
+    title_ai: 'Conditional Execution in Python (11:07)'
+    tags: conditional, execution, else, indentation, comparison, operators, nested, py4e, py4e-lecture
+    tags_ai: if statement, comparison operators, indentation, conditional execution, code blocks, Python syntax, logical operators, decision making, code structure, nested blocks, py4e, py4e-lecture
+    size: 835683223
+    sha256: 074f5b6e50a232c0f1ef88bdbcd684050d82581c49060f8f0f53cbb5120430e8
+    duration: 667
+    duration_text: '11:07'
     ai_title: 'PY 03.01 Python Conditional Execution: if Statements (11:07)'
     youtube_id: DmzEdsqxTbU
     kaltura_id: null
-    size: 835683223
     md5: 11d9cef153b00f64633f808d25e44d43
-    duration: 667
-    duration_text: 11:07
     container_creation: '2026-07-31T13:42:53Z'
-    tags: conditional, execution, else, indentation, comparison, operators, nested, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the if statement in Python, explaining how it allows code to make decisions based on conditions. It covers the syntax of if statements, comparison operators, and the importance of indentation in defining code blocks. The video also demonstrates how if-else structures work and the role of indentation in controlling the scope of code execution.
     description: |
       This lecture introduces Python's if statement, a fundamental construct for conditional execution. The if statement evaluates a boolean condition using comparison operators such as ‹, ‹=, ==, ›, ›=, and !=. If the condition is true, the indented block of code executes; otherwise, it is skipped.
 
@@ -252,16 +337,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   03-Conditional/03-Conditional-B.m4v:
-    title: PY 03.02 Conditional Execution - Part 2 (13:52)
-    ai_title: PY 03.02 Python Multi-way Conditionals and Try-Except (13:52)
+    logical_key: 03_Conditional_03_Conditional_B
+    title: 'PY 03.02 Conditional Execution - Part 2 (13:52)'
+    title_ai: 'Python Conditional Statements and Error Handling (13:52)'
+    tags: elif, else, try, except, exception, py4e, py4e-lecture
+    tags_ai: if statements, elif, else, conditional branches, try except, error handling, code execution order, exception handling, logical conditions, py4e, py4e-lecture
+    size: 1044706182
+    sha256: b8626c2ff3bf336bf0ff7168d04f90c38410d01168e0afcbba37f1d74739e6bd
+    duration: 832
+    duration_text: '13:52'
+    ai_title: 'PY 03.02 Python Multi-way Conditionals and Try-Except (13:52)'
     youtube_id: OczkNrHPBps
     kaltura_id: null
-    size: 1044706182
     md5: 82f967a213c56366238efb2c4bb10fb5
-    duration: 832
-    duration_text: 13:52
     container_creation: '2026-07-31T13:44:22Z'
-    tags: elif, else, try, except, exception, py4e, py4e-lecture
+    description_ai: |
+      This video explores complex conditional statements in Python, including multi-way branches using 'if-elif-else' structures and error handling with 'try-except' blocks. It explains how conditions are evaluated in order and how to handle potential errors in code to prevent program crashes.
     description: |
       The lecture explains Python's multi-way conditional statements using if-elif-else structures. Conditions are evaluated in order, and only the first true condition executes its block. The absence of an else clause may result in no conditions running.
 
@@ -269,16 +360,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   03-Conditional/03-Conditional-Q-EX-03-01.mp4:
-    title: PY 03.03 Worked Exercise 3.1 Overtime Pay (12:07)
-    ai_title: PY 03.03 Python Overtime Pay Calculation (12:07)
+    logical_key: 03_Conditional_03_Conditional_Q_EX_03_01
+    title: 'PY 03.03 Worked Exercise 3.1 Overtime Pay (12:07)'
+    title_ai: 'Python for Everybody: Pay Calculation with Overtime (12:07)'
+    tags: overtime, conditional, floating_point, user_input, py4e, py4e-lecture
+    tags_ai: python, pay calculation, overtime, floating point, if else, variables, code logic, programming, programming error, rate calculation, py4e, py4e-lecture
+    size: 151599843
+    sha256: 12b3472ab89aed62d8cbc44158673008df512b2ed33466ab861d54f5ac9d1dbe
+    duration: 727
+    duration_text: '12:07'
+    ai_title: 'PY 03.03 Python Overtime Pay Calculation (12:07)'
     youtube_id: oUMQbZ4SBuM
     kaltura_id: null
-    size: 151599843
     md5: d5a8120fc4d13008dacc0334ce27394e
-    duration: 727
-    duration_text: 12:07
     container_creation: '2016-09-13T17:33:08Z'
-    tags: overtime, conditional, floating_point, user_input, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to rewrite a pay computation program in Python, incorporating time and a half pay for overtime hours. The instructor explains the logic behind the code, highlights common mistakes, and shows how to correctly calculate pay based on hours worked and hourly rate.
     description: |
       This lecture demonstrates a Python exercise that calculates employee pay with overtime. The program reads user input for hours and rate, converts them to floating-point numbers, and uses a conditional statement to compute pay for hours exceeding 40 at one and a half times the hourly rate.
 
@@ -286,16 +383,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   03-Conditional/03-Conditional-R-EX-03-02.mp4:
-    title: PY 03.04 Worked Exercise 3.2 (9:26)
+    logical_key: 03_Conditional_03_Conditional_R_EX_03_02
+    title: 'PY 03.04 Worked Exercise 3.2 (9:26)'
+    title_ai: 'Error Handling with Try and Except in Python (9:26)'
+    tags: try, except, error, handling, input, sanity, py4e, py4e-lecture
+    tags_ai: try except, error handling, string to float, traceback, input validation, python programming, file handling, command line, programming basics, py4e, py4e-lecture
+    size: 121126259
+    sha256: 76a5b8fa9e70d9823b75b959ca83dc4ce43408724713026a8ffc192203a6d304
+    duration: 566
+    duration_text: '09:26'
     ai_title: 'PY 03.04 Python Exercise 3.2: Handling Input Errors with Try/Except (9:26)'
     youtube_id: -iUA4cCKRlM
     kaltura_id: null
-    size: 121126259
     md5: 09b26b51af34efd446791730fd389b51
-    duration: 566
-    duration_text: 09:26
     container_creation: '2016-09-13T17:53:02Z'
-    tags: try, except, error, handling, input, sanity, py4e, py4e-lecture
+    description_ai: |
+      This video explains how to handle error conditions in Python by using try and except blocks, focusing on Exercise 3.2 of the Python for Everybody course. The example demonstrates how to manage errors when converting string inputs to floats and how to properly structure code to avoid traceback errors.
     description: |
       This lecture covers Python Exercise 3.2, which enhances error handling from Exercise 3.1 by using try and except blocks to manage conversion errors when converting user input strings to floating-point numbers.
 
@@ -303,16 +406,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   04-Functions/04-Functions-A.m4v:
-    title: PY 04.01 Functions - Part 1 (10:29)
+    logical_key: 04_Functions_04_Functions_A
+    title: 'PY 04.01 Functions - Part 1 (10:29)'
+    title_ai: 'Understanding Functions in Python (10:29)'
+    tags: store, reuse, function, definition, call, py4e, py4e-lecture
+    tags_ai: functions, python, define, invoke, reuse, store, max, min, return, arguments, built-in, py4e, py4e-lecture
+    size: 787233336
+    sha256: 84d0b6b358a8d3eab20b9f60f4886b02648e2ba7baf492dbbd288b877506c06c
+    duration: 629
+    duration_text: '10:29'
     ai_title: 'PY 04.01 Python Functions: Store and Reuse (10:29)'
     youtube_id: 5Kzw-0-DQAk
     kaltura_id: null
-    size: 787233336
     md5: 60b51351b7f8c4bd25666fa62f08780e
-    duration: 629
-    duration_text: 10:29
     container_creation: '2026-07-31T13:46:50Z'
-    tags: store, reuse, function, definition, call, py4e, py4e-lecture
+    description_ai: |
+      This video explains the concept of functions in Python, focusing on how they allow code reuse and storage. It covers the syntax for defining and invoking functions, the difference between the definition and invocation phases, and examples of built-in functions like max and min. The video also discusses how functions can take arguments and return values, and how they are used in expressions and calculations.
     description: |
       Functions in Python allow code to be stored for reuse to avoid repetition. The `def` keyword creates a named block of code that is not executed during definition, completing the store phase.
 
@@ -320,16 +429,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   04-Functions/04-Functions-B.m4v:
-    title: PY 04.02 Functions - Part 2 (12:35)
-    ai_title: PY 04.02 Python function definition and invocation basics (12:35)
+    logical_key: 04_Functions_04_Functions_B
+    title: 'PY 04.02 Functions - Part 2 (12:35)'
+    title_ai: 'Building Functions in Python (12:35)'
+    tags: function, def, invocation, parameters, arguments, return, py4e, py4e-lecture
+    tags_ai: function definition, parameters, function invocation, return statement, function reuse, variable scope, code structure, programming concepts, Python syntax, function parameters, py4e, py4e-lecture
+    size: 946780358
+    sha256: b79e46ff5f225e241b9aa830509ef2e87a8bc5a8da9151f7d24e165843ab2036
+    duration: 755
+    duration_text: '12:35'
+    ai_title: 'PY 04.02 Python function definition and invocation basics (12:35)'
     youtube_id: AJVNYRqn8kM
     kaltura_id: null
-    size: 946780358
     md5: 07433560dc286984ee5777a3f042f35a
-    duration: 755
-    duration_text: 12:35
     container_creation: '2026-07-31T13:49:17Z'
-    tags: function, def, invocation, parameters, arguments, return, py4e, py4e-lecture
+    description_ai: |
+      This video explains how to define and use functions in Python, covering the syntax, parameters, and the difference between defining and invoking functions. It also discusses returning values and the importance of functions in programming.
     description: |
       Python functions are defined using the def keyword, which creates a reusable code block with a name, parameters, and an indented body. The function definition does not execute the code but stores it for later use.
 
@@ -337,16 +452,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   04-Functions/04-Functions-Q-EX-04-06.mp4:
-    title: PY 04.03 Worked Exercise 4.6 (10:08)
-    ai_title: PY 04.03 Refactoring Overtime Pay Calculation in Python (10:08)
+    logical_key: 04_Functions_04_Functions_Q_EX_04_06
+    title: 'PY 04.03 Worked Exercise 4.6 (10:08)'
+    title_ai: 'Python for Everybody: Refactoring Code with Functions (10:08)'
+    tags: python, functions, overtime, pay, refactoring, py4e, py4e-lecture
+    tags_ai: function definition, code refactoring, variable passing, input handling, debugging, python functions, code organization, exception handling, code structure, parameter passing, py4e, py4e-lecture
+    size: 118107261
+    sha256: 24f2f85603f4bc0fb7877349dd9b9d5ae6a1eee924354cc6ef1578be0ef2b8f0
+    duration: 608
+    duration_text: '10:08'
+    ai_title: 'PY 04.03 Refactoring Overtime Pay Calculation in Python (10:08)'
     youtube_id: l93PhBUJ_S0
     kaltura_id: null
-    size: 118107261
     md5: d04755c6ce947f387903b253443b64ac
-    duration: 608
-    duration_text: 10:08
     container_creation: '2016-09-13T18:57:00Z'
-    tags: python, functions, overtime, pay, refactoring, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to refactor existing Python code into a function-based approach, focusing on exercise 4.6 from chapter four. The instructor shows how to restructure code for better organization and readability, including defining and calling functions, handling input, and debugging common mistakes.
     description: |
       This lecture demonstrates refactoring an overtime pay calculation exercise from Python programming into a function. The instructor shows how to move the pay computation logic into a function named compute_pay, which takes hours and rate as parameters. The function handles overtime (time and a half for hours over 40) and returns the calculated pay.
 
@@ -354,16 +475,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   05-Iterations/05-Iterations-A.m4v:
-    title: PY 05.01 Loops and Iteration - Part 1 (9:59)
-    ai_title: PY 05.01 While Loops and Iteration in Programming (9:59)
+    logical_key: 05_Iterations_05_Iterations_A
+    title: 'PY 05.01 Loops and Iteration - Part 1 (9:59)'
+    title_ai: 'Understanding While Loops in Python (9:59)'
+    tags: while, loop, iteration, break, continue, py4e, py4e-lecture
+    tags_ai: while loop, iteration variable, loop control, conditional execution, infinite loop, break statement, loop structure, iteration, loop termination, loop control statements, py4e, py4e-lecture
+    size: 684114967
+    sha256: bb6805b9d01859e613d273f46002d5e13c1158a915381831c261ba7d37cfbf7f
+    duration: 599
+    duration_text: '09:59'
+    ai_title: 'PY 05.01 While Loops and Iteration in Programming (9:59)'
     youtube_id: FzpurxjwmsM
     kaltura_id: null
-    size: 684114967
     md5: becc6e7bfd59f290067dd611f7fab67a
-    duration: 599
-    duration_text: 09:59
     container_creation: '2026-07-31T13:51:35Z'
-    tags: while, loop, iteration, break, continue, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the concept of while loops in Python, explaining how they allow a set of instructions to be repeated multiple times until a certain condition is met. The lesson covers the structure of while loops, how they function similarly to if statements, and the importance of iteration variables in controlling loop execution. Examples demonstrate how loops can be used to iterate through a sequence of numbers and how to break out of a loop when a specific condition is met.
     description: |
       The lecture introduces while loops as a mechanism for iterative execution in programming. It details the structure of a while loop, which evaluates a condition, executes a block of code if true, and repeats until the condition becomes false. The example demonstrates a countdown loop using an iteration variable that starts at five and decrements by one each iteration.
 
@@ -371,16 +498,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   05-Iterations/05-Iterations-B.m4v:
-    title: PY 05.02 Loops and Iteration - Part 2 (6:51)
+    logical_key: 05_Iterations_05_Iterations_B
+    title: 'PY 05.02 Loops and Iteration - Part 2 (6:51)'
+    title_ai: 'Python for Everybody: Definite Loops (6:51)'
+    tags: for_loop, iteration_variable, set_iteration, python, list, string, definite_loop, py4e, py4e-lecture
+    tags_ai: for loop, iteration variable, definite loop, Python syntax, loop syntax, iteration variable assignment, loop control, list iteration, string iteration, loop structure, py4e, py4e-lecture
+    size: 445995377
+    sha256: a5c45b0259c1eafb91749b21cb65763d3152e3878690b48e4bd15f993d9c06a8
+    duration: 411
+    duration_text: '06:51'
     ai_title: 'PY 05.02 Python for Loop Basics: Iterating Through Sets (6:51)'
     youtube_id: 5QDrj5ogPYc
     kaltura_id: null
-    size: 445995377
     md5: 2f389846f701766edb0b1ee0e3a62ddb
-    duration: 411
-    duration_text: 06:51
     container_creation: '2026-07-31T13:53:50Z'
-    tags: for_loop, iteration_variable, set_iteration, python, list, string, definite_loop, py4e, py4e-lecture
+    description_ai: |
+      This video explains the concept of definite loops in Python, highlighting how they iterate through a set of items a finite number of times. It covers the syntax of for loops, the role of iteration variables, and examples of looping through strings, lists, and numbers.
     description: |
       Python for loops iterate through predefined collections like lists, strings, or file lines. The loop automatically manages an iteration variable that takes successive values from the input set, ensuring a finite number of iterations without manual counter handling required in while loops.
 
@@ -388,16 +521,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   05-Iterations/05-Iterations-C.m4v:
-    title: PY 05.03 Loops and Iteration - Part 3 (8:43)
+    logical_key: 05_Iterations_05_Iterations_C
+    title: 'PY 05.03 Loops and Iteration - Part 3 (8:43)'
+    title_ai: 'Loop Idioms and Patterns in Python (8:43)'
+    tags: loop, idiom, iteration, variable, largest, list, py4e, py4e-lecture
+    tags_ai: loop idioms, loop patterns, loop mechanics, variable initialization, data processing, loop structure, iteration variables, problem solving, loop patterns in python, loop control, py4e, py4e-lecture
+    size: 447633637
+    sha256: 6fab7b160931137f47ff0c0b4469b491cb7682b6f50e4354df5493ff649872a1
+    duration: 523
+    duration_text: '08:43'
     ai_title: 'PY 05.03 Loop Idioms: Finding the Largest Number in a List (8:43)'
     youtube_id: xsavQp8hd78
     kaltura_id: null
-    size: 447633637
     md5: 968a55a891311870fd297e1c605b408c
-    duration: 523
-    duration_text: 08:43
     container_creation: '2026-07-31T13:55:30Z'
-    tags: loop, idiom, iteration, variable, largest, list, py4e, py4e-lecture
+    description_ai: |
+      This video explores common loop patterns in Python, focusing on how to structure loops to solve problems like finding the largest or smallest number, summing values, and processing data. It explains the mechanics of loops, the importance of initializing variables before the loop, and how to use loops to track progress through a dataset.
     description: |
       The lecture describes loop idioms as reusable patterns for constructing loops to solve specific problems. These patterns typically involve initializing a variable before the loop, updating it during each iteration, and using the final value after the loop completes. The example focuses on finding the largest number in a sequence of integers.
 
@@ -405,16 +544,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   05-Iterations/05-Iterations-D.m4v:
-    title: PY 05.04 Loops and Iteration - Part 4 (18:48)
+    logical_key: 05_Iterations_05_Iterations_D
+    title: 'PY 05.04 Loops and Iteration - Part 4 (18:48)'
+    title_ai: 'Loop Patterns in Python (18:48)'
+    tags: loop, patterns, counting, running, total, boolean, checks, none, py4e, py4e-lecture
+    tags_ai: count, sum, average, loop, boolean, variable, iteration, list, for loop, if statement, py4e, py4e-lecture
+    size: 1299733275
+    sha256: ebb819b1029cb7e3ce53ed6fbf1c4a930fe6a45b761229a39772a53916aedeaa
+    duration: 1128
+    duration_text: '18:48'
     ai_title: 'PY 05.04 Loop Patterns: Counting, Running Total, and Boolean Checks (18:48)'
     youtube_id: yjlMMwf9Y5I
     kaltura_id: null
-    size: 1299733275
     md5: 19a4b62723ca6f0f67c5e32148f566b1
-    duration: 1128
-    duration_text: 18:48
     container_creation: '2026-07-31T13:56:43Z'
-    tags: loop, patterns, counting, running, total, boolean, checks, none, py4e, py4e-lecture
+    description_ai: |
+      This video explores common loop patterns in Python, including counting, summing, averaging, and searching for specific values within a list. It explains how to use variables to track counts, totals, and boolean flags during iteration, and demonstrates how to efficiently find the largest or smallest value in a list.
     description: |
       The lecture explains how to implement counting and running totals within loops. It describes initializing a counter variable to zero at the start, incrementing it for each loop iteration, and using it to count the number of executions. It also demonstrates calculating a running total by accumulating values and then computing the average by dividing the total by the count.
 
@@ -422,16 +567,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   05-Iterations/05-Iterations-Q-EX-05-01.mp4:
+    logical_key: 05_Iterations_05_Iterations_Q_EX_05_01
     title: 'PY 05.05 Worked Exercise: 5.1 (8:30)'
+    title_ai: 'Python for Everybody: Chapter 5 Exercise 1 (8:30)'
+    tags: python, input, loop, error, handling, validation, try, except, py4e, py4e-lecture
+    tags_ai: loop, input validation, accumulator pattern, error checking, infinite loop, string comparison, floating point conversion, count total average, py4e, py4e-lecture
+    size: 100973739
+    sha256: b3e23135c02031a595c556d7d0065c69240b94bdfef120966c5a6caabd8eb528
+    duration: 510
+    duration_text: '08:30'
     ai_title: 'PY 05.05 Python Exercise 5.1: Number Input Loop with Error Handling (8:30)'
     youtube_id: R2GrfqRofZc
     kaltura_id: null
-    size: 100973739
     md5: cffa2094374d5b27f27764e31999ffe5
-    duration: 510
-    duration_text: 08:30
     container_creation: '2016-09-14T04:20:12Z'
-    tags: python, input, loop, error, handling, validation, try, except, py4e, py4e-lecture
+    description_ai: |
+      This video walks through the process of writing a Python program that repeatedly asks for numbers until the word 'done' is entered. The program then calculates and prints the total, count, and average of the entered numbers, with error checking for invalid input.
     description: |
       This lecture demonstrates a worked example from Python for Everybody, Exercise 5.1. The program repeatedly prompts the user for a number until the user enters the word 'done', then prints the total, count, and average of the valid numbers.
 
@@ -439,16 +590,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   06-Strings/06-Strings-A.m4v:
-    title: PY 06.01 Strings - Part 1 (10:43)
-    ai_title: PY 06.01 Python String Indexing and Looping Fundamentals (10:43)
+    logical_key: 06_Strings_06_Strings_A
+    title: 'PY 06.01 Strings - Part 1 (10:43)'
+    title_ai: 'String Indexing and Looping in Python (10:43)'
+    tags: string_indexing, python_for_loop, string_length, string_operations, character_indexing, py4e, py4e-lecture
+    tags_ai: string indexing, index operator, string length, for loop, while loop, string manipulation, Python programming, string conversion, data extraction, py4e, py4e-lecture
+    size: 805090075
+    sha256: 01aaf0a4cf7cd67fb653bdf52db92ae383b1909512a77d54d9a44d2b80580045
+    duration: 643
+    duration_text: '10:43'
+    ai_title: 'PY 06.01 Python String Indexing and Looping Fundamentals (10:43)'
     youtube_id: dr98iM4app8
     kaltura_id: null
-    size: 805090075
     md5: 2837633f894ff8a0684e679808cedbd5
-    duration: 643
-    duration_text: 10:43
     container_creation: '2026-07-31T13:59:05Z'
-    tags: string_indexing, python_for_loop, string_length, string_operations, character_indexing, py4e, py4e-lecture
+    description_ai: |
+      This video explores string manipulation in Python, focusing on indexing, the index operator, and looping through strings using both while and for loops. It covers how to access individual characters, determine string length, and extract data from strings with examples using the 'banana' string.
     description: |
       This lecture covers core string operations in Python, including zero-based indexing where each character position starts at index zero. It explains how the len() function returns string length without including the position, and demonstrates basic string manipulation like concatenation and type conversion for input data. The session emphasizes practical string handling techniques used in program development.
 
@@ -456,16 +613,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   06-Strings/06-Strings-B.m4v:
-    title: PY 06.02 Strings - Part 2 (18:44)
-    ai_title: PY 06.02 Python String Slicing and Methods (18:44)
+    logical_key: 06_Strings_06_Strings_B
+    title: 'PY 06.02 Strings - Part 2 (18:44)'
+    title_ai: 'String Slicing and Manipulation in Python (18:44)'
+    tags: string, slicing, methods, concatenation, membership, py4e, py4e-lecture
+    tags_ai: string slicing, substring extraction, string indexing, up to but not including, string concatenation, string methods, lower method, upper method, find method, replace method, strip method, string comparison, Unicode characters, Python 2 vs Python 3, py4e, py4e-lecture
+    size: 1414380670
+    sha256: 4eaf591134a3fba24885c5afd53042f9d68c87021b298471e0c3aa20b8eb1a68
+    duration: 1124
+    duration_text: '18:44'
+    ai_title: 'PY 06.02 Python String Slicing and Methods (18:44)'
     youtube_id: bIFpJ-qZ3Cc
     kaltura_id: null
-    size: 1414380670
     md5: f33ea861534c75e397eafd3068591c2e
-    duration: 1124
-    duration_text: 18:44
     container_creation: '2026-07-31T14:00:26Z'
-    tags: string, slicing, methods, concatenation, membership, py4e, py4e-lecture
+    description_ai: |
+      This video introduces string slicing in Python, explaining how to extract substrings using the square bracket operator. It covers the concept of 'up to but not including' in slicing, string concatenation, and string methods like lower(), upper(), find(), replace(), and strip(). The video also touches on string comparisons and the difference between Python 2 and 3 in handling Unicode characters.
     description: |
       This lecture covers string slicing in Python, where substrings are extracted using start and end indices with the colon notation. The end index is exclusive, meaning it does not include the specified character. It also explains string concatenation with the + operator, which does not add spaces automatically, and the in operator for membership testing.
 
@@ -473,16 +636,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   06-Strings/06-Strings-Q-EX-06-05.mp4:
+    logical_key: 06_Strings_06_Strings_Q_EX_06_05
     title: 'PY 06.03 Worked Exercise: 6.5 (8:26)'
+    title_ai: 'Parsing Strings for Floating Point Numbers (8:26)'
+    tags: string, parsing, python, float, substring, slicing, py4e, py4e-lecture
+    tags_ai: string parsing, floating point number, text extraction, string manipulation, programming concepts, py4e, py4e-lecture
+    size: 26229052
+    sha256: 88670d4c3ae83d65c151d962ff524d841c0464abaf42a8e1ec9577c5911d635b
+    duration: 506
+    duration_text: '08:26'
     ai_title: 'PY 06.03 Python String Parsing Exercise 6.5: Extracting Float from Text (8:26)'
     youtube_id: BGTxwsDI9KY
     kaltura_id: null
-    size: 26229052
     md5: d9ad56f1cff08bde57c61220033010cd
-    duration: 506
-    duration_text: 08:26
     container_creation: null
-    tags: string, parsing, python, float, substring, slicing, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to extract and convert specific parts of a string into a floating point number, focusing on string parsing techniques essential for handling data from files and the internet.
     description: |
       This lecture demonstrates the solution to exercise 6.5 from the Python for Everybody textbook, focusing on string parsing to extract a floating point number. The approach involves using the find method to locate the colon character, then slicing the string from the next character to the end to obtain the numeric string, which is converted to a float.
 
@@ -490,16 +659,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   07-Files/07-Files-A.m4v:
-    title: PY 07.01 Reading Files - Part 1 (7:55)
+    logical_key: 07_Files_07_Files_A
+    title: 'PY 07.01 Reading Files - Part 1 (7:55)'
+    title_ai: 'Reading Files in Python (7:55)'
+    tags: file, handle, open, read, newline, utf8, py4e, py4e-lecture
+    tags_ai: file handle, newline character, open function, text files, Python, py4e, py4e-lecture
+    size: 591873302
+    sha256: 7afef5f1c8bcc4dfe570e6da11c96e76828bc1e7057d3da025718567a4217b19
+    duration: 475
+    duration_text: '07:55'
     ai_title: 'PY 07.01 Python File Handling: Reading Files with Open (7:55)'
     youtube_id: 9KJ-XeQ6ZlI
     kaltura_id: null
-    size: 591873302
     md5: 2846b75f061e9b9f81fe0a1b739f878e
-    duration: 475
-    duration_text: 07:55
     container_creation: '2026-07-31T14:02:49Z'
-    tags: file, handle, open, read, newline, utf8, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the concept of reading files in Python, explaining how to open files, use file handles, and understand the newline character. It covers the basics of working with text files and the importance of handling file operations properly.
     description: |
       This lecture covers the basics of reading files in Python, starting with the open function to create a file handle. The function takes a required file name and an optional mode, returning a handle distinct from the file data.
 
@@ -507,16 +682,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   07-Files/07-Files-B.m4v:
-    title: PY 07.02 Reading Files - Part 2 (13:46)
+    logical_key: 07_Files_07_Files_B
+    title: 'PY 07.02 Reading Files - Part 2 (13:46)'
+    title_ai: 'Reading Files in Python (13:46)'
+    tags: for loop, file handle, line processing, rstrip, try except, py4e, py4e-lecture
+    tags_ai: for loop, file handle, line counting, string reading, file searching, error handling, file opening, string manipulation, file processing, text parsing, py4e, py4e-lecture
+    size: 1036890595
+    sha256: 5e9384da7b3e9c4eb867155d69dd9e20651bd188faf1f6eb402d4ac9518a3a0e
+    duration: 826
+    duration_text: '13:46'
     ai_title: 'PY 07.02 Python: Reading Files Line by Line with For Loops (13:46)'
     youtube_id: 0t4rvnySKR4
     kaltura_id: null
-    size: 1036890595
     md5: 7f28c5b62906ea58683e02533db8a182
-    duration: 826
-    duration_text: 13:46
     container_creation: '2026-07-31T14:03:49Z'
-    tags: for loop, file handle, line processing, rstrip, try except, py4e, py4e-lecture
+    description_ai: |
+      This video explains how to read files in Python, focusing on using for loops to process lines, counting lines, reading files as strings, and searching for specific patterns in text files. It also covers error handling for invalid file names.
     description: |
       This lecture explains the common method of reading text files in Python using a for loop to iterate over lines. It introduces the concept of a file handle and demonstrates counting lines by initializing a counter and incrementing it for each line processed.
 
@@ -524,16 +705,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   07-Files/07-Files-Q-EX-07-01.mp4:
+    logical_key: 07_Files_07_Files_Q_EX_07_01
     title: 'PY 07.03 Worked Exercise: 7.1 (9:44)'
+    title_ai: 'Reading and Processing Files in Python (9:44)'
+    tags: file, open, read, loop, string, uppercase, strip, py4e, py4e-lecture
+    tags_ai: file handling, text processing, string methods, file reading, loop structures, Python programming, file operations, file handling in Python, text manipulation, py4e, py4e-lecture
+    size: 145486825
+    sha256: dc1ad02d8ce1f336b62b014eaf2e98c717c792005743ef1b5448a2f60b1e5d21
+    duration: 584
+    duration_text: '09:44'
     ai_title: 'PY 07.03 Python 3 File Handling: Convert Lines to Uppercase (9:44)'
     youtube_id: MHZ4KnFZ7Y0
     kaltura_id: null
-    size: 145486825
     md5: 8fc5ab453902349ff7653ac995862391
-    duration: 584
-    duration_text: 09:44
     container_creation: '2016-09-14T11:56:05Z'
-    tags: file, open, read, loop, string, uppercase, strip, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to read a file in Python, process its contents, and convert the text to uppercase. It covers file handling basics, loops for reading lines, and string methods for text manipulation as part of the Python for Everybody course.
     description: |
       This lecture demonstrates a Python 3 program that reads a text file and converts each line to uppercase. It covers the basics of file handling, including opening a file with the open function, iterating over lines using a for loop, and stripping newline characters with the strip method.
 
@@ -541,16 +728,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   08-Lists/08-Lists-A.m4v:
-    title: PY 08.01 Lists - Part 1 (10:57)
+    logical_key: 08_Lists_08_Lists_A
+    title: 'PY 08.01 Lists - Part 1 (10:57)'
+    title_ai: 'Introducing Lists in Python (10:57)'
+    tags: lists, data_structures, indexing, mutability, len, range, py4e, py4e-lecture
+    tags_ai: lists, data structure, python, iteration, for loop, mutable, string, integer, floating point, range, len, py4e, py4e-lecture
+    size: 815872974
+    sha256: 3928668ef222132ed569ed9c3dec7b76f7b2672aaccd3b7bf42929bffb5ce572
+    duration: 657
+    duration_text: '10:57'
     ai_title: 'PY 08.01 Python Lists: Data Structures for Ordered Collections (10:57)'
     youtube_id: oVOcqQNpOFM
     kaltura_id: null
-    size: 815872974
     md5: b7af90def38afc5b10c660d4a2b93a80
-    duration: 657
-    duration_text: 10:57
     container_creation: '2026-07-31T14:05:34Z'
-    tags: lists, data_structures, indexing, mutability, len, range, py4e, py4e-lecture
+    description_ai: |
+      This chapter introduces lists, a fundamental data structure in Python, explaining their role in organizing and manipulating collections of data. The video covers list basics, list operations, and how to iterate through lists using for loops.
     description: |
       Lists are a data structure in Python for storing ordered collections of items. They are mutable, meaning their contents can be changed after creation, and use zero-based indexing starting at index 0.
 
@@ -558,16 +751,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   08-Lists/08-Lists-B.m4v:
-    title: PY 08.02 Lists - Part 2 (9:37)
-    ai_title: PY 08.02 Python List Concatenation and Slicing (9:37)
+    logical_key: 08_Lists_08_Lists_B
+    title: 'PY 08.02 Lists - Part 2 (9:37)'
+    title_ai: 'Python List Operations and Methods (9:37)'
+    tags: list, concatenation, slicing, methods, append, py4e, py4e-lecture
+    tags_ai: concatenation, slicing, append, extend, index, insert, pop, remove, reverse, sort, len, max, min, sum, average, list methods, list operations, py4e, py4e-lecture
+    size: 711215680
+    sha256: f0cf2df2bbb656936c9225c4f046d6a5e83b98c3486991cd6ffbc72f67369370
+    duration: 577
+    duration_text: '09:37'
+    ai_title: 'PY 08.02 Python List Concatenation and Slicing (9:37)'
     youtube_id: bV1FQUBIApM
     kaltura_id: null
-    size: 711215680
     md5: 8614af1f3a81a5ac7273b72e517e0925
-    duration: 577
-    duration_text: 09:37
     container_creation: '2026-07-31T14:06:56Z'
-    tags: list, concatenation, slicing, methods, append, py4e, py4e-lecture
+    description_ai: |
+      This video covers basic list operations in Python, including concatenation, slicing, and common methods like append, count, extend, index, insert, pop, remove, reverse, and sort. It also demonstrates how to use built-in functions such as len, max, min, and sum with lists, as well as how to process user input to calculate averages using lists.
     description: |
       Python list concatenation uses the + operator to merge two lists, and list slicing employs zero-based indexing with an exclusive end index.
 
@@ -575,16 +774,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   08-Lists/08-Lists-C.m4v:
-    title: PY 08.03 Lists - Part 3 (8:02)
-    ai_title: PY 08.03 Python split function for strings and lists (8:02)
+    logical_key: 08_Lists_08_Lists_C
+    title: 'PY 08.03 Lists - Part 3 (8:02)'
+    title_ai: 'Strings and Lists: Splitting Data in Python (8:02)'
+    tags: split, strings, lists, delimiter, py4e, py4e-lecture
+    tags_ai: split function, string list, data parsing, delimiter, white space, list processing, string manipulation, text analysis, data structure, string splitting, py4e, py4e-lecture
+    size: 332285700
+    sha256: c3aa952990500dbeadeaf63b83791c55e2d53a9a85d0ddf78538aeb9d85864dc
+    duration: 482
+    duration_text: '08:02'
+    ai_title: 'PY 08.03 Python split function for strings and lists (8:02)'
     youtube_id: GxADdpo6EP4
     kaltura_id: null
-    size: 332285700
     md5: a9dee83c48bc992cc54c0dfdd0ebc936
-    duration: 482
-    duration_text: 08:02
     container_creation: '2026-07-31T14:08:09Z'
-    tags: split, strings, lists, delimiter, py4e, py4e-lecture
+    description_ai: |
+      This video explores how strings and lists are related, focusing on the split function. It demonstrates how to split strings into lists of words, handle different delimiters, and use lists to process and analyze data. The split function is shown to be a powerful tool for parsing text data, especially when dealing with spaces, semicolons, and other delimiters.
     description: |
       The split function in Python converts a string into a list of substrings using a specified delimiter. By default, it splits on whitespace and treats consecutive whitespace characters as a single delimiter.
 
@@ -592,16 +797,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   08-Lists/08-Lists-Q-EX.mov:
-    title: PY 08.04 Lists, Files and the Guardian Pattern (11:34)
-    ai_title: PY 08.04 Debugging Python Mailbox Parser with Guardian Pattern (11:34)
+    logical_key: 08_Lists_08_Lists_Q_EX
+    title: 'PY 08.04 Lists, Files and the Guardian Pattern (11:34)'
+    title_ai: 'Debugging Python Code for Email Parsing (11:34)'
+    tags: python, debugging, guardian, indexerror, shortcircuit, py4e, py4e-lecture
+    tags_ai: debugging, email parsing, list index, guardian pattern, error handling, file reading, string splitting, code analysis, py4e, py4e-lecture
+    size: 304368859
+    sha256: 998c583bcb98bbda57ef4b30314bd0bbf00ab032c42bbef497e708954f03bcf6
+    duration: 694
+    duration_text: '11:34'
+    ai_title: 'PY 08.04 Debugging Python Mailbox Parser with Guardian Pattern (11:34)'
     youtube_id: WU6_0A9zYRA
     kaltura_id: null
-    size: 304368859
     md5: e869d2aa0493e6b15424795f523e940e
-    duration: 694
-    duration_text: 11:34
     container_creation: '2016-10-07T12:15:54Z'
-    tags: python, debugging, guardian, indexerror, shortcircuit, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to debug a Python program that reads and parses email data to extract specific information. The example focuses on handling errors related to line processing and ensuring the code can handle edge cases like blank lines and insufficient words.
     description: |
       This lecture covers debugging a Python program that processes mailbox data to extract the third word from lines beginning with from space. The program fails due to index errors when encountering blank lines, as splitting them produces empty lists.
 
@@ -609,16 +820,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   09-Dictionaries/09-Dictionaries-A.m4v:
-    title: PY 09.01 Dictionaries - Part 1 (9:51)
+    logical_key: 09_Dictionaries_09_Dictionaries_A
+    title: 'PY 09.01 Dictionaries - Part 1 (9:51)'
+    title_ai: 'Python Dictionaries: Organizing Data Efficiently (9:51)'
+    tags: dictionary, key_value, insertion_order, hash_table, py4e, py4e-lecture
+    tags_ai: dictionaries, key-value pairs, data collection, hash table, insertion order, Python 3.7, list comparison, hash maps, data organization, dictionary operations, py4e, py4e-lecture
+    size: 491950063
+    sha256: 9b4947fa7ff12d2fae3568d3436b4742dda6870688ba53174c2ec093e2e5068e
+    duration: 591
+    duration_text: '09:51'
     ai_title: 'PY 09.01 Python Dictionaries: Key-Value Pairs and Insertion Order (9:51)'
     youtube_id: hoH7fTkmnWY
     kaltura_id: null
-    size: 491950063
     md5: 97234e32466d3a217bf994c9904ca0f2
-    duration: 591
-    duration_text: 09:51
     container_creation: '2026-07-31T14:09:09Z'
-    tags: dictionary, key_value, insertion_order, hash_table, py4e, py4e-lecture
+    description_ai: |
+      This lecture introduces Python dictionaries as a powerful data collection type that stores key-value pairs, allowing for efficient lookups by key rather than position. The video explains how dictionaries are used to organize data, compare them to lists, and discuss their evolution in Python, including insertion order preservation since Python 3.7.
     description: |
       Python dictionaries are a collection data type that stores key-value pairs, allowing for fast lookups by key. They maintain insertion order in Python 3.7 and later versions, which was not the case in earlier versions where the order was randomized.
 
@@ -626,16 +843,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   09-Dictionaries/09-Dictionaries-B.m4v:
-    title: PY 09.02 Dictionaries - Part 2 (9:26)
-    ai_title: PY 09.02 Counting Frequencies with Python Dictionaries (9:26)
+    logical_key: 09_Dictionaries_09_Dictionaries_B
+    title: 'PY 09.02 Dictionaries - Part 2 (9:26)'
+    title_ai: 'Using Dictionaries to Count Name Frequencies (9:26)'
+    tags: python, dictionary, frequency, counting, histogram, py4e, py4e-lecture
+    tags_ai: dictionary, counting, frequency, histogram, name, key, value, iteration, data, python, py4e, py4e-lecture
+    size: 705815047
+    sha256: e71ae1b3bebca01ff473e9760894c751c5612a19a51dcda4351a9a903ad88e37
+    duration: 566
+    duration_text: '09:26'
+    ai_title: 'PY 09.02 Counting Frequencies with Python Dictionaries (9:26)'
     youtube_id: LRSIuH94XM4
     kaltura_id: null
-    size: 705815047
     md5: 7af31b31751459015c37bd3bc01ad0fb
-    duration: 566
-    duration_text: 09:26
     container_creation: '2026-07-31T14:10:30Z'
-    tags: python, dictionary, frequency, counting, histogram, py4e, py4e-lecture
+    description_ai: |
+      This video explains how to use dictionaries in Python to count the frequency of names in a dataset, demonstrating the concept of histograms through an iterative process of adding and updating entries in a dictionary.
     description: |
       This lecture demonstrates the use of Python dictionaries to count the frequency of names, a foundational technique for creating histograms. The process involves iterating through a sequence of names and updating a dictionary where each name maps to its occurrence count.
 
@@ -643,16 +866,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   09-Dictionaries/09-Dictionaries-C.m4v:
-    title: PY 09.03 Dictionaries - Part 3 (11:23)
-    ai_title: PY 09.03 Python File Word Count with Dictionaries (11:23)
+    logical_key: 09_Dictionaries_09_Dictionaries_C
+    title: 'PY 09.03 Dictionaries - Part 3 (11:23)'
+    title_ai: 'Looping Through Files and Counting Words with Python (11:23)'
+    tags: dictionary, python, file, words, count, loop, py4e, py4e-lecture
+    tags_ai: dictionary, file, loop, count, word, histogram, text, split, iterate, key, value, py4e, py4e-lecture
+    size: 856696135
+    sha256: a8c3855bd47d707e4e3dd99d1d29740ab464d61a52f948f7bc5eb15e4f2008df
+    duration: 683
+    duration_text: '11:23'
+    ai_title: 'PY 09.03 Python File Word Count with Dictionaries (11:23)'
     youtube_id: a-NVUngu2Zs
     kaltura_id: null
-    size: 856696135
     md5: e313395e20c6c56d60eeecf88f912690
-    duration: 683
-    duration_text: 11:23
     container_creation: '2026-07-31T14:11:42Z'
-    tags: dictionary, python, file, words, count, loop, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to loop through files in Python, count words, and use dictionaries to create a histogram of word frequencies. It covers reading text, splitting into words, and iterating through dictionaries to find the most common word.
     description: |
       This lecture demonstrates building a word frequency histogram by reading a text file line by line, splitting each line into words, and updating a dictionary count for each word.
 
@@ -660,16 +889,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   09-Dictionaries/09-Dictionaries-Q-EX.m4v:
-    title: PY 09.04 Counting Word Frequency using a Dictionary (26:25)
-    ai_title: PY 09.04 Python Word Frequency Counting with Dictionaries (26:25)
+    logical_key: 09_Dictionaries_09_Dictionaries_Q_EX
+    title: 'PY 09.04 Counting Word Frequency using a Dictionary (26:25)'
+    title_ai: 'Python for Everybody: Counting Words in Files (26:25)'
+    tags: dictionary, file, string, split, counting, py4e, py4e-lecture
+    tags_ai: file handling, dictionary, word counting, input processing, text analysis, Python programming, file reading, data processing, loop structures, string manipulation, py4e, py4e-lecture
+    size: 414485900
+    sha256: 6beeaa77cd0b367b8031d702bcc150d8128550764cbc943451e4533da16a8f50
+    duration: 1585
+    duration_text: '26:25'
+    ai_title: 'PY 09.04 Python Word Frequency Counting with Dictionaries (26:25)'
     youtube_id: HqYAtchZrjE
     kaltura_id: null
-    size: 414485900
     md5: f496f80bb80a8aa696e00310fab8d829
-    duration: 1585
-    duration_text: 26:25
     container_creation: '2024-02-13T16:15:04Z'
-    tags: dictionary, file, string, split, counting, py4e, py4e-lecture
+    description_ai: |
+      This video walks through the process of reading files, splitting text into words, and counting word frequencies using Python. The tutorial includes examples of handling file input, using dictionaries for counting, and finding the most frequent word in a text file.
     description: |
       This lecture demonstrates a Python program that processes a text file to count word frequencies and find the most common word. The program uses file I/O operations, string splitting, nested loops, and dictionary data structures.
 
@@ -677,16 +912,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   10-Tuples/10-Tuples-A.m4v:
-    title: PY 10.01 Tuples - Part 1 (9:48)
+    logical_key: 10_Tuples_10_Tuples_A
+    title: 'PY 10.01 Tuples - Part 1 (9:48)'
+    title_ai: 'Tuples in Python: Immutable Collections (9:48)'
+    tags: tuples, lists, immutable, efficiency, unpacking, dictionaries, py4e, py4e-lecture
+    tags_ai: tuples, lists, immutable, Python, syntax, efficiency, dictionaries, assignment, comparison, py4e, py4e-lecture
+    size: 733212918
+    sha256: 40bc12ce834eba88e2df1b1cf1e0f486e0e9d62a189f113a491c4ff7df4e55aa
+    duration: 588
+    duration_text: '09:48'
     ai_title: 'PY 10.01 Python Tuples: Immutable and Efficient Collections (9:48)'
     youtube_id: CaVhM65wD6g
     kaltura_id: null
-    size: 733212918
     md5: ba7b0b7f0c6e9463e4861d1776ec0b7f
-    duration: 588
-    duration_text: 09:48
     container_creation: '2026-07-31T14:13:12Z'
-    tags: tuples, lists, immutable, efficiency, unpacking, dictionaries, py4e, py4e-lecture
+    description_ai: |
+      This video introduces tuples, an immutable collection in Python similar to lists. It explains the syntax, differences between tuples and lists, and the use of tuples in programming, including their efficiency and applications in data handling and dictionary interactions.
     description: |
       Tuples in Python are immutable, ordered collections that function similarly to lists but cannot be altered after initialization. They are defined using parentheses and are more memory efficient than lists, making them suitable for temporary data where immutability is required. Tuples maintain the same positional indexing as lists and support index lookup operations, but lack methods for modification.
 
@@ -694,16 +935,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   10-Tuples/10-Tuples-B.m4v:
-    title: PY 10.02 Tuples - Part 2 (12:20)
-    ai_title: PY 10.02 Sorting Python Dictionaries with Tuples (12:20)
+    logical_key: 10_Tuples_10_Tuples_B
+    title: 'PY 10.02 Tuples - Part 2 (12:20)'
+    title_ai: 'Sorting Dictionaries with Tuples in Python (12:20)'
+    tags: python, dictionaries, tuples, sorting, list, key, value, sorted, py4e, py4e-lecture
+    tags_ai: dictionary, tuple, sorted, list, key, value, sorting, Python, data structure, list comprehension, py4e, py4e-lecture
+    size: 929114854
+    sha256: 60e382b38e6abdd3a981d0b32606b24b50001754e4ae443815d870a8803ed424
+    duration: 740
+    duration_text: '12:20'
+    ai_title: 'PY 10.02 Sorting Python Dictionaries with Tuples (12:20)'
     youtube_id: TkU_PmtVhQo
     kaltura_id: null
-    size: 929114854
     md5: 7bad7685715e9da56fa91fd48713a63e
-    duration: 740
-    duration_text: 12:20
     container_creation: '2026-07-31T14:14:27Z'
-    tags: python, dictionaries, tuples, sorting, list, key, value, sorted, py4e, py4e-lecture
+    description_ai: |
+      This video explains how to sort dictionaries by keys and values using tuples and the sorted function in Python. It covers converting dictionaries to lists of tuples, sorting by keys, and sorting by values by flipping the tuple order. The video also demonstrates how to use list comprehensions and lambdas for concise sorting operations.
     description: |
       This lecture explains how to sort Python dictionaries by key and value using tuples. When sorting by key, the sorted function returns a list of tuples sorted in ascending order by key. For sorting by value, the lecture constructs a list of tuples with value first and key second, then sorts this list in descending order.
 
@@ -711,16 +958,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   10-Tuples/10-Tuples-Q-EX.m4v:
-    title: PY 10.03 Sorting a Dictionary Using Tuples (12:42)
-    ai_title: PY 10.03 Python Dictionary Sorting by Value Using Tuples for Top 5 Words (12:42)
+    logical_key: 10_Tuples_10_Tuples_Q_EX
+    title: 'PY 10.03 Sorting a Dictionary Using Tuples (12:42)'
+    title_ai: 'Sorting Tuples in Python (12:42)'
+    tags: python, dictionary, tuples, sorting, values, top5, py4e, py4e-lecture
+    tags_ai: tuple sorting, dictionary items, key value pairs, sorted function, tuple comparison, py4e, py4e-lecture
+    size: 221206181
+    sha256: fea06b182ca30244465f1e9fa64067735647cca84090dd9377b2e6b499382b40
+    duration: 762
+    duration_text: '12:42'
+    ai_title: 'PY 10.03 Python Dictionary Sorting by Value Using Tuples for Top 5 Words (12:42)'
     youtube_id: QRyOwoV00QU
     kaltura_id: null
-    size: 221206181
     md5: 992ad71a32dab9f0f52ee07cccb3d145
-    duration: 762
-    duration_text: 12:42
     container_creation: '2024-02-13T16:22:24Z'
-    tags: python, dictionary, tuples, sorting, values, top5, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to sort tuples in Python, focusing on sorting dictionary items by their values rather than keys. The example uses a dictionary of word frequencies and sorts them to find the top five most common words.
     description: |
       This lecture explains how to sort a Python dictionary by value using tuples to find the top five most frequent words in a text. It begins with a dictionary of word counts and demonstrates the process of creating a list of tuples for sorting.
 
@@ -728,16 +981,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   11-RegEx/11-RegEx-A.m4v:
-    title: PY 11.01 Regular Expressions - Part 1 (10:47)
+    logical_key: 11_RegEx_11_RegEx_A
+    title: 'PY 11.01 Regular Expressions - Part 1 (10:47)'
+    title_ai: 'Regular Expressions in Python (10:47)'
+    tags: python, regex, pattern, matching, special_chars, py4e, py4e-lecture
+    tags_ai: regular expressions, python, search, extract, text, pattern matching, re.search, re.findall, string manipulation, programming, regex, programming language, syntax, matching, searching, text processing, py4e, py4e-lecture
+    size: 805383257
+    sha256: 582e5b6e04839baabd5d4672cf1de66932528c042cff72ac61de9f10987a9689
+    duration: 647
+    duration_text: '10:47'
     ai_title: 'PY 11.01 Python Regular Expressions: Pattern Matching (10:47)'
     youtube_id: ovZsvN67Glc
     kaltura_id: null
-    size: 805383257
     md5: 342ae00f59eb59ab68ed01bb0f747c76
-    duration: 647
-    duration_text: 10:47
     container_creation: '2026-07-31T14:16:01Z'
-    tags: python, regex, pattern, matching, special_chars, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the concept of regular expressions, explaining how they are used for searching and extracting information from text. It covers the basics of regular expression syntax, provides examples of their application in Python, and discusses their historical context and practical uses.
     description: |
       Regular expressions are a character-based language for pattern matching and text extraction. They are distributed with Python and require importing the re module to use functions such as re.search and re.findall.
 
@@ -745,16 +1004,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   11-RegEx/11-RegEx-B.m4v:
-    title: PY 11.02 Regular Expressions - Part 2 (8:47)
+    logical_key: 11_RegEx_11_RegEx_B
+    title: 'PY 11.02 Regular Expressions - Part 2 (8:47)'
+    title_ai: 'Finding and Extracting with Regular Expressions (8:47)'
+    tags: regex, findall, greedy, nongreedy, capturing, py4e, py4e-lecture
+    tags_ai: regular expression, find all, greedy matching, non-greedy matching, parentheses, extraction, matching, pattern, string, python, re module, py4e, py4e-lecture
+    size: 653347356
+    sha256: b5dc37f92ce16df59b614edec213e866f2a1af004609c1c5ffbadbc0922b74be
+    duration: 527
+    duration_text: '08:47'
     ai_title: 'PY 11.02 Regular Expression Findall Method: Greedy vs Non-Greedy Matching and Capturing Groups (8:47)'
     youtube_id: fiar4QZZ7Xo
     kaltura_id: null
-    size: 653347356
     md5: 558804ef7eb83c842c078d5df155c934
-    duration: 527
-    duration_text: 08:47
     container_creation: '2026-07-31T14:17:23Z'
-    tags: regex, findall, greedy, nongreedy, capturing, py4e, py4e-lecture
+    description_ai: |
+      This video explains how to use Python's re.findall() function to find and extract multiple matches of a regular expression pattern. It covers the concept of greedy matching, non-greedy matching, and how to use parentheses to specify which parts of a match should be extracted.
     description: |
       The lecture explains the findall method in regular expressions, which returns a list of all matching strings. Unlike the search method that returns a boolean, findall provides a list of strings that match the pattern. Examples include matching one or more digits [0-9]+ and one or more uppercase vowels [AEIOU]+, where the latter returns an empty list in certain contexts.
 
@@ -762,16 +1027,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   11-RegEx/11-RegEx-C.m4v:
-    title: PY 11.03 Regular Expressions - Part 3 (8:52)
-    ai_title: PY 11.03 Extracting Host Names and Numeric Values with Regular Expressions (8:52)
+    logical_key: 11_RegEx_11_RegEx_C
+    title: 'PY 11.03 Regular Expressions - Part 3 (8:52)'
+    title_ai: 'Regular Expressions for Email Host Extraction (8:52)'
+    tags: regex, greedy, escape, character, set, py4e, py4e-lecture
+    tags_ai: regex, email, host, extraction, matching, greedy, split, pattern, string, regex syntax, data processing, py4e, py4e-lecture
+    size: 585160488
+    sha256: 18841c822061c8c7d0d994d0db793000c2b9ee228d116d188b2397603f82312b
+    duration: 532
+    duration_text: '08:52'
+    ai_title: 'PY 11.03 Extracting Host Names and Numeric Values with Regular Expressions (8:52)'
     youtube_id: GiQdXo2Bvgc
     kaltura_id: null
-    size: 585160488
     md5: f51054082cc1a56a67daf1e9a3fec674
-    duration: 532
-    duration_text: 08:52
     container_creation: '2026-07-31T14:18:30Z'
-    tags: regex, greedy, escape, character, set, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to use regular expressions to extract email host names from text, comparing different methods like manual extraction, double split, and regex patterns. It covers regex syntax, greedy matching, and applying regex to filter and process data from files.
     description: |
       The lecture demonstrates three methods for extracting the host name from an email address string: using string positions (finding the '@' and space), double split (splitting by space and then by '@'), and regular expressions. It then applies these techniques to extract numeric values from lines starting with X-DSPAM-Confidence: and compute their maximum.
 
@@ -779,16 +1050,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-A.mov:
-    title: PY 12.01 Networks and Packets - Part 1 (7:44)
-    ai_title: PY 12.01 Python Socket Programming for Network Communication (7:44)
+    logical_key: 12_HTTP_12_HTTP_A
+    title: 'PY 12.01 Networks and Packets - Part 1 (7:44)'
+    title_ai: 'Networking with Python (7:44)'
+    tags: socket, port, python, tcp, http, network, py4e, py4e-lecture
+    tags_ai: networking, sockets, port numbers, transport layer, internet, Python, socket programming, network communication, layered architecture, TCP, py4e, py4e-lecture
+    size: 205693675
+    sha256: 06be5e2907cd761333ea093208073f8d771733a1e295d647545fd25e8254172c
+    duration: 464
+    duration_text: '07:44'
+    ai_title: 'PY 12.01 Python Socket Programming for Network Communication (7:44)'
     youtube_id: RsnaRPC52G0
     kaltura_id: null
-    size: 205693675
     md5: c125b213e6764c7ad1ffe0b618a2c34c
-    duration: 464
-    duration_text: 07:44
     container_creation: '2016-12-19T17:20:36Z'
-    tags: socket, port, python, tcp, http, network, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the basics of networking in Python, focusing on how to communicate with resources over the internet using sockets. It explains the layered architecture of networks, the role of transport layer, and how to establish connections between processes using port numbers and sockets.
     description: |
       This lecture introduces Python socket programming for network communication. It explains how sockets function as bidirectional connections between processes running on different computers.
 
@@ -796,16 +1073,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-B.m4v:
-    title: PY 12.02 Servers and Protocols - Part 2 (9:20)
-    ai_title: PY 12.02 HTTP Request-Response Cycle and Sockets (9:20)
+    logical_key: 12_HTTP_12_HTTP_B
+    title: 'PY 12.02 Servers and Protocols - Part 2 (9:20)'
+    title_ai: 'Understanding Sockets and HTTP Protocols (9:20)'
+    tags: sockets, http, request_response, ietf, rfc, web_server, browser, url, py4e, py4e-lecture
+    tags_ai: socket, connect, port, HTTP, protocol, URL, web server, browser, request, response, HTTP request, HTTP response, RFC, IETF, hypertext transfer protocol, py4e, py4e-lecture
+    size: 637236815
+    sha256: 72e5987712f452e98be8fb0b14eed9666d47fb00ebe5e7413d33451f41268ee4
+    duration: 560
+    duration_text: '09:20'
+    ai_title: 'PY 12.02 HTTP Request-Response Cycle and Sockets (9:20)'
     youtube_id: nA0XC-FbXdQ
     kaltura_id: null
-    size: 637236815
     md5: 61c685a0bf97f7e3a3e0dd5574681aeb
-    duration: 560
-    duration_text: 09:20
     container_creation: '2024-01-08T22:15:36Z'
-    tags: sockets, http, request_response, ietf, rfc, web_server, browser, url, py4e, py4e-lecture
+    description_ai: |
+      This video explains how sockets function in networking, how they are used to connect to servers, and introduces the HTTP protocol as a common application protocol. It covers the basics of how web browsers interact with servers, the structure of HTTP requests and responses, and the role of URLs in specifying protocol, host, and document.
     description: |
       This lecture explains the role of sockets as network endpoints and the HTTP application protocol. It describes the request-response cycle where a browser sends a request to a web server and receives an HTML document as a response.
 
@@ -813,16 +1096,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-C.mov:
-    title: PY 12.03 Using HTTP in Python - Part 3 (4:36)
-    ai_title: PY 12.03 Python Web Browser with Sockets (4:36)
+    logical_key: 12_HTTP_12_HTTP_C
+    title: 'PY 12.03 Using HTTP in Python - Part 3 (4:36)'
+    title_ai: 'Writing a Web Browser in Python (4:36)'
+    tags: socket, http, get, headers, browser, py4e, py4e-lecture
+    tags_ai: socket programming, http request, web server, network communication, data encoding, client-server, socket connection, http headers, data decoding, internet communication, py4e, py4e-lecture
+    size: 124709342
+    sha256: 96243965750b45f92feb4d8c5d11efb55b55e1fdd0e236f26d434f2949a11911
+    duration: 276
+    duration_text: '04:36'
+    ai_title: 'PY 12.03 Python Web Browser with Sockets (4:36)'
     youtube_id: Lr9Vm-VghAk
     kaltura_id: null
-    size: 124709342
     md5: b6b649e69c29b7b521b691260f92e446
-    duration: 276
-    duration_text: 04:36
     container_creation: '2016-12-19T19:29:52Z'
-    tags: socket, http, get, headers, browser, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to create a basic web browser using Python, focusing on socket programming and sending HTTP requests to a web server. The video covers the process of establishing a connection, sending a request, and receiving a response.
     description: |
       This lecture demonstrates writing a simple web browser in Python using sockets. The program establishes a connection to data.pr4e.org on port 80 and sends an HTTP GET request.
 
@@ -830,16 +1119,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-D.mov:
-    title: PY 12.04 Characters, ASCII, and Unicode - Part 4 (11:14)
+    logical_key: 12_HTTP_12_HTTP_D
+    title: 'PY 12.04 Characters, ASCII, and Unicode - Part 4 (11:14)'
+    title_ai: 'Text Processing and Character Sets in Python (11:14)'
+    tags: ascii, unicode, utf8, python, string, bytes, encoding, py4e, py4e-lecture
+    tags_ai: ASCII, Unicode, UTF-8, encoding, decoding, character set, byte, string, network, Python, UTF-16, UTF-32, Python 2, Python 3, bytes, socket, data, py4e, py4e-lecture
+    size: 291122433
+    sha256: 0f2335c04846f83900e40f65ce882cfe0a191f74b9a63d4f7366e416adb1c9a0
+    duration: 674
+    duration_text: '11:14'
     ai_title: 'PY 12.04 Text Processing Complexity: ASCII, Unicode, and UTF-8 (11:14)'
     youtube_id: -cmlmaVSONg
     kaltura_id: null
-    size: 291122433
     md5: db5af571e0a7a85a52a91b88d367fce6
-    duration: 674
-    duration_text: 11:14
     container_creation: '2016-12-19T19:52:10Z'
-    tags: ascii, unicode, utf8, python, string, bytes, encoding, py4e, py4e-lecture
+    description_ai: |
+      This video explores the complexities of text processing in Python, focusing on ASCII, Unicode, and UTF-8. It explains how characters are represented as bytes, the evolution of character sets, and the importance of encoding and decoding when working with networks and files.
     description: |
       This lecture discusses text processing complexity, beginning with ASCII's 128-character set and progressing to Unicode, which encompasses billions of characters. It covers the UTF encodings: UTF-8 (1-4 bytes, ASCII-compatible), UTF-16, and UTF-32 (4 bytes per character). UTF-8 is the dominant encoding for internet communication.
 
@@ -847,16 +1142,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-E.mov:
-    title: PY 12.05 Using urllib in Python - Part 5 (5:30)
-    ai_title: PY 12.05 4-Line Python Web Browser Using urllib (5:30)
+    logical_key: 12_HTTP_12_HTTP_E
+    title: 'PY 12.05 Using urllib in Python - Part 5 (5:30)'
+    title_ai: 'Using urllib to Simplify Web Browser Code in Python (5:30)'
+    tags: python, urllib, html, webcrawler, py4e, py4e-lecture
+    tags_ai: urllib, web browser, python, sockets, network resources, data retrieval, html parsing, regular expressions, web pages, programming concepts, py4e, py4e-lecture
+    size: 143020504
+    sha256: 6ddee8826e08de2ade4ab2de7474a286504b5e5fe696692333f0b8fd4225513f
+    duration: 330
+    duration_text: '05:30'
+    ai_title: 'PY 12.05 4-Line Python Web Browser Using urllib (5:30)'
     youtube_id: k1sUxGPpQOk
     kaltura_id: null
-    size: 143020504
     md5: 2b474fcc081e005480cc86bca6bb5390
-    duration: 330
-    duration_text: 05:30
     container_creation: '2016-12-19T19:53:11Z'
-    tags: python, urllib, html, webcrawler, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to create a simplified web browser in Python using the urllib library, which makes retrieving web pages easier by handling connections, requests, and data retrieval automatically. The code is compared to the previous socket-based approach, highlighting the simplicity and efficiency of urllib.
     description: |
       This lecture demonstrates a 4-line Python script using the urllib module to open a URL and print its content. The urllib.urlopen function handles the HTTP connection, encodes the request, and returns a response object that can be read line by line after decoding the bytes.
 
@@ -864,16 +1165,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-F.mov:
-    title: PY 12.06 Beautiful Soup in Python - Part 6 (6:39)
-    ai_title: PY 12.06 Python Web Scraping with Beautiful Soup (6:39)
+    logical_key: 12_HTTP_12_HTTP_F
+    title: 'PY 12.06 Beautiful Soup in Python - Part 6 (6:39)'
+    title_ai: 'Web Scraping with Python and Beautiful Soup (6:39)'
+    tags: python, beautifulsoup, html, webscraping, py4e, py4e-lecture
+    tags_ai: web scraping, html parsing, beautiful soup, python programming, web links, http protocol, data extraction, broken html, web pages, programming concepts, py4e, py4e-lecture
+    size: 175551038
+    sha256: db2512a29cfe6c762cc1c0f31309884716bd017cd07cfb815bbb7c713e2834e8
+    duration: 399
+    duration_text: '06:39'
+    ai_title: 'PY 12.06 Python Web Scraping with Beautiful Soup (6:39)'
     youtube_id: D7ZI8--qbBw
     kaltura_id: null
-    size: 175551038
     md5: 83797778f378f1c5d4e7c8407fd80d84
-    duration: 399
-    duration_text: 06:39
     container_creation: '2016-12-19T20:08:22Z'
-    tags: python, beautifulsoup, html, webscraping, py4e, py4e-lecture
+    description_ai: |
+      This video explains how to scrape web pages using Python, focusing on parsing HTML with the Beautiful Soup library. It covers the basics of web scraping, the challenges of broken HTML, and how to use Beautiful Soup to extract links and data from web pages.
     description: |
       Web scraping involves retrieving web pages, extracting links, and building a queue of unvisited URLs to traverse the web. It is used for purposes such as monitoring system changes, maintaining blogs, or building search engines, but requires adherence to website policies to avoid account blocking.
 
@@ -881,16 +1188,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-Q-EX-socket1.mov:
+    logical_key: 12_HTTP_12_HTTP_Q_EX_socket1
     title: 'PY 12.07 Worked Example: Sockets (6:12)'
-    ai_title: PY 12.07 Python Socket HTTP GET Request (6:12)
+    title_ai: 'Python Socket Programming for HTTP Communication (6:12)'
+    tags: python, socket, http, get, tcp, port, utf8, encoding, py4e, py4e-lecture
+    tags_ai: socket, HTTP, Python, telnet, data.pr4e.org, port 80, Unicode, UTF-8, RFC, network programming, py4e, py4e-lecture
+    size: 79603121
+    sha256: 9268d3fb0ef0404a46703a4a31adf26494c2ec662343bebb0e27271c368db39c
+    duration: 372
+    duration_text: '06:12'
+    ai_title: 'PY 12.07 Python Socket HTTP GET Request (6:12)'
     youtube_id: EqUyu8ZZYUE
     kaltura_id: null
-    size: 79603121
     md5: 746fd91288dabea3112b10381ee25e96
-    duration: 372
-    duration_text: 06:12
     container_creation: '2017-07-02T14:25:16Z'
-    tags: python, socket, http, get, tcp, port, utf8, encoding, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to use Python's socket library to simulate HTTP communication by sending a request to a web server and retrieving a document. The example uses the socket1.py code to show how to open a connection, send an HTTP request, and receive a response.
     description: |
       This lecture demonstrates a Python script that simulates an HTTP GET request using socket programming. The script connects to the web server data.pr4e.org on port 80 and retrieves the file romeo.txt by sending a minimal HTTP request.
 
@@ -898,16 +1211,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-R-EX-urllib.mov:
+    logical_key: 12_HTTP_12_HTTP_R_EX_urllib
     title: 'PY 12.08 Worked Example: Urllib (3:40)'
+    title_ai: 'Python for Everybody: Using urllib for URL Communications (3:40)'
+    tags: python, urllib, http, url, wordcount, py4e, py4e-lecture
+    tags_ai: urllib, socket, HTTP, decode, URL, Python, string, dictionary, count, file, network, programming, py4e, py4e-lecture
+    size: 45557281
+    sha256: 47a163ba412a40b873260e8d0d694b014e4fc64d480981c55eb47cfca62ba89d
+    duration: 220
+    duration_text: '03:40'
     ai_title: 'PY 12.08 Python urllib: Fetching URLs and counting word frequencies (3:40)'
     youtube_id: jKaCKIdIoks
     kaltura_id: null
-    size: 45557281
     md5: 7505bd6f4872d0192d6509f9f95a872d
-    duration: 220
-    duration_text: 03:40
     container_creation: '2016-12-31T00:50:28Z'
-    tags: python, urllib, http, url, wordcount, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the urllib library in Python, explaining how it simplifies socket and HTTP communications. It demonstrates how to open a URL, decode response lines, and process text data, connecting it to prior socket examples and showing how urllib makes network programming more straightforward.
     description: |
       This lecture demonstrates a basic Python example using the urllib module to fetch a URL and count word frequencies. The code, from the Python for Everybody course's urllib1.py sample, simplifies HTTP communication by abstracting low-level socket operations. It processes the URL response line by line, decoding each line from bytes to a string for word counting.
 
@@ -915,16 +1234,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   12-HTTP/12-HTTP-S-EX-urllinks.mov:
+    logical_key: 12_HTTP_12_HTTP_S_EX_urllinks
     title: 'PY 12.09 Worked Example: BeautifulSoup (9:21)'
+    title_ai: 'Using Beautiful Soup with Python for Web Scraping (9:21)'
+    tags: beautifulsoup, urllib, html, ssl, py4e, py4e-lecture
+    tags_ai: beautiful soup, python, html parsing, ssl errors, urllib, web scraping, http, https, web pages, hyperlink extraction, py4e, py4e-lecture
+    size: 179946190
+    sha256: ca1b229750fe691bdc2eda686d4cfd324ba484514fbee93b720a588583d54e69
+    duration: 561
+    duration_text: '09:21'
     ai_title: 'PY 12.09 Python Beautiful Soup: Parsing HTML and SSL Handling (9:21)'
     youtube_id: mhaHWiSPxxE
     kaltura_id: null
-    size: 179946190
     md5: 71070a2c7528419b01aacd2a6aee0330
-    duration: 561
-    duration_text: 09:21
     container_creation: '2016-12-31T01:00:20Z'
-    tags: beautifulsoup, urllib, html, ssl, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to use Beautiful Soup in Python to parse HTML documents, handle SSL errors, and extract hyperlinks from web pages. It includes installation instructions, code examples, and troubleshooting tips for working with HTTPS websites.
     description: |
       This lecture provides a practical example of using Python's Beautiful Soup library with the urllib module to parse HTML and extract hyperlinks. The example includes instructions for installing Beautiful Soup via a downloaded zip file or system package management.
 
@@ -932,16 +1257,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-A.mov:
-    title: PY 13.01 Web Services - Part 1 (2:49)
-    ai_title: PY 13.01 Understanding XML and JSON for Web Services (2:49)
+    logical_key: 13_Web_Services_13_Web_Services_A
+    title: 'PY 13.01 Web Services - Part 1 (2:49)'
+    title_ai: 'Web Services and Data Formats (2:49)'
+    tags: serialization, xml, json, wireprotocol, py4e, py4e-lecture
+    tags_ai: xml, json, serialization, wire protocol, data exchange, web services, programming languages, request-response cycle, py4e, py4e-lecture
+    size: 73827369
+    sha256: a21559ce54ecee1c7c74bc92c66897c1ff39da3c7a4c89d8fb950f3a39840480
+    duration: 169
+    duration_text: '02:49'
+    ai_title: 'PY 13.01 Understanding XML and JSON for Web Services (2:49)'
     youtube_id: 7NEtEctD9Cw
     kaltura_id: null
-    size: 73827369
     md5: b13953985187426c0aae1f8ab76ee955
-    duration: 169
-    duration_text: 02:49
     container_creation: '2016-12-19T23:35:15Z'
-    tags: serialization, xml, json, wireprotocol, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the concept of web services and discusses data formats like XML and JSON for programmatic data exchange. It covers the request-response cycle, serialization, and the importance of wire protocols in enabling communication between different programming languages and applications.
     description: |
       This lecture introduces the request-response cycle for programmatic data retrieval in web services. It explains the necessity of a wire protocol to enable data exchange between applications written in different programming languages. The process of converting internal data structures to a network-transmittable format is termed serialization.
 
@@ -949,16 +1280,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-B.mov:
-    title: PY 13.02 Web Services - XML - Part 2 (5:43)
+    logical_key: 13_Web_Services_13_Web_Services_B
+    title: 'PY 13.02 Web Services - XML - Part 2 (5:43)'
+    title_ai: 'Understanding XML Basics (5:43)'
+    tags: xml, extensible-markup-language, tags, attributes, hierarchical, nodes, text-content, self-closing, serialization, deserialization, py4e, py4e-lecture
+    tags_ai: XML, markup language, tags, attributes, serialization, deserialization, hierarchical structure, parent-child relationships, XML document, XML syntax, py4e, py4e-lecture
+    size: 148583653
+    sha256: dc2de451904a8b9bff29e64d30d14580b4bb0670a208912b8af8e059e4a3481d
+    duration: 343
+    duration_text: '05:43'
     ai_title: 'PY 13.02 XML Basics: Structure, Tags, and Hierarchical Data (5:43)'
     youtube_id: A8KcBx9153Y
     kaltura_id: null
-    size: 148583653
     md5: 54d76c8fa63b3b8752e2e0f925c8c81a
-    duration: 343
-    duration_text: 05:43
     container_creation: '2016-12-20T00:15:49Z'
-    tags: xml, extensible-markup-language, tags, attributes, hierarchical, nodes, text-content, self-closing, serialization, deserialization, py4e, py4e-lecture
+    description_ai: |
+      This video introduces XML as a markup language, explaining its structure, tags, attributes, and differences from HTML. It covers serialization and deserialization, hierarchical structure, and how XML documents are organized into trees with parent-child relationships.
     description: |
       XML is an extensible markup language for structuring data using tags and attributes. Unlike HTML, XML allows custom tag names and requires explicit start and end tags. The language enforces stricter syntax rules than HTML, with errors causing communication failures between systems.
 
@@ -966,16 +1303,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-C.mov:
-    title: PY 13.03 Web Services - XML Schema - Part 3 (14:08)
-    ai_title: PY 13.03 XML Schema Basics and Python XML Parsing (14:08)
+    logical_key: 13_Web_Services_13_Web_Services_C
+    title: 'PY 13.03 Web Services - XML Schema - Part 3 (14:08)'
+    title_ai: 'XML Schema Validation in Python (14:08)'
+    tags: xml_schema, xsd, xml_validation, element_tree, complex_type, data_types, date_format, time_zone, min_occurs, max_occurs, py4e, py4e-lecture
+    tags_ai: XML Schema, XML validation, XML document, XML schema contract, XML validator, XML elements, XML attributes, XML data types, XML structure, Python XML, py4e, py4e-lecture
+    size: 366879586
+    sha256: 16616bf46179c647b793084fbda298fb1024593196c83a63ccbe8d3828604258
+    duration: 848
+    duration_text: '14:08'
+    ai_title: 'PY 13.03 XML Schema Basics and Python XML Parsing (14:08)'
     youtube_id: 0cA6W-4JPQ4
     kaltura_id: null
-    size: 366879586
     md5: 7384e2ddc34a699b342ee429363adeec
-    duration: 848
-    duration_text: 14:08
     container_creation: '2016-12-20T00:04:30Z'
-    tags: xml_schema, xsd, xml_validation, element_tree, complex_type, data_types, date_format, time_zone, min_occurs, max_occurs, py4e, py4e-lecture
+    description_ai: |
+      This video explains XML Schema, a language used to define contracts for XML documents, ensuring they meet specific structural and data type requirements. It covers how XML documents are validated against schemas, the role of validators, and how to work with XML in Python using the xml.etree.ElementTree library.
     description: |
       XML Schema is a language that defines contracts for XML documents to ensure consistency between applications. The lecture explains the W3C standard XSD (XML Schema Definition) for creating these contracts, which validate whether XML documents conform to specified structures. Key concepts include complex types, simple elements, sequences, and constraints such as minOccurs and maxOccurs to define element repetition. The schema also specifies data types including strings, integers, decimals, and a standardized date format (YYYY-MM-DD) with time zones indicated by Z for UTC.
 
@@ -983,16 +1326,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-D.mov:
-    title: PY 13.04 Web Services - JSON - Part 4 (6:28)
+    logical_key: 13_Web_Services_13_Web_Services_D
+    title: 'PY 13.04 Web Services - JSON - Part 4 (6:28)'
+    title_ai: 'JSON vs XML: Simplified Data Serialization (6:28)'
+    tags: json, serialization, python, parsing, py4e, py4e-lecture
+    tags_ai: JSON, XML, Python, serialization, data exchange, dictionaries, lists, parsing, JSON.org, Douglas Crockford, py4e, py4e-lecture
+    size: 168892581
+    sha256: 57150e0c989f4c99f6401439d1e5fbf45f7262996d71a614358708d05d1b859f
+    duration: 388
+    duration_text: '06:28'
     ai_title: 'PY 13.04 JSON: Structure and Python Parsing (6:28)'
     youtube_id: J5DjteDzgoM
     kaltura_id: null
-    size: 168892581
     md5: 699f881b36793cb83c69050a22eab598
-    duration: 388
-    duration_text: 06:28
     container_creation: '2016-12-20T00:41:20Z'
-    tags: json, serialization, python, parsing, py4e, py4e-lecture
+    description_ai: |
+      This video explains the differences between JSON and XML, highlighting why JSON is often preferred for data exchange. It covers JSON structure, parsing in Python, and its simplicity compared to XML.
     description: |
       JSON is a data interchange format that is more commonly encountered than XML. It uses key-value pairs within objects represented by curly braces and supports nested structures. The format is derived from JavaScript literal syntax.
 
@@ -1000,16 +1349,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-E.mov:
-    title: PY 13.05 Web Services - SOA - Part 5 (2:01)
-    ai_title: PY 13.05 Service-Oriented Architecture for Distributed Applications (2:01)
+    logical_key: 13_Web_Services_13_Web_Services_E
+    title: 'PY 13.05 Web Services - SOA - Part 5 (2:01)'
+    title_ai: 'Service-Oriented Architecture in Software Development (2:01)'
+    tags: distributed, service, architecture, contracts, standards, interfaces, py4e, py4e-lecture
+    tags_ai: serviceoriented architecture, internet services, application coordination, data contracts, software standards, py4e, py4e-lecture
+    size: 52112986
+    sha256: b6e07ad6ad4c1f7a9f1f38fea8c95a9cc39178bc223578387421740fe7dcd5b4
+    duration: 121
+    duration_text: '02:01'
+    ai_title: 'PY 13.05 Service-Oriented Architecture for Distributed Applications (2:01)'
     youtube_id: SNeJcvBY-h4
     kaltura_id: null
-    size: 52112986
     md5: aafe3aec8eddea7d17cdaa7ed97aee32
-    duration: 121
-    duration_text: 02:01
     container_creation: '2016-12-20T00:29:40Z'
-    tags: distributed, service, architecture, contracts, standards, interfaces, py4e, py4e-lecture
+    description_ai: |
+      This video explains the concept of service-oriented architecture, where complex applications interact with various external services over the internet. It discusses how a travel website, for example, coordinates with multiple services like airlines, hotels, and car rentals to provide a seamless user experience, highlighting the need for standards and infrastructure in such systems.
     description: |
       Service-oriented architecture addresses complex applications where data is distributed across multiple systems connected via the internet or internal networks. This approach enables applications to interact with external services to perform tasks that a single system cannot handle independently, as demonstrated by a travel website coordinating flight, car, and hotel bookings through specialized services.
 
@@ -1017,16 +1372,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-F.m4v:
-    title: PY 13.06 Web Services - GeoJSON - Part 6 (8:46)
-    ai_title: PY 13.06 Google Maps API Geocoding (8:46)
+    logical_key: 13_Web_Services_13_Web_Services_F
+    title: 'PY 13.06 Web Services - GeoJSON - Part 6 (8:46)'
+    title_ai: 'Using APIs to Retrieve Geolocation Data (8:46)'
+    tags: api, json, url, geocoding, rate_limiting, py4e, py4e-lecture
+    tags_ai: API, JSON, geocoding, URL encoding, web services, rate limiting, documentation, structured data, Python, Google Maps API, py4e, py4e-lecture
+    size: 443915445
+    sha256: 1bfc3bfdd6d99c20854df756d51513fea5c13d71f7e956c581ac2bf5bd961d5c
+    duration: 526
+    duration_text: '08:46'
+    ai_title: 'PY 13.06 Google Maps API Geocoding (8:46)'
     youtube_id: iqW7BdL8riY
     kaltura_id: null
-    size: 443915445
     md5: d549ef25a0f159cd95d7da4a3545046a
-    duration: 526
-    duration_text: 08:46
     container_creation: '2023-12-30T17:09:11Z'
-    tags: api, json, url, geocoding, rate_limiting, py4e, py4e-lecture
+    description_ai: |
+      This video explores how to consume web services by using APIs, focusing on the Google Maps API for geocoding. It explains how to construct and send requests to retrieve structured data, parse JSON responses, and extract specific information like latitude and longitude. The video also discusses API rate limiting, documentation, and the importance of understanding API contracts.
     description: |
       This lecture demonstrates using the Google Maps API for geocoding. It details how to construct a URL request with proper URL encoding, send the request using Python's urllib module, and parse the JSON response to extract geographic coordinates.
 
@@ -1034,16 +1395,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-Q-EX-XML.mov:
+    logical_key: 13_Web_Services_13_Web_Services_Q_EX_XML
     title: 'PY 13.07 Worked Example: XML (6:06)'
-    ai_title: PY 13.07 Python XML Parsing with ElementTree (6:06)
+    title_ai: 'Parsing XML with Python''s Element Tree (6:06)'
+    tags: xml, python, elementtree, parsing, py4e, py4e-lecture
+    tags_ai: XML parsing, Element Tree, XML string, tag text, tag attribute, XML structure, Python code, XML elements, XML parsing example, XML data, py4e, py4e-lecture
+    size: 77829057
+    sha256: 0944c71c0482fbca12ecc9a9cb8f30e9a3b6e4552a1d63b2695fbe55a48861c4
+    duration: 366
+    duration_text: '06:06'
+    ai_title: 'PY 13.07 Python XML Parsing with ElementTree (6:06)'
     youtube_id: 7q8uUehNRK0
     kaltura_id: null
-    size: 77829057
     md5: 3f61bf3c6802501b32bec769e5c493dd
-    duration: 366
-    duration_text: 06:06
     container_creation: '2017-01-02T03:20:59Z'
-    tags: xml, python, elementtree, parsing, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to parse XML data using Python's Element Tree library. The example covers basic XML structure, parsing techniques, and accessing tag text and attributes. The code examples include handling a single XML element and parsing a list of elements from an XML string.
     description: |
       This lecture demonstrates XML parsing in Python using the ElementTree library. It includes two example scripts: xml1.py for parsing a single XML element and xml2.py for processing a list of XML elements.
 
@@ -1051,16 +1418,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-R-EX-JSON.mov:
+    logical_key: 13_Web_Services_13_Web_Services_R_EX_JSON
     title: 'PY 13.08 Worked Example: JSON (5:50)'
-    ai_title: PY 13.08 Python JSON Parsing to Dictionaries and Lists (5:50)
+    title_ai: 'JSON in Python for Data Structures (5:50)'
+    tags: json, python, dictionary, list, parsing, py4e, py4e-lecture
+    tags_ai: JSON parsing, Python dictionaries, XML comparison, data structures, JSON objects, Python lists, JSON syntax, structured data, JSON load, JSON examples, py4e, py4e-lecture
+    size: 70534262
+    sha256: fd04bf89daecb5f0523ed3e7da65d5de6dbda09563b7151665f59426431d73e8
+    duration: 350
+    duration_text: '05:50'
+    ai_title: 'PY 13.08 Python JSON Parsing to Dictionaries and Lists (5:50)'
     youtube_id: RGQfDirZ7_s
     kaltura_id: null
-    size: 70534262
     md5: 9fbd1636ad7149899d73b8fc5ec684a2
-    duration: 350
-    duration_text: 05:50
     container_creation: '2017-01-02T03:32:08Z'
-    tags: json, python, dictionary, list, parsing, py4e, py4e-lecture
+    description_ai: |
+      This video explores how JSON data is parsed and used in Python, comparing it to XML and showing how JSON turns into Python dictionaries and lists for structured data handling.
     description: |
       This lecture covers JSON parsing in Python, showing how JSON strings are converted into Python dictionaries and lists. JSON, a syntax derived from JavaScript, is simpler than XML and resembles Python's dictionary structure.
 
@@ -1068,16 +1441,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   13-Web-Services/13-Web-Services-S-EX-OpenGeo.m4v:
+    logical_key: 13_Web_Services_13_Web_Services_S_EX_OpenGeo
     title: 'PY 13.09 Worked Example: opengeo.py (20:08)'
+    title_ai: 'Geocoding with Python and OpenStreetMap (20:08)'
+    tags: geocoding, openstreetmap, python, api, urlencoding, json, utf8, py4e, py4e-lecture
+    tags_ai: geocoding, python, openstreetmap, api, json, coordinates, latitude, longitude, url encoding, http, proxy, open data, py4e, py4e-lecture
+    size: 488553527
+    sha256: a147ef92ae233ca4ec204e53b7c1e25044e7cdf593d2b39dd952079efb3d0197
+    duration: 1208
+    duration_text: '20:08'
     ai_title: 'PY 13.09 Python Geocoding: Text Address to Coordinates (20:08)'
     youtube_id: 5hi6llQzTnk
     kaltura_id: null
-    size: 488553527
     md5: 1fde5ba84f559aa9fbf4cf1f796f04df
-    duration: 1208
-    duration_text: 20:08
     container_creation: '2024-02-11T18:47:16Z'
-    tags: geocoding, openstreetmap, python, api, urlencoding, json, utf8, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to perform geocoding using Python, OpenStreetMap, and a proxy API. The process involves converting text addresses into geographic coordinates through an API, with examples of code and explanations of JSON data structures.
     description: |
       Geocoding converts text addresses into geographic coordinates. This lecture demonstrates using a proxy service that accesses OpenStreetMap data to perform geocoding without requiring an API key.
 
@@ -1085,16 +1464,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   14-Objects/14-Objects-A.mov:
-    title: PY 14.01 Objects - Introduction - Part 1 (10:40)
-    ai_title: PY 14.01 Python Object Terminology Explained (10:40)
+    logical_key: 14_Objects_14_Objects_A
+    title: 'PY 14.01 Objects - Introduction - Part 1 (10:40)'
+    title_ai: 'Python Objects Terminology (10:40)'
+    tags: Python, Objects, Classes, Methods, Attributes, Inheritance, py4e, py4e-lecture
+    tags_ai: object-oriented programming, methods, variables, inheritance, classes, py4e, py4e-lecture
+    size: 276544524
+    sha256: d4dec77462ae026bdb4120624bad67b31f739a12c5278a6a847346f25725bacc
+    duration: 640
+    duration_text: '10:40'
+    ai_title: 'PY 14.01 Python Object Terminology Explained (10:40)'
     youtube_id: MafXTB8UXIg
     kaltura_id: null
-    size: 276544524
     md5: 7d1f4e662173b4c1b89ad85a9003f3d2
-    duration: 640
-    duration_text: 10:40
     container_creation: '2016-11-04T05:56:18Z'
-    tags: Python, Objects, Classes, Methods, Attributes, Inheritance, py4e, py4e-lecture
+    description_ai: |
+      This lecture introduces key object-oriented programming concepts such as objects, methods, variables, inheritance, and classes. It explains how these concepts are used in Python and how they help in organizing code and data for complex programs.
     description: |
       This lecture introduces key object-oriented programming terminology in Python for beginners. It explains that objects are self-contained units of code and data, classes serve as templates for creating objects, and methods are functions scoped within classes. The lecture emphasizes that beginning programmers have been using objects (such as strings and dictionaries) without explicitly recognizing them.
 
@@ -1102,16 +1487,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   14-Objects/14-Objects-B.m4v:
-    title: PY 14.02 Objects - A Sample Class - Part 2 (8:21)
-    ai_title: PY 14.02 Python Class Definition and Object Instantiation (8:21)
+    logical_key: 14_Objects_14_Objects_B
+    title: 'PY 14.02 Objects - A Sample Class - Part 2 (8:21)'
+    title_ai: 'Understanding Classes and Objects in Python (8:21)'
+    tags: class, object, instance, self, method, attribute, dir, py4e, py4e-lecture
+    tags_ai: class, object, method, constructor, self, instance, dir, type, attribute, inheritance, py4e, py4e-lecture
+    size: 515950923
+    sha256: 4a3ae450cede48374bc1a17b8f43024ef6ee23945db59ef2bc55331186a7dbe8
+    duration: 501
+    duration_text: '08:21'
+    ai_title: 'PY 14.02 Python Class Definition and Object Instantiation (8:21)'
     youtube_id: cBgtQK6vhN4
     kaltura_id: null
-    size: 515950923
     md5: c331061ab7f8eb24a78c425170f53d2f
-    duration: 501
-    duration_text: 08:21
     container_creation: '2024-01-02T15:21:03Z'
-    tags: class, object, instance, self, method, attribute, dir, py4e, py4e-lecture
+    description_ai: |
+      This video explains the concepts of classes and objects in Python, including how to define a class, create an object, and use methods within a class. It also covers the difference between classes and objects, and how to inspect objects using built-in functions like dir() and type().
     description: |
       This lecture explains the distinction between a class (a template) and an object (an instance) in Python, covering class definition, attribute initialization, and the self convention for instance references.
 
@@ -1119,16 +1510,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   14-Objects/14-Objects-C.m4v:
-    title: PY 14.03 Objects - Lifecycle - Part 3 (6:09)
+    logical_key: 14_Objects_14_Objects_C
+    title: 'PY 14.03 Objects - Lifecycle - Part 3 (6:09)'
+    title_ai: 'Understanding Object Lifecycle in Python (6:09)'
+    tags: constructor, destructor, instancevariables, objectlifecycle, py4e, py4e-lecture
+    tags_ai: object lifecycle, constructor, destructor, instance variables, Python, class methods, object creation, object destruction, inheritance, py4e, py4e-lecture
+    size: 327263874
+    sha256: 432018ebf6d5d9f4b751a1cf17b00e73ccae45d2a71c88c3a0a5414e0378f29c
+    duration: 369
+    duration_text: '06:09'
     ai_title: 'PY 14.03 Object Lifecycle in Python: Constructors and Destructors (6:09)'
     youtube_id: QSaHfuMf5QI
     kaltura_id: null
-    size: 327263874
     md5: ce40b4889352dd5be3ba9b6b366a1b6f
-    duration: 369
-    duration_text: 06:09
     container_creation: '2024-01-02T17:01:45Z'
-    tags: constructor, destructor, instancevariables, objectlifecycle, py4e, py4e-lecture
+    description_ai: |
+      This video explains the concept of object lifecycle in Python, covering constructors and destructors. It discusses how objects are created and destroyed, the role of special methods like __init__ and __del__, and how instance variables work across different object instances.
     description: |
       Object lifecycle in Python involves the creation and destruction of objects. The constructor __init__ is automatically called when an object is instantiated to initialize its state, while the destructor __del__ is called automatically when an object is destroyed.
 
@@ -1136,16 +1533,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   14-Objects/14-Objects-D.m4v:
-    title: PY 14.04 Objects - Inheritance - Part 4 (7:34)
-    ai_title: PY 14.04 Inheritance in Object-Oriented Programming (7:34)
+    logical_key: 14_Objects_14_Objects_D
+    title: 'PY 14.04 Objects - Inheritance - Part 4 (7:34)'
+    title_ai: 'Inheritance in Object-Oriented Programming (7:34)'
+    tags: inheritance, class, object, method, parent, child, subclass, py4e, py4e-lecture
+    tags_ai: inheritance, object-oriented, code reuse, parent-child, class extension, method inheritance, data inheritance, object hierarchy, subclassing, py4e, py4e-lecture
+    size: 552613509
+    sha256: f74f881c99d040166646bfb31fb49a30e3e81ae8649b8a8c068a3d539040052d
+    duration: 454
+    duration_text: '07:34'
+    ai_title: 'PY 14.04 Inheritance in Object-Oriented Programming (7:34)'
     youtube_id: cOf7g_E2G8g
     kaltura_id: null
-    size: 552613509
     md5: 8bb26a5831c7bb7c9bf3e563f9383257
-    duration: 454
-    duration_text: 07:34
     container_creation: '2024-01-02T18:43:59Z'
-    tags: inheritance, class, object, method, parent, child, subclass, py4e, py4e-lecture
+    description_ai: |
+      This video explains the concept of inheritance in object-oriented programming, focusing on code reuse and how new classes can be created by extending existing classes. It covers the relationship between parent and child classes, method and data inheritance, and the practical implementation of inheritance through example code.
     description: |
       Inheritance is a mechanism in object-oriented programming that enables code reuse by allowing a new class to extend an existing class. The child class inherits attributes and methods from the parent class, forming a hierarchical relationship.
 
@@ -1153,16 +1556,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-A.mov:
-    title: PY 15.01 Databases - Part 1 (15:41)
-    ai_title: PY 15.01 Database History and SQL Fundamentals (15:41)
+    logical_key: 15_Databases_15_Databases_A
+    title: 'PY 15.01 Databases - Part 1 (15:41)'
+    title_ai: 'Introduction to Databases and SQL (15:41)'
+    tags: databases, sql, relational, sqlite, data, modeling, py4e, py4e-lecture
+    tags_ai: databases, storage, SQL, SQLite, relational databases, data modeling, data processing, data management, database administration, py4e, py4e-lecture
+    size: 402660030
+    sha256: fda5241b8b0576bdb5dfc290d124a2553eb751daad1a6aa9e20ae9c4a954a8b5
+    duration: 941
+    duration_text: '15:41'
+    ai_title: 'PY 15.01 Database History and SQL Fundamentals (15:41)'
     youtube_id: 3RMPveOMd0k
     kaltura_id: null
-    size: 402660030
     md5: 2b37f41327d4db55f5648d8de1c2dccf
-    duration: 941
-    duration_text: 15:41
     container_creation: '2016-12-21T05:30:55Z'
-    tags: databases, sql, relational, sqlite, data, modeling, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the concept of databases, the history of data storage, and the transition from sequential to random access storage. It explains the importance of databases in modern computing, the role of SQL, and how to use SQLite Browser for database work.
     description: |
       This lecture covers the historical evolution of databases from sequential storage systems (e.g., tapes) in the 1960s and 1970s to modern relational database systems. It explains the challenges of concurrent data updates and how relational databases use mathematical theory to ensure data consistency. The course introduces SQL as a non-procedural language for creating, reading, updating, and deleting database records.
 
@@ -1170,16 +1579,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-B.mov:
-    title: PY 15.02 Databases - Single Table SQL - Part 2 (10:07)
-    ai_title: PY 15.02 SQLite Database Creation and CRUD Operations (10:07)
+    logical_key: 15_Databases_15_Databases_B
+    title: 'PY 15.02 Databases - Single Table SQL - Part 2 (10:07)'
+    title_ai: 'SQLite Database Basics (10:07)'
+    tags: sqlite, sql, database, table, crud, py4e, py4e-lecture
+    tags_ai: sqlite, database, sql, table, insert, delete, update, select, create, email, name, users, data, commands, sql browser, database management, py4e, py4e-lecture
+    size: 240890224
+    sha256: b37f3a910b62f47663eeb9b11359d4706792a6e1935497e353ebfdbb81524d12
+    duration: 607
+    duration_text: '10:07'
+    ai_title: 'PY 15.02 SQLite Database Creation and CRUD Operations (10:07)'
     youtube_id: yRJE-nk20sM
     kaltura_id: null
-    size: 240890224
     md5: 94faafce8a5c47c6c5e6b92c5372f63e
-    duration: 607
-    duration_text: 10:07
     container_creation: '2016-12-21T05:45:29Z'
-    tags: sqlite, sql, database, table, crud, py4e, py4e-lecture
+    description_ai: |
+      This video introduces the fundamentals of creating and managing a SQLite database, covering table creation, data insertion, deletion, and retrieval using SQL commands. It demonstrates how to interact with a database through an SQL browser and explains the basic CRUD operations.
     description: |
       The lecture demonstrates creating a SQLite database file named py4efund and a table called users with two columns: name (text) and email (text). It then shows using SQL commands to insert, delete, update, and select data from the table.
 
@@ -1187,16 +1602,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-C.mov:
-    title: PY 15.03 Databases - Complex Models - Part 3 (8:44)
+    logical_key: 15_Databases_15_Databases_C
+    title: 'PY 15.03 Databases - Complex Models - Part 3 (8:44)'
+    title_ai: 'Database Design and Normalization (8:44)'
+    tags: SQL, Database, Normalization, Tables, Relationships, Data Duplication, MusicApplication, py4e, py4e-lecture
+    tags_ai: database design, normalization, tables, relationships, sql, data modeling, database structure, data replication, music management, database normalization, py4e, py4e-lecture
+    size: 231380323
+    sha256: b85be102eb67ecb4f2510cd400dee4e1aa0e8a9c9d26fe4449e6e4a4cfbccc11
+    duration: 524
+    duration_text: '08:44'
     ai_title: 'PY 15.03 SQL Database Design: Connecting Tables to Avoid Data Duplication (8:44)'
     youtube_id: rHjRpYUl5eg
     kaltura_id: null
-    size: 231380323
     md5: a1db9c40ebf764070d3cb9e077d68e0a
-    duration: 524
-    duration_text: 08:44
     container_creation: '2016-12-21T06:11:14Z'
-    tags: SQL, Database, Normalization, Tables, Relationships, Data Duplication, MusicApplication, py4e, py4e-lecture
+    description_ai: |
+      This video explores the principles of database design, focusing on how to model data across multiple tables to avoid duplication and ensure efficient storage. It discusses the importance of normalization, the relationships between tables, and how to structure a database for a music management application.
     description: |
       This lecture explains how to design databases using multiple tables to manage complex data relationships. It emphasizes the fundamental principle of avoiding data duplication by ensuring string information appears only once in the database structure. The speaker describes how database normalization techniques help organize data across tables while maintaining efficient performance and reducing redundancy.
 
@@ -1204,16 +1625,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-D.mov:
-    title: PY 15.04 Databases - Relationships - Part 4 (4:05)
-    ai_title: PY 15.04 Database Relationships Using Primary, Foreign, and Logical Keys (4:05)
+    logical_key: 15_Databases_15_Databases_D
+    title: 'PY 15.04 Databases - Relationships - Part 4 (4:05)'
+    title_ai: 'Database Normalization and Key Concepts (4:05)'
+    tags: database, primary_key, foreign_key, logical_key, normalization, py4e, py4e-lecture
+    tags_ai: database normalization, primary key, foreign key, logical key, integer keys, data replication, database relationships, py4e, py4e-lecture
+    size: 110997396
+    sha256: df0a741d8152c5f4fa6aab776eaf934a018641d0857d8a20e94b2781e223af47
+    duration: 245
+    duration_text: '04:05'
+    ai_title: 'PY 15.04 Database Relationships Using Primary, Foreign, and Logical Keys (4:05)'
     youtube_id: PgE--P-ZWvU
     kaltura_id: null
-    size: 110997396
     md5: 740d7d1eb6e7a016e823e8a590387f0c
-    duration: 245
-    duration_text: 04:05
     container_creation: '2016-12-21T06:19:25Z'
-    tags: database, primary_key, foreign_key, logical_key, normalization, py4e, py4e-lecture
+    description_ai: |
+      This video explains the principles of database normalization, focusing on primary keys, foreign keys, and logical keys. It demonstrates how to represent relationships in a database using integer keys to avoid data duplication and ensure efficient data management.
     description: |
       This lecture covers representing database relationships using keys to prevent data replication. It focuses on database normalization and explains the use of integer keys for stable identification.
 
@@ -1221,16 +1648,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-E.mov:
-    title: PY 15.05 Databases - Foreign Keys - Part 5 (11:32)
-    ai_title: PY 15.05 Database Table Creation with Primary and Foreign Keys (11:32)
+    logical_key: 15_Databases_15_Databases_E
+    title: 'PY 15.05 Databases - Foreign Keys - Part 5 (11:32)'
+    title_ai: 'Creating Database Tables with Keys (11:32)'
+    tags: primary_key, foreign_key, database, sql, table, auto_increment, integer, py4e, py4e-lecture
+    tags_ai: database tables, primary key, foreign key, logical key, SQL, create table, data model, relationship, table structure, data insertion, py4e, py4e-lecture
+    size: 308921385
+    sha256: 8226f5c1bbbf24959dcf0932ed467e5fa7bbb5f3745ce99a048faf3282c52821
+    duration: 692
+    duration_text: '11:32'
+    ai_title: 'PY 15.05 Database Table Creation with Primary and Foreign Keys (11:32)'
     youtube_id: GfuH_8uH16k
     kaltura_id: null
-    size: 308921385
     md5: 907f7b7a69240d82b36003095113523f
-    duration: 692
-    duration_text: 11:32
     container_creation: '2016-12-21T06:46:53Z'
-    tags: primary_key, foreign_key, database, sql, table, auto_increment, integer, py4e, py4e-lecture
+    description_ai: |
+      This video explains how to create database tables using primary keys, foreign keys, and logical keys. It covers the process of mapping a logical data model to actual database tables, including adding columns, defining relationships, and inserting sample data.
     description: |
       The lecture demonstrates creating database tables with primary keys and foreign keys by translating a logical model of data relationships into SQL structures. Each table includes an auto-incremented integer primary key and foreign keys that reference primary keys in other tables.
 
@@ -1238,16 +1671,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-F.mov:
-    title: PY 15.06 Databases - JOIN - Part 6 (10:30)
+    logical_key: 15_Databases_15_Databases_F
+    title: 'PY 15.06 Databases - JOIN - Part 6 (10:30)'
+    title_ai: 'Relational Databases and JOIN Operations (10:30)'
+    tags: relational_database, join, foreign_key, primary_key, on_clause, py4e, py4e-lecture
+    tags_ai: JOIN, relational databases, SQL, tables, foreign keys, primary keys, data reconstruction, database modeling, data relationships, many-to-many relationships, py4e, py4e-lecture
+    size: 280901539
+    sha256: bbfccfbd223edc22f5afb004a92ae693ac57c6da05a52498aaa41d3fb8416fc2
+    duration: 630
+    duration_text: '10:30'
     ai_title: 'PY 15.06 Relational Databases: JOIN for Data Reconstruction (10:30)'
     youtube_id: zMOSVrb82iU
     kaltura_id: null
-    size: 280901539
     md5: cd4a917466852350417952de67053f3e
-    duration: 630
-    duration_text: 10:30
     container_creation: '2016-12-21T07:13:28Z'
-    tags: relational_database, join, foreign_key, primary_key, on_clause, py4e, py4e-lecture
+    description_ai: |
+      This video explains how JOIN operations in relational databases allow for combining data from multiple tables to reconstruct complex relationships between entities like tracks, artists, albums, and genres. It demonstrates how SQL queries use JOINs to efficiently retrieve and connect data across tables, ensuring that the final output matches user requirements while maintaining efficient storage and scanning.
     description: |
       Relational databases use the JOIN operation to combine data from multiple tables. The ON clause specifies matching conditions between foreign keys and primary keys to include only compatible rows, preventing the inefficient Cartesian product that occurs without it.
 
@@ -1255,16 +1694,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-G.mov:
-    title: PY 15.07 Databases - Many-to-Many - Part 7 (13:13)
-    ai_title: PY 15.07 Many-to-Many Relationships in Database Design (13:13)
+    logical_key: 15_Databases_15_Databases_G
+    title: 'PY 15.07 Databases - Many-to-Many - Part 7 (13:13)'
+    title_ai: 'Many-to-Many Relationships in Databases (13:13)'
+    tags: many-to-many, junction tables, connector tables, foreign keys, database relationships, relational databases, py4e, py4e-lecture
+    tags_ai: connector table, foreign key, many-to-many relationship, primary key, SQL, database modeling, uniqueness constraint, relational database, data normalization, table joins, py4e, py4e-lecture
+    size: 365550353
+    sha256: dd33ac846de01628523b62551dbb3da3146ff52be8bbf0587177b8788e68bd7b
+    duration: 793
+    duration_text: '13:13'
+    ai_title: 'PY 15.07 Many-to-Many Relationships in Database Design (13:13)'
     youtube_id: uq_Wf4nuXqE
     kaltura_id: null
-    size: 365550353
     md5: de3e2786c2ab87f8ec462e2680f2742a
-    duration: 793
-    duration_text: 13:13
     container_creation: '2016-12-21T07:19:01Z'
-    tags: many-to-many, junction tables, connector tables, foreign keys, database relationships, relational databases, py4e, py4e-lecture
+    description_ai: |
+      This video explains how to model many-to-many relationships in databases, using examples like students and courses. It discusses connector tables, foreign keys, and how to create and query such relationships in SQL.
     description: |
       Many-to-many relationships require specialized modeling techniques when data cannot be represented through one-to-many relationships. Unlike one-to-many relationships where a single entity links to multiple related entities, many-to-many relationships necessitate a junction table to establish connections between two entities without a single primary entity. This approach transforms the many-to-many relationship into two separate many-to-one relationships with the junction table acting as the intermediary.
 
@@ -1272,16 +1717,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-Q-EX-Email.mov:
+    logical_key: 15_Databases_15_Databases_Q_EX_Email
     title: 'PY 15.08 Worked Example: Emaildb.py (13:39)'
-    ai_title: PY 15.08 SQLite Database Example for Email Counting (13:39)
+    title_ai: 'SQLite Database Basics with Python (13:39)'
+    tags: sqlite3, database, cursor, parameterized, update, py4e, py4e-lecture
+    tags_ai: sqlite3, database connection, cursor, table creation, sql injection, database transaction, data insertion, data update, database query, email counting, py4e, py4e-lecture
+    size: 212306721
+    sha256: 6bcfc5763f9545f1b0a49ccfef42e60d2d62c29132e451a763b591f214fbbcc8
+    duration: 819
+    duration_text: '13:39'
+    ai_title: 'PY 15.08 SQLite Database Example for Email Counting (13:39)'
     youtube_id: MsZoGw4QEpU
     kaltura_id: null
-    size: 212306721
     md5: 549f265f3242aa0eee80ee3a99d426b2
-    duration: 819
-    duration_text: 13:39
     container_creation: '2017-10-03T15:34:20Z'
-    tags: sqlite3, database, cursor, parameterized, update, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to create and interact with an SQLite database using Python. The code shows how to establish a connection, create a table, insert and update data, and query the database. The example uses an email database to count email addresses from a file, highlighting SQL injection prevention and database transactions.
     description: |
       This lecture demonstrates a Python script that uses SQLite3 to count unique email addresses from an mbox file. The script creates a table with email and count columns and processes each email line to either insert a new email with a count of 1 or increment an existing email's count.
 
@@ -1289,16 +1740,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-R-EX-Tracks-CSV.m4v:
+    logical_key: 15_Databases_15_Databases_R_EX_Tracks_CSV
     title: 'PY 15.09 Worked Example: Tracks.py - (7:56)'
-    ai_title: PY 15.09 Python CSV to SQLite Database Normalization Example (7:56)
+    title_ai: 'CSV to Database with Normalization (7:56)'
+    tags: csv, sqlite, database, normalization, foreignkey, primarykey, py4e, py4e-lecture
+    tags_ai: CSV parsing, database normalization, foreign keys, SQLite, artist table, album table, track table, py4e, py4e-lecture
+    size: 169311801
+    sha256: 593436510c7663d0d4e95b5b75b49fe78a0571918549e6cdfecf1d004f9d0280
+    duration: 476
+    duration_text: '07:56'
+    ai_title: 'PY 15.09 Python CSV to SQLite Database Normalization Example (7:56)'
     youtube_id: XvBF8BLXnNk
     kaltura_id: null
-    size: 169311801
     md5: 8c1c2d0f4cfe148d30d6f80cffb5715c
-    duration: 476
-    duration_text: 07:56
     container_creation: '2024-02-05T20:34:25Z'
-    tags: csv, sqlite, database, normalization, foreignkey, primarykey, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to read a CSV file containing music track data and insert it into a normalized database structure. The process involves parsing the CSV, creating tables for artists, albums, and tracks, and using foreign keys to maintain data integrity and relationships between the tables.
     description: |
       This lecture demonstrates a Python script that processes a comma-separated values (CSV) file named tracks.csv and populates a SQLite database. The database follows normalization principles to ensure each artist appears only once with a primary key, while foreign keys link artists to albums and albums to tracks.
 
@@ -1306,16 +1763,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   15-Databases/15-Databases-S-EX-Roster.mov:
+    logical_key: 15_Databases_15_Databases_S_EX_Roster
     title: 'PY 15.10 Worked Example: Roster.py (11:26)'
-    ai_title: PY 15.10 SQLite Many-to-Many Table with Python (11:26)
+    title_ai: 'Creating Many-to-Many Tables in Python with SQLite (11:26)'
+    tags: sqlite, python, manytomany, composite_primary_key, insert_or_ignore, py4e, py4e-lecture
+    tags_ai: SQLite, Python, many_to_many, unique constraint, insert or ignore, primary key, foreign key, database connection, SQL, data insertion, py4e, py4e-lecture
+    size: 148929453
+    sha256: c234953ee267614ec0dbeb6051867a1f64a97c5442e685e81d60bcaf37677231
+    duration: 686
+    duration_text: '11:26'
+    ai_title: 'PY 15.10 SQLite Many-to-Many Table with Python (11:26)'
     youtube_id: CqzELd0R9zc
     kaltura_id: null
-    size: 148929453
     md5: 6f6d2d08f355bd3bed2ae3392b3ee8d0
-    duration: 686
-    duration_text: 11:26
     container_creation: '2017-10-04T16:21:36Z'
-    tags: sqlite, python, manytomany, composite_primary_key, insert_or_ignore, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to create a many-to-many relationship between users and courses using SQLite in Python. The example includes creating tables, handling unique constraints, and using insert or ignore to manage data insertion efficiently.
     description: |
       This lecture demonstrates creating a many-to-many table structure in SQLite using Python. The database includes three tables: users, courses, and a membership table with a composite primary key (user_id and course_id) to ensure each user-course combination is unique. Each user and course table has a unique constraint on their logical keys (name and title) to prevent duplicate entries.
 
@@ -1323,16 +1786,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-A.mov:
-    title: PY 16.01 Visualization - Geodata - Part 1 (6:43)
+    logical_key: 16_viz_16_Viz_A
+    title: 'PY 16.01 Visualization - Geodata - Part 1 (6:43)'
+    title_ai: 'Data Mining with Python: Retrieving and Visualizing Data (6:43)'
+    tags: databases, webservices, ratelimited, datacleaning, geocoding, py4e, py4e-lecture
+    tags_ai: data mining, geocoding, API, database, visualization, Python, web services, web scraping, HTML, JavaScript, rate limiting, data cleaning, py4e, py4e-lecture
+    size: 185305937
+    sha256: 6a0532ec9a61707048c2e2dc21a007389a092b26b38b3d8a5253c95b9dd39f56
+    duration: 403
+    duration_text: '06:43'
     ai_title: 'PY 16.01 Personal Data Mining: Web Data Retrieval and Visualization (6:43)'
     youtube_id: gy6l4DTv1KU
     kaltura_id: null
-    size: 185305937
     md5: 4da2095a8fa8465c795df9c8ac89205c
-    duration: 403
-    duration_text: 06:43
     container_creation: '2016-12-22T18:06:16Z'
-    tags: databases, webservices, ratelimited, datacleaning, geocoding, py4e, py4e-lecture
+    description_ai: |
+      This video covers the process of retrieving and visualizing data using Python, focusing on multi-step data analysis, database usage, and handling rate-limited APIs. It includes examples of geocoding, data cleaning, and visualization using tools like Google Maps API and JavaScript.
     description: |
       This lecture describes a personal data mining pattern for small to medium-sized datasets. It involves retrieving data from the internet using web services, storing raw data in a database, and then cleaning and processing it to create a clean dataset for visualization or analysis.
 
@@ -1340,16 +1809,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-B.mov:
-    title: PY 16.02 Visualization - Page Rank - Part 2 (11:25)
-    ai_title: PY 16.02 Web Crawler and PageRank Implementation with SQLite (11:25)
+    logical_key: 16_viz_16_Viz_B
+    title: 'PY 16.02 Visualization - Page Rank - Part 2 (11:25)'
+    title_ai: 'Web Crawler and PageRank Algorithm (11:25)'
+    tags: crawler, pagerank, sqlite, robots, d3js, index, visualization, py4e, py4e-lecture
+    tags_ai: web crawler, page rank, database, web browser, page importance, link analysis, web indexing, network crawling, graph visualization, algorithm convergence, py4e, py4e-lecture
+    size: 297265635
+    sha256: be30dff2be41793c294d1373c7b9d3fc42e87c9e5de71c7a357561228008321e
+    duration: 685
+    duration_text: '11:25'
+    ai_title: 'PY 16.02 Web Crawler and PageRank Implementation with SQLite (11:25)'
     youtube_id: x2KMFkvDtI8
     kaltura_id: null
-    size: 297265635
     md5: f8ecba04d96085faac949c7511e5d627
-    duration: 685
-    duration_text: 11:25
     container_creation: '2016-12-22T18:10:32Z'
-    tags: crawler, pagerank, sqlite, robots, d3js, index, visualization, py4e, py4e-lecture
+    description_ai: |
+      This video explains the process of building a web crawler to collect and index web pages, and how the PageRank algorithm is used to determine the importance of web pages. The video covers the basics of web crawling, database storage, and the visualization of PageRank results in a web browser.
     description: |
       This lecture demonstrates a web crawler that uses SQLite to store retrieved web pages and links. The crawler starts with one URL, retrieves pages, parses HTML to extract links, and adds new URLs to a queue for future retrieval. It respects robots.txt to avoid prohibited content and can be restarted without losing progress.
 
@@ -1357,16 +1832,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-C.mov:
-    title: PY 16.03 Visualization - Gmane (Email) Part 3 (6:58)
-    ai_title: PY 16.03 Mailing List Activity and Word Cloud Visualization (6:58)
+    logical_key: 16_viz_16_Viz_C
+    title: 'PY 16.03 Visualization - Gmane (Email) Part 3 (6:58)'
+    title_ai: 'Crawling Mailing Lists and Data Visualization in Python (6:58)'
+    tags: database, normalization, visualization, wordcloud, activity, mailinglist, py4e, py4e-lecture
+    tags_ai: crawling, visualization, data processing, email data, server caching, database normalization, web scraping, data analysis, word cloud, activity visualization, py4e, py4e-lecture
+    size: 192930152
+    sha256: aeccb39dc1aefb6a2d8c7704915d0f83ca60cb02852a33cf793220b1fc1798c4
+    duration: 418
+    duration_text: '06:58'
+    ai_title: 'PY 16.03 Mailing List Activity and Word Cloud Visualization (6:58)'
     youtube_id: vE0_PM2BOiU
     kaltura_id: null
-    size: 192930152
     md5: 70a7dc6ac0e22445e5fb1df4e4846e71
-    duration: 418
-    duration_text: 06:58
     container_creation: '2016-12-22T18:06:16Z'
-    tags: database, normalization, visualization, wordcloud, activity, mailinglist, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to crawl a mailing list archive, process the data, and create two visualizations: an activity visualization and a word cloud. The data is sourced from a cached server to avoid overloading the original archive, and the process involves cleaning and normalizing the data for analysis.
     description: |
       This lecture demonstrates a mailing list data crawling application that retrieves from mvoxdrchuck.net, a cached copy of gmain.org, to avoid rate limiting and server crashes. The data spans from 2004 to 2013 and is over a gigabyte in size, with issues including changing email addresses and inconsistent date formats.
 
@@ -1374,16 +1855,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-Q-EX-OpenGeo.m4v:
+    logical_key: 16_viz_16_Viz_Q_EX_OpenGeo
     title: 'PY 16.04 Worked Example: OpenGeo (18:46)'
-    ai_title: PY 16.04 Restartable geocoding process with OpenStreetMap API and SQLite (18:46)
+    title_ai: 'Restartable Geocoding with Python and OpenStreetMap (18:46)'
+    tags: Python, OpenStreetMap, SQLite, API, JSON, Geocoding, Restartable, py4e, py4e-lecture
+    tags_ai: Python, SQLite, OpenStreetMap, API proxy, geocoding, restartable process, JSON parsing, database insertion, API rate limits, geolocation, OpenGeo, py4e, py4e-lecture
+    size: 544519142
+    sha256: 9541fe7ec13e95d634ff68030c535353f1aa8d7908fabbee57dbbf5334a8a192
+    duration: 1126
+    duration_text: '18:46'
+    ai_title: 'PY 16.04 Restartable geocoding process with OpenStreetMap API and SQLite (18:46)'
     youtube_id: wr8xpWda4wU
     kaltura_id: null
-    size: 544519142
     md5: 0f0f3650a3aa1ccb67ecea846a90926f
-    duration: 1126
-    duration_text: 18:46
     container_creation: '2024-02-11T18:51:22Z'
-    tags: Python, OpenStreetMap, SQLite, API, JSON, Geocoding, Restartable, py4e, py4e-lecture
+    description_ai: |
+      This video walks through a Python script that uses an OpenStreetMap API proxy to geolocate locations, store them in a SQLite database, and visualize them on a map. The process is designed to be restartable, allowing partial data retrieval and avoiding API rate limits.
     description: |
       This lecture describes a restartable geocoding process implemented in Python. The process reads location names from a file, queries an OpenStreetMap API proxy, and stores the geocoded data in an SQLite database. It checks the database before each query to skip already processed locations, ensuring the process can restart after interruptions.
 
@@ -1391,16 +1878,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-R-EX-Page-Spider.mov:
+    logical_key: 16_viz_16_Viz_R_EX_Page_Spider
     title: 'PY 16.05 Worked Example: Page Rank - Spidering (17:25)'
-    ai_title: PY 16.05 Python PageRank Crawler Code Walkthrough (17:25)
+    title_ai: 'PageRank Code Walkthrough in Python (17:25)'
+    tags: python, beautifulsoup, sqlite, pagerank, web_crawling, py4e, py4e-lecture
+    tags_ai: PageRank, BeautifulSoup, SQLite, web scraping, HTML parsing, database, Python, spider.py, web pages, link parsing, web crawling, py4e, py4e-lecture
+    size: 309275000
+    sha256: 3d3037a4823b613a7e5bf56ebab108d002cfb798d9793384c9dbb8063204106a
+    duration: 1045
+    duration_text: '17:25'
+    ai_title: 'PY 16.05 Python PageRank Crawler Code Walkthrough (17:25)'
     youtube_id: SbtGozLk5Yk
     kaltura_id: null
-    size: 309275000
     md5: 09ed9e63c5e1d96a77904ca415c0b395
-    duration: 1045
-    duration_text: 17:25
     container_creation: '2017-01-03T20:31:36Z'
-    tags: python, beautifulsoup, sqlite, pagerank, web_crawling, py4e, py4e-lecture
+    description_ai: |
+      This video walks through the PageRank code in the Python for Everybody course, focusing on the spider.py script. It explains how the code retrieves web pages, parses HTML with BeautifulSoup, stores data in a SQLite database, and handles link parsing and page ranking.
     description: |
       This lecture provides a code walkthrough of the PageRank crawler implementation in Python. It demonstrates the use of BeautifulSoup for HTML parsing and SQLite to store web pages and links in a database structure.
 
@@ -1408,16 +1901,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-S-EX-Page-Rank.mov:
+    logical_key: 16_viz_16_Viz_S_EX_Page_Rank
     title: 'PY 16.06 Worked Example: Page Rank - Computation (15:37)'
-    ai_title: PY 16.06 Running PageRank Algorithm on Spider Retrieved Pages (15:37)
+    title_ai: 'PageRank Algorithm in Python for Everybody (15:37)'
+    tags: pagerank, sqlite, graph_theory, strongly_connected_component, python, page_rank_algorithm, py4e, py4e-lecture
+    tags_ai: PageRank, algorithm, Python, SQLite, spider, ranking, links, web pages, graph theory, data retrieval, py4e, py4e-lecture
+    size: 263213747
+    sha256: ed610ad09e1212e00a0b55a213f4c86f57e25a7455920d1827e738fbecb779c1
+    duration: 937
+    duration_text: '15:37'
+    ai_title: 'PY 16.06 Running PageRank Algorithm on Spider Retrieved Pages (15:37)'
     youtube_id: 9gtLOS87ZPs
     kaltura_id: null
-    size: 263213747
     md5: 63c751537a5ebdea41d117a0b595fd2e
-    duration: 937
-    duration_text: 15:37
     container_creation: '2017-01-03T21:21:03Z'
-    tags: pagerank, sqlite, graph_theory, strongly_connected_component, python, page_rank_algorithm, py4e, py4e-lecture
+    description_ai: |
+      This video explains the PageRank algorithm, which is used to determine the importance of web pages in a network. The video demonstrates how to implement the algorithm using Python, SQLite, and a spider to retrieve and rank pages. The process involves resetting ranks, iterating through links, and calculating new ranks based on the number of outbound links.
     description: |
       This lecture demonstrates implementing the PageRank algorithm on a dataset of 107 web pages retrieved by a spider. The algorithm uses a SQLite database to store the links and compute page ranks iteratively. The implementation focuses on identifying the strongly connected component of the graph to efficiently process the links.
 
@@ -1425,16 +1924,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-T-EX-Page-Viz.mov:
+    logical_key: 16_viz_16_Viz_T_EX_Page_Viz
     title: 'PY 16.07 Worked Example: Page Rank - Visualization (6:43)'
-    ai_title: PY 16.07 Python PageRank Visualization with D3.js (6:43)
+    title_ai: 'Visualizing PageRank with Python and D3.js (6:43)'
+    tags: PageRank, Python, SQL, JavaScript, D3js, visualization, py4e, py4e-lecture
+    tags_ai: PageRank, D3.js, Python, visualization, data normalization, SQL query, JavaScript, web scraping, web visualization, data analysis, py4e, py4e-lecture
+    size: 145525336
+    sha256: 7a7cf3c264d3388cb6450caee9e41b582492a2d3913416e72610f272887b6c7d
+    duration: 403
+    duration_text: '06:43'
+    ai_title: 'PY 16.07 Python PageRank Visualization with D3.js (6:43)'
     youtube_id: vM4kJNePwhI
     kaltura_id: null
-    size: 145525336
     md5: cc91bf39d0c1e6c68c150f65987fb735
-    duration: 403
-    duration_text: 06:43
     container_creation: '2017-01-03T21:00:00Z'
-    tags: PageRank, Python, SQL, JavaScript, D3js, visualization, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates how to use Python to run PageRank algorithm and visualize the results using D3.js. It covers the process of extracting link data, normalizing page ranks, and generating a JavaScript file for visualization. The video also explains how to interpret the visualization and the importance of collecting sufficient data for meaningful results.
     description: |
       This lecture provides a code walkthrough of the PageRank algorithm in Python, focusing on the spdump.py and spjson.py scripts. These scripts are used to count inbound links and generate JavaScript visualization data.
 
@@ -1442,16 +1947,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-U-EX-Gmane-Spider.mov:
+    logical_key: 16_viz_16_Viz_U_EX_Gmane_Spider
     title: 'PY 16.08 Worked Example: Gmane - Spider (17:00)'
-    ai_title: PY 16.08 Python Email Data Processing with SQLite and Regular Expressions (17:00)
+    title_ai: 'Email Data Retrieval and Visualization in Python (17:00)'
+    tags: sqlite, regular_expressions, email_parsing, python, gmain, api, database, py4e, py4e-lecture
+    tags_ai: email parsing, SQLite database, network requests, data retrieval, regular expressions, error handling, date parsing, message ID, data visualization, Python programming, py4e, py4e-lecture
+    size: 386584551
+    sha256: d1072279ec892d37cb83b993d17f7154007554acce90518507c4601cf0f24d0b
+    duration: 1020
+    duration_text: '17:00'
+    ai_title: 'PY 16.08 Python Email Data Processing with SQLite and Regular Expressions (17:00)'
     youtube_id: NFS5MLKdNGw
     kaltura_id: null
-    size: 386584551
     md5: 80c47eb918a6ff50e4b1649383ffeb57
-    duration: 1020
-    duration_text: 17:00
     container_creation: '2017-01-03T21:23:12Z'
-    tags: sqlite, regular_expressions, email_parsing, python, gmain, api, database, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates the process of retrieving and visualizing email data using Python. The code walkthrough covers parsing email data, handling network requests, and storing data in a SQLite database. The video also explains how to handle errors, parse email headers, and extract key information such as email addresses and dates.
     description: |
       This lecture demonstrates a Python script for retrieving and processing email data from a developer list. The script uses the GMain service to fetch messages via an API and stores them in a SQLite database with a messages table containing message IDs, email addresses, send times, subjects, and raw email content.
 
@@ -1459,16 +1970,22 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-V-EX-Gmane-Model.mov:
+    logical_key: 16_viz_16_Viz_V_EX_Gmane_Model
     title: 'PY 16.09 Worked Example: Gmane - Model (12:56)'
-    ai_title: PY 16.09 Python Email Data Cleaning and SQLite Normalization (12:56)
+    title_ai: 'Python Email Data Cleaning and Modeling (12:56)'
+    tags: python, sqlite, email, cleaning, normalization, regex, py4e, py4e-lecture
+    tags_ai: compression, email cleaning, database normalization, regular expressions, SQLite, data modeling, email parsing, database foreign keys, data normalization, email address mapping, py4e, py4e-lecture
+    size: 266867846
+    sha256: c79afbc7349f4574e521c8470e67fc4f4d9389765e40ee176bba06f0dcea4483
+    duration: 776
+    duration_text: '12:56'
+    ai_title: 'PY 16.09 Python Email Data Cleaning and SQLite Normalization (12:56)'
     youtube_id: 8GHtT7GqRKk
     kaltura_id: null
-    size: 266867846
     md5: fda89addc7aab00ab42af74c06c6c776
-    duration: 776
-    duration_text: 12:56
     container_creation: '2017-01-03T21:18:38Z'
-    tags: python, sqlite, email, cleaning, normalization, regex, py4e, py4e-lecture
+    description_ai: |
+      This video demonstrates the process of cleaning and modeling email data using Python. The speaker walks through the code for data processing, including compression techniques, email address normalization, and database normalization. The code is part of a larger project to build a spider and visualization tool for email data.
     description: |
       The lecture details the process of cleaning and normalizing email data from a raw database containing 59,823 messages into a normalized SQLite database using Python. This process involves email address mapping, parsing email headers and subjects, and compressing text fields with zlib to reduce storage size.
 
@@ -1476,19 +1993,47 @@ entries:
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   16-viz/16-Viz-W-EX-Gmane-Viz.mov:
+    logical_key: 16_viz_16_Viz_W_EX_Gmane_Viz
     title: 'PY 16.10 Worked Example: Gmane - Visualization (13:32)'
+    title_ai: 'Python Data Analysis with SQLite and Visualization (13:32)'
+    tags: python, sqlite, d3js, wordcloud, linechart, visualization, py4e, py4e-lecture
+    tags_ai: SQLite, Python, dictionary, data analysis, visualization, D3.js, word count, data cleaning, data processing, JavaScript, py4e, py4e-lecture
+    size: 278267318
+    sha256: 670beb79ab33cdd4b781787eaad1ca0ff53dfb36c4163f6156363d874b817e9a
+    duration: 812
+    duration_text: '13:32'
     ai_title: 'PY 16.10 Python Gmail Data Analysis: Word Cloud and Line Chart Examples (13:32)'
     youtube_id: AQtKm02FQq4
     kaltura_id: null
-    size: 278267318
     md5: 3fe1eb55dec5488b1a005cdf2c606ecc
-    duration: 812
-    duration_text: 13:32
     container_creation: '2017-01-03T21:19:30Z'
-    tags: python, sqlite, d3js, wordcloud, linechart, visualization, py4e, py4e-lecture
+    description_ai: |
+      This video walks through analyzing a large dataset stored in an SQLite database, using Python to extract and process data. It covers creating dictionaries, counting occurrences, and generating visualizations with JavaScript libraries like D3.js. The video also demonstrates how to clean and structure data for different types of analysis, such as word frequency and time-based trends.
     description: |
       This lecture demonstrates basic Python analysis techniques on a cleaned Gmail dataset. The course uses a 260 megabyte SQLite database containing 59,000 messages and 29,000 subjects.
 
       The examples include counting top senders and organizations, generating word clouds, and creating line charts for time-series data. The scripts process subject lines to count words after normalization and produce visualizations using D3.js.
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  00-Install/00-Install-U-Udemy.mp4:
+    logical_key: 00_Install_00_Install_U_Udemy
+    title: '00-Install-U-Udemy (5:30)'
+    title_ai: 'Python Autograder Exercise Walk-Through (5:30)'
+    tags: autograder, Python, print function, Hello world, Udemy, course, code execution, programming, debugging, file system, shell commands, py4e, py4e-lecture
+    size: 10507865
+    sha256: c8645be2d219b301d894820157862ee21d51f35f0539ee546a35b8bb906255d4
+    duration: 330
+    duration_text: '05:30'
+    description_ai: |
+      This video demonstrates how to use the Python autograder in the Python for Everybody course, focusing on writing a simple 'Hello, world' program and understanding the basic structure of the autograder system.
+  extras/Udemy-Promo-01.m4v:
+    logical_key: extras_Udemy_Promo_01
+    title: 'Udemy-Promo-01 (1:42)'
+    title_ai: 'Introduction to Python Programming (1:42)'
+    tags: python, programming, variables, expressions, conditionals, functions, loops, strings, data structures, files, py4e, py4e-lecture
+    size: 129405337
+    sha256: 4b4a0b49ee621031fa872f9e077e53df53d22b90c0338b4e981b6b00a8f6e061
+    duration: 102
+    duration_text: '01:42'
+    description_ai: |
+      Dr. Charles Severance introduces an introductory Python course for beginners, emphasizing understanding programming concepts rather than just code typing. The course covers variables, expressions, conditionals, functions, loops, strings, data structures, and files, aiming to build confidence in programming fundamentals.
