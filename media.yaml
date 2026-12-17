@@ -24,6 +24,9 @@ entries:
     sha256: 64eef3fc177c282b1df6fbc64863e0e7a6ee98a7c85423c469f4e570447bdc2d
     duration: 376
     duration_text: '06:16'
+    caption_media_size: 156627061
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 00.01 Python 3.14 Installation on Windows with Hello World (6:16)'
     youtube_id: null
     kaltura_id: null
@@ -47,6 +50,9 @@ entries:
     sha256: 1cfde7424f144c451c9f5cb96ed2cc34ccf9c5c6d059fe99be1b98f0f6e5f19d
     duration: 610
     duration_text: '10:10'
+    caption_media_size: 392823844
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 00.02 Python 3.14 Installation on macOS for Python for Everybody (10:10)'
     youtube_id: null
     kaltura_id: null
@@ -70,6 +76,9 @@ entries:
     sha256: 98a254d10e57ee08bf81255bb203f775e4b361db94c0ea74fd63a0289f8e2bda
     duration: 497
     duration_text: '08:17'
+    caption_media_size: 76785429
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 00.03 Install Python 3 on Windows and Write First Program (8:17)'
     youtube_id: null
     kaltura_id: null
@@ -93,6 +102,9 @@ entries:
     sha256: 47581f375fcd156da45c263979064670d92b6710bfad8c98b2cbdf51bd560f80
     duration: 262
     duration_text: '04:22'
+    caption_media_size: 47456609
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 00.04 Install Python 3 on macOS (4:22)'
     youtube_id: null
     kaltura_id: null
@@ -116,6 +128,9 @@ entries:
     sha256: 6b548e529270823de769df644520efcf595ab5a0947e54e9ed975702475b804e
     duration: 751
     duration_text: '12:31'
+    caption_media_size: 931462354
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 01.01 Python Programming Fundamentals: Text Analysis (12:31)'
     youtube_id: fvhNadKjE8g
     kaltura_id: null
@@ -139,6 +154,9 @@ entries:
     sha256: aa2663a458310cdb15bff7a5fd81cf16f9b69126d245bc09b697af0a20c52a54
     duration: 736
     duration_text: '12:16'
+    caption_media_size: 911797080
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 01.02 Hardware Architecture Fundamentals: CPU, Memory, and Storage (12:16)'
     youtube_id: VQZTZsXk8sA
     kaltura_id: null
@@ -162,6 +180,9 @@ entries:
     sha256: 4a40a583c4ed2d7209b046ade420ef766f66a6c5bd403af77bbfdc3db08ec363
     duration: 468
     duration_text: '07:48'
+    caption_media_size: 574344622
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 01.03 Python Language: History, Syntax, and Interactive Shell (7:48)'
     youtube_id: LLzFNlCjTSo
     kaltura_id: null
@@ -185,6 +206,9 @@ entries:
     sha256: 6303efcb6e513c61c8306a341dbbc5c4db4767fe61968b3c43c0745856160b16
     duration: 755
     duration_text: '12:35'
+    caption_media_size: 936590699
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 01.04 Python Programming: Reserved Words, Statements, and Basic Structures (12:35)'
     youtube_id: hBkDRKBJj9k
     kaltura_id: null
@@ -208,6 +232,9 @@ entries:
     sha256: fcba88ac1c29ca759f92c85de3065a48e20305a5d3b9f28311c16f6ebf597a80
     duration: 313
     duration_text: '05:13'
+    caption_media_size: 64930990
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 01.05 Python Hello World Assignment Autograder Tutorial (5:13)'
     youtube_id: aDwb41EMEQQ
     kaltura_id: null
@@ -231,6 +258,9 @@ entries:
     sha256: 31092b60cdf0763c7ae6804f958854ef1ecf17ef3dfff98ce0ccd8767e31c019
     duration: 581
     duration_text: '09:41'
+    caption_media_size: 716358738
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 02.01 Python: Constants, Reserved Words, and Variables (9:41)'
     youtube_id: yf95LLCbmLs
     kaltura_id: null
@@ -254,6 +284,9 @@ entries:
     sha256: 546b399d46d220c614b8d495d839a789160e612b4275d5f9585e19994fb4ed9d
     duration: 1193
     duration_text: '19:53'
+    caption_media_size: 1491423018
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 02.02 Python Expressions, Operators, and Types (19:53)'
     youtube_id: kefrGMAglGs
     kaltura_id: null
@@ -277,6 +310,9 @@ entries:
     sha256: e530394b56f98966069522ca4352f21315a05b7c5dcd0e61a59fa4cb1cb4f247
     duration: 371
     duration_text: '06:11'
+    caption_media_size: 78882439
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 02.03 Python Exercise 2.2: User Name Input and Greeting (6:11)'
     youtube_id: _b-nVJrl02M
     kaltura_id: null
@@ -300,6 +336,9 @@ entries:
     sha256: da6e3019cc57af63f51a1c681273d01e9dabb4425f2c2f7d4fee179dd84c25b0
     duration: 468
     duration_text: '07:48'
+    caption_media_size: 96428372
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 02.04 Python Exercise 2.3: Terminal Execution and Type Conversion (7:48)'
     youtube_id: DVmspDooG2c
     kaltura_id: null
@@ -323,6 +362,9 @@ entries:
     sha256: 074f5b6e50a232c0f1ef88bdbcd684050d82581c49060f8f0f53cbb5120430e8
     duration: 667
     duration_text: '11:07'
+    caption_media_size: 835683223
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 03.01 Python Conditional Execution: if Statements (11:07)'
     youtube_id: DmzEdsqxTbU
     kaltura_id: null
@@ -346,6 +388,9 @@ entries:
     sha256: b8626c2ff3bf336bf0ff7168d04f90c38410d01168e0afcbba37f1d74739e6bd
     duration: 832
     duration_text: '13:52'
+    caption_media_size: 1044706182
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 03.02 Python Multi-way Conditionals and Try-Except (13:52)'
     youtube_id: OczkNrHPBps
     kaltura_id: null
@@ -369,6 +414,9 @@ entries:
     sha256: 12b3472ab89aed62d8cbc44158673008df512b2ed33466ab861d54f5ac9d1dbe
     duration: 727
     duration_text: '12:07'
+    caption_media_size: 151599843
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 03.03 Python Overtime Pay Calculation (12:07)'
     youtube_id: oUMQbZ4SBuM
     kaltura_id: null
@@ -392,6 +440,9 @@ entries:
     sha256: 76a5b8fa9e70d9823b75b959ca83dc4ce43408724713026a8ffc192203a6d304
     duration: 566
     duration_text: '09:26'
+    caption_media_size: 121126259
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 03.04 Python Exercise 3.2: Handling Input Errors with Try/Except (9:26)'
     youtube_id: -iUA4cCKRlM
     kaltura_id: null
@@ -415,6 +466,9 @@ entries:
     sha256: 84d0b6b358a8d3eab20b9f60f4886b02648e2ba7baf492dbbd288b877506c06c
     duration: 629
     duration_text: '10:29'
+    caption_media_size: 787233336
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 04.01 Python Functions: Store and Reuse (10:29)'
     youtube_id: 5Kzw-0-DQAk
     kaltura_id: null
@@ -438,6 +492,9 @@ entries:
     sha256: b79e46ff5f225e241b9aa830509ef2e87a8bc5a8da9151f7d24e165843ab2036
     duration: 755
     duration_text: '12:35'
+    caption_media_size: 946780358
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 04.02 Python function definition and invocation basics (12:35)'
     youtube_id: AJVNYRqn8kM
     kaltura_id: null
@@ -461,6 +518,9 @@ entries:
     sha256: 24f2f85603f4bc0fb7877349dd9b9d5ae6a1eee924354cc6ef1578be0ef2b8f0
     duration: 608
     duration_text: '10:08'
+    caption_media_size: 118107261
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 04.03 Refactoring Overtime Pay Calculation in Python (10:08)'
     youtube_id: l93PhBUJ_S0
     kaltura_id: null
@@ -484,6 +544,9 @@ entries:
     sha256: bb6805b9d01859e613d273f46002d5e13c1158a915381831c261ba7d37cfbf7f
     duration: 599
     duration_text: '09:59'
+    caption_media_size: 684114967
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 05.01 While Loops and Iteration in Programming (9:59)'
     youtube_id: FzpurxjwmsM
     kaltura_id: null
@@ -507,6 +570,9 @@ entries:
     sha256: a5c45b0259c1eafb91749b21cb65763d3152e3878690b48e4bd15f993d9c06a8
     duration: 411
     duration_text: '06:51'
+    caption_media_size: 445995377
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 05.02 Python for Loop Basics: Iterating Through Sets (6:51)'
     youtube_id: 5QDrj5ogPYc
     kaltura_id: null
@@ -530,6 +596,9 @@ entries:
     sha256: 6fab7b160931137f47ff0c0b4469b491cb7682b6f50e4354df5493ff649872a1
     duration: 523
     duration_text: '08:43'
+    caption_media_size: 447633637
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 05.03 Loop Idioms: Finding the Largest Number in a List (8:43)'
     youtube_id: xsavQp8hd78
     kaltura_id: null
@@ -553,6 +622,9 @@ entries:
     sha256: ebb819b1029cb7e3ce53ed6fbf1c4a930fe6a45b761229a39772a53916aedeaa
     duration: 1128
     duration_text: '18:48'
+    caption_media_size: 1299733275
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 05.04 Loop Patterns: Counting, Running Total, and Boolean Checks (18:48)'
     youtube_id: yjlMMwf9Y5I
     kaltura_id: null
@@ -576,6 +648,9 @@ entries:
     sha256: b3e23135c02031a595c556d7d0065c69240b94bdfef120966c5a6caabd8eb528
     duration: 510
     duration_text: '08:30'
+    caption_media_size: 100973739
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 05.05 Python Exercise 5.1: Number Input Loop with Error Handling (8:30)'
     youtube_id: R2GrfqRofZc
     kaltura_id: null
@@ -599,6 +674,9 @@ entries:
     sha256: 01aaf0a4cf7cd67fb653bdf52db92ae383b1909512a77d54d9a44d2b80580045
     duration: 643
     duration_text: '10:43'
+    caption_media_size: 805090075
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 06.01 Python String Indexing and Looping Fundamentals (10:43)'
     youtube_id: dr98iM4app8
     kaltura_id: null
@@ -622,6 +700,9 @@ entries:
     sha256: 4eaf591134a3fba24885c5afd53042f9d68c87021b298471e0c3aa20b8eb1a68
     duration: 1124
     duration_text: '18:44'
+    caption_media_size: 1414380670
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 06.02 Python String Slicing and Methods (18:44)'
     youtube_id: bIFpJ-qZ3Cc
     kaltura_id: null
@@ -645,6 +726,9 @@ entries:
     sha256: 88670d4c3ae83d65c151d962ff524d841c0464abaf42a8e1ec9577c5911d635b
     duration: 506
     duration_text: '08:26'
+    caption_media_size: 26229052
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 06.03 Python String Parsing Exercise 6.5: Extracting Float from Text (8:26)'
     youtube_id: BGTxwsDI9KY
     kaltura_id: null
@@ -668,6 +752,9 @@ entries:
     sha256: 7afef5f1c8bcc4dfe570e6da11c96e76828bc1e7057d3da025718567a4217b19
     duration: 475
     duration_text: '07:55'
+    caption_media_size: 591873302
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 07.01 Python File Handling: Reading Files with Open (7:55)'
     youtube_id: 9KJ-XeQ6ZlI
     kaltura_id: null
@@ -691,6 +778,9 @@ entries:
     sha256: 5e9384da7b3e9c4eb867155d69dd9e20651bd188faf1f6eb402d4ac9518a3a0e
     duration: 826
     duration_text: '13:46'
+    caption_media_size: 1036890595
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 07.02 Python: Reading Files Line by Line with For Loops (13:46)'
     youtube_id: 0t4rvnySKR4
     kaltura_id: null
@@ -714,6 +804,9 @@ entries:
     sha256: dc1ad02d8ce1f336b62b014eaf2e98c717c792005743ef1b5448a2f60b1e5d21
     duration: 584
     duration_text: '09:44'
+    caption_media_size: 145486825
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 07.03 Python 3 File Handling: Convert Lines to Uppercase (9:44)'
     youtube_id: MHZ4KnFZ7Y0
     kaltura_id: null
@@ -737,6 +830,9 @@ entries:
     sha256: 3928668ef222132ed569ed9c3dec7b76f7b2672aaccd3b7bf42929bffb5ce572
     duration: 657
     duration_text: '10:57'
+    caption_media_size: 815872974
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 08.01 Python Lists: Data Structures for Ordered Collections (10:57)'
     youtube_id: oVOcqQNpOFM
     kaltura_id: null
@@ -760,6 +856,9 @@ entries:
     sha256: f0cf2df2bbb656936c9225c4f046d6a5e83b98c3486991cd6ffbc72f67369370
     duration: 577
     duration_text: '09:37'
+    caption_media_size: 711215680
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 08.02 Python List Concatenation and Slicing (9:37)'
     youtube_id: bV1FQUBIApM
     kaltura_id: null
@@ -783,6 +882,9 @@ entries:
     sha256: c3aa952990500dbeadeaf63b83791c55e2d53a9a85d0ddf78538aeb9d85864dc
     duration: 482
     duration_text: '08:02'
+    caption_media_size: 332285700
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 08.03 Python split function for strings and lists (8:02)'
     youtube_id: GxADdpo6EP4
     kaltura_id: null
@@ -806,6 +908,9 @@ entries:
     sha256: 998c583bcb98bbda57ef4b30314bd0bbf00ab032c42bbef497e708954f03bcf6
     duration: 694
     duration_text: '11:34'
+    caption_media_size: 304368859
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 08.04 Debugging Python Mailbox Parser with Guardian Pattern (11:34)'
     youtube_id: WU6_0A9zYRA
     kaltura_id: null
@@ -829,6 +934,9 @@ entries:
     sha256: 9b4947fa7ff12d2fae3568d3436b4742dda6870688ba53174c2ec093e2e5068e
     duration: 591
     duration_text: '09:51'
+    caption_media_size: 491950063
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 09.01 Python Dictionaries: Key-Value Pairs and Insertion Order (9:51)'
     youtube_id: hoH7fTkmnWY
     kaltura_id: null
@@ -852,6 +960,9 @@ entries:
     sha256: e71ae1b3bebca01ff473e9760894c751c5612a19a51dcda4351a9a903ad88e37
     duration: 566
     duration_text: '09:26'
+    caption_media_size: 705815047
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 09.02 Counting Frequencies with Python Dictionaries (9:26)'
     youtube_id: LRSIuH94XM4
     kaltura_id: null
@@ -875,6 +986,9 @@ entries:
     sha256: a8c3855bd47d707e4e3dd99d1d29740ab464d61a52f948f7bc5eb15e4f2008df
     duration: 683
     duration_text: '11:23'
+    caption_media_size: 856696135
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 09.03 Python File Word Count with Dictionaries (11:23)'
     youtube_id: a-NVUngu2Zs
     kaltura_id: null
@@ -898,6 +1012,9 @@ entries:
     sha256: 6beeaa77cd0b367b8031d702bcc150d8128550764cbc943451e4533da16a8f50
     duration: 1585
     duration_text: '26:25'
+    caption_media_size: 414485900
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 09.04 Python Word Frequency Counting with Dictionaries (26:25)'
     youtube_id: HqYAtchZrjE
     kaltura_id: null
@@ -921,6 +1038,9 @@ entries:
     sha256: 40bc12ce834eba88e2df1b1cf1e0f486e0e9d62a189f113a491c4ff7df4e55aa
     duration: 588
     duration_text: '09:48'
+    caption_media_size: 733212918
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 10.01 Python Tuples: Immutable and Efficient Collections (9:48)'
     youtube_id: CaVhM65wD6g
     kaltura_id: null
@@ -944,6 +1064,9 @@ entries:
     sha256: 60e382b38e6abdd3a981d0b32606b24b50001754e4ae443815d870a8803ed424
     duration: 740
     duration_text: '12:20'
+    caption_media_size: 929114854
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 10.02 Sorting Python Dictionaries with Tuples (12:20)'
     youtube_id: TkU_PmtVhQo
     kaltura_id: null
@@ -967,6 +1090,9 @@ entries:
     sha256: fea06b182ca30244465f1e9fa64067735647cca84090dd9377b2e6b499382b40
     duration: 762
     duration_text: '12:42'
+    caption_media_size: 221206181
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 10.03 Python Dictionary Sorting by Value Using Tuples for Top 5 Words (12:42)'
     youtube_id: QRyOwoV00QU
     kaltura_id: null
@@ -990,6 +1116,9 @@ entries:
     sha256: 582e5b6e04839baabd5d4672cf1de66932528c042cff72ac61de9f10987a9689
     duration: 647
     duration_text: '10:47'
+    caption_media_size: 805383257
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 11.01 Python Regular Expressions: Pattern Matching (10:47)'
     youtube_id: ovZsvN67Glc
     kaltura_id: null
@@ -1013,6 +1142,9 @@ entries:
     sha256: b5dc37f92ce16df59b614edec213e866f2a1af004609c1c5ffbadbc0922b74be
     duration: 527
     duration_text: '08:47'
+    caption_media_size: 653347356
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 11.02 Regular Expression Findall Method: Greedy vs Non-Greedy Matching and Capturing Groups (8:47)'
     youtube_id: fiar4QZZ7Xo
     kaltura_id: null
@@ -1036,6 +1168,9 @@ entries:
     sha256: 18841c822061c8c7d0d994d0db793000c2b9ee228d116d188b2397603f82312b
     duration: 532
     duration_text: '08:52'
+    caption_media_size: 585160488
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 11.03 Extracting Host Names and Numeric Values with Regular Expressions (8:52)'
     youtube_id: GiQdXo2Bvgc
     kaltura_id: null
@@ -1059,6 +1194,9 @@ entries:
     sha256: 06be5e2907cd761333ea093208073f8d771733a1e295d647545fd25e8254172c
     duration: 464
     duration_text: '07:44'
+    caption_media_size: 205693675
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 12.01 Python Socket Programming for Network Communication (7:44)'
     youtube_id: RsnaRPC52G0
     kaltura_id: null
@@ -1082,6 +1220,9 @@ entries:
     sha256: 72e5987712f452e98be8fb0b14eed9666d47fb00ebe5e7413d33451f41268ee4
     duration: 560
     duration_text: '09:20'
+    caption_media_size: 637236815
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 12.02 HTTP Request-Response Cycle and Sockets (9:20)'
     youtube_id: nA0XC-FbXdQ
     kaltura_id: null
@@ -1105,6 +1246,9 @@ entries:
     sha256: 96243965750b45f92feb4d8c5d11efb55b55e1fdd0e236f26d434f2949a11911
     duration: 276
     duration_text: '04:36'
+    caption_media_size: 124709342
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 12.03 Python Web Browser with Sockets (4:36)'
     youtube_id: Lr9Vm-VghAk
     kaltura_id: null
@@ -1128,6 +1272,9 @@ entries:
     sha256: 0f2335c04846f83900e40f65ce882cfe0a191f74b9a63d4f7366e416adb1c9a0
     duration: 674
     duration_text: '11:14'
+    caption_media_size: 291122433
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 12.04 Text Processing Complexity: ASCII, Unicode, and UTF-8 (11:14)'
     youtube_id: -cmlmaVSONg
     kaltura_id: null
@@ -1151,6 +1298,9 @@ entries:
     sha256: 6ddee8826e08de2ade4ab2de7474a286504b5e5fe696692333f0b8fd4225513f
     duration: 330
     duration_text: '05:30'
+    caption_media_size: 143020504
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 12.05 4-Line Python Web Browser Using urllib (5:30)'
     youtube_id: k1sUxGPpQOk
     kaltura_id: null
@@ -1174,6 +1324,9 @@ entries:
     sha256: db2512a29cfe6c762cc1c0f31309884716bd017cd07cfb815bbb7c713e2834e8
     duration: 399
     duration_text: '06:39'
+    caption_media_size: 175551038
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 12.06 Python Web Scraping with Beautiful Soup (6:39)'
     youtube_id: D7ZI8--qbBw
     kaltura_id: null
@@ -1197,6 +1350,9 @@ entries:
     sha256: 9268d3fb0ef0404a46703a4a31adf26494c2ec662343bebb0e27271c368db39c
     duration: 372
     duration_text: '06:12'
+    caption_media_size: 79603121
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 12.07 Python Socket HTTP GET Request (6:12)'
     youtube_id: EqUyu8ZZYUE
     kaltura_id: null
@@ -1220,6 +1376,9 @@ entries:
     sha256: 47a163ba412a40b873260e8d0d694b014e4fc64d480981c55eb47cfca62ba89d
     duration: 220
     duration_text: '03:40'
+    caption_media_size: 45557281
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 12.08 Python urllib: Fetching URLs and counting word frequencies (3:40)'
     youtube_id: jKaCKIdIoks
     kaltura_id: null
@@ -1243,6 +1402,9 @@ entries:
     sha256: ca1b229750fe691bdc2eda686d4cfd324ba484514fbee93b720a588583d54e69
     duration: 561
     duration_text: '09:21'
+    caption_media_size: 179946190
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 12.09 Python Beautiful Soup: Parsing HTML and SSL Handling (9:21)'
     youtube_id: mhaHWiSPxxE
     kaltura_id: null
@@ -1266,6 +1428,9 @@ entries:
     sha256: a21559ce54ecee1c7c74bc92c66897c1ff39da3c7a4c89d8fb950f3a39840480
     duration: 169
     duration_text: '02:49'
+    caption_media_size: 73827369
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 13.01 Understanding XML and JSON for Web Services (2:49)'
     youtube_id: 7NEtEctD9Cw
     kaltura_id: null
@@ -1289,6 +1454,9 @@ entries:
     sha256: dc2de451904a8b9bff29e64d30d14580b4bb0670a208912b8af8e059e4a3481d
     duration: 343
     duration_text: '05:43'
+    caption_media_size: 148583653
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 13.02 XML Basics: Structure, Tags, and Hierarchical Data (5:43)'
     youtube_id: A8KcBx9153Y
     kaltura_id: null
@@ -1312,6 +1480,9 @@ entries:
     sha256: 16616bf46179c647b793084fbda298fb1024593196c83a63ccbe8d3828604258
     duration: 848
     duration_text: '14:08'
+    caption_media_size: 366879586
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 13.03 XML Schema Basics and Python XML Parsing (14:08)'
     youtube_id: 0cA6W-4JPQ4
     kaltura_id: null
@@ -1335,6 +1506,9 @@ entries:
     sha256: 57150e0c989f4c99f6401439d1e5fbf45f7262996d71a614358708d05d1b859f
     duration: 388
     duration_text: '06:28'
+    caption_media_size: 168892581
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 13.04 JSON: Structure and Python Parsing (6:28)'
     youtube_id: J5DjteDzgoM
     kaltura_id: null
@@ -1358,6 +1532,9 @@ entries:
     sha256: b6e07ad6ad4c1f7a9f1f38fea8c95a9cc39178bc223578387421740fe7dcd5b4
     duration: 121
     duration_text: '02:01'
+    caption_media_size: 52112986
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 13.05 Service-Oriented Architecture for Distributed Applications (2:01)'
     youtube_id: SNeJcvBY-h4
     kaltura_id: null
@@ -1381,6 +1558,9 @@ entries:
     sha256: 1bfc3bfdd6d99c20854df756d51513fea5c13d71f7e956c581ac2bf5bd961d5c
     duration: 526
     duration_text: '08:46'
+    caption_media_size: 443915445
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 13.06 Google Maps API Geocoding (8:46)'
     youtube_id: iqW7BdL8riY
     kaltura_id: null
@@ -1404,6 +1584,9 @@ entries:
     sha256: 0944c71c0482fbca12ecc9a9cb8f30e9a3b6e4552a1d63b2695fbe55a48861c4
     duration: 366
     duration_text: '06:06'
+    caption_media_size: 77829057
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 13.07 Python XML Parsing with ElementTree (6:06)'
     youtube_id: 7q8uUehNRK0
     kaltura_id: null
@@ -1427,6 +1610,9 @@ entries:
     sha256: fd04bf89daecb5f0523ed3e7da65d5de6dbda09563b7151665f59426431d73e8
     duration: 350
     duration_text: '05:50'
+    caption_media_size: 70534262
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 13.08 Python JSON Parsing to Dictionaries and Lists (5:50)'
     youtube_id: RGQfDirZ7_s
     kaltura_id: null
@@ -1450,6 +1636,9 @@ entries:
     sha256: a147ef92ae233ca4ec204e53b7c1e25044e7cdf593d2b39dd952079efb3d0197
     duration: 1208
     duration_text: '20:08'
+    caption_media_size: 488553527
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 13.09 Python Geocoding: Text Address to Coordinates (20:08)'
     youtube_id: 5hi6llQzTnk
     kaltura_id: null
@@ -1473,6 +1662,9 @@ entries:
     sha256: d4dec77462ae026bdb4120624bad67b31f739a12c5278a6a847346f25725bacc
     duration: 640
     duration_text: '10:40'
+    caption_media_size: 276544524
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 14.01 Python Object Terminology Explained (10:40)'
     youtube_id: MafXTB8UXIg
     kaltura_id: null
@@ -1496,6 +1688,9 @@ entries:
     sha256: 4a3ae450cede48374bc1a17b8f43024ef6ee23945db59ef2bc55331186a7dbe8
     duration: 501
     duration_text: '08:21'
+    caption_media_size: 515950923
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 14.02 Python Class Definition and Object Instantiation (8:21)'
     youtube_id: cBgtQK6vhN4
     kaltura_id: null
@@ -1519,6 +1714,9 @@ entries:
     sha256: 432018ebf6d5d9f4b751a1cf17b00e73ccae45d2a71c88c3a0a5414e0378f29c
     duration: 369
     duration_text: '06:09'
+    caption_media_size: 327263874
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 14.03 Object Lifecycle in Python: Constructors and Destructors (6:09)'
     youtube_id: QSaHfuMf5QI
     kaltura_id: null
@@ -1542,6 +1740,9 @@ entries:
     sha256: f74f881c99d040166646bfb31fb49a30e3e81ae8649b8a8c068a3d539040052d
     duration: 454
     duration_text: '07:34'
+    caption_media_size: 552613509
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 14.04 Inheritance in Object-Oriented Programming (7:34)'
     youtube_id: cOf7g_E2G8g
     kaltura_id: null
@@ -1565,6 +1766,9 @@ entries:
     sha256: fda5241b8b0576bdb5dfc290d124a2553eb751daad1a6aa9e20ae9c4a954a8b5
     duration: 941
     duration_text: '15:41'
+    caption_media_size: 402660030
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 15.01 Database History and SQL Fundamentals (15:41)'
     youtube_id: 3RMPveOMd0k
     kaltura_id: null
@@ -1588,6 +1792,9 @@ entries:
     sha256: b37f3a910b62f47663eeb9b11359d4706792a6e1935497e353ebfdbb81524d12
     duration: 607
     duration_text: '10:07'
+    caption_media_size: 240890224
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 15.02 SQLite Database Creation and CRUD Operations (10:07)'
     youtube_id: yRJE-nk20sM
     kaltura_id: null
@@ -1611,6 +1818,9 @@ entries:
     sha256: b85be102eb67ecb4f2510cd400dee4e1aa0e8a9c9d26fe4449e6e4a4cfbccc11
     duration: 524
     duration_text: '08:44'
+    caption_media_size: 231380323
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 15.03 SQL Database Design: Connecting Tables to Avoid Data Duplication (8:44)'
     youtube_id: rHjRpYUl5eg
     kaltura_id: null
@@ -1634,6 +1844,9 @@ entries:
     sha256: df0a741d8152c5f4fa6aab776eaf934a018641d0857d8a20e94b2781e223af47
     duration: 245
     duration_text: '04:05'
+    caption_media_size: 110997396
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 15.04 Database Relationships Using Primary, Foreign, and Logical Keys (4:05)'
     youtube_id: PgE--P-ZWvU
     kaltura_id: null
@@ -1657,6 +1870,9 @@ entries:
     sha256: 8226f5c1bbbf24959dcf0932ed467e5fa7bbb5f3745ce99a048faf3282c52821
     duration: 692
     duration_text: '11:32'
+    caption_media_size: 308921385
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 15.05 Database Table Creation with Primary and Foreign Keys (11:32)'
     youtube_id: GfuH_8uH16k
     kaltura_id: null
@@ -1680,6 +1896,9 @@ entries:
     sha256: bbfccfbd223edc22f5afb004a92ae693ac57c6da05a52498aaa41d3fb8416fc2
     duration: 630
     duration_text: '10:30'
+    caption_media_size: 280901539
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 15.06 Relational Databases: JOIN for Data Reconstruction (10:30)'
     youtube_id: zMOSVrb82iU
     kaltura_id: null
@@ -1703,6 +1922,9 @@ entries:
     sha256: dd33ac846de01628523b62551dbb3da3146ff52be8bbf0587177b8788e68bd7b
     duration: 793
     duration_text: '13:13'
+    caption_media_size: 365550353
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 15.07 Many-to-Many Relationships in Database Design (13:13)'
     youtube_id: uq_Wf4nuXqE
     kaltura_id: null
@@ -1726,6 +1948,9 @@ entries:
     sha256: 6bcfc5763f9545f1b0a49ccfef42e60d2d62c29132e451a763b591f214fbbcc8
     duration: 819
     duration_text: '13:39'
+    caption_media_size: 212306721
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 15.08 SQLite Database Example for Email Counting (13:39)'
     youtube_id: MsZoGw4QEpU
     kaltura_id: null
@@ -1749,6 +1974,9 @@ entries:
     sha256: 593436510c7663d0d4e95b5b75b49fe78a0571918549e6cdfecf1d004f9d0280
     duration: 476
     duration_text: '07:56'
+    caption_media_size: 169311801
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 15.09 Python CSV to SQLite Database Normalization Example (7:56)'
     youtube_id: XvBF8BLXnNk
     kaltura_id: null
@@ -1772,6 +2000,9 @@ entries:
     sha256: c234953ee267614ec0dbeb6051867a1f64a97c5442e685e81d60bcaf37677231
     duration: 686
     duration_text: '11:26'
+    caption_media_size: 148929453
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 15.10 SQLite Many-to-Many Table with Python (11:26)'
     youtube_id: CqzELd0R9zc
     kaltura_id: null
@@ -1795,6 +2026,9 @@ entries:
     sha256: 6a0532ec9a61707048c2e2dc21a007389a092b26b38b3d8a5253c95b9dd39f56
     duration: 403
     duration_text: '06:43'
+    caption_media_size: 185305937
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 16.01 Personal Data Mining: Web Data Retrieval and Visualization (6:43)'
     youtube_id: gy6l4DTv1KU
     kaltura_id: null
@@ -1818,6 +2052,9 @@ entries:
     sha256: be30dff2be41793c294d1373c7b9d3fc42e87c9e5de71c7a357561228008321e
     duration: 685
     duration_text: '11:25'
+    caption_media_size: 297265635
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 16.02 Web Crawler and PageRank Implementation with SQLite (11:25)'
     youtube_id: x2KMFkvDtI8
     kaltura_id: null
@@ -1841,6 +2078,9 @@ entries:
     sha256: aeccb39dc1aefb6a2d8c7704915d0f83ca60cb02852a33cf793220b1fc1798c4
     duration: 418
     duration_text: '06:58'
+    caption_media_size: 192930152
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 16.03 Mailing List Activity and Word Cloud Visualization (6:58)'
     youtube_id: vE0_PM2BOiU
     kaltura_id: null
@@ -1864,6 +2104,9 @@ entries:
     sha256: 9541fe7ec13e95d634ff68030c535353f1aa8d7908fabbee57dbbf5334a8a192
     duration: 1126
     duration_text: '18:46'
+    caption_media_size: 544519142
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 16.04 Restartable geocoding process with OpenStreetMap API and SQLite (18:46)'
     youtube_id: wr8xpWda4wU
     kaltura_id: null
@@ -1887,6 +2130,9 @@ entries:
     sha256: 3d3037a4823b613a7e5bf56ebab108d002cfb798d9793384c9dbb8063204106a
     duration: 1045
     duration_text: '17:25'
+    caption_media_size: 309275000
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 16.05 Python PageRank Crawler Code Walkthrough (17:25)'
     youtube_id: SbtGozLk5Yk
     kaltura_id: null
@@ -1910,6 +2156,9 @@ entries:
     sha256: ed610ad09e1212e00a0b55a213f4c86f57e25a7455920d1827e738fbecb779c1
     duration: 937
     duration_text: '15:37'
+    caption_media_size: 263213747
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 16.06 Running PageRank Algorithm on Spider Retrieved Pages (15:37)'
     youtube_id: 9gtLOS87ZPs
     kaltura_id: null
@@ -1933,6 +2182,9 @@ entries:
     sha256: 7a7cf3c264d3388cb6450caee9e41b582492a2d3913416e72610f272887b6c7d
     duration: 403
     duration_text: '06:43'
+    caption_media_size: 145525336
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 16.07 Python PageRank Visualization with D3.js (6:43)'
     youtube_id: vM4kJNePwhI
     kaltura_id: null
@@ -1956,6 +2208,9 @@ entries:
     sha256: d1072279ec892d37cb83b993d17f7154007554acce90518507c4601cf0f24d0b
     duration: 1020
     duration_text: '17:00'
+    caption_media_size: 386584551
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 16.08 Python Email Data Processing with SQLite and Regular Expressions (17:00)'
     youtube_id: NFS5MLKdNGw
     kaltura_id: null
@@ -1979,6 +2234,9 @@ entries:
     sha256: c79afbc7349f4574e521c8470e67fc4f4d9389765e40ee176bba06f0dcea4483
     duration: 776
     duration_text: '12:56'
+    caption_media_size: 266867846
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 16.09 Python Email Data Cleaning and SQLite Normalization (12:56)'
     youtube_id: 8GHtT7GqRKk
     kaltura_id: null
@@ -2002,6 +2260,9 @@ entries:
     sha256: 670beb79ab33cdd4b781787eaad1ca0ff53dfb36c4163f6156363d874b817e9a
     duration: 812
     duration_text: '13:32'
+    caption_media_size: 278267318
+    caption_at: 2026-12-08
+    caption_by: whisper
     ai_title: 'PY 16.10 Python Gmail Data Analysis: Word Cloud and Line Chart Examples (13:32)'
     youtube_id: AQtKm02FQq4
     kaltura_id: null
@@ -2024,6 +2285,9 @@ entries:
     sha256: c8645be2d219b301d894820157862ee21d51f35f0539ee546a35b8bb906255d4
     duration: 331
     duration_text: '05:31'
+    caption_media_size: 10507865
+    caption_at: 2026-12-08
+    caption_by: whisper
     description_ai: |
       This video demonstrates how to use the Python autograder in the Python for Everybody course, focusing on writing a simple 'Hello, world' program and understanding the basic structure of the autograder system.
   extras/Udemy-Promo-01.m4v:
@@ -2035,5 +2299,8 @@ entries:
     sha256: 4b4a0b49ee621031fa872f9e077e53df53d22b90c0338b4e981b6b00a8f6e061
     duration: 103
     duration_text: '01:43'
+    caption_media_size: 129405337
+    caption_at: 2026-12-08
+    caption_by: whisper
     description_ai: |
       Dr. Charles Severance introduces an introductory Python course for beginners, emphasizing understanding programming concepts rather than just code typing. The course covers variables, expressions, conditionals, functions, loops, strings, data structures, and files, aiming to build confidence in programming fundamentals.
