@@ -68,3 +68,23 @@ Point `media` at the live relative path, e.g.:
 ```
 
 Not at `archive/…` paths and not at dated filenames.
+
+## Keeping this tree in sync
+
+`media.yaml` in this folder is the publish surface for titles, descriptions,
+and YouTube ids. After replacing a live file or editing a title:
+
+```bash
+source /Users/csev/htdocs/py4e/media.env
+cd /Users/csev/htdocs/py4e
+
+compare-media-root.py
+compare-lessons.py
+update-media-meta-from-fs.py          # dry-run; add --apply to write media.yaml
+update-lessons-from-media-yaml.py --dry-run
+# update-lessons-from-media-yaml.py   # copy media.yaml titles into lessons.json
+```
+
+Course-site notes and the full media-util workflow are in
+`/Users/csev/htdocs/py4e/youtube/README.md`.
+
