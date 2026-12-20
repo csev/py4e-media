@@ -224,14 +224,14 @@ entries:
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   01-Intro/01-Intro-Q-EX-hello.mp4:
     logical_key: 01_Intro_01_Intro_Q_EX_hello
-    title: 'Writing ''hello world'' in the Autograder (5:13)'
-    title_ai: 'Using the Autograder for Hello World in Python for Everybody (5:13)'
-    tags: hello_world, autograder, sculpt, learning_tools_interoperability, py4e, py4e-lecture
-    tags_ai: autograder, hello world, python course, print statement, learning management system, syntax error, grade book, programming assignment, python for everybody, sculpt technology, py4e, py4e-lecture
-    size: 64930990
-    sha256: fcba88ac1c29ca759f92c85de3065a48e20305a5d3b9f28311c16f6ebf597a80
-    duration: 313
-    duration_text: '05:13'
+    title: 'Python Autograder and Shell Tour (3:38)'
+    title_ai: 'Python Autograder and Shell Tour (3:38)'
+    tags: Python, autograder, shell, code testing, error handling, programming environment, py4e, py4e-lecture
+    tags_ai: Python, autograder, shell, code testing, error handling, programming environment, py4e, py4e-lecture
+    size: 17242763
+    sha256: 91d6d4556710a16158e04defa05153fedfc03a5da0caef959175736ed9295fc6
+    duration: 218
+    duration_text: '03:38'
     caption_media_size: 17242763
     caption_at: 2026-12-17
     caption_by: whisper
@@ -241,11 +241,9 @@ entries:
     md5: fde34aeeb7d05d2993978ba82b07d4d3
     container_creation: '2016-09-14T11:50:08Z'
     description_ai: |
-      This video demonstrates how to complete the Hello World assignment using the autograder in the Python for Everybody course. It explains the interface, the grading system, and how to write a correct Python program that matches the expected output exactly.
+      This video provides an overview of the Python autograder and Python Shell environment used in the Python for Everybody course. It explains how to write and test code, handle errors, and submit assignments through the web-based tools.
     description: |
-      This lecture demonstrates completing the Hello World assignment using the autograder for the Python for Everybody course. The autograder provides a browser-based Python interpreter based on the Sculpt technology, designed for the first 10 chapters of the course.
-
-      The assignment requires the exact output "hello world" to pass. The autograder utilizes the Learning Tools Interoperability standard to send grades to learning management systems including Coursera, Sakai, Canvas, Moodle, and Blackboard.
+      This video provides an overview of the Python autograder and Python Shell environment used in the Python for Everybody course. It explains how to write and test code, handle errors, and submit assignments through the web-based tools and autograder.
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   02-Expressions/02-Expressions-A.m4v:
