@@ -298,32 +298,6 @@ entries:
       The lecture also discusses data types (integers, floating-point numbers, and strings) and type conversion using built-in functions like int and float. It demonstrates the type function for checking data types and introduces input and output operations with input and print, including a simple elevator floor conversion program.
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
-  02-Expressions/02-Expressions-Q-EX-02-02.mp4:
-    logical_key: 02_Expressions_02_Expressions_Q_EX_02_02
-    title: 'Worked Exercise: 2.2 (6:11)'
-    title_ai: 'Python for Everybody: Exercise 2.2 Walkthrough (6:11)'
-    tags: input, print, terminal, file, python, py4e, py4e-lecture
-    tags_ai: Python, terminal, file management, input, output, variable, syntax, directory structure, command line, programming basics, py4e, py4e-lecture
-    size: 78882439
-    sha256: e530394b56f98966069522ca4352f21315a05b7c5dcd0e61a59fa4cb1cb4f247
-    duration: 371
-    duration_text: '06:11'
-    caption_media_size: 78882439
-    caption_at: 2026-12-08
-    caption_by: whisper
-    ai_title: 'PY 02.03 Python Exercise 2.2: User Name Input and Greeting (6:11)'
-    youtube_id: _b-nVJrl02M
-    kaltura_id: null
-    md5: 3616b02a094d284ee971e11b42c2cf83
-    container_creation: '2016-09-13T17:37:57Z'
-    description_ai: |
-      This video walks through exercise 2.2 of the Python for Everybody course, demonstrating how to create a simple Python program that prompts for a user's name and outputs a welcome message. The instructor covers file management, terminal navigation, and basic Python syntax.
-    description: |
-      This lecture covers exercise 2.2 from the Python for Everybody course, where the student writes a program that prompts for a user's name using the input function and prints a greeting.
-
-      The instructor demonstrates terminal navigation commands such as cd, ls, and pwd, and shows how to save Python files with the .py extension for syntax highlighting and execution.
-
-      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   02-Expressions/02-Expressions-R-EX-02-03.mp4:
     logical_key: 02_Expressions_02_Expressions_R_EX_02_03
     title: 'Worked Exercise: 2.3 (7:48)'
@@ -2302,3 +2276,29 @@ entries:
     caption_by: whisper
     description_ai: |
       Dr. Charles Severance introduces an introductory Python course for beginners, emphasizing understanding programming concepts rather than just code typing. The course covers variables, expressions, conditionals, functions, loops, strings, data structures, and files, aiming to build confidence in programming fundamentals.
+  02-Expressions/02-Expressions-Q-EX-02-02.mov:
+    logical_key: 02_Expressions_02_Expressions_Q_EX_02_02
+    title: 'Worked Exercise: 2.2 (3:25)'
+    title_ai: 'Python Input and Welcome Program (3:25)'
+    tags: input, print, terminal, file, python, py4e, py4e-lecture
+    tags_ai: input function, user name, welcome message, Python programming, code walkthrough, py4e, py4e-lecture
+    size: 26080854
+    sha256: c4d98a38486f08bec2c50dd189906fcc7286d7fb75107643d6df667441ef11de
+    duration: 205
+    duration_text: '03:25'
+    caption_media_size: 26080854
+    caption_at: 2026-12-19
+    caption_by: whisper
+    ai_title: 'PY 02.03 Python Exercise 2.2: User Name Input and Greeting (6:11)'
+    youtube_id: _b-nVJrl02M
+    kaltura_id: null
+    md5: 3616b02a094d284ee971e11b42c2cf83
+    container_creation: '2016-09-13T17:37:57Z'
+    description_ai: |
+      This video walks through writing a simple Python program that prompts a user for their name and welcomes them. The example uses the input function and demonstrates how to read and display user input in a Python script.
+    description: |
+      This lecture covers exercise 2.2 from the Python for Everybody course, where the student writes a program that prompts for a user's name using the input function and prints a greeting.
+
+      The instructor demonstrates how to develop and test a program in the PythonShell and then paste the program into the autograder for grading.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
