@@ -1,142 +1,95 @@
- - Hello, and welcome to Python for Everybody.
- My name's Charles Severance.
- In this short video, I will be explaining
- how to run exercise 2.3, where we prompt for some hours,
- prompt for some rate, and multiply them together
- and print them out with a little paint message.
- And so this is 2.3.
- Some of you will immediately want to go to the autograder
- and sort of do your homework on the autograder.
- I really would rather you didn't do that,
- unless, of course, you're doing this on an iPad
- or an Android or something where you can't install Python,
- but you have to realize that the autograder isn't forever.
- You can only go so far with the autograder.
- You eventually have to write a real Python program.
- So I'll eventually show you how to run this autograder,
- but I'm going to instead show you how to run it in the terminal.
- So I'm first going to go into my Python for Everybody folder,
- and I'm going to make a new folder.
- Command + Shift + N is what I just did there.
- EX0203 for exercise three, and so there's exercise three.
- And I'm also going to go into Atom, which is my text editor.
- And see, I have that folder.
- And so I'm going to make a new file.
- And I always say print, I'll just say py4e, oops.
- Py4e, and then I'll say file save as,
- and I want to make sure it's in here,
- and it's going to be ex_02.
- I don't like putting spaces in file names.
- Some operating systems can handle them,
- but that's why I'm using underscores here,
- so I would avoid using spaces in file names.
- So as soon as I give that a py4e,
- as soon as I give it a Python suffix, I'm there.
- And so it shows up there in my desktop,
- and now I'm going to run the terminal program
- so that I can get there.
- So cd desktop, cd python for everybody,
- that's the folder on my desktop.
- And if I do an ls, I see a couple folders and a file.
- I can say ls -l and see a little more detail
- that these are folders, these two are folders,
- and this one's a file.
- So change directory, cd ex0203.
- And so now I'm in that folder.
- And if I do an ls -l, I see that file.
- I can also do an ls without the -l and see the file.
- And now I say python3 ex0203.py, and it runs.
- And you'll see me, no matter how many times you watch me,
- you'll see the first thing that I do
- is get to the point where I know I'm in the right directory
- and I can run a little hello program.
- Before I start coding, I just don't like being crazy.
- So now I'm going to go back and take a look at my assignment.
- Enter hours, you got to prompt for hours, ask for a number,
- enter rate, prompt for rate, and then calculate pay.
- So there's a couple of input statements here.
- xh is my variable I'm going to choose.
- Later I'll choose more effective variables,
- but for now I'm going to make them silly.
- Enter hours, colon, space, and then I'm going to copy and paste
- and call this xr for rate.
- When you're doing this, you need to be very careful to,
- and so now I'm going to calculate xp time,
- which is xh times xr, and then I'm going to call this xr.
- And then I'm going to say print, pay, oops.
- I don't need to put a space because this comma
- effectively creates a space, xp.
- And then I'm going to save that,
- and I'm going to switch to my terminal program,
- clear my screen in my terminal program,
- and I'm going to type up arrow,
- because I already typed python3x203.py.
- So my hours, I'll just start with something really simple
- that I can calculate in my head, 10 and five.
- Whoops, can't multiply sequence of non-int of,
- by sequence of non-int of type str.
- Here we have a traceback, and again,
- I encourage you to realize that these tracebacks
- are not personal attacks by python on you,
- even though they might be frustrating.
- And so the way to parse this is start by saying line three.
- Something's wrong at line three.
- It's pretty good at knowing what line it is,
- or it's either that line or the line above it,
- and it's something about multiplying.
- It's just, what it's really saying is I'm confused.
- I have to stop because I cannot understand your instructions.
- So the problem here, of course,
- is that this is of type string,
- and so you can't multiply a string times a string.
- Okay, and so we can convert this using the float.
- Float, so that's a function call now.
- We're passing the string xh in,
- and the value we get back is the floating point version
- of that, and then we call float for this as well.
- And so now I'll save that.
- Always remember to save.
- I'm going to run it, and so I'm going to run my hours of 10
- and my rate of 10, and it's 100,
- and so that looks pretty good, okay?
- So let's go ahead and try to run this in the autograder,
- and this is my idea is you'll take this and you'll copy it,
- and you'll go back to the autograder now
- and just paste this in, okay?
- And so it says use 35 hours and a rate of 275,
- so let's check the code.
- 35 hours, okay, 75.
- Oh, no, 275, 2.75, and so it's running,
- and it's running, and it's running, and it works,
- and of course now I've got my grade.
- So this idea where you work here
- to get your assignment done correctly,
- and then you run it in the autograder
- is the way I intend for you to do it,
- but again, if you can't do it that way,
- it's a great way to get started
- to just write your code in the autograder,
- and you know, you can change your code in the autograder
- and then run it again.
- And of course this is going to fail.
- 35 and 2.75.
- And of course you get a mismatch,
- and now it's angry at you.
- And the mismatch here, of course,
- is because I print howdy pay and pay,
- and it's real picky about it,
- and you think, oh, I got the 96.25 right.
- Well, it doesn't really care so much about that.
- So let me go ahead and fix this and run it
- until we leave on a successful note.
- 35 hours and 2.75 as the rate per hour.
- It's kind of a low rate per hour.
- And we're getting successful.
- And of course, that means that you now have
- a grade on assignment 2.3.
- Look at that, I got a grade on assignment 2.3,
- unless of course you're running this
- in some other environment.
- Okay, thank you so much,
- and I hope that this has been useful to you.
- [BLANK_AUDIO]
+ Hello everybody and welcome to another code walkthrough for Python for Everybody.
+ In this walkthrough we're going to be in Chapter 2, which is the variables, expressions, and statements chapter.
+ And we're going to do a walkthrough of exercise 2.3.
+ And so here we are going, here's the problem for 2.3.
+ Write a program to prompt the user for hours and rate per hour using input to compute gross pay.
+ The hours and rate are in the input area. Input area is the upper right.
+ Got two numbers in there, 35 and 2.75. The pay should be 96.25.
+ You should use the input function to read a string and then float to convert the string to a number.
+ And don't worry too much about error checking or bad user data.
+ And so we have a little sample code that is not much good.
+ And so the input is 35 and 2.75.
+ And so I'm going to use the Python shell.
+ And so instead of trying to do all the code here in the autograder, I'm going to pop the Python shell in a new window.
+ And if you look in the Python shell on the left hand side, you see that we've got exercise 2.2 from the previous one.
+ And so we're going to create a new one. And this is going to be exercise 0203.
+ Now, the whole thing about the zeros there, that's because eventually we're going to get up to double digits like 10, 11, 12.
+ And so that's a kind of a computer thing. So everything sorts nicely.
+ So it's just a two digit two and a two digit three.
+ OK, so we have this exercise 2.3.
+ Now, if I look up on the top, I can close a few tabs that I don't need because this is a development environment.
+ These files are still there. But that's what I get.
+ So whenever I write a program, I just make a print statement.
+ So print, print, quote, zap, quote, and then run it so I can see it printed zap.
+ There we go. And so now I want to input.
+ I'm going to make a rate.
+ S.T.R. rate string. Now, I call that variable rate S.T.R. to tell me as I look at it, it's a mnemonic variable, that it's actually a string input.
+ Enter rate.
+ I put a space in there and I'm just going to say print rate. So I can see the rate string that I'm entering.
+ So now it's asking me for a rate three point one and it prints it.
+ So let's let's add some to that print statement. We're going to add print.
+ Hello. One thing about the comma, when you have two variables to the print function, the comma gives you a space.
+ So that's kind of neat. Let's run it again. Type in some stuff. Pretty soon you'll get good at typing junk.
+ Now, one thing to note that input doesn't give you a number, even if I type a number, that is the number of a string.
+ I mean, that that's a it's a type of a string. OK. And so now I'm going to say rate equals float.
+ Call the float function float paren rate S.T.R. So now then I'm going to say print hello to.
+ Rate. So the rate string rate S.T.R. variable will be a string and the rate will be a float.
+ And so let's run that. And if I say forty two, then you see that the forty two is the string and then forty two point zero is the float.
+ Now, this is where we're going to get some conversion errors.
+ So if I if I say run and I say Sarah, the first part is going to work because inputs just taking a string, not a floating point number.
+ And so it runs. But in line four, where it says rate equals float open paren rate S.T.R. close paren, it's blowing up.
+ And that's because it could not convert string to float Sarah. Right.
+ If you watch the lectures, you kind of have seen this. But if we look at the instructions, the instructions says, do not worry about error checking or bad user data.
+ We'll do that later. So. So we're.
+ So we're going to simplify this. We're going to say we're going to make rate stir equals input and a rate.
+ And then we're going to float that and then we're just going to print out the rate.
+ Now, the next thing we've got to do is I'm going to copy and paste this to prompt for hours.
+ Enter hours and we'll call that variable our stir our stir.
+ And then I'm going to make hours equals float our stir.
+ OK. And then rate comma hours.
+ And I'm going to print out rate and hours. So not print quote rate hours quote comma rate comma hours.
+ So I'm printing out. I'll get rid of this first print statement on line four.
+ So now I prompt for a rate string. I convert the rate string to a floating point number.
+ I prompt for hours, convert that to a floating floating point number, and then I print them both out.
+ And you'll notice that I sort of like I'm always adding code at the end and then running it.
+ So let's just do something really simple. The rate is four dollars and seventy five cents per hour and is ten hours.
+ There you go. And so that proves a lot of stuff when it says rate hours four point seven five ten point zero.
+ It proves a lot in that the prompting is the reading is correct.
+ The conversion to floating point is correct. And now I'm just going to compute pay pay equals rate times hours using an asterisk, of course.
+ And I say print pay comma pay.
+ So let's run that. So now we've got four dollars and seventy five cents an hour and ten hours forty seven point five hours.
+ So it looks pretty good. Let's check back now what we are supposed to be building is supposed to say pay colon.
+ So we got to be careful here. So we want to say pay colon followed by a space followed by ninety six point five.
+ So now we have to say pay colon. So print pay colon comma pay that that basically gives you the space.
+ And we're not supposed to print rate in hours. That's kind of at this point that's debug print.
+ So let's comment that out and let's run this and let's type in thirty five and two point seven five.
+ Oh, I got it backwards prompt for hours and rate thirty five two point seven five and six point two five.
+ Now I got it backwards. So I got to ask for the hours first.
+ So I'm going to copy this. Got to ask for hours first and then write.
+ So the hours is thirty five and the rate is two point seven five. Right.
+ Yeah. Ninety six point two five. Now I got this and I can just copy this copy and move it over here.
+ And let's check the code. Look at that. It matched.
+ Now there's there's there's there's ways to make this not match.
+ So for example, I'll take that colon. I'll just call this total.
+ And it mismatches. So this is part of the auto grader where you've got a match.
+ When you see this mismatch up here, you did not get a score.
+ And that's because it was close. It's not like ninety six point two five is the only thing.
+ But a lot of things students time students make a mistake.
+ They'll just print pay. So it does have ninety six point two five.
+ You did prompt for hours and rate and convert them to floats and then multiply them together to get pay.
+ And so there's ways to make mistakes.
+ And you just have to be looking at the desired output and say, where did I go wrong?
+ And the answer is, oh, I need to put hey, Colin. Oops.
+ Hey, Colin, run it and then I'll get my grade. I hope.
+ Yes, I got a grade. So you might think, oh, this is kind of silly that I put this little.
+ Why don't I just accept ninety six point two five or anything or whatever?
+ Part of programming is being precise, reading everything carefully, reading the whole screen.
+ And so this is kind of a silly, very simple application that is teaching you to look closely at everything.
+ Everything is explicit and you have to be correct.
+ And yes, in this tiny little five line program, six line program, you think, why, why am I so picky?
+ And the answer is, I want to teach you observation to read the screen, interpret the screen, react, change your code, fix your code.
+ And so this bit of code right here, I could have done this all in the auto grader and many people do.
+ But I like doing it in the shell because now I've got all my sample solutions.
+ So I could go look at exercise to two and I might have even started with copying exercise to two to make exercise to three.
+ So, OK, well, that is yet another code walkthrough for exercise to three for Python for everybody.
+ Thanks for watching. Cheers.

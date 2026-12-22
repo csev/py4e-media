@@ -14,21 +14,18 @@ py4e-media/
   01-Intro/
   …
   16-viz/
-  archive/
-    01-Intro/       # older cuts for that chapter (create as needed)
-    02-Expressions/
-    …
-    extras/         # side clips and leftover non-chapter alts
   README.md
 ```
 
+Retired masters live in `../media-archive/py4e-archive/`.
+`MEDIA_ARCHIVE` in `media.env` points there.
+
 Chapter folders hold the **current** lecture and exercise/demo files.
-`archive/` mirrors those chapter names for older exports and dated copies;
-media-util skips a top-level `archive/` when scanning the tree.
+The archive folder mirrors those chapter names for older exports and dated copies.
 
 When replacing a live video, move it into the matching archive chapter folder
 and add a year or date if useful, e.g.
-`01-Intro/blah.m4v` → `archive/01-Intro/blah-2026.m4v`.
+`01-Intro/blah.m4v` → `../media-archive/py4e-archive/01-Intro/blah-2026.m4v`.
 
 ## Naming convention
 
@@ -51,13 +48,13 @@ in place when updating.
 **Archive files** may add version markers when retired from the live tree, for
 example dates or bitrate tags:
 
-- `archive/01-Intro/01-Intro-D-2023-12-20.mov`
-- `archive/09-Dictionaries/09-EX-3400.mov`
-- `archive/09-Dictionaries/EX-09-2023.m4v`
+- `../media-archive/py4e-archive/01-Intro/01-Intro-D-2023-12-20.mov`
+- `../media-archive/py4e-archive/09-Dictionaries/09-EX-3400.mov`
+- `../media-archive/py4e-archive/09-Dictionaries/EX-09-2023.m4v`
 
 When promoting an archived file back into a chapter folder, copy it to the
 **clean** live name (strip dates / bitrates), and leave the dated copy in
-`archive/`.
+`../media-archive/py4e-archive/`.
 
 ## lessons.json
 
@@ -67,7 +64,7 @@ Point `media` at the live relative path, e.g.:
 "media": "05-Iterations/05-Iterations-Q-EX-05-01.mp4"
 ```
 
-Not at `archive/…` paths and not at dated filenames.
+Not at archive paths and not at dated filenames.
 
 ## Keeping this tree in sync
 
