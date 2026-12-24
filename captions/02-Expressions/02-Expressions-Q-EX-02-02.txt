@@ -1,39 +1,39 @@
- Hello, and welcome to another code walkthrough for Python for Everybody, the most popular programming course in the world.
- So, today we're going to work on Exercise 2.2.
- So, in Exercise 2.2, our goal is to write a program that uses the input function to prompt a user for their name and then welcomes them.
- Your program reads the name from the input area.
- So, this is the second autograder, and what you see in the second autograder is there is an input area.
- And that means that when this program runs, it is going to pull data from the input area.
- So, if this code doesn't work, I just run the code, it read "Sarah," but it printed "Howdy."
- So, we want to do that.
- So, let's take this code and let's copy it.
- And I want to show you, because as your programs get more complex, you want to use sort of the IDE to do a little more interactive repeated thing, repeated effort.
- So, I'm going to call this "Exercise 02.02.py."
- Now, if you have Python running on your computer, then you can do this and write this code on your computer.
- And so, I'm going to take this code, get rid of that comment.
- Oh, this is going to prompt for the name and print "Howdy."
- The reason I like this is when I run this, you're going to see how it really runs in the real world, where it's going to prompt for some input.
- So, we see down here that it's run "Python EX02.02.py," and I'm going to say "Sarah."
- So, that's how input really works.
- Now, it still says "Howdy."
- OK, and then name is the variable that Sarah, the word Sarah is going into.
- OK, and let me put a space there so it looks a little better.
- Input. Enter your name, "Sarah."
- And it says, "Howdy, Sarah."
- Now, if we go back and check the specs, it's supposed to say, "Hello, Sarah."
- So, we're going to change this to say, "Hello," and we're going to run it.
- "Hello, Sarah."
- I play hockey with a woman named Sarah.
- OK, so that looks like what it's supposed to do.
- And so, we have this program stored here.
- So, let's copy this and take it back to the autograder and paste it in, and then check to see if our code is correct.
- So, you see that it read Sarah.
- It printed, "Hello, Sarah."
- The input statement ran, read the input, "Hello," read the output, and it produced the output.
- And then it compared the two outputs, and it got it, and so you got a grade.
- And so, this is a very simple program, but I'm sort of showing you how you can build, slowly but surely,
- your solutions to your assignments in the shell, and then paste them into the autograder.
- Although you can, if you want, write these simple programs in the autograder.
- So, there you go.
- I hope this Python for everybody walkthrough was useful.
- Cheers. See you on the net.
+Hello, and welcome to another code walkthrough for Python for Everybody, the most popular programming course in the world.
+So, today we're going to work on Exercise 2.2.
+So, in Exercise 2.2, our goal is to write a program that uses the input function to prompt a user for their name and then welcomes them.
+Your program reads the name from the input area.
+So, this is the second autograder, and what you see in the second autograder is there is an input area.
+And that means that when this program runs, it is going to pull data from the input area.
+So, if this code doesn't work, I just run the code, it read "Sarah," but it printed "Howdy."
+So, we want to do that.
+So, let's take this code and let's copy it.
+And I want to show you, because as your programs get more complex, you want to use sort of the IDE to do a little more interactive repeated thing, repeated effort.
+So, I'm going to call this "Exercise 02.02.py."
+Now, if you have Python running on your computer, then you can do this and write this code on your computer.
+And so, I'm going to take this code, get rid of that comment.
+Oh, this is going to prompt for the name and print "Howdy."
+The reason I like this is when I run this, you're going to see how it really runs in the real world, where it's going to prompt for some input.
+So, we see down here that it's run "Python EX02.02.py," and I'm going to say "Sarah."
+So, that's how input really works.
+Now, it still says "Howdy."
+OK, and then name is the variable that Sarah, the word Sarah is going into.
+OK, and let me put a space there so it looks a little better.
+Input. Enter your name, "Sarah."
+And it says, "Howdy, Sarah."
+Now, if we go back and check the specs, it's supposed to say, "Hello, Sarah."
+So, we're going to change this to say, "Hello," and we're going to run it.
+"Hello, Sarah."
+I play hockey with a woman named Sarah.
+OK, so that looks like what it's supposed to do.
+And so, we have this program stored here.
+So, let's copy this and take it back to the autograder and paste it in, and then check to see if our code is correct.
+So, you see that it read Sarah.
+It printed, "Hello, Sarah."
+The input statement ran, read the input, "Hello," read the output, and it produced the output.
+And then it compared the two outputs, and it got it, and so you got a grade.
+And so, this is a very simple program, but I'm sort of showing you how you can build, slowly but surely,
+your solutions to your assignments in the shell, and then paste them into the autograder.
+Although you can, if you want, write these simple programs in the autograder.
+So, there you go.
+I hope this Python for everybody walkthrough was useful.
+Cheers. See you on the net.

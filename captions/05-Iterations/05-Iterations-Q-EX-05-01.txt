@@ -1,153 +1,77 @@
- - Hello, and welcome to Python for Everybody.
- I'm doing a worked example.
- My name's Charles Severance,
- and I'm the instructor for the class.
- And the worked example that we're going to work on right now
- is in chapter five, and it is exercise one.
- We're going to repeat asking for a number
- until the word done is entered,
- and then we're going to print the total,
- and then we're going to print the count,
- and then we're going to print the average at the end,
- and we're going to enter some numbers,
- and then we're going to do some error checking.
- And we're going to keep on going, so we'll ignore this.
- We'll just say invalid input,
- and then we're going to ignore it.
- So I'm going to start from scratch.
- I'm going to write a, I'll start my terminal,
- start some atom.
- And so I've opened the py4e folder,
- and that's kind of cool, because now I can do things
- like say new folder, and say I'd like an exercise 0501,
- and then go into exercise 0501, and say file new file,
- and then say file save as,
- and put it in exercise 0501,
- and then name the file expo501.py.
- I'm going to start from scratch on this one
- instead of adapting another piece of code.
- I'll say print five.
- And I'm going to do this because now I need to get
- to the point where I'm in the same folder
- in this terminal window.
- CD Desktop, py4e, ex, I can string these together,
- and there I am, and I say python3, ex, and there I go.
- Okay, so I'm in good shape.
- So there's a couple things right now,
- and we're going to do the total count and average,
- and so this is just a basic pattern
- where we're going to need a iteration variable for the count.
- I'll call that num, we start that at zero,
- and then tot, and I'll start that at 0.0.
- So that's the running count and the running total.
- Now we need to write a loop,
- and I'm going to write this as an infinite loop,
- while true, with colon, and then I'll indent,
- and I'll prompt for a string, and remember, input
- gives us a string, so I'm going to call this sval
- equals input, enter a number, colon, space.
- I'm going to deal with the try and accept later,
- but you can just kind of know that the floating point value
- that we're going to do is sometimes this little bit of code
- will fail, I'm just going to take the string value here,
- sval, this input returns us a string,
- and now I'm going to convert that to float.
- I'm going to say print fval, so I can print that out,
- and then I'm going to do the num equals num,
- plus one, and tot equals tot plus fval.
- Now, I do need to deal with the situation
- where I'm entering the word done.
- Now, we want to check that before we convert it to a float,
- because done, well, we can run this.
- It's an infinite loop, but it'll only run a little bit,
- won't cause us too much problem.
- If I run Python, let me drag this over here,
- and I go one, two, three, and if I put in something bad,
- it's running, I don't have a way to get out,
- but you can see that it blew up on line five,
- it blew up right here on line five.
- So what we want to do is we want it to say one, two, three,
- done, but we want it to detect that we've typed in done,
- so here we'll just say if the string value
- that I got back from input is double equal,
- quote, done, quote, break.
- So that basically will break us out,
- and now print all done.
- I should be using single quotes here.
- Too much Java coding.
- Print all done, then I'm going to say print,
- what do I want to print, the total, the num,
- and then tot, comma, num, comma, tot, overnum.
- Now we've got to be careful,
- because we don't want to divide by zero,
- but that'll get us sort of a ways.
- So this is going to run, it's going to read these things,
- it's going to accumulate here.
- This is the accumulator pattern.
- This is a counter pattern
- where we're adding one to a current variable,
- an accumulator pattern where we're adding a value to it.
- So now we should be able to see the done.
- Four, five, and six, and then done,
- and the total of four plus five plus six is 15.
- The number is three, and the average is five,
- and so that's really good.
- The all done prints out.
- I just did that for yucks,
- and you can see the value that's coming out.
- So that's in pretty good shape.
- So I'm going to comment this out, and comment that out.
- So this is pretty good.
- It works just the way we want it to work.
- Four, five, six, but if we do something
- other than we're done,
- then we're going to blow up in this float.
- And so this is where we're going to have to do a try and accept,
- because we just know that this line, line seven,
- line seven is the danger zone, okay?
- So what we're going to do is we're going to put a try in here,
- and then we're going to indent the part of code
- that seems strange,
- and then we're going to have some accept code.
- And the first thing we have to do in the accept code
- is print out the word invalid input.
- Come back.
- Print invalid input.
- Now, just like in an earlier example,
- we have to do something here
- to make sure it doesn't just keep on going,
- because Fval doesn't work.
- We're not going to see the error message
- that would be the traceback here on line nine.
- We're going to run here, but we still don't want to add,
- because Fval will be.
- So this is where we can use the continue.
- So in this code, we're using both the break
- to say if I'm all done break,
- and if I have a problem, I'll print a message out,
- and then I'll say continue.
- So the continue basically says go back up to the top.
- So that is how, when we see enter some bad data,
- we print out invalid input,
- and without adding anything new,
- you don't really see it here,
- without adding anything new,
- you go back up to the top and enter a second thing.
- So now, if everything is right,
- I should be able to type bad input.
- Four, five, six, bad input, bad input, done.
- And I have a total of 15 and three items,
- and the average is 5.0.
- So there we go.
- That's what we're going to get,
- and that roughly achieves this same thing,
- and it's a combination of a loop with a exit mechanism.
- We have some sanity checking of our input,
- so making sure that we have some valid input,
- and we catch it, and we use continue to loop back up
- to run the next iteration of the loop,
- and we have an accumulator pattern,
- and then we can use the accumulated data
- to print what we want to print.
- So I hope that this has been useful to you.
- Exercise 5.1 for Python for everybody.
+ Hello, and welcome to another walkthrough in Python for Everybody. In this one, we're going
+ to be working on Chapter 5, and we're going to go and see Exercise 5.1. Now, just to kind
+ of give you a sense here, I am going to work Exercise 5.1, but you're assigned Exercise
+ 5.2. So let's take a look at Chapter 5 and look at the instructions. So in Exercise 1,
+ I'm going to have you write a program that repeatedly reads integers until the user enters
+ done. Once done is entered, print out the total, count, and average of the integers.
+ And if the user enters anything other than an integer, detect their mistake using try
+ and accept and print the error message and skip to the next integers. Okay? And so here
+ we have some sample code. So I'm going to go over into the Python shell, and you'll
+ notice that everywhere I've got sort of an exercise, I give you a link to the Python
+ shell. So here's our Python shell, and let's create a new file, ex_0501.py. So now we
+ have a file, and what I'm going to do is I'm going to actually also create a text file
+ called instructions.txt. So here we have instructions.txt, and I am going to copy, I think, we'll see
+ how well this copy does, this into instructions.txt. Okay, so there we go. Let me put it like
+ an enter here so we can see this. So I can go back and forth really quick to see the
+ instructions. Okay, so here are the instructions. And so let's take a look at, where do we start
+ here? How about if we write a simple while loop, while true. This is an infinite loop.
+ Num equals int input, enter a number, colon space. And then let's print num. Okay, so
+ we put it, this is an infinite loop, let's run it. So 1, 2, 3, 4, 5, 6, 9, 9, 9. We got
+ to get out of this. Now if we put Bob in here, it's going to blow up because that int of
+ input number is going to blow it up. Okay, so there's a couple things you can do. Blowing
+ things up might be something you want to do because you built an infinite loop. Oops,
+ I didn't, let's run that one again. And there's this little stop button here which will, if
+ a program is a runaway, you can stop it. Okay, you can also stop it by pressing control C.
+ Control C, and that's a keyboard interrupt. And that works, that works in Linux and other
+ shells, control C blows it up. Might be command C in Windows, but you got some ways to stop
+ a running program. And if we start writing infinite loops, it's not a bad idea. Okay,
+ so it turns out we got to check to see if we're done. So we're going to have to change
+ this. We're going to have to prompt for the string first and not convert it to an integer
+ right now. And then we're going to have to take num and take the integer of numster.
+ I just put str at the end of it. And this should do the same thing. But now I can say
+ if numster equals done, break. So that's going to jump out. And let's, let's put a print
+ down here and print all done at the end of the loop where we de-indented on line nine.
+ So let's see what this does. Oh, let's put that on a separate line. Oh, my typo was if
+ there we go. One, two, done. Look at that. We are exiting from our program successfully.
+ I was confused because I typo'd the if. And I'm like, I thought that was good Python.
+ But it, if is the bad Python. Okay, so here we go. So we are converting it. Now the one
+ thing that's going to happen is if we type a string like Bob, it's going to blow up.
+ So we're going to type one, two, Bob, kablooey. Okay. So this line six, num equals int numster,
+ is the dangerous line, right? That's the line. It's blowing up on line six, right? So we're
+ going to say, try, again, I always call this take out an insurance policy and then indent
+ num equals int numster, except on line eight here, and then say print. What are we supposed
+ to print? Let's take a look at our instructions. We're supposed to say invalid input. If it's
+ bad, print invalid input. And then we're going to continue. So if this, if this num int fails,
+ we're going to print invalid input and continue, which goes back up to the top. So now clear
+ our page here and we can run it. And we can have one, two, bad, three, four, five. So
+ we have solved the problem. We've solved the problem. If the user enters anything other
+ than integer, detect their mistake using try and accept and print an error message and
+ skip to the next integer. You'll have to go and see if I remember to fix next integer.
+ When you go and you look at that page, it ought to be fixed. Just saying. And if you
+ find a thing in a book, let me know. Okay. So where are we? Let's go back to our instructions.
+ Okay. We are supposed to print out the total count and average. Oh, okay. So now we're
+ going to have some loop carried variables, total count and average. Well, I assume that
+ you watched the lectures. So let's go back to exercise five. So count equals zero, total
+ equals zero. We'll just name them count and total. And so we have to be careful here.
+ We don't want to do count equals count plus one until after we have valid data, which
+ means let's just make this a comment. We have valid data. And we can say count equals count
+ plus one. So on line 14, we're adding one to count. And then on line, the new line 15,
+ we're going to have total equals total plus none. Now, if you don't recognize the loop
+ carried variables like total and count, go watch the lecture. That's what the lecture
+ is for. So now when we're done, we have to print. Well, we calculate the average. Let's
+ calculate the average. Average equals total, total over count. And then we're going to,
+ what are we supposed to print? We're supposed to print, oh, we just print the three numbers.
+ So it looks like total count and average. I'll go back. Ooh, look at this. We can print
+ down here. I can maximize the screen. If you are on a real keyboard, you can say command
+ shift E or control shift E to go to the maximized editor. Look how cool that is. Or you can
+ just make it small and then have to page back and forth. So let's clear this and then, oh,
+ it's running right now. So let's stop it. Let's clear the screen and let's run it again
+ and say one, two, bad, three, four and then done. Average, what'd I do wrong? Oh, I called
+ it average here, called it AVE here. And well, let's just call this, I'll call it AVE here.
+ You'll notice you don't have to save stuff. Okay, so one, two, bad, three, four, done.
+ There we go. And now we have finished this. And so the key thing now is I walked through
+ this, but you have got to do exercise 5.2, which is do the same thing, adapt this so
+ that instead it prints out the maximum and minimum of the numbers instead of average.
+ So you can see, you can see what I'm doing there. I'm showing you sort of getting close
+ and then you have to do some adaptation. Okay. So I hope you found this work useful. Cheers.
+ See you on the net.

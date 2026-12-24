@@ -402,32 +402,6 @@ entries:
       Function invocation requires passing arguments to defined parameters. Return statements provide values to the caller, as illustrated by a language translation function that returns greetings in different languages based on the input parameter.
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
-  04-Functions/04-Functions-Q-EX-04-06.mp4:
-    logical_key: 04_Functions_04_Functions_Q_EX_04_06
-    youtube_id: l93PhBUJ_S0
-    title: 'Worked Exercise 4.6 (10:08)'
-    title_ai: 'PY 04 03 Function Refactoring in Python for Everybody (10:08)'
-    tags: python, functions, overtime, pay, refactoring, py4e, py4e-lecture
-    tags_ai: function definition, code refactoring, pay calculation, variable passing, debugging, code structure, py4e, py4e-lecture
-    size: 118107261
-    sha256: 24f2f85603f4bc0fb7877349dd9b9d5ae6a1eee924354cc6ef1578be0ef2b8f0
-    md5: d04755c6ce947f387903b253443b64ac
-    duration: 608
-    duration_text: '10:08'
-    container_creation: '2016-09-13T18:57:00Z'
-    caption_media_size: 118107261
-    caption_at: 2026-12-08
-    caption_by: whisper
-    ai_caption_sha256: 0cc6924e4395fb1be20fdadf1c89ce8bc7a0a77d87d4afbc6cb02d1b9e834b02
-    kaltura_id: null
-    description_ai: |
-      This video demonstrates refactoring existing Python code into a function to achieve the same result in a more structured way. The example uses a pay calculation exercise, showing how to define and call a function, debug common issues like forgetting to save code, and properly structure the code for clarity and reusability.
-    description: |
-      This lecture demonstrates refactoring an overtime pay calculation exercise from Python programming into a function. The instructor shows how to move the pay computation logic into a function named compute_pay, which takes hours and rate as parameters. The function handles overtime (time and a half for hours over 40) and returns the calculated pay.
-
-      The lecture includes step-by-step examples of function definition, parameter passing, and return value usage. It emphasizes the critical need to save the file after each change to avoid runtime errors and the use of print statements for debugging. The implementation correctly calculates pay for 40 hours at $10 per hour and 55 hours at $10 per hour.
-
-      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   05-Iterations/05-Iterations-A.m4v:
     logical_key: 05_Iterations_05_Iterations_A
     youtube_id: FzpurxjwmsM
@@ -532,32 +506,6 @@ entries:
       The lecture covers boolean variables for value presence checks and techniques for finding the maximum and minimum values in a list. It explains initializing variables with none to handle the first value and using the is operator for identity comparisons.
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
-  05-Iterations/05-Iterations-Q-EX-05-01.mp4:
-    logical_key: 05_Iterations_05_Iterations_Q_EX_05_01
-    youtube_id: R2GrfqRofZc
-    title: 'Worked Exercise: 5.1 (8:30)'
-    title_ai: 'PY 05 05 Python Loop with Error Checking (8:30)'
-    tags: python, input, loop, error, handling, validation, try, except, py4e, py4e-lecture
-    tags_ai: loop, input, error checking, average, total, count, invalid input, accumulation, iteration, exception handling, py4e, py4e-lecture
-    size: 100973739
-    sha256: b3e23135c02031a595c556d7d0065c69240b94bdfef120966c5a6caabd8eb528
-    md5: cffa2094374d5b27f27764e31999ffe5
-    duration: 510
-    duration_text: '08:30'
-    container_creation: '2016-09-14T04:20:12Z'
-    caption_media_size: 100973739
-    caption_at: 2026-12-08
-    caption_by: whisper
-    ai_caption_sha256: 53d70dbc91924b8ca40d3f7dc82f86b4504e1fe7115c7bb9c005885db8be1819
-    kaltura_id: null
-    description_ai: |
-      This video demonstrates how to create a Python loop that repeatedly asks for numbers until 'done' is entered, then calculates the total, count, and average of the entered numbers while handling invalid input.
-    description: |
-      This lecture demonstrates a worked example from Python for Everybody, Exercise 5.1. The program repeatedly prompts the user for a number until the user enters the word 'done', then prints the total, count, and average of the valid numbers.
-
-      The implementation uses an infinite loop with try/except blocks for input validation. It employs an accumulator pattern to maintain the running total and count, breaks when the input is 'done', and skips invalid inputs using the continue statement.
-
-      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   06-Strings/06-Strings-A.m4v:
     logical_key: 06_Strings_06_Strings_A
     youtube_id: dr98iM4app8
@@ -610,32 +558,6 @@ entries:
       The session details built-in string methods such as lower, upper, replace, and strip for handling white space. It demonstrates extracting email domains through slicing and notes Unicode support in Python 3 as a key improvement for international character sets.
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
-  06-Strings/06-Strings-Q-EX-06-05.mp4:
-    logical_key: 06_Strings_06_Strings_Q_EX_06_05
-    youtube_id: BGTxwsDI9KY
-    title: 'Worked Exercise: 6.5 (8:26)'
-    title_ai: 'PY 06 03 Parsing Strings for Floating Point Numbers (8:26)'
-    tags: string, parsing, python, float, substring, slicing, py4e, py4e-lecture
-    tags_ai: string parsing, floating point number, colon location, string extraction, text processing, py4e, py4e-lecture
-    size: 26229052
-    sha256: 88670d4c3ae83d65c151d962ff524d841c0464abaf42a8e1ec9577c5911d635b
-    md5: d9ad56f1cff08bde57c61220033010cd
-    duration: 506
-    duration_text: '08:26'
-    container_creation: null
-    caption_media_size: 26229052
-    caption_at: 2026-12-08
-    caption_by: whisper
-    ai_caption_sha256: 24ab50238830514c16988183bb461b36f4fdc2c88019e8f2803eb418e28d1b28
-    kaltura_id: null
-    description_ai: |
-      This video demonstrates how to extract and convert specific parts of a string into a floating point number, focusing on string parsing techniques used in Python. The example involves locating a colon in a string, extracting the subsequent characters, and converting them to a float.
-    description: |
-      This lecture demonstrates the solution to exercise 6.5 from the Python for Everybody textbook, focusing on string parsing to extract a floating point number. The approach involves using the find method to locate the colon character, then slicing the string from the next character to the end to obtain the numeric string, which is converted to a float.
-
-      The techniques taught in this exercise are foundational for processing data from external sources such as files and the internet, which will be covered in subsequent chapters of the course.
-
-      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   07-Files/07-Files-A.m4v:
     logical_key: 07_Files_07_Files_A
     youtube_id: 9KJ-XeQ6ZlI
@@ -686,32 +608,6 @@ entries:
       This lecture explains the common method of reading text files in Python using a for loop to iterate over lines. It introduces the concept of a file handle and demonstrates counting lines by initializing a counter and incrementing it for each line processed.
 
       The lecture also covers reading the entire file as a string and stripping newline characters using the rstrip method. It demonstrates handling file errors with try/except blocks and using the quit statement to terminate the program gracefully.
-
-      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
-  07-Files/07-Files-Q-EX-07-01.mp4:
-    logical_key: 07_Files_07_Files_Q_EX_07_01
-    youtube_id: MHZ4KnFZ7Y0
-    title: 'Worked Exercise: 7.1 (9:44)'
-    title_ai: 'PY 07 03 Reading and Processing Files in Python (9:44)'
-    tags: file, open, read, loop, string, uppercase, strip, py4e, py4e-lecture
-    tags_ai: file handling, file reading, file operations, string methods, file directories, Python programming, file loops, text processing, file conversion, file management, py4e, py4e-lecture
-    size: 145486825
-    sha256: dc1ad02d8ce1f336b62b014eaf2e98c717c792005743ef1b5448a2f60b1e5d21
-    md5: 8fc5ab453902349ff7653ac995862391
-    duration: 584
-    duration_text: '09:44'
-    container_creation: '2016-09-14T11:56:05Z'
-    caption_media_size: 145486825
-    caption_at: 2026-12-08
-    caption_by: whisper
-    ai_caption_sha256: 307d26413124209e912e8cc1dfef898b1dc9d521554e5c8382c01a0ccf846240
-    kaltura_id: null
-    description_ai: |
-      This video introduces the concept of reading files in Python, focusing on how to open a file, loop through its lines, and process the data. The exercise demonstrates converting file content to uppercase, highlighting key Python file handling techniques and the importance of proper file management.
-    description: |
-      This lecture demonstrates a Python 3 program that reads a text file and converts each line to uppercase. It covers the basics of file handling, including opening a file with the open function, iterating over lines using a for loop, and stripping newline characters with the strip method.
-
-      The exercise processes the mbox-short.txt file to output each line in uppercase without trailing newlines. This example illustrates common file manipulation techniques in Python.
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   08-Lists/08-Lists-A.m4v:
@@ -792,32 +688,6 @@ entries:
       The function supports custom delimiters for parsing structured data. For example, email addresses can be processed by first splitting the string on whitespace to isolate the email part and then splitting that part on the '@' character.
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
-  08-Lists/08-Lists-Q-EX.mov:
-    logical_key: 08_Lists_08_Lists_Q_EX
-    youtube_id: WU6_0A9zYRA
-    title: 'Lists, Files and the Guardian Pattern (11:34)'
-    title_ai: 'PY 08 04 Debugging Python Code for Email Parsing (11:34)'
-    tags: python, debugging, guardian, indexerror, shortcircuit, py4e, py4e-lecture
-    tags_ai: debugging, email parsing, python code, guardian pattern, list index, error handling, string splitting, data extraction, code correction, exception handling, py4e, py4e-lecture
-    size: 304368859
-    sha256: 998c583bcb98bbda57ef4b30314bd0bbf00ab032c42bbef497e708954f03bcf6
-    md5: e869d2aa0493e6b15424795f523e940e
-    duration: 694
-    duration_text: '11:34'
-    container_creation: '2016-10-07T12:15:54Z'
-    caption_media_size: 304368859
-    caption_at: 2026-12-08
-    caption_by: whisper
-    ai_caption_sha256: 0fffe67e980369a9edee059f4eda1bc348d4dc4767ecab6967b6d40728ef3fe3
-    kaltura_id: null
-    description_ai: |
-      This video demonstrates how to debug and correct Python code that parses email data to extract specific information. The example focuses on reading lines starting with 'From ', splitting them into words, and extracting the third word. The lesson covers identifying errors, adding debug statements, and implementing guardian patterns to handle edge cases like blank lines and insufficient words.
-    description: |
-      This lecture covers debugging a Python program that processes mailbox data to extract the third word from lines beginning with from space. The program fails due to index errors when encountering blank lines, as splitting them produces empty lists.
-
-      The solution uses a guardian pattern to check that a line has at least three words before indexing. This pattern prevents index errors and is implemented using short-circuit evaluation to ensure safe processing of mailbox data.
-
-      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   09-Dictionaries/09-Dictionaries-A.m4v:
     logical_key: 09_Dictionaries_09_Dictionaries_A
     youtube_id: hoH7fTkmnWY
@@ -896,32 +766,6 @@ entries:
       The lecture covers iterating through dictionaries using keys, values, and items. It shows how to use items with two iteration variables to process key-value pairs and explains finding the most common word by tracking the highest count during iteration.
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
-  09-Dictionaries/09-Dictionaries-Q-EX.m4v:
-    logical_key: 09_Dictionaries_09_Dictionaries_Q_EX
-    youtube_id: HqYAtchZrjE
-    title: 'Counting Word Frequency using a Dictionary (26:25)'
-    title_ai: 'PY 09 04 Python for Everybody: File Handling and Dictionary Counting (26:25)'
-    tags: dictionary, file, string, split, counting, py4e, py4e-lecture
-    tags_ai: file handling, text processing, dictionary counting, word frequency, file reading, input prompts, list splitting, dictionary methods, code examples, python programming, py4e, py4e-lecture
-    size: 414485900
-    sha256: 6beeaa77cd0b367b8031d702bcc150d8128550764cbc943451e4533da16a8f50
-    md5: f496f80bb80a8aa696e00310fab8d829
-    duration: 1585
-    duration_text: '26:25'
-    container_creation: '2024-02-13T16:15:04Z'
-    caption_media_size: 414485900
-    caption_at: 2026-12-08
-    caption_by: whisper
-    ai_caption_sha256: 4c9628ad49d944048a443299218c937a630f318580db2237b51e41fcbbdb7b08
-    kaltura_id: null
-    description_ai: |
-      This video walks through Chapter 9 of the Python for Everybody course, focusing on file handling, reading and processing text files, and using dictionaries to count word occurrences. The video demonstrates how to prompt for file names, read files, split lines into words, and use dictionary methods to count word frequencies.
-    description: |
-      This lecture demonstrates a Python program that processes a text file to count word frequencies and find the most common word. The program uses file I/O operations, string splitting, nested loops, and dictionary data structures.
-
-      The code reads a file, splits each line into words, and counts each word using a dictionary with the get method to handle missing keys. It then identifies the word with the highest frequency count by iterating through the dictionary.
-
-      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   10-Tuples/10-Tuples-A.m4v:
     logical_key: 10_Tuples_10_Tuples_A
     youtube_id: CaVhM65wD6g
@@ -972,32 +816,6 @@ entries:
       This lecture explains how to sort Python dictionaries by key and value using tuples. When sorting by key, the sorted function returns a list of tuples sorted in ascending order by key. For sorting by value, the lecture constructs a list of tuples with value first and key second, then sorts this list in descending order.
 
       The example demonstrates counting word frequencies in a file and sorting the resulting dictionary to show the top 10 most common words. The lecture also presents a list comprehension method for generating the sorted list in a single line, though it notes that the two-step process is more straightforward for beginners.
-
-      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
-  10-Tuples/10-Tuples-Q-EX.m4v:
-    logical_key: 10_Tuples_10_Tuples_Q_EX
-    youtube_id: QRyOwoV00QU
-    title: 'Sorting a Dictionary Using Tuples (12:42)'
-    title_ai: 'PY 10 03 Sorting Tuples in Python for Word Frequency (12:42)'
-    tags: python, dictionary, tuples, sorting, values, top5, py4e, py4e-lecture
-    tags_ai: sorted tuples, dictionary keys, tuple comparison, word frequency, dictionary items, py4e, py4e-lecture
-    size: 221206181
-    sha256: fea06b182ca30244465f1e9fa64067735647cca84090dd9377b2e6b499382b40
-    md5: 992ad71a32dab9f0f52ee07cccb3d145
-    duration: 762
-    duration_text: '12:42'
-    container_creation: '2024-02-13T16:22:24Z'
-    caption_media_size: 221206181
-    caption_at: 2026-12-08
-    caption_by: whisper
-    ai_caption_sha256: ec6fc9fbefd799de16e2dabe067cfb3e1a2988b4a29b8f4cfa54332a80acce15
-    kaltura_id: null
-    description_ai: |
-      This video demonstrates how to sort tuples in Python to find the top five most frequent words in a dictionary, using the sorted function and tuple comparison rules.
-    description: |
-      This lecture explains how to sort a Python dictionary by value using tuples to find the top five most frequent words in a text. It begins with a dictionary of word counts and demonstrates the process of creating a list of tuples for sorting.
-
-      The code reverses key-value pairs to form tuples (value, key), sorts the list lexicographically, and extracts the top five words. Tuple comparison rules are described, including how ties are resolved by the key (the word) in alphabetical order.
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
   11-RegEx/11-RegEx-A.m4v:
@@ -2196,6 +2014,7 @@ entries:
     sha256: 4b4a0b49ee621031fa872f9e077e53df53d22b90c0338b4e981b6b00a8f6e061
     duration: 103
     duration_text: '01:43'
+    container_creation: '2026-08-02T17:39:13.000000Z'
     caption_media_size: 129405337
     caption_at: 2026-12-08
     caption_by: whisper
@@ -2206,9 +2025,9 @@ entries:
     logical_key: 02_Expressions_02_Expressions_Q_EX_02_02
     youtube_id: _b-nVJrl02M
     title: 'Worked Exercise: 2.2 (3:25)'
-    title_ai: 'PY 02 03 Python Input and Output Basics (3:25)'
+    title_ai: 'PY 02 03 Python Input and Welcome Program (3:25)'
     tags: input, print, terminal, file, python, py4e, py4e-lecture
-    tags_ai: input function, print statement, user name, program output, Python basics, py4e, py4e-lecture
+    tags_ai: input function, print statements, user interaction, Python programming, course structure, py4e, py4e-lecture
     size: 26080854
     sha256: c4d98a38486f08bec2c50dd189906fcc7286d7fb75107643d6df667441ef11de
     md5: 3616b02a094d284ee971e11b42c2cf83
@@ -2217,12 +2036,12 @@ entries:
     added_at: 2026-12-19
     container_creation: '2016-09-13T17:37:57Z'
     caption_media_size: 26080854
-    caption_at: 2026-12-19
+    caption_at: 2026-12-24
     caption_by: whisper
-    ai_caption_sha256: 5277784e5944612d9710ffd86879f629953a54bac48e17c54eed03b3739660d2
+    ai_caption_sha256: 03c1fc7af5569b9d3b8d9f4ce618a6103c8cf6af5834a5b48cf7969472c596bb
     kaltura_id: null
     description_ai: |
-      This video demonstrates how to write a simple Python program that prompts a user for their name and welcomes them. The example uses the input() function and basic print statements to show how user input is processed and displayed.
+      This video demonstrates how to write a simple Python program that prompts a user for their name and welcomes them. The program uses the input function and basic print statements to interact with the user, following the structure of the Python for Everybody course.
     description: |
       This lecture covers exercise 2.2 from the Python for Everybody course, where the student writes a program that prompts for a user's name using the input function and prints a greeting.
 
@@ -2304,5 +2123,188 @@ entries:
       This video demonstrates how to handle non-numeric input in a Python program using try and except blocks, focusing on exercise 3.2 from the Python for Everybody course. The video shows how to gracefully exit a program when invalid input is detected.
     description: |
       This video demonstrates how to handle non-numeric input in a Python program using try and except blocks, focusing on exercise 3.2 from the Python for Everybody course. The video shows how to gracefully exit a program when invalid input is detected.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  04-Functions/04-Functions-Q-EX-04-06.mov:
+    logical_key: 04_Functions_04_Functions_Q_EX_04_06
+    youtube_id: l93PhBUJ_S0
+    title: 'Worked Exercise 4.6 (7:13)'
+    title_ai: 'PY 04 03 Python Function for Pay Calculation (7:13)'
+    tags: python, functions, overtime, pay, refactoring, py4e, py4e-lecture
+    tags_ai: Python, function, compute pay, overtime, Parsons problem, code structure, programming, logic, variables, input output, py4e, py4e-lecture
+    size: 53658066
+    sha256: a979c4b1bd69f0feda082b3eb8698ceb90a8780fb93dd66929678c9d28139c30
+    md5: d04755c6ce947f387903b253443b64ac
+    duration: 433
+    duration_text: '07:13'
+    added_at: 2026-12-22
+    container_creation: '2026-12-22T14:40:30.000000Z'
+    caption_media_size: 53658066
+    caption_at: 2026-12-22
+    caption_by: whisper
+    ai_caption_sha256: c6918fa698f7a3fc465d8ca2a3ccce36ea2e3ad3bea0574069038d2139a02cc3
+    kaltura_id: null
+    description_ai: |
+      This video walks through writing a Python function to calculate pay with overtime, using a Parsons problem approach to help learners understand the structure and logic of the code.
+    description: |
+      This lecture demonstrates refactoring an overtime pay calculation exercise from Python programming into a function. The instructor shows how to move the pay computation logic into a function named compute_pay, which takes hours and rate as parameters. The function handles overtime (time and a half for hours over 40) and returns the calculated pay.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  05-Iterations/05-Iterations-Q-EX-05-01.mov:
+    logical_key: 05_Iterations_05_Iterations_Q_EX_05_01
+    youtube_id: R2GrfqRofZc
+    title: 'Worked Exercise: 5.1 (11:18)'
+    title_ai: 'PY 05 05 Python Loop with Error Handling and Data Collection (11:18)'
+    tags: python, input, loop, error, handling, validation, try, except, py4e, py4e-lecture
+    tags_ai: try except, integer input, error handling, loop control, data collection, total count, average calculation, py4e, py4e-lecture
+    size: 88619316
+    sha256: 7a48c2020c54a20a00bd11bd9a46a4f6885879daf60593c1e05d68e68f08c7bf
+    md5: cffa2094374d5b27f27764e31999ffe5
+    duration: 678
+    duration_text: '11:18'
+    added_at: 2026-12-23
+    container_creation: '2026-12-23T13:17:19.000000Z'
+    caption_media_size: 88619316
+    caption_at: 2026-12-23
+    caption_by: whisper
+    ai_caption_sha256: 9ebe7c06763af822aca2d27732527c44a1c4fd4f69020ebdec5019a1df2440a9
+    kaltura_id: null
+    description_ai: |
+      This video walks through implementing a Python program that repeatedly reads integers until the user enters 'done'. The program handles invalid inputs by detecting errors using try/except, and calculates the total, count, and average of the entered integers. The video also demonstrates how to adapt the code for different tasks, such as finding the maximum and minimum values.
+    description: |
+      This lecture demonstrates a worked example from Python for Everybody, Exercise 5.1. The program repeatedly prompts the user for a number until the user enters the word 'done', then prints the total, count, and average of the valid numbers.
+
+      The implementation uses an infinite loop with try/except blocks for input validation. It employs an accumulator pattern to maintain the running total and count, breaks when the input is 'done', and skips invalid inputs using the continue statement.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  06-Strings/06-Strings-Q-EX-06-05.mov:
+    logical_key: 06_Strings_06_Strings_Q_EX_06_05
+    youtube_id: BGTxwsDI9KY
+    title: 'Worked Exercise: 6.5 (4:19)'
+    title_ai: 'PY 06 03 Python String Manipulation for Number Extraction (4:19)'
+    tags: string manipulation, find function, string slicing, strip function, floating point conversion, py4e, py4e-lecture
+    tags_ai: string manipulation, find function, string slicing, strip function, floating point conversion, py4e, py4e-lecture
+    size: 16595673
+    sha256: d1532b9aafc1a5aa0f2e33f3a5246b1e78d117c93d07ec1e758311b05a6b87b6
+    md5: d9ad56f1cff08bde57c61220033010cd
+    duration: 259
+    duration_text: '04:19'
+    added_at: 2026-12-23
+    container_creation: '2026-12-23T13:46:19.000000Z'
+    caption_media_size: 16595673
+    caption_at: 2026-12-23
+    caption_by: whisper
+    ai_caption_sha256: 7f027b5aee1a5a14163b93761a1fd2bdf3c425047ba071300ede44ae6e19e717
+    kaltura_id: null
+    description_ai: |
+      This video walkthrough explains how to extract a number from a string using Python, focusing on the find, string slicing, and strip functions. The example demonstrates how to locate a colon in a string, slice the text after the colon, remove whitespace, and convert the result to a floating-point number.
+    description: |
+      This video walkthrough explains how to extract a number from a string using Python, focusing on the find, string slicing, and strip functions. The example demonstrates how to locate a colon in a string, slice the text after the colon, remove whitespace, and convert the result to a floating-point number.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  07-Files/07-Files-Q-EX-07-01.mov:
+    logical_key: 07_Files_07_Files_Q_EX_07_01
+    youtube_id: MHZ4KnFZ7Y0
+    title: 'Worked Exercise: 7.1 (4:25)'
+    title_ai: 'PY 07 03 Python File Handling and String Manipulation (4:25)'
+    tags: file, open, read, loop, string, uppercase, strip, py4e, py4e-lecture
+    tags_ai: file handling, string manipulation, uppercase conversion, file reading, python programming, py4e, py4e-lecture
+    size: 46726853
+    sha256: 701f485af4fcf1eb2cab2dc7064fdd6b85fe2136acd0e64dd04de18ea907cf58
+    md5: 8fc5ab453902349ff7653ac995862391
+    duration: 265
+    duration_text: '04:25'
+    added_at: 2026-12-23
+    container_creation: '2026-12-23T14:01:46.000000Z'
+    caption_media_size: 46726853
+    caption_at: 2026-12-23
+    caption_by: whisper
+    ai_caption_sha256: a3a3b25d94b7bb9871747e648421bdd684d36b810ca398307c51f00a65b73481
+    kaltura_id: null
+    description_ai: |
+      This video walks through Exercise 7.1 of the Python for Everybody course, demonstrating how to open a file, read its lines, and convert them to uppercase. The video also covers basic file handling concepts and string manipulation techniques.
+    description: |
+      This lecture demonstrates a Python 3 program that reads a text file and converts each line to uppercase. It covers the basics of file handling, including opening a file with the open function, iterating over lines using a for loop, and stripping newline characters with the strip method.
+
+      The exercise processes the mbox-short.txt file to output each line in uppercase without trailing newlines. This example illustrates common file manipulation techniques in Python.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  08-Lists/08-Lists-Q-EX.mov:
+    logical_key: 08_Lists_08_Lists_Q_EX
+    youtube_id: WU6_0A9zYRA
+    title: 'Lists, Files and the Guardian Pattern (12:35)'
+    title_ai: 'PY 08 04 Debugging in Python for Everybody (12:35)'
+    tags: python, debugging, guardian, indexerror, shortcircuit, py4e, py4e-lecture
+    tags_ai: debugging, file parsing, index error, guardian pattern, python for everybody, code resilience, py4e, py4e-lecture
+    size: 118954400
+    sha256: f2cea2cfaa29c6e6f30c9f4bc86b27f4e3f7f6997a7a0ab09e8661410bbcd78a
+    md5: e869d2aa0493e6b15424795f523e940e
+    duration: 755
+    duration_text: '12:35'
+    added_at: 2026-12-23
+    container_creation: '2026-12-23T14:31:15.000000Z'
+    caption_media_size: 118954400
+    caption_at: 2026-12-23
+    caption_by: whisper
+    ai_caption_sha256: b383f462b27cb61b1ea4da34fa652ca9b1cf56004dd8ad0bf587f37776848747
+    kaltura_id: null
+    description_ai: |
+      This video walks through a debugging example from the Python for Everybody course, focusing on handling file parsing and ensuring code resilience against edge cases. The example highlights the importance of guardians in code to prevent index errors and handle unexpected input.
+    description: |
+      This lecture covers debugging a Python program that processes mailbox data to extract the third word from lines beginning with from space. The program fails due to index errors when encountering blank lines, as splitting them produces empty lists.
+
+      The solution uses a guardian pattern to check that a line has at least three words before indexing. This pattern prevents index errors and is implemented using short-circuit evaluation to ensure safe processing of mailbox data.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  09-Dictionaries/09-Dictionaries-Q-EX.m4v:
+    logical_key: 09_Dictionaries_09_Dictionaries_Q_EX
+    youtube_id: HqYAtchZrjE
+    title: 'Counting Word Frequency using a Dictionary (14:06)'
+    title_ai: 'PY 09 04 Python for Everybody: Chapter 1 Throwback (14:06)'
+    tags: dictionary, file, string, split, counting, py4e, py4e-lecture
+    tags_ai: file handling, dictionary, word counting, text processing, loops, data structures, python programming, code examples, file reading, word frequency, py4e, py4e-lecture
+    size: 133966384
+    sha256: 7eb8482a1ba100bb96928f633d251a257d567dbe930e01886967c909c19107c0
+    md5: f496f80bb80a8aa696e00310fab8d829
+    duration: 846
+    duration_text: '14:06'
+    added_at: 2026-12-23
+    container_creation: '2026-12-23T15:50:19.000000Z'
+    caption_media_size: 133966384
+    caption_at: 2026-12-23
+    caption_by: whisper
+    ai_caption_sha256: 001e8d18780cfaf84c2c8b9cd692d9b0efe655445fa67edcd7f67aa0eb93eaba
+    kaltura_id: null
+    description_ai: |
+      This video revisits Chapter 1 of the Python for Everybody course, focusing on reading and processing text files to count word frequencies and find the most common word. It demonstrates basic Python syntax, file handling, and dictionary operations.
+    description: |
+      This video revisits Chapter 1 of the Python for Everybody course, focusing on reading and processing text files to count word frequencies and find the most common word. It demonstrates basic Python syntax, file handling, and dictionary operations.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  10-Tuples/10-Tuples-Q-EX.mov:
+    logical_key: 10_Tuples_10_Tuples_Q_EX
+    youtube_id: QRyOwoV00QU
+    title: 'Sorting a Dictionary Using Tuples (9:49)'
+    title_ai: 'PY 10 03 Tuples and Sorting in Python (9:49)'
+    tags: python, dictionary, tuples, sorting, values, top5, py4e, py4e-lecture
+    tags_ai: tuples, lists, dictionaries, sorting, reverse order, dictionary items, tuple creation, frequency sorting, py4e, py4e-lecture
+    size: 93327962
+    sha256: ca6ea83062047b47260164f31c52feb74a5d06b6e467a9b7d0128488327f2e22
+    md5: 992ad71a32dab9f0f52ee07cccb3d145
+    duration: 589
+    duration_text: '09:49'
+    added_at: 2026-12-23
+    container_creation: '2026-12-23T19:00:14.000000Z'
+    caption_media_size: 93327962
+    caption_at: 2026-12-23
+    caption_by: whisper
+    ai_caption_sha256: 66cc67285aff8ec842b8d3d64f2558ceac0eb2b4f4f32102ed354868ab14bf17
+    kaltura_id: null
+    description_ai: |
+      This video covers the basics of tuples in Python, highlighting their similarity to lists and focusing on sorting dictionaries by value. The tutorial demonstrates how to create tuples from dictionary items and sort them in reverse frequency order.
+    description: |
+      This lecture explains how to sort a Python dictionary by value using tuples to find the top five most frequent words in a text. It begins with a dictionary of word counts and demonstrates the process of creating a list of tuples for sorting.
+
+      The code reverses key-value pairs to form tuples (value, key), sorts the list lexicographically, and extracts the top five words. Tuple comparison rules are described, including how ties are resolved by the key (the word) in alphabetical order.
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.

@@ -1,147 +1,105 @@
- Hello and welcome to yet another demonstration coding exercise.
- This time we're in chapter 10 and we are going to talk about tuples.
- So if you watched the chapter 9 exercise, I have in this folder that's in my desktop
- Py3, exercise 0901, I'm just going to make a copy of this file, I'm going to say copy
- that exercise 0901, let's just call this one exercise10.py.
- And so now I can just edit exercise 10 because most of what we're going to do in this sorting
- exercise, because what we're going to do now is we're not looking for the single largest,
- we're going to look for the top five.
- And we can do it many ways, but sorting is probably the quickest.
- So now I'll just run it just for my own sanity, exercise 10 and the 7.
- So now we're going to change, find the top 10 words, let's just do top 5, top 5 words
- by frequency.
- And so let's do this.
- We talked about this function called sorted, which iterates through collections and shows
- you things that are sorted.
- So let's just start by saying print sorted many.
- Let me start by, I'll print many and then I'll print a sorted version of many, right?
- There we go.
- So let's go ahead and run this and just do clown.
- So the dictionary key value pairs is the dictionary, but the sorted only is sorting the keys.
- So in a sense, when you pass a dictionary into sorted, it gets a list of the keys and
- it sorts those keys.
- So these are indeed in alphabetical order, but they've lost their numbers, right?
- And we actually don't really want them in alphabetical order.
- We want them in key order.
- We want the top five of these numbers, but then we want to go back to the words, okay?
- So that recalls that if you just wrote a for loop and iterated through the dictionary,
- you iterate through the keys.
- And actually a lot of times that works okay.
- So that's not going to work, okay?
- So the thing we're going to want to do is we're going to want to basically create something that
- we can sort that's going to sort by these numbers.
- And so if we take a look at the items, we can iterate through a set of tuples.
- Well, let's just say many.items here, okay?
- And then we'll do a sorted on many.items.
- And what that does is that gives us a list of tuples, which are key value pairs.
- And now the tuples are going to get sorted.
- So let's just run it again, oops, dx10.py.
- So if we look at this, the items gives us back not a list of keys,
- but a list of key value pairs in the form of a two tuple.
- So this little parentheses of 7 is a two tuple.
- And items gives us all of the key value pairs in a pair of tuples.
- And now what's happened is when we say sorted, well,
- they're in alphabetical order, clown, tent, the.
- So the sorted works now, and we didn't lose the values,
- except that it's sorting on the wrong thing.
- It's sorting on the keys, not the values.
- So there's lots of ways to do this.
- And this is not the quickest, but we're going to do it anyway.
- We're going to say for k,v in many.items.
- And then what we're going to do is we're going to make a new dictionary,
- we'll call this temp.
- And what I'm doing is I'm going to make a new tuple.
- Tuple equals parentheses, v,k, I'll print that.
- So let's just print many.items, and then we're going to loop through it
- in dictionary order, and then make reverse tuples.
- Okay, so now what we did is we looped through this, in a sense, items.
- Yeah, many.items, which is what we just printed out here.
- We looped through this, but then we're making a new tuple,
- which is simply reversed.
- Now, when tuples are compared, as we talked about in the lecture,
- the first item in the tuple kind of takes precedence, and
- then the more than there's ties, like one, one, one, then the second one.
- So these ones that were tied, that all have one,
- they will actually be sorted in alphabetical order on the second key, okay?
- And so now what I'm going to do is I'm also going to make a new list.
- Oops, I'm going to make a new list.
- And then I am going to do newlist.append top.
- And then I'm going to print out newlist.
- So I'm going to print it, and so all we're going to end up,
- it'll look pretty much the same if I got it all right, of course.
- Yeah, so we've got the old list which is the seven clown two ran two after one.
- And now we got the new list that is seven the two clown.
- It's exactly the same key value association.
- But now look what happens when I sort that, it has sorted newlist.
- And because the rules of lists and tuples and how tuples get compared,
- you're going to see that I have basically sorted it based on the key value pair.
- One after all the ones, came first.
- And then the highest number is the sevens and then the threes.
- And recall when I said there was a tie with these comparing tuples,
- then they would be in alphabetical order.
- So that's why one after is before one down.
- That's not just random, it literally is looking at the second piece of the tuple
- if the first one matches and that's how it sorts.
- Now the problem is, is that I really am looking for the top five.
- And so I could maybe print out the last five, but I could just say, hey there sorted.
- I would like you to go backwards.
- Reverse equals true.
- And now if I run it again, you will see that I told it to sort from high to low.
- And so seven thought is first, three car is second, three and a second.
- And you can kind of see the weird thing about the ties,
- which we're not going to worry too much about.
- But three car comes before three and, because three and three are tied.
- And car is reversed.
- We're not looking for the smallest, we're looking for the largest.
- And that's why three car comes before three and.
- So now that is sorted, okay?
- So now what I'm going to do is, I'm going to not print new list anymore.
- I'm not going to print many dot items.
- I'm actually going to take and say, cool equals
- sorted new list, true.
- I'll print cool, oops, I'll just run it again really quick.
- So we sort of see that the only thing we've got there in cool
- is the correctly sorted things that we want.
- So now what I want to do is I want to write a loop through cool
- that prints out the first five of these two tuples.
- So I'm going to say for, V comma K because they're reversed.
- In cool, starting at zero up to but not including five, first five.
- And then I'm going to say print, print K comma V.
- So since cool is a list of tuples,
- the iteration is going to go through each tuple, seven the, three car, three and.
- And I've got V comma K in a very specific order because in those tuples we're
- looping through, the value is first and the key is second.
- And then all I have to do is print them out.
- I made a typo there, it's supposed to be a colon.
- I print them out in the flipped order.
- But I'm seeing the first five sorted by value and printed out, okay?
- I'm guessing I forgot to save my file again because I'm like,
- I was expecting much more excitement than that.
- Yeah, so here we go.
- So we're iterating through the first five items of this list.
- There are the first five items of the list and yes, there's clown too.
- And we're not going to worry too much about that for now.
- But we're also flipping them at the same time.
- And so that's the output that I really want.
- So I think at this point, I can delete this line and
- get the output that I, tell me what you want, what you really, really want.
- I want my clown.text, the five most common words and their numbers.
- And in a sleight of hand magic trick, I can do the same thing for
- the intro of the book, cuz once you get the code going,
- Python really does not care how big the thing is.
- [SOUND] So those 226, 2 is 204, A, and away we go.
- So not too bad, a little bit to go through, just make sure you look at each line.
- And that's why I produce these videos where I put in one line at a time.
- Rather than you somehow look at this whole thing and you think,
- he says give me the top five words.
- And somehow your brain is supposed to just like whoosh this thing out.
- Like an artificial intelligence, right?
- And so I am not like artificial intelligence.
- I'm just plain old fashioned intelligence.
- And so I have to build these things one at a time, one piece at a time.
- And I still build it one piece at a time.
- I might ask artificial intelligence for help on this one and take the solution.
- But I just don't trust their solution sometimes.
- But be that as it may, I hope this was helpful to you and
- helped you understand dictionaries sorting and tuples.
- [MUSIC]
+ Hello everybody, and welcome to another code walkthrough for Python for Everybody.
+ In this walkthrough, we are up to chapter 10, and it's tuples.
+ And the tuple chapter is pretty short, because tuples and lists are very, very similar.
+ And that is, the difference between them is what this chapter really focuses on.
+ So, we're going to work on tuples, and we're going to play with sorting from a dictionary.
+ So, if you remember, our last walkthrough was to work through the chapter 1 and kind of chapter 9 example to read words.
+ Let's go back to the clown data. Well, let's make a new one.
+ Let's make chapter.py. We'll go from chapter 1 to chapter 10.
+ Let's cut and paste this stuff. Let's go to chapter 10 and get rid of that.
+ Go back to clown. And then run the code.
+ Now, you'll notice something that I type the code and then I hit run.
+ Because this is really just a web page and it's storing in the browser, it actually is autosaving.
+ So, as soon as I leave, it's autosaved it.
+ It's really inexpensive and it's not living on your disk drive.
+ So, it's not autosaving to disk, it's autosaving into your browser.
+ Okay. So, you see that that was our max.
+ So, what I'm going to do is I'm going to print the counts and I'm going to get rid of this stuff at the bottom.
+ Because we're going to sort this in reverse frequency order.
+ So, let's go back to just seeing the counts.
+ This is a dictionary with a key of the seven, clown two, ran two.
+ Now, this dictionary is in the order of the insertion of the keys.
+ So, but then I can get the key value pairs.
+ Well, no, first let's use sorted to sort the dictionary.
+ And so, let's run that.
+ And this is really weird because sorted takes in effect a list.
+ And when you turn a dictionary into a list, it shows you the keys.
+ So, I can say this, print list counts.
+ I'll put this second actually.
+ So, we'll print a list, then we'll print the sorted list.
+ So, this is the dictionary, the clown ran two, then the list is just the keys of the dictionary.
+ And the sorted is just sorting it.
+ Kind of like you say list count dot keys, because that's a method in count that shows a dictionary's keys.
+ Okay, and then I can also, if I want, you can see the values.
+ So, the values, there they are.
+ And then there is this thing which we're about to use, list, I mean, count items.
+ Counts dot items, typographical there.
+ And items is basically a list that is the key value pairs in the same order in the dictionary, but not sorted.
+ So, if we sort counts dot items, that will sort, but it's sorted by key order and I want to sort it by value order.
+ So, what we have to do is we have to flip these around, flip these backwards so the item has one comma fell.
+ And there's a lot of ways to do this.
+ If you like AI, go ask it.
+ But I'm going to go through sort of the simplest way to do it, but it's a little iffy.
+ It means little, not iffy.
+ It's not the fanciest way to do it, it's not the quickest way to do it, but it's probably the most obvious, simple way to do it.
+ So, for, and then word comma count, and that's a tuple in counts items.
+ So, I'm going to get rid of a lot of this stuff.
+ No sorting.
+ And then I'm going to just print word comma count.
+ So, let's run that one.
+ Let's go to screen.
+ Run that one.
+ So, that is just going through this in order.
+ The items becomes a list of key value pairs of tuples.
+ So, what I'm going to do is I'm going to append make new tuples.
+ So, it turns out that I can make this into a tuple.
+ WD count by putting another parenthesis.
+ Whoops, come back.
+ So, now what I'm printing is a two tuple, which is the and seven.
+ But look what happens when I switch the order.
+ So, now I have a tuple, except the count is first.
+ Let's clear it and run it again.
+ Okay, so now you see the count.
+ It's in the same order.
+ Okay, it's in the same order.
+ Now what happens if I say, well, no.
+ So, what I'm going to do is I'm going to make a new list.
+ And then I am going to lst.append.
+ And then I actually have to put the tuple in there like this, an internal tuple.
+ So, oops, I need another parenthesis there.
+ So, the inside of this parenthesis count comma WD, well, that is a tuple.
+ Single tuple, and we're appending that to our list, and then I'm going to print the list when it's done.
+ Okay, we'll run it once with the print statement in.
+ Now let's clear it.
+ Let's make it big.
+ Oh, I got a typo.
+ Do I mean list?
+ Let's go back. What did I do here?
+ Oh, no, I meant list.
+ Okay, let's run it and take a look at this.
+ So, we see a situation where we have the dictionary, then we flip them.
+ And now I have something that I think will sort correctly because now I got value comma key.
+ And so now I can, let's clear this, and I can go back and I can say sorted list parenthesis.
+ So, that will take that list.
+ Well, let's print it before we sort it.
+ I've got to get my indent right.
+ Let's print the list.
+ And then print it sorted.
+ That way it'll be kind of obvious what's going on.
+ Let's take this print statement out.
+ Let's clear the screen, run it again.
+ So, now we have the dictionary, print counts.
+ We have the list appended tuples in reverse order, and then we have the flipped tuples in a list that are now sorted.
+ So, what we've done is we've sorted in reverse order, so the 7, 3, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1.
+ So, there we go.
+ So, we have now sorted that.
+ Now, I can put that in a variable.
+ Result equals sorted list, reverse equals true, then I can print result.
+ And then I can print.
+ So, if I want to then just print, say, the first 5, I can print the first 5.
+ There's the first 5.
+ So, the key trick in this whole thing was making a new list with the value and the key flipped.
+ So, I had an original, had a new list, and I sorted it, and I sorted in reverse order, and then I get my sorted by frequencies.
+ Okay.
+ So, I hope that that helps you see some of the tuples, et cetera, et cetera, et cetera.
+ Cheers. Thanks for listening.

@@ -1,617 +1,467 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.560
- >> Hello, and welcome to Python for Everybody.
+00:00:00.000 --> 00:00:05.480
+ So welcome to another Python for Everybody walkthrough.
 
-00:00:02.560 --> 00:00:07.200
- I'm Charles Severance, and now we're going to take a look at how we would write some
+00:00:05.480 --> 00:00:12.120
+ In this walkthrough we're going to go into Chapter 8 and we're going to take a look at an example from the textbook.
 
-00:00:07.200 --> 00:00:10.360
- code to do some parsing, read some data.
+00:00:12.120 --> 00:00:15.940
+ So one of the things that's nice about the textbook is there's a little debugging section.
 
-00:00:10.360 --> 00:00:15.240
- As a matter of fact, we're going to read through our famous mailbox data, look for
+00:00:15.940 --> 00:00:20.540
+ Debugging is a skill on its own that we should look at and that's like,
 
-00:00:15.240 --> 00:00:19.720
- lines that begin with from space, and extract the third word.
+00:00:20.540 --> 00:00:26.120
+ code is not perfect but we've got to figure out why it's broken and then slowly but surely fix it.
 
-00:00:19.720 --> 00:00:22.840
- As a matter of fact, we already have some of this code already written.
+00:00:26.120 --> 00:00:30.960
+ So in this fourth example of debugging in Chapter 8,
 
-00:00:22.840 --> 00:00:23.840
- We're going to debug it.
+00:00:30.960 --> 00:00:34.760
+ we have this situation where we're going to read and parse files
 
-00:00:23.840 --> 00:00:26.460
- We're going to look at code, and we're going to debug it.
+00:00:34.760 --> 00:00:37.960
+ and we're going to solve a problem of looking at the day of the week.
 
-00:00:26.460 --> 00:00:27.460
- So here we go.
+00:00:37.960 --> 00:00:45.600
+ So in this case we got a "from" from Steven Marquardt at UCT, ACZA, SAT, Jan 5th.
 
-00:00:27.460 --> 00:00:28.460
- Here we have it.
+00:00:45.600 --> 00:00:52.920
+ And so it's a very common thing to read a line, split it into words and then index those words.
 
-00:00:28.460 --> 00:00:30.520
- So it's a pretty basic program.
+00:00:52.920 --> 00:01:02.040
+ And we can see that Saturday, or SAT, is the third word in the line which means you can use bracket to bracket on a list of the pieces.
 
-00:00:30.520 --> 00:00:36.800
- It opens a file, loops through the file, throws away the white space, splits it into words,
+00:01:02.040 --> 00:01:06.280
+ Sometimes I use the variable "pieces" when I split something I split it into pieces.
 
-00:00:36.800 --> 00:00:41.360
- and checks to see if the zeroth word, the first word, is from, and if it's not, we skip
+00:01:06.280 --> 00:01:08.560
+ In this case I'll split it into words.
 
-00:00:41.360 --> 00:00:43.280
- and read the next line.
+00:01:08.560 --> 00:01:13.000
+ And so we have a simple solution to this.
 
-00:00:43.280 --> 00:00:48.400
- And otherwise, if we find a line that starts with from space, then we print the third word,
+00:01:13.000 --> 00:01:18.880
+ Let me grab this line and put it in as a comment, let's put it in a comment here.
 
-00:00:48.400 --> 00:00:49.400
- which is word_2.
+00:01:18.880 --> 00:01:23.440
+ So I have a bad version of this, right?
 
-00:00:49.400 --> 00:00:55.400
- Okay, so this is what we've got, and we've carefully saved this file into the same folder
+00:01:23.440 --> 00:01:26.840
+ So we're going to run this and see what goes wrong.
 
-00:00:55.400 --> 00:00:59.000
- that we've got, ex08.
+00:01:26.840 --> 00:01:29.640
+ Okay, and so it looks simple enough.
 
-00:00:59.000 --> 00:01:07.220
- And so let's go ahead, cd desktop python for everybody ex_08.
+00:01:29.640 --> 00:01:36.320
+ We're going to open mbox-short.txt, we're going to loop through all the lines, we're going to split them.
 
-00:01:07.220 --> 00:01:10.240
- And so this is some files.
+00:01:36.320 --> 00:01:41.920
+ And if the first word is not "from", so the first word would be "from", continue.
 
-00:01:10.240 --> 00:01:15.760
- We got our day of the week, python, and our inbox short, so that's sitting there, okay?
+00:01:41.920 --> 00:01:44.960
+ Otherwise, we're going to print words of two, which is the third word.
 
-00:01:15.760 --> 00:01:17.080
- And so let's run this program.
+00:01:44.960 --> 00:01:46.840
+ Okay, words of zero is the first word.
 
-00:01:17.080 --> 00:01:24.920
- This is the program that we've got right here, python3dow.py.
+00:01:46.840 --> 00:01:50.720
+ So let's run this and see its fallacy.
 
-00:01:24.920 --> 00:01:26.880
- And it doesn't work.
+00:01:50.720 --> 00:01:58.160
+ And so you see, now here's the thing, you look at this, let's make this a little taller.
 
-00:01:26.880 --> 00:01:31.840
- Now, by now you've seen a few tracebacks, and there you go.
+00:01:58.160 --> 00:01:59.960
+ You look at this and you think, oh, I'm all blown up.
 
-00:01:31.840 --> 00:01:38.600
- So when you look at a traceback, you think to yourself, well, I made a mistake, and you've
+00:01:59.960 --> 00:02:03.880
+ But it turns out that, look at that, it printed SAT.
 
-00:01:38.600 --> 00:01:41.420
- gotten pretty good at looking at that line.
+00:02:03.880 --> 00:02:09.720
+ So it did print Saturday, and then it blew up later.
 
-00:01:41.420 --> 00:01:42.420
- So there you are.
+00:02:09.720 --> 00:02:16.760
+ And so it's blowing up here in line seven, words of zero is not "from".
 
-00:01:42.420 --> 00:01:43.420
- You're like, this is the line.
+00:02:16.760 --> 00:02:28.120
+ Now, one of the first things I do when I'm debugging is I am going to put a print statement.
 
-00:01:43.420 --> 00:01:48.240
- There must be something wrong on this line, and you want to change it.
+00:02:28.120 --> 00:02:32.920
+ Now I'll put a silly print statement and I'll run it.
 
-00:01:48.240 --> 00:01:50.760
- But that line's not actually the problem in this particular thing.
+00:02:32.920 --> 00:02:40.400
+ So look at this, here, SAT, here, here, here, here, here, here, here, here, blow up.
 
-00:01:50.760 --> 00:01:54.960
- And so you've got to be careful sometimes, and one of the things that you didn't notice
+00:02:40.400 --> 00:02:44.520
+ So something is wrong here, okay?
 
-00:01:54.960 --> 00:01:58.880
- in this one right away is that it actually worked.
+00:02:44.520 --> 00:02:46.200
+ And so it's working.
 
-00:01:58.880 --> 00:02:01.320
- It printed the first line out.
+00:02:46.200 --> 00:02:53.440
+ But like, wait a sec, what is the line?
 
-00:02:01.320 --> 00:02:06.720
- So if we take a look at our data set, it found the line started with from space, it split
+00:02:53.440 --> 00:02:56.240
+ What line are we dealing with here?
 
-00:02:06.720 --> 00:02:09.320
- it and printed out the third word.
+00:02:56.240 --> 00:03:00.200
+ So we can see, like, all it tells me is that reading a bunch of stuff, not blowing up,
 
-00:02:09.320 --> 00:02:11.360
- And it blew up later.
+00:03:00.200 --> 00:03:09.560
+ and then it reads something and then it does blow up.
 
-00:02:11.360 --> 00:02:16.600
- And so part of the problem is that we don't know what it was doing when it blew up.
+00:03:09.560 --> 00:03:12.180
+ So now we see each line, and it's working.
 
-00:02:16.600 --> 00:02:23.680
- And so the first thing I like to do in this kind of a situation is find the line and make
+00:03:12.180 --> 00:03:15.080
+ It's working on the first line.
 
-00:02:23.680 --> 00:02:26.740
- sure there's a print statement right before it.
+00:03:15.080 --> 00:03:19.600
+ Let's put a line counter on here, just for yucks.
 
-00:02:26.740 --> 00:02:32.760
- And so I'm going to print words colon and then comma WDS.
+00:03:19.600 --> 00:03:25.800
+ Count equals zero, we'll wipe all this stuff out.
 
-00:02:32.760 --> 00:02:37.840
- I want to print right before the line that blows up so that I know really when this finally
+00:03:25.800 --> 00:03:34.960
+ Count equals count plus one, we're going to put comma count.
 
-00:02:37.840 --> 00:02:42.240
- does blow up what was going on in that line.
+00:03:34.960 --> 00:03:40.000
+ So let's run, let's clear it and run it again.
 
-00:02:42.240 --> 00:02:47.440
- So I'm going to run it again, and do I forget to save it?
+00:03:40.000 --> 00:03:45.560
+ Okay, so on line one, it's working in line two, and line one says Saturday, because it
 
-00:02:47.440 --> 00:02:48.720
- No, I forgot to save it.
+00:03:45.560 --> 00:03:48.240
+ does start with from, right?
 
-00:02:48.720 --> 00:02:49.720
- Look at that.
+00:03:48.240 --> 00:03:50.680
+ But line two doesn't start with from.
 
-00:02:49.720 --> 00:02:50.720
- See the little blue dot?
+00:03:50.680 --> 00:03:52.880
+ Line three doesn't start with from.
 
-00:02:50.720 --> 00:02:54.880
- Forgot to save it.
+00:03:52.880 --> 00:03:53.880
+ On and on and on.
 
-00:02:54.880 --> 00:02:57.960
- So now we see a whole bunch of output, and we see that it's actually doing a whole lot
+00:03:53.880 --> 00:03:56.080
+ But then we get to line 47.
 
-00:02:57.960 --> 00:02:59.960
- of work before it's blowing up.
+00:03:56.080 --> 00:03:58.280
+ Well let's go take a look at line 47.
 
-00:02:59.960 --> 00:03:04.720
- And so you see that it prints the words out from that first line and prints out Saturday,
+00:03:58.280 --> 00:04:01.780
+ What's weird about line 47?
 
-00:03:04.720 --> 00:03:06.320
- which is exactly what we expect.
+00:04:01.780 --> 00:04:04.120
+ There you go, look at line 47.
 
-00:03:06.320 --> 00:03:09.240
- It's the third word in the line, and then reads a whole bunch of stuff.
+00:04:04.120 --> 00:04:07.560
+ Line 47 is a blank line.
 
-00:03:09.240 --> 00:03:13.240
- And actually, what it's doing now is ignoring-- let me just put something here.
+00:04:07.560 --> 00:04:11.040
+ So that, if we look, that's the first blank line we hit.
 
-00:03:13.240 --> 00:03:21.280
- I'm going to say print ignore.
+00:04:11.040 --> 00:04:18.180
+ So something about this code does not happy about what's going on here.
 
-00:03:21.280 --> 00:03:24.000
- So I can keep track of when these lines are being ignored.
+00:04:18.180 --> 00:04:23.240
+ And so we're going to print the words out now, because that's the list of words that
 
-00:03:24.000 --> 00:03:27.360
- So let's run it again and have the word ignore pop up.
+00:04:23.240 --> 00:04:25.900
+ we got back from split, okay?
 
-00:03:27.360 --> 00:03:29.960
- And so it's doing a lot of ignoring.
+00:04:25.900 --> 00:04:30.920
+ So instead of printing the text of the line out, we're going to print the words out.
 
-00:03:29.960 --> 00:03:35.480
- It finds these words, prints out Saturday, reads this line and ignores it, reads this
+00:04:30.920 --> 00:04:37.160
+ Let me clear it and run it again.
 
-00:03:35.480 --> 00:03:37.640
- line and ignores it, reads this line and ignores it.
+00:04:37.160 --> 00:04:39.440
+ So now, this is what we expected.
 
-00:03:37.640 --> 00:03:41.760
- So a lot of stuff's going on here that you might not realize.
+00:04:39.440 --> 00:04:47.080
+ A split will give us words from Stephen Marquardt, UCZA, Sat, Jan, 5.
 
-00:03:41.760 --> 00:03:44.720
- And so we have to take a look at what the problem is.
+00:04:47.080 --> 00:04:52.240
+ And so you see the word sub 0 is from, and the word sub 3 is sat, right?
 
-00:03:44.720 --> 00:03:48.160
- And so it is now blowing up word sub 0.
+00:04:52.240 --> 00:04:55.080
+ And so now you're getting these other things parsed.
 
-00:03:48.160 --> 00:03:52.360
- And now we can scroll down, and we can look at exactly what happened right before the
+00:04:55.080 --> 00:05:00.200
+ And because we're just continuing every time it's not from, including by the way, from
 
-00:03:52.360 --> 00:03:53.360
- traceback.
+00:05:00.200 --> 00:05:03.440
+ colon is not from.
 
-00:03:53.360 --> 00:03:56.840
- So we really now know exactly what happened before the traceback.
+00:05:03.440 --> 00:05:07.080
+ But now we get no words, okay?
 
-00:03:56.840 --> 00:04:03.920
- And the interesting thing is that there is an empty string-- I mean, empty array.
+00:05:07.080 --> 00:05:11.800
+ So the place where we're blowing up is here on line 10.
 
-00:04:03.920 --> 00:04:05.720
- There's an array with zero items.
+00:05:11.800 --> 00:05:18.940
+ So it turns out you cannot ask for words sub 0 if there are no words.
 
-00:04:05.720 --> 00:04:09.840
- Now I'm going to print the line out, too.
+00:05:18.940 --> 00:05:26.400
+ So the thing we do is we do what's called a guardian, because, wait, that's dangerous.
 
-00:04:09.840 --> 00:04:14.000
- Print line colon-- now I haven't changed my program at all.
+00:05:26.400 --> 00:05:30.040
+ What are the conditions in which word sub 0 is going to blow up?
 
-00:04:14.000 --> 00:04:16.800
- I'm just trying to figure out what's going on here.
+00:05:30.040 --> 00:05:32.360
+ Call this a guardian pattern.
 
-00:04:16.800 --> 00:04:19.840
- So I'll save that, and I'm going to run it.
+00:05:36.800 --> 00:05:47.640
+ If len words less than 1, continue.
 
-00:04:19.840 --> 00:04:22.440
- And we've got a lot of stuff, and it's still working.
+00:05:47.640 --> 00:05:52.640
+ So that means that before we check word sub 0,
 
-00:04:22.440 --> 00:04:27.400
- It reads a line, it reads a line, splits it into words, and then prints out Saturday,
+00:05:52.640 --> 00:05:57.960
+ if the word's length is less than 1, we'll continue.
 
-00:04:27.400 --> 00:04:29.680
- which is the third word on the line.
+00:05:57.960 --> 00:06:02.160
+ So let's clear our shell output and then run it.
 
-00:04:29.680 --> 00:04:34.040
- Now here it reads a line, and this line is a blank line.
+00:06:02.160 --> 00:06:10.360
+ So now it ran a bunch, and the way this works is that the output is limited.
 
-00:04:34.040 --> 00:04:38.520
- And because it's a blank line, the split returns no words.
+00:06:10.360 --> 00:06:12.760
+ So let's go up to the top and take a look.
 
-00:04:38.520 --> 00:04:39.800
- And that's what blows up.
+00:06:12.760 --> 00:06:14.520
+ So line 1, we get it.
 
-00:04:39.800 --> 00:04:43.700
- And the problem now is, oh, wait a sec, list index out of range.
+00:06:14.520 --> 00:06:22.120
+ Line 2, let's see, line 47, and it just blows right by line 47, okay?
 
-00:04:43.700 --> 00:04:48.680
- So word sub 0 is not valid, which is the first word, when there are no words.
+00:06:22.120 --> 00:06:24.280
+ And so then it works.
 
-00:04:48.680 --> 00:04:52.120
- So this is a statement that works most of the time.
+00:06:24.280 --> 00:06:29.880
+ So let's comment this debug print out and then run it again.
 
-00:04:52.120 --> 00:04:55.600
- Now you might think, oh, I want to just put a try and accept in there.
+00:06:31.880 --> 00:06:33.720
+ Now let's clear it and then run it again.
 
-00:04:55.600 --> 00:05:00.840
- Well, the right thing to do is to say to yourself, oh, wait a second.
+00:06:33.720 --> 00:06:43.760
+ So this in-browser system limits the lines to about 100,000 characters and truncates it.
 
-00:05:00.840 --> 00:05:13.820
- If I don't have enough words, if the length of the words is less than 1, continue.
+00:06:43.760 --> 00:06:45.120
+ But now it's working, right?
 
-00:05:13.820 --> 00:05:15.840
- So basically, it's going to come through here.
+00:06:45.120 --> 00:06:49.520
+ And so you see it makes it all the way through the file and away we go.
 
-00:05:15.840 --> 00:05:16.840
- It's going to split it.
+00:06:49.520 --> 00:06:55.720
+ Now, just take a quick static look at this and ask yourself,
 
-00:05:16.840 --> 00:05:21.720
- And if we don't have any words, meaning it's a blank line, then we're going to skip it.
+00:06:55.720 --> 00:06:58.920
+ is there any other dangerous condition?
 
-00:05:21.720 --> 00:05:24.920
- So let's run that.
+00:06:58.920 --> 00:07:02.800
+ We didn't experience the dangerous condition, okay?
 
-00:05:24.920 --> 00:05:26.600
- So now this ran all the way to the end.
+00:07:02.800 --> 00:07:10.680
+ But I can introduce something into this file that's going to mess it up.
 
-00:05:26.600 --> 00:05:27.600
- It did a lot of stuff.
+00:07:10.680 --> 00:07:17.920
+ And so remember, so these two lines, we have protected line 12.
 
-00:05:27.600 --> 00:05:33.760
- And it did not blow up specifically, didn't have a traceback.
+00:07:17.920 --> 00:07:20.240
+ But we also need to protect line 13.
 
-00:05:33.760 --> 00:05:38.320
- Another way to protect this would be to-- I'll take this part out.
+00:07:20.240 --> 00:07:24.120
+ I'll pause just for a second if you want to pause it and
 
-00:05:38.320 --> 00:05:43.840
- This is called a guardian pattern, right?
+00:07:24.120 --> 00:07:26.600
+ think what else needs protecting.
 
-00:05:43.840 --> 00:05:44.840
- Guardian pattern.
+00:07:28.080 --> 00:07:32.400
+ And then you would also think what kind of line would mess it up.
 
-00:05:44.840 --> 00:05:47.240
- Because this is dangerous.
+00:07:32.400 --> 00:07:37.840
+ And so I will tell you.
 
-00:05:47.240 --> 00:05:48.280
- This could blow up.
+00:07:37.840 --> 00:07:43.840
+ So the problem is, is if the word, length of words is less than one,
 
-00:05:48.280 --> 00:05:52.240
- But it won't blow up if it makes it past here.
+00:07:43.840 --> 00:07:50.680
+ but we could have one word and then the third word doesn't exist.
 
-00:05:52.240 --> 00:05:56.780
- It won't come through there under the conditions that are causing it to blow up.
+00:07:50.680 --> 00:07:55.600
+ So I can blow this up by introducing a bad line.
 
-00:05:56.780 --> 00:05:59.720
- Another way to do this might be to protect it as follows.
+00:07:55.600 --> 00:07:57.800
+ I'll just introduce it here.
 
-00:05:59.720 --> 00:06:02.520
- To say, oh, wait a sec.
+00:07:59.080 --> 00:08:04.600
+ I'm going to say from, Yada.
 
-00:06:02.520 --> 00:06:09.920
- If the line is a blank line, no, continue.
+00:08:04.600 --> 00:08:08.360
+ And so it's going to split it, it's going to get two words.
 
-00:06:09.920 --> 00:06:12.000
- So now what we're going to do is we're going to skip blank lines.
+00:08:08.360 --> 00:08:14.440
+ And it is going to not get the third word cuz I don't have a Saturday here.
 
-00:06:12.000 --> 00:06:21.980
- I even say this, print skip blank.
+00:08:14.440 --> 00:08:19.080
+ So now let's clear this and run it and it's going to blow up pretty fast.
 
-00:06:21.980 --> 00:06:25.540
- So if it's a blank, we're going to skip blank and keep going.
+00:08:19.080 --> 00:08:23.800
+ It'd be good to say it was on a certain line, but
 
-00:06:25.540 --> 00:06:27.200
- This will skip blank lines.
+00:08:23.800 --> 00:08:29.080
+ I can tell you that this was on line six, from Yada.
 
-00:06:27.200 --> 00:06:28.600
- It'll come through here.
+00:08:29.080 --> 00:08:35.320
+ And so it made it past the first guardian, length of words less than one.
 
-00:06:28.600 --> 00:06:30.820
- And this will skip lines that don't have from.
+00:08:35.320 --> 00:08:38.920
+ Word sub zero worked.
 
-00:06:30.820 --> 00:06:35.360
- But because we're not processing blank lines, word sub 0 always works.
+00:08:38.920 --> 00:08:45.440
+ But because word sub zero was from in this particular case, I picked from.
 
-00:06:35.360 --> 00:06:37.320
- So I can run this code.
+00:08:45.440 --> 00:08:53.720
+ If I just change this to Bob, And then I run it again, it works.
 
-00:06:37.320 --> 00:06:38.320
- And it works again.
+00:08:54.760 --> 00:08:57.240
+ But when I make this specifically be from, and
 
-00:06:38.320 --> 00:06:40.160
- So here we have a blank line.
+00:08:57.240 --> 00:09:01.600
+ this is the kind of thing that leads to security holes in systems, right?
 
-00:06:40.160 --> 00:06:41.160
- We skipped it.
+00:09:01.600 --> 00:09:03.200
+ Cuz you didn't think it all the way through.
 
-00:06:41.160 --> 00:06:42.160
- Here we have a blank line.
+00:09:03.200 --> 00:09:09.040
+ But what's nice, and actually if you use AI as good at thinking through these
 
-00:06:42.160 --> 00:06:43.160
- We skipped it.
+00:09:09.040 --> 00:09:12.600
+ guardians, you say like word sub two.
 
-00:06:43.160 --> 00:06:45.320
- Now here we had a non-blank line, so we parsed it.
+00:09:12.600 --> 00:09:19.880
+ Well, we could say we need at least three words, so if it's less than three, continue.
 
-00:06:45.320 --> 00:06:46.880
- But then we ignored it.
+00:09:19.880 --> 00:09:25.880
+ So now let's run this one, it's going to work, right?
 
-00:06:46.880 --> 00:06:51.220
- And then up here, we'll find a from somewhere.
+00:09:25.880 --> 00:09:27.160
+ So it does work.
 
-00:06:51.220 --> 00:06:52.680
- Let's find a from.
+00:09:27.160 --> 00:09:32.800
+ And now what's happening is this one here from Yada is being skipped, right?
 
-00:06:52.680 --> 00:07:04.440
- It comes-- oh, no, I just ignore, ignore.
+00:09:32.800 --> 00:09:39.160
+ Now if there are three words and
 
-00:07:04.440 --> 00:07:13.240
- I've got too much debug print.
+00:09:39.160 --> 00:09:44.880
+ I run it again, then we're going to see that and we're going to see the date.
 
-00:07:13.240 --> 00:07:14.240
- I can't find it.
+00:09:45.880 --> 00:09:50.160
+ Clear it, run, there we go.
 
-00:07:14.240 --> 00:07:22.440
- Here, I'll just hunt for from with find.
+00:09:50.160 --> 00:09:52.640
+ Well, let me show you another thing we can do here.
 
-00:07:22.440 --> 00:07:24.040
- OK, so there we go.
+00:09:52.640 --> 00:09:55.600
+ Paging means to pause, so we'll run it.
 
-00:07:24.040 --> 00:07:24.960
- There it's from.
+00:09:55.600 --> 00:10:00.840
+ So we can see that it says Saturday, ZZZ, then Friday, Friday, Friday, Friday, Friday.
 
-00:07:24.960 --> 00:07:26.360
- And we print the thing out.
+00:10:00.840 --> 00:10:05.560
+ And I'll just type Q here to get out of it, okay?
 
-00:07:26.360 --> 00:07:29.880
- So we're getting a lot of extra stuff.
+00:10:05.560 --> 00:10:09.240
+ So that's better, okay?
 
-00:07:29.880 --> 00:07:32.480
- So I'm going to comment out some of these debugs.
+00:10:11.240 --> 00:10:16.120
+ And so that is a way to protect, let me move this down a little bit.
 
-00:07:32.480 --> 00:07:37.760
- And I'm actually just going to get rid of this whole skipping
+00:10:16.120 --> 00:10:20.480
+ That is a way to protect this fact that we're about to use a sub two.
 
-00:07:37.760 --> 00:07:38.420
- of the blank line.
+00:10:20.480 --> 00:10:26.640
+ So we better make sure that the words are less than three.
 
-00:07:38.420 --> 00:07:39.800
- I'm going to do it with the words.
+00:10:26.640 --> 00:10:31.440
+ Now another way to do this is to combine these with an or, okay?
 
-00:07:39.800 --> 00:07:42.440
- I'm going to go back to the guardian we had before.
+00:10:31.440 --> 00:10:35.680
+ So I'm going to take this if statement, if len words is less than three.
 
-00:07:49.320 --> 00:07:53.720
- If the number of words that we got, len of words,
+00:10:37.600 --> 00:10:42.040
+ We can put it on the second if statement and then, oops, what's going on here?
 
-00:07:53.720 --> 00:07:59.720
- is less than 1, continue.
+00:10:42.040 --> 00:10:45.800
+ I need to quit out of this, there we go.
 
-00:07:59.720 --> 00:08:01.820
- OK, so now this is going to be a working program.
+00:10:45.800 --> 00:10:47.820
+ If len words is less than three or.
 
-00:08:01.820 --> 00:08:10.160
- Oops, I've got to take another print statement out.
+00:10:47.820 --> 00:10:55.960
+ Or, then I can delete this.
 
-00:08:10.160 --> 00:08:11.940
- Got to take another print statement out.
+00:10:55.960 --> 00:11:02.560
+ So now I have if len words is less than three or
 
-00:08:11.940 --> 00:08:13.480
- We sort of know what we're doing here.
+00:11:02.560 --> 00:11:07.120
+ words sub zero is not equal to from, I'm doing this in an order.
 
-00:08:13.480 --> 00:08:19.160
- OK, so this looks like a pretty safe thing.
+00:11:07.120 --> 00:11:14.200
+ Because the way the or resolves is if len words less than three is true,
 
-00:08:19.160 --> 00:08:22.640
- This guardian is protecting this dangerous.
+00:11:14.200 --> 00:11:16.680
+ it doesn't evaluate the second half.
 
-00:08:22.640 --> 00:08:24.220
- I'll get rid of that one too.
+00:11:16.680 --> 00:11:22.560
+ This is a very precise definition of the Python language.
 
-00:08:24.220 --> 00:08:27.240
- This is the word that was our traceback.
+00:11:22.560 --> 00:11:25.200
+ So words less than three is evaluated.
 
-00:08:27.240 --> 00:08:29.640
- And nothing else in this thing changed from when we started,
+00:11:25.200 --> 00:11:33.000
+ And if len words less than three is false, then the second part is evaluated, okay?
 
-00:08:29.640 --> 00:08:31.800
- except we've added this little guardian.
+00:11:33.000 --> 00:11:38.200
+ But words less than three means it's true and it doesn't even check the second one.
 
-00:08:31.800 --> 00:08:34.000
- Now the interesting thing is, if it comes through here
+00:11:38.200 --> 00:11:44.720
+ So that is collapsing a guardian pattern into one if.
 
-00:08:34.000 --> 00:08:36.200
- and prints word sub 2, what happens
+00:11:44.720 --> 00:11:48.560
+ I'm going to turn off paging, I'm going to write clear, and I'm going to run it.
 
-00:08:36.200 --> 00:08:41.240
- if somehow we find a line that has from as its first word,
+00:11:48.560 --> 00:11:49.840
+ And so it works.
 
-00:08:41.240 --> 00:08:43.840
- and there's only one word on, this is going to blow up.
+00:11:49.840 --> 00:11:56.960
+ And my little introduced weird line that I added from yada zzz that is working.
 
-00:08:43.840 --> 00:08:45.840
- So we can make our guardian a little stronger.
+00:11:56.960 --> 00:12:01.000
+ And I'll just take that line out so I have my file back the way it was.
 
-00:08:48.960 --> 00:08:50.920
- And we can say, you know what, we're
+00:12:01.000 --> 00:12:08.720
+ So now I can clear it, and I can run it again, and it gives me the correct out.
 
-00:08:50.920 --> 00:08:53.560
- going to skip this line if it doesn't have three words in it.
+00:12:08.720 --> 00:12:14.000
+ So I hope that you found this little section from the debugging and
 
-00:08:53.560 --> 00:08:55.540
- So it has to have at least three words.
+00:12:14.000 --> 00:12:15.120
+ how debugging happens.
 
-00:08:55.540 --> 00:08:57.960
- And if we see less than three words, we're going to skip it.
+00:12:15.120 --> 00:12:23.280
+ So I cover this in the book, but I want you to see it happen live in front of you.
 
-00:08:57.960 --> 00:09:02.360
- And that just makes the guardian a bit stronger.
+00:12:23.280 --> 00:12:27.800
+ So you see how debugging is an iterative process that goes round and round.
 
-00:09:02.360 --> 00:09:04.520
- And so the program works safely.
+00:12:27.800 --> 00:12:33.480
+ So again, I hope you found this Python for everybody debugging walkthrough helpful.
 
-00:09:04.520 --> 00:09:06.760
- And you see these things where sometimes you
-
-00:09:06.760 --> 00:09:10.000
- want to check to see reasonable, that your assumptions
-
-00:09:10.000 --> 00:09:11.960
- about the data are reasonable and skip things
-
-00:09:11.960 --> 00:09:14.960
- where the data is not reasonable.
-
-00:09:14.960 --> 00:09:16.720
- So that's one guardian pattern.
-
-00:09:16.720 --> 00:09:19.040
- Let me show you a slightly different way to do this.
-
-00:09:19.040 --> 00:09:21.080
- And this is with an or statement.
-
-00:09:21.080 --> 00:09:24.640
- So I'm going to take this code, copy that,
-
-00:09:24.640 --> 00:09:27.240
- and put it here with or.
-
-00:09:27.240 --> 00:09:29.840
- Get rid of all this stuff.
-
-00:09:29.840 --> 00:09:35.200
- This is the guardian in a compound statement.
-
-00:09:35.200 --> 00:09:43.360
- So what we're saying is if there are less than three words
-
-00:09:43.360 --> 00:09:49.020
- on the line or if the first word is not from, continue.
-
-00:09:49.020 --> 00:09:52.120
- Now, we're doing this in order because the way it works
-
-00:09:52.120 --> 00:09:56.000
- is or is true if either that's true or this is true.
-
-00:09:56.000 --> 00:09:59.120
- But if it knows that this is true,
-
-00:09:59.120 --> 00:10:00.800
- then it doesn't bother checking this.
-
-00:10:00.800 --> 00:10:02.920
- And the checking of this is what blows up,
-
-00:10:02.920 --> 00:10:04.680
- what causes the traceback.
-
-00:10:04.680 --> 00:10:06.880
- So if we flip this order, it would fail.
-
-00:10:06.880 --> 00:10:09.400
- If we do it in this order, it will work.
-
-00:10:09.400 --> 00:10:13.320
- So let's do this one right.
-
-00:10:13.320 --> 00:10:14.440
- It works.
-
-00:10:14.440 --> 00:10:22.520
- But if I get this backwards, it's
-
-00:10:22.520 --> 00:10:25.560
- going to check this before it checks this.
-
-00:10:25.560 --> 00:10:29.720
- And we're going to go back to failing again.
-
-00:10:29.720 --> 00:10:32.320
- So you've got to get the order of these things right.
-
-00:10:32.320 --> 00:10:39.160
- The guardian comes before in the or.
-
-00:10:39.160 --> 00:10:40.800
- The guardian comes before.
-
-00:10:40.800 --> 00:10:43.320
- And if this is true, then it doesn't check this.
-
-00:10:43.320 --> 00:10:45.680
- This is called short-circuit evaluation,
-
-00:10:45.680 --> 00:10:47.800
- where it knows that as long as this part's true,
-
-00:10:47.800 --> 00:10:50.800
- it doesn't evaluate this second part.
-
-00:10:50.800 --> 00:10:54.840
- And so now we have a guardian in a compound statement.
-
-00:10:54.840 --> 00:10:56.640
- You'll see this a lot.
-
-00:10:56.640 --> 00:10:59.600
- Sometimes if it's more complex, you do it in multiple statements
-
-00:10:59.600 --> 00:11:03.040
- or you fall through, check for sanity, check for sanity,
-
-00:11:03.040 --> 00:11:06.500
- and only run the code.
-
-00:11:06.500 --> 00:11:10.280
- So I hope that that was useful to you,
-
-00:11:10.280 --> 00:11:12.840
- looking a little bit about how to debug where you don't just
-
-00:11:12.840 --> 00:11:16.080
- start chopping on the line that had the problem.
-
-00:11:16.080 --> 00:11:17.840
- It's not always that line, because we never
-
-00:11:17.840 --> 00:11:18.920
- did change that line.
-
-00:11:18.920 --> 00:11:20.960
- Although we did change it a little bit at the end.
-
-00:11:20.960 --> 00:11:22.200
- We added this guardian here.
-
-00:11:22.200 --> 00:11:24.640
- But we also fixed it without it.
-
-00:11:24.640 --> 00:11:26.240
- Sometimes you add some print statements
-
-00:11:26.240 --> 00:11:28.200
- to figure out what's going on before you just
-
-00:11:28.200 --> 00:11:30.360
- start chopping on that line.
-
-00:11:30.360 --> 00:11:32.920
- So again, I hope this helps.
-
-00:11:32.920 --> 00:11:34.480
- Thanks.
+00:12:33.480 --> 00:12:33.980
+ Cheers.
 

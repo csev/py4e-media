@@ -1,443 +1,317 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.600
- Hello and welcome to yet another demonstration coding exercise.
+00:00:00.000 --> 00:00:06.000
+ Hello everybody, and welcome to another code walkthrough for Python for Everybody.
 
-00:00:13.600 --> 00:00:19.280
- This time we're in chapter 10 and we are going to talk about tuples.
+00:00:06.000 --> 00:00:10.000
+ In this walkthrough, we are up to chapter 10, and it's tuples.
 
-00:00:19.280 --> 00:00:26.800
- So if you watched the chapter 9 exercise, I have in this folder that's in my desktop
+00:00:10.000 --> 00:00:14.000
+ And the tuple chapter is pretty short, because tuples and lists are very, very similar.
 
-00:00:26.800 --> 00:00:36.160
- Py3, exercise 0901, I'm just going to make a copy of this file, I'm going to say copy
+00:00:14.000 --> 00:00:21.000
+ And that is, the difference between them is what this chapter really focuses on.
 
-00:00:36.160 --> 00:00:43.160
- that exercise 0901, let's just call this one exercise10.py.
+00:00:21.000 --> 00:00:26.000
+ So, we're going to work on tuples, and we're going to play with sorting from a dictionary.
 
-00:00:43.160 --> 00:00:49.200
- And so now I can just edit exercise 10 because most of what we're going to do in this sorting
+00:00:26.000 --> 00:00:36.000
+ So, if you remember, our last walkthrough was to work through the chapter 1 and kind of chapter 9 example to read words.
 
-00:00:49.200 --> 00:00:54.120
- exercise, because what we're going to do now is we're not looking for the single largest,
+00:00:36.000 --> 00:00:40.000
+ Let's go back to the clown data. Well, let's make a new one.
 
-00:00:54.120 --> 00:00:57.400
- we're going to look for the top five.
+00:00:40.000 --> 00:00:50.000
+ Let's make chapter.py. We'll go from chapter 1 to chapter 10.
 
-00:00:57.400 --> 00:01:01.120
- And we can do it many ways, but sorting is probably the quickest.
+00:00:50.000 --> 00:00:56.000
+ Let's cut and paste this stuff. Let's go to chapter 10 and get rid of that.
 
-00:01:01.120 --> 00:01:08.440
- So now I'll just run it just for my own sanity, exercise 10 and the 7.
+00:00:56.000 --> 00:01:06.000
+ Go back to clown. And then run the code.
 
-00:01:08.440 --> 00:01:24.960
- So now we're going to change, find the top 10 words, let's just do top 5, top 5 words
+00:01:06.000 --> 00:01:11.000
+ Now, you'll notice something that I type the code and then I hit run.
 
-00:01:24.960 --> 00:01:29.440
- by frequency.
+00:01:11.000 --> 00:01:17.000
+ Because this is really just a web page and it's storing in the browser, it actually is autosaving.
 
-00:01:29.440 --> 00:01:33.820
- And so let's do this.
+00:01:17.000 --> 00:01:20.000
+ So, as soon as I leave, it's autosaved it.
 
-00:01:33.820 --> 00:01:39.800
- We talked about this function called sorted, which iterates through collections and shows
+00:01:20.000 --> 00:01:24.000
+ It's really inexpensive and it's not living on your disk drive.
 
-00:01:39.800 --> 00:01:42.080
- you things that are sorted.
+00:01:24.000 --> 00:01:28.000
+ So, it's not autosaving to disk, it's autosaving into your browser.
 
-00:01:42.080 --> 00:01:50.720
- So let's just start by saying print sorted many.
+00:01:28.000 --> 00:01:31.000
+ Okay. So, you see that that was our max.
 
-00:01:50.720 --> 00:02:01.200
- Let me start by, I'll print many and then I'll print a sorted version of many, right?
+00:01:31.000 --> 00:01:35.000
+ So, what I'm going to do is I'm going to print the counts and I'm going to get rid of this stuff at the bottom.
 
-00:02:01.200 --> 00:02:02.440
- There we go.
+00:01:35.000 --> 00:01:41.000
+ Because we're going to sort this in reverse frequency order.
 
-00:02:02.440 --> 00:02:08.040
- So let's go ahead and run this and just do clown.
+00:01:41.000 --> 00:01:44.000
+ So, let's go back to just seeing the counts.
 
-00:02:08.040 --> 00:02:18.640
- So the dictionary key value pairs is the dictionary, but the sorted only is sorting the keys.
+00:01:44.000 --> 00:01:49.000
+ This is a dictionary with a key of the seven, clown two, ran two.
 
-00:02:18.640 --> 00:02:27.200
- So in a sense, when you pass a dictionary into sorted, it gets a list of the keys and
+00:01:49.000 --> 00:01:57.000
+ Now, this dictionary is in the order of the insertion of the keys.
 
-00:02:27.200 --> 00:02:28.640
- it sorts those keys.
+00:01:57.000 --> 00:02:01.000
+ So, but then I can get the key value pairs.
 
-00:02:28.640 --> 00:02:35.960
- So these are indeed in alphabetical order, but they've lost their numbers, right?
+00:02:01.000 --> 00:02:08.000
+ Well, no, first let's use sorted to sort the dictionary.
 
-00:02:35.960 --> 00:02:39.160
- And we actually don't really want them in alphabetical order.
+00:02:08.000 --> 00:02:11.000
+ And so, let's run that.
 
-00:02:39.160 --> 00:02:40.800
- We want them in key order.
+00:02:11.000 --> 00:02:18.000
+ And this is really weird because sorted takes in effect a list.
 
-00:02:40.800 --> 00:02:46.840
- We want the top five of these numbers, but then we want to go back to the words, okay?
+00:02:18.000 --> 00:02:23.000
+ And when you turn a dictionary into a list, it shows you the keys.
 
-00:02:46.840 --> 00:02:53.800
- So that recalls that if you just wrote a for loop and iterated through the dictionary,
+00:02:23.000 --> 00:02:31.000
+ So, I can say this, print list counts.
 
-00:02:53.800 --> 00:02:54.800
- you iterate through the keys.
+00:02:31.000 --> 00:02:35.000
+ I'll put this second actually.
 
-00:02:54.800 --> 00:02:58.300
- And actually a lot of times that works okay.
+00:02:35.000 --> 00:02:42.000
+ So, we'll print a list, then we'll print the sorted list.
 
-00:02:58.300 --> 00:03:02.360
- So that's not going to work, okay?
+00:02:42.000 --> 00:02:54.000
+ So, this is the dictionary, the clown ran two, then the list is just the keys of the dictionary.
 
-00:03:02.360 --> 00:03:08.360
- So the thing we're going to want to do is we're going to want to basically create something that
+00:02:54.000 --> 00:02:56.000
+ And the sorted is just sorting it.
 
-00:03:08.360 --> 00:03:12.680
- we can sort that's going to sort by these numbers.
+00:02:56.000 --> 00:03:05.000
+ Kind of like you say list count dot keys, because that's a method in count that shows a dictionary's keys.
 
-00:03:12.680 --> 00:03:23.960
- And so if we take a look at the items, we can iterate through a set of tuples.
+00:03:05.000 --> 00:03:16.000
+ Okay, and then I can also, if I want, you can see the values.
 
-00:03:23.960 --> 00:03:29.060
- Well, let's just say many.items here, okay?
+00:03:16.000 --> 00:03:18.000
+ So, the values, there they are.
 
-00:03:29.060 --> 00:03:31.120
- And then we'll do a sorted on many.items.
+00:03:18.000 --> 00:03:33.000
+ And then there is this thing which we're about to use, list, I mean, count items.
 
-00:03:31.120 --> 00:03:37.240
- And what that does is that gives us a list of tuples, which are key value pairs.
+00:03:33.000 --> 00:03:38.000
+ Counts dot items, typographical there.
 
-00:03:37.240 --> 00:03:39.640
- And now the tuples are going to get sorted.
+00:03:38.000 --> 00:03:47.000
+ And items is basically a list that is the key value pairs in the same order in the dictionary, but not sorted.
 
-00:03:39.640 --> 00:03:48.280
- So let's just run it again, oops, dx10.py.
+00:03:47.000 --> 00:03:58.000
+ So, if we sort counts dot items, that will sort, but it's sorted by key order and I want to sort it by value order.
 
-00:03:48.280 --> 00:03:55.960
- So if we look at this, the items gives us back not a list of keys,
+00:03:58.000 --> 00:04:05.000
+ So, what we have to do is we have to flip these around, flip these backwards so the item has one comma fell.
 
-00:03:55.960 --> 00:03:59.920
- but a list of key value pairs in the form of a two tuple.
+00:04:05.000 --> 00:04:07.000
+ And there's a lot of ways to do this.
 
-00:03:59.920 --> 00:04:06.320
- So this little parentheses of 7 is a two tuple.
+00:04:07.000 --> 00:04:10.000
+ If you like AI, go ask it.
 
-00:04:06.320 --> 00:04:11.080
- And items gives us all of the key value pairs in a pair of tuples.
+00:04:10.000 --> 00:04:15.000
+ But I'm going to go through sort of the simplest way to do it, but it's a little iffy.
 
-00:04:11.080 --> 00:04:17.240
- And now what's happened is when we say sorted, well,
+00:04:15.000 --> 00:04:17.000
+ It means little, not iffy.
 
-00:04:17.240 --> 00:04:22.240
- they're in alphabetical order, clown, tent, the.
+00:04:17.000 --> 00:04:26.000
+ It's not the fanciest way to do it, it's not the quickest way to do it, but it's probably the most obvious, simple way to do it.
 
-00:04:22.240 --> 00:04:27.000
- So the sorted works now, and we didn't lose the values,
+00:04:26.000 --> 00:04:41.000
+ So, for, and then word comma count, and that's a tuple in counts items.
 
-00:04:27.000 --> 00:04:29.960
- except that it's sorting on the wrong thing.
+00:04:41.000 --> 00:04:45.000
+ So, I'm going to get rid of a lot of this stuff.
 
-00:04:29.960 --> 00:04:32.360
- It's sorting on the keys, not the values.
+00:04:45.000 --> 00:04:46.000
+ No sorting.
 
-00:04:32.360 --> 00:04:36.680
- So there's lots of ways to do this.
+00:04:46.000 --> 00:04:54.000
+ And then I'm going to just print word comma count.
 
-00:04:36.680 --> 00:04:39.720
- And this is not the quickest, but we're going to do it anyway.
+00:04:54.000 --> 00:04:56.000
+ So, let's run that one.
 
-00:04:39.720 --> 00:04:46.360
- We're going to say for k,v in many.items.
+00:04:56.000 --> 00:04:57.000
+ Let's go to screen.
 
-00:04:48.200 --> 00:04:50.640
- And then what we're going to do is we're going to make a new dictionary,
+00:04:57.000 --> 00:04:58.000
+ Run that one.
 
-00:04:50.640 --> 00:04:51.480
- we'll call this temp.
+00:04:58.000 --> 00:05:01.000
+ So, that is just going through this in order.
 
-00:04:51.480 --> 00:05:03.360
- And what I'm doing is I'm going to make a new tuple.
+00:05:01.000 --> 00:05:06.000
+ The items becomes a list of key value pairs of tuples.
 
-00:05:03.360 --> 00:05:11.040
- Tuple equals parentheses, v,k, I'll print that.
+00:05:06.000 --> 00:05:10.000
+ So, what I'm going to do is I'm going to append make new tuples.
 
-00:05:16.960 --> 00:05:23.560
- So let's just print many.items, and then we're going to loop through it
+00:05:10.000 --> 00:05:15.000
+ So, it turns out that I can make this into a tuple.
 
-00:05:23.560 --> 00:05:27.240
- in dictionary order, and then make reverse tuples.
+00:05:15.000 --> 00:05:22.000
+ WD count by putting another parenthesis.
 
-00:05:27.240 --> 00:05:35.880
- Okay, so now what we did is we looped through this, in a sense, items.
+00:05:22.000 --> 00:05:23.000
+ Whoops, come back.
 
-00:05:35.880 --> 00:05:39.000
- Yeah, many.items, which is what we just printed out here.
+00:05:23.000 --> 00:05:27.000
+ So, now what I'm printing is a two tuple, which is the and seven.
 
-00:05:39.000 --> 00:05:42.120
- We looped through this, but then we're making a new tuple,
+00:05:27.000 --> 00:05:31.000
+ But look what happens when I switch the order.
 
-00:05:42.120 --> 00:05:43.360
- which is simply reversed.
+00:05:31.000 --> 00:05:38.000
+ So, now I have a tuple, except the count is first.
 
-00:05:43.360 --> 00:05:47.160
- Now, when tuples are compared, as we talked about in the lecture,
+00:05:38.000 --> 00:05:40.000
+ Let's clear it and run it again.
 
-00:05:47.160 --> 00:05:49.800
- the first item in the tuple kind of takes precedence, and
+00:05:40.000 --> 00:05:42.000
+ Okay, so now you see the count.
 
-00:05:49.800 --> 00:05:53.880
- then the more than there's ties, like one, one, one, then the second one.
+00:05:42.000 --> 00:05:44.000
+ It's in the same order.
 
-00:05:53.880 --> 00:05:56.480
- So these ones that were tied, that all have one,
+00:05:44.000 --> 00:05:47.000
+ Okay, it's in the same order.
 
-00:05:56.480 --> 00:06:03.480
- they will actually be sorted in alphabetical order on the second key, okay?
+00:05:47.000 --> 00:05:52.000
+ Now what happens if I say, well, no.
 
-00:06:03.480 --> 00:06:08.320
- And so now what I'm going to do is I'm also going to make a new list.
+00:05:52.000 --> 00:05:59.000
+ So, what I'm going to do is I'm going to make a new list.
 
-00:06:08.320 --> 00:06:15.560
- Oops, I'm going to make a new list.
+00:05:59.000 --> 00:06:06.000
+ And then I am going to lst.append.
 
-00:06:15.560 --> 00:06:24.080
- And then I am going to do newlist.append top.
+00:06:06.000 --> 00:06:14.000
+ And then I actually have to put the tuple in there like this, an internal tuple.
 
-00:06:24.080 --> 00:06:28.320
- And then I'm going to print out newlist.
+00:06:14.000 --> 00:06:17.000
+ So, oops, I need another parenthesis there.
 
-00:06:28.320 --> 00:06:31.480
- So I'm going to print it, and so all we're going to end up,
+00:06:17.000 --> 00:06:24.000
+ So, the inside of this parenthesis count comma WD, well, that is a tuple.
 
-00:06:31.480 --> 00:06:35.160
- it'll look pretty much the same if I got it all right, of course.
+00:06:24.000 --> 00:06:38.000
+ Single tuple, and we're appending that to our list, and then I'm going to print the list when it's done.
 
-00:06:35.160 --> 00:06:44.400
- Yeah, so we've got the old list which is the seven clown two ran two after one.
+00:06:38.000 --> 00:06:42.000
+ Okay, we'll run it once with the print statement in.
 
-00:06:44.400 --> 00:06:48.760
- And now we got the new list that is seven the two clown.
+00:06:42.000 --> 00:06:44.000
+ Now let's clear it.
 
-00:06:48.760 --> 00:06:52.720
- It's exactly the same key value association.
+00:06:44.000 --> 00:06:47.000
+ Let's make it big.
 
-00:06:52.720 --> 00:07:00.840
- But now look what happens when I sort that, it has sorted newlist.
+00:06:47.000 --> 00:06:49.000
+ Oh, I got a typo.
 
-00:07:00.840 --> 00:07:05.080
- And because the rules of lists and tuples and how tuples get compared,
+00:06:49.000 --> 00:06:51.000
+ Do I mean list?
 
-00:07:05.080 --> 00:07:12.960
- you're going to see that I have basically sorted it based on the key value pair.
+00:06:51.000 --> 00:06:54.000
+ Let's go back. What did I do here?
 
-00:07:12.960 --> 00:07:16.680
- One after all the ones, came first.
+00:06:54.000 --> 00:06:58.000
+ Oh, no, I meant list.
 
-00:07:16.680 --> 00:07:20.920
- And then the highest number is the sevens and then the threes.
+00:06:58.000 --> 00:07:02.000
+ Okay, let's run it and take a look at this.
 
-00:07:20.920 --> 00:07:24.920
- And recall when I said there was a tie with these comparing tuples,
+00:07:02.000 --> 00:07:07.000
+ So, we see a situation where we have the dictionary, then we flip them.
 
-00:07:24.920 --> 00:07:26.520
- then they would be in alphabetical order.
+00:07:07.000 --> 00:07:13.000
+ And now I have something that I think will sort correctly because now I got value comma key.
 
-00:07:26.520 --> 00:07:29.440
- So that's why one after is before one down.
+00:07:13.000 --> 00:07:27.000
+ And so now I can, let's clear this, and I can go back and I can say sorted list parenthesis.
 
-00:07:29.440 --> 00:07:34.520
- That's not just random, it literally is looking at the second piece of the tuple
+00:07:27.000 --> 00:07:29.000
+ So, that will take that list.
 
-00:07:34.520 --> 00:07:38.680
- if the first one matches and that's how it sorts.
+00:07:29.000 --> 00:07:33.000
+ Well, let's print it before we sort it.
 
-00:07:38.680 --> 00:07:43.040
- Now the problem is, is that I really am looking for the top five.
+00:07:33.000 --> 00:07:42.000
+ I've got to get my indent right.
 
-00:07:43.040 --> 00:07:48.800
- And so I could maybe print out the last five, but I could just say, hey there sorted.
+00:07:42.000 --> 00:07:48.000
+ Let's print the list.
 
-00:07:48.800 --> 00:07:53.720
- I would like you to go backwards.
+00:07:48.000 --> 00:07:50.000
+ And then print it sorted.
 
-00:07:53.720 --> 00:07:56.600
- Reverse equals true.
+00:07:50.000 --> 00:07:53.000
+ That way it'll be kind of obvious what's going on.
 
-00:07:56.600 --> 00:08:04.800
- And now if I run it again, you will see that I told it to sort from high to low.
+00:07:53.000 --> 00:07:58.000
+ Let's take this print statement out.
 
-00:08:04.800 --> 00:08:09.520
- And so seven thought is first, three car is second, three and a second.
+00:07:58.000 --> 00:08:01.000
+ Let's clear the screen, run it again.
 
-00:08:09.520 --> 00:08:12.440
- And you can kind of see the weird thing about the ties,
+00:08:01.000 --> 00:08:04.000
+ So, now we have the dictionary, print counts.
 
-00:08:12.440 --> 00:08:14.600
- which we're not going to worry too much about.
+00:08:04.000 --> 00:08:30.000
+ We have the list appended tuples in reverse order, and then we have the flipped tuples in a list that are now sorted.
 
-00:08:14.600 --> 00:08:20.080
- But three car comes before three and, because three and three are tied.
+00:08:30.000 --> 00:08:37.000
+ So, what we've done is we've sorted in reverse order, so the 7, 3, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1.
 
-00:08:20.080 --> 00:08:22.960
- And car is reversed.
+00:08:37.000 --> 00:08:38.000
+ So, there we go.
 
-00:08:22.960 --> 00:08:25.400
- We're not looking for the smallest, we're looking for the largest.
+00:08:38.000 --> 00:08:41.000
+ So, we have now sorted that.
 
-00:08:25.400 --> 00:08:29.320
- And that's why three car comes before three and.
+00:08:41.000 --> 00:08:47.000
+ Now, I can put that in a variable.
 
-00:08:29.320 --> 00:08:33.000
- So now that is sorted, okay?
+00:08:47.000 --> 00:08:54.000
+ Result equals sorted list, reverse equals true, then I can print result.
 
-00:08:33.000 --> 00:08:41.240
- So now what I'm going to do is, I'm going to not print new list anymore.
+00:08:54.000 --> 00:08:59.000
+ And then I can print.
 
-00:08:41.240 --> 00:08:43.360
- I'm not going to print many dot items.
+00:08:59.000 --> 00:09:17.000
+ So, if I want to then just print, say, the first 5, I can print the first 5.
 
-00:08:43.360 --> 00:08:48.040
- I'm actually going to take and say, cool equals
+00:09:17.000 --> 00:09:19.000
+ There's the first 5.
 
-00:08:53.160 --> 00:08:55.960
- sorted new list, true.
+00:09:19.000 --> 00:09:29.000
+ So, the key trick in this whole thing was making a new list with the value and the key flipped.
 
-00:08:55.960 --> 00:09:00.880
- I'll print cool, oops, I'll just run it again really quick.
+00:09:29.000 --> 00:09:40.000
+ So, I had an original, had a new list, and I sorted it, and I sorted in reverse order, and then I get my sorted by frequencies.
 
-00:09:00.880 --> 00:09:04.600
- So we sort of see that the only thing we've got there in cool
+00:09:40.000 --> 00:09:41.000
+ Okay.
 
-00:09:04.600 --> 00:09:08.440
- is the correctly sorted things that we want.
+00:09:41.000 --> 00:09:47.000
+ So, I hope that that helps you see some of the tuples, et cetera, et cetera, et cetera.
 
-00:09:08.440 --> 00:09:12.320
- So now what I want to do is I want to write a loop through cool
-
-00:09:12.320 --> 00:09:16.240
- that prints out the first five of these two tuples.
-
-00:09:16.240 --> 00:09:28.000
- So I'm going to say for, V comma K because they're reversed.
-
-00:09:28.000 --> 00:09:38.120
- In cool, starting at zero up to but not including five, first five.
-
-00:09:38.120 --> 00:09:43.960
- And then I'm going to say print, print K comma V.
-
-00:09:43.960 --> 00:09:46.800
- So since cool is a list of tuples,
-
-00:09:46.800 --> 00:09:54.360
- the iteration is going to go through each tuple, seven the, three car, three and.
-
-00:09:54.360 --> 00:10:00.000
- And I've got V comma K in a very specific order because in those tuples we're
-
-00:10:00.000 --> 00:10:03.200
- looping through, the value is first and the key is second.
-
-00:10:03.200 --> 00:10:06.880
- And then all I have to do is print them out.
-
-00:10:06.880 --> 00:10:10.320
- I made a typo there, it's supposed to be a colon.
-
-00:10:10.320 --> 00:10:12.440
- I print them out in the flipped order.
-
-00:10:12.440 --> 00:10:18.240
- But I'm seeing the first five sorted by value and printed out, okay?
-
-00:10:18.240 --> 00:10:28.960
- I'm guessing I forgot to save my file again because I'm like,
-
-00:10:28.960 --> 00:10:32.480
- I was expecting much more excitement than that.
-
-00:10:32.480 --> 00:10:34.800
- Yeah, so here we go.
-
-00:10:34.800 --> 00:10:38.280
- So we're iterating through the first five items of this list.
-
-00:10:42.000 --> 00:10:45.080
- There are the first five items of the list and yes, there's clown too.
-
-00:10:45.080 --> 00:10:49.440
- And we're not going to worry too much about that for now.
-
-00:10:49.440 --> 00:10:51.400
- But we're also flipping them at the same time.
-
-00:10:51.400 --> 00:10:53.720
- And so that's the output that I really want.
-
-00:10:53.720 --> 00:10:56.880
- So I think at this point, I can delete this line and
-
-00:10:56.880 --> 00:11:00.400
- get the output that I, tell me what you want, what you really, really want.
-
-00:11:00.400 --> 00:11:06.800
- I want my clown.text, the five most common words and their numbers.
-
-00:11:09.080 --> 00:11:14.360
- And in a sleight of hand magic trick, I can do the same thing for
-
-00:11:14.360 --> 00:11:19.680
- the intro of the book, cuz once you get the code going,
-
-00:11:19.680 --> 00:11:27.400
- Python really does not care how big the thing is.
-
-00:11:27.400 --> 00:11:34.960
- [SOUND] So those 226, 2 is 204, A, and away we go.
-
-00:11:34.960 --> 00:11:40.640
- So not too bad, a little bit to go through, just make sure you look at each line.
-
-00:11:40.640 --> 00:11:45.520
- And that's why I produce these videos where I put in one line at a time.
-
-00:11:45.520 --> 00:11:49.000
- Rather than you somehow look at this whole thing and you think,
-
-00:11:49.000 --> 00:11:51.480
- he says give me the top five words.
-
-00:11:51.480 --> 00:11:56.240
- And somehow your brain is supposed to just like whoosh this thing out.
-
-00:11:56.240 --> 00:12:01.160
- Like an artificial intelligence, right?
-
-00:12:01.160 --> 00:12:04.920
- And so I am not like artificial intelligence.
-
-00:12:04.920 --> 00:12:08.160
- I'm just plain old fashioned intelligence.
-
-00:12:08.160 --> 00:12:14.240
- And so I have to build these things one at a time, one piece at a time.
-
-00:12:14.240 --> 00:12:18.440
- And I still build it one piece at a time.
-
-00:12:18.440 --> 00:12:23.120
- I might ask artificial intelligence for help on this one and take the solution.
-
-00:12:23.120 --> 00:12:25.800
- But I just don't trust their solution sometimes.
-
-00:12:25.800 --> 00:12:29.840
- But be that as it may, I hope this was helpful to you and
-
-00:12:29.840 --> 00:12:33.240
- helped you understand dictionaries sorting and tuples.
-
-00:12:33.240 --> 00:12:43.240
- [MUSIC]
+00:09:47.000 --> 00:09:51.080
+ Cheers. Thanks for listening.
 
