@@ -1,4 +1,5 @@
 course_hint: Python for Everybody, PY4E, Python, Dr. Chuck, Chuck Severance
+caption_cleanup: caption-cleanup.txt
 collection: PY4E
 course_root: /Users/csev/htdocs/py4e
 media_root: /Users/csev/Desktop/teach/py4e-media
@@ -2025,9 +2026,9 @@ entries:
     logical_key: 02_Expressions_02_Expressions_Q_EX_02_02
     youtube_id: _b-nVJrl02M
     title: 'Worked Exercise: 2.2 (3:25)'
-    title_ai: 'PY 02 03 Python Input and Welcome Program (3:25)'
+    title_ai: 'PY 02 03 Python Input and Output Basics (3:25)'
     tags: input, print, terminal, file, python, py4e, py4e-lecture
-    tags_ai: input function, print statements, user interaction, Python programming, course structure, py4e, py4e-lecture
+    tags_ai: input function, print statements, user interaction, Python programming, code walkthrough, py4e, py4e-lecture
     size: 26080854
     sha256: c4d98a38486f08bec2c50dd189906fcc7286d7fb75107643d6df667441ef11de
     md5: 3616b02a094d284ee971e11b42c2cf83
@@ -2041,7 +2042,7 @@ entries:
     ai_caption_sha256: 03c1fc7af5569b9d3b8d9f4ce618a6103c8cf6af5834a5b48cf7969472c596bb
     kaltura_id: null
     description_ai: |
-      This video demonstrates how to write a simple Python program that prompts a user for their name and welcomes them. The program uses the input function and basic print statements to interact with the user, following the structure of the Python for Everybody course.
+      This video demonstrates how to create a simple Python program that prompts a user for their name and then welcomes them. The example uses the input() function and basic print statements to show how programs interact with users in a real-world context.
     description: |
       This lecture covers exercise 2.2 from the Python for Everybody course, where the student writes a program that prompts for a user's name using the input function and prints a greeting.
 
