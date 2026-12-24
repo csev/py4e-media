@@ -4,12 +4,12 @@ WEBVTT
  So now we're going to take a look at how we deal with
 
 00:00:02.760 --> 00:00:04.680
- more than one table, multiple tables.
+ more than one table, multiple tables,
 
-00:00:04.680 --> 00:00:08.040
- 'Cause the real power of SQL and the power of database
+00:00:04.680 --> 00:00:08.000
+ because the real power of SQL and the power of database
 
-00:00:08.040 --> 00:00:10.160
+00:00:08.000 --> 00:00:10.160
  performance has to do with when you start connecting
 
 00:00:10.160 --> 00:00:11.000
@@ -21,11 +21,11 @@ WEBVTT
 00:00:12.760 --> 00:00:15.320
  it models data at the intersections between the row
 
-00:00:15.320 --> 00:00:16.300
- and the columns.
+00:00:15.320 --> 00:00:17.920
+ and the columns, and these intersections are
 
-00:00:16.300 --> 00:00:19.180
- And these intersections are the magical bits.
+00:00:17.920 --> 00:00:19.180
+ the magical bits.
 
 00:00:19.180 --> 00:00:24.040
  And so, breaking an application to use multiple tables
@@ -37,165 +37,147 @@ WEBVTT
  It takes a while.
 
 00:00:26.760 --> 00:00:29.640
- There are some simple basic things that you can learn
+ There are some simple, basic things that you can learn
 
-00:00:29.640 --> 00:00:30.920
- and will teach you here.
+00:00:29.640 --> 00:00:32.400
+ and will teach you here, and so it's not too hard
 
-00:00:30.920 --> 00:00:33.200
- And so it's not too hard to learn the basics,
+00:00:32.400 --> 00:00:35.680
+ to learn the basics, but then it's much more complex
 
-00:00:33.200 --> 00:00:37.880
- but then it's much more complex to be super skilled at it.
+00:00:35.680 --> 00:00:39.200
+ to be super skilled at it, and in general,
 
-00:00:37.880 --> 00:00:40.760
- And in general, advanced databases, in my mind,
+00:00:39.200 --> 00:00:42.840
+ advanced databases, in my mind, it's hard to teach
 
-00:00:40.760 --> 00:00:43.840
- it's hard to teach advanced databases,
+00:00:42.840 --> 00:00:45.480
+ advanced databases because they're always so
 
-00:00:43.840 --> 00:00:47.680
- because they're always so contextually grounded.
+00:00:45.480 --> 00:00:47.720
+ contextually grounded.
 
-00:00:47.680 --> 00:00:51.560
+00:00:47.720 --> 00:00:51.600
  You know, something like Twitter or Google,
 
-00:00:51.560 --> 00:00:53.680
+00:00:51.600 --> 00:00:53.720
  the databases are so specialized.
 
-00:00:53.680 --> 00:00:55.120
- By the time you make,
+00:00:53.720 --> 00:00:56.720
+ By the time you make, everyone can do small to medium-size
 
-00:00:55.120 --> 00:00:57.240
- everyone can do small to medium sized databases
+00:00:56.720 --> 00:00:59.440
+ databases using the basic techniques, but at some point,
 
-00:00:57.240 --> 00:00:58.600
- using the basic techniques,
+00:00:59.440 --> 00:01:01.840
+ once you escape medium-size databases,
 
-00:00:58.600 --> 00:01:01.820
- but at some point, once you escape medium sized databases,
+00:01:01.840 --> 00:01:04.240
+ you end up in these sort of narrow things and optimize
 
-00:01:01.820 --> 00:01:03.600
- you end up in these sort of narrow things
+00:01:04.240 --> 00:01:06.120
+ each database very separately.
 
-00:01:03.600 --> 00:01:06.080
- and optimize each database very separately.
+00:01:06.120 --> 00:01:08.920
+ And so I just tell people, you know, learn the basics
 
-00:01:06.080 --> 00:01:08.160
- And so I just tell people, you know,
+00:01:08.920 --> 00:01:11.240
+ really, really well, write programs,
 
-00:01:08.160 --> 00:01:10.320
- learn the basics really, really well,
+00:01:11.240 --> 00:01:13.400
+ and then go do real work.
 
-00:01:10.320 --> 00:01:13.360
- write programs and then go do real work.
-
-00:01:13.360 --> 00:01:18.280
+00:01:13.400 --> 00:01:18.320
  But database design is the act of figuring out
 
-00:01:18.280 --> 00:01:23.220
+00:01:18.320 --> 00:01:23.260
  the data that your application is going to want to store
 
-00:01:23.220 --> 00:01:25.260
+00:01:23.260 --> 00:01:25.300
  and spreading that across multiple tables.
 
-00:01:25.260 --> 00:01:26.480
+00:01:25.300 --> 00:01:26.520
  But we don't just do it randomly.
 
-00:01:26.480 --> 00:01:28.680
+00:01:26.520 --> 00:01:28.720
  We do it very much cleverly.
 
-00:01:28.680 --> 00:01:30.680
- And if you look at a data model,
+00:01:28.720 --> 00:01:31.800
+ And if you look at a data model, this is what it looks like.
 
-00:01:30.680 --> 00:01:31.720
- this is what it looks like.
-
-00:01:31.720 --> 00:01:34.360
+00:01:31.800 --> 00:01:34.400
  And what we're showing here in this data model
 
-00:01:34.360 --> 00:01:38.440
+00:01:34.400 --> 00:01:36.900
  is we are showing five tables,
 
-00:01:38.440 --> 00:01:41.240
+00:01:36.900 --> 00:01:41.400
  and this is a kind of a calendar kind of a system,
 
-00:01:41.240 --> 00:01:44.440
+00:01:41.400 --> 00:01:44.600
  and we're seeing the columns that are in each of the tables,
 
-00:01:44.440 --> 00:01:47.680
+00:01:44.600 --> 00:01:47.760
  and then we're seeing the relationships between the tables.
 
-00:01:47.680 --> 00:01:49.160
- And even in these relationships,
+00:01:47.760 --> 00:01:49.760
+ And even in these relationships, there's kind of
 
-00:01:49.160 --> 00:01:51.000
- there's kind of a little bit of code.
+00:01:49.760 --> 00:01:52.280
+ a little bit of code, and when you have an arrow
 
-00:01:51.000 --> 00:01:52.960
- And when you have an arrow that looks like that,
+00:01:52.280 --> 00:01:54.360
+ that looks like that, there's many of those to one,
 
-00:01:52.960 --> 00:01:54.300
- there's many of those to one,
+00:01:54.360 --> 00:01:57.880
+ and this is a many to one relationship.
 
-00:01:54.300 --> 00:01:57.800
- and this is a many-to-one relationship,
+00:01:57.880 --> 00:02:00.760
+ Many to one relationship, we'll talk all about that stuff.
 
-00:01:57.800 --> 00:01:58.760
- many-to-one relationship.
+00:02:00.760 --> 00:02:02.400
+ But if you go into an organization,
 
-00:01:58.760 --> 00:02:00.640
- We'll talk all about that stuff.
-
-00:02:00.640 --> 00:02:02.280
- But if you go into an organization
-
-00:02:02.280 --> 00:02:05.480
+00:02:02.400 --> 00:02:05.580
  and you have a really large and complex data application,
 
-00:02:05.480 --> 00:02:07.040
+00:02:05.580 --> 00:02:07.140
  they might have something printed out on the wall
 
-00:02:07.040 --> 00:02:08.380
- that looks about like this,
+00:02:07.140 --> 00:02:10.520
+ that looks about like this, which shows the database tables
 
-00:02:08.380 --> 00:02:11.320
- which shows the database tables and connections,
+00:02:10.520 --> 00:02:12.440
+ and connections, et cetera, et cetera.
 
-00:02:11.320 --> 00:02:12.320
- et cetera, et cetera.
-
-00:02:12.320 --> 00:02:14.380
+00:02:12.440 --> 00:02:14.440
  And they might say, oh, your job is to go down
 
-00:02:14.380 --> 00:02:16.480
- and then this little corner, add one column,
+00:02:14.440 --> 00:02:17.600
+ in this little corner, add one column, field there,
 
-00:02:16.480 --> 00:02:18.320
- field there, and then do this,
+00:02:17.600 --> 00:02:19.100
+ and then do this, and then connect it
 
-00:02:18.320 --> 00:02:19.840
- and then connect it with this thing over there,
+00:02:19.100 --> 00:02:21.360
+ with this thing over there, and then make a screen
 
-00:02:19.840 --> 00:02:22.300
- and then make a screen that shows all these things
+00:02:21.360 --> 00:02:23.440
+ that shows all these things that pulls from this table,
 
-00:02:22.300 --> 00:02:24.080
- that pulls from this table, this table,
+00:02:23.440 --> 00:02:25.560
+ this table, this table, and that table,
 
-00:02:24.080 --> 00:02:25.480
- this table, and that table.
+00:02:25.560 --> 00:02:27.960
+ and that's your job if you're a programmer
 
-00:02:25.480 --> 00:02:27.960
- And that's your job, if you're a programmer
-
-00:02:27.960 --> 00:02:30.860
+00:02:27.960 --> 00:02:30.880
  on a large software development project.
 
-00:02:30.860 --> 00:02:33.420
+00:02:30.880 --> 00:02:33.440
  These database models become sort of like
 
-00:02:33.420 --> 00:02:35.560
+00:02:33.440 --> 00:02:35.560
  the core backbone of the knowledge
 
 00:02:35.560 --> 00:02:40.120
@@ -204,23 +186,20 @@ WEBVTT
 00:02:40.120 --> 00:02:43.120
  So, the idea is is that you take your application,
 
-00:02:43.120 --> 00:02:44.180
+00:02:43.120 --> 00:02:44.160
  we're going to start really simple,
 
-00:02:44.180 --> 00:02:45.560
+00:02:44.160 --> 00:02:45.560
  we're going to take your application,
 
 00:02:45.560 --> 00:02:47.160
  and you have to draw a picture.
 
-00:02:47.160 --> 00:02:49.880
- And the basic rule, and literally,
+00:02:47.160 --> 00:02:51.240
+ And the basic rule, and literally you could spend
 
-00:02:49.880 --> 00:02:52.200
- you could spend course upon course
-
-00:02:52.200 --> 00:02:54.560
- learning about database normalization.
+00:02:51.240 --> 00:02:54.560
+ course upon course learning about database normalization.
 
 00:02:54.560 --> 00:02:57.240
  But I'm going to distill it into one basic rule,
@@ -231,11 +210,8 @@ WEBVTT
 00:03:01.520 --> 00:03:04.400
  So, my name, Charles Severance,
 
-00:03:04.400 --> 00:03:06.180
- if I build a database well,
-
-00:03:06.180 --> 00:03:07.440
- you should go into that database,
+00:03:04.400 --> 00:03:07.440
+ if I build a database well, you should go into that database
 
 00:03:07.440 --> 00:03:09.600
  and you'd say, okay, the words Charles Severance,
@@ -273,26 +249,23 @@ WEBVTT
 00:03:34.840 --> 00:03:38.280
  and everything else points to the particular user entry.
 
-00:03:38.280 --> 00:03:40.360
+00:03:38.280 --> 00:03:40.340
  So, that's the idea.
 
-00:03:40.360 --> 00:03:43.940
+00:03:40.340 --> 00:03:43.960
  And so, here is our first application.
 
-00:03:43.940 --> 00:03:46.460
- We are working as a startup.
-
-00:03:46.460 --> 00:03:48.080
- We just quit all of our jobs,
+00:03:43.960 --> 00:03:48.080
+ We are working as a startup, we just quit all of our jobs,
 
 00:03:48.080 --> 00:03:51.560
  and we are going to build a music management application.
 
-00:03:51.560 --> 00:03:52.720
- I mean, what a great idea,
+00:03:51.560 --> 00:03:53.200
+ I mean, what a great idea, don't you think
 
-00:03:52.720 --> 00:03:54.920
- don't you think that'll be quite successful?
+00:03:53.200 --> 00:03:54.920
+ that'll be quite successful?
 
 00:03:54.920 --> 00:03:57.540
  And so, we have mocked up and we have figured out
@@ -307,13 +280,16 @@ WEBVTT
  know something about what artists and albums
 
 00:04:05.320 --> 00:04:07.320
- and genre they are, and we want to have ratings,
+ and genre they are, and we want to have ratings
 
-00:04:07.320 --> 00:04:09.640
- and how many times we played them, and how long they are.
+00:04:07.320 --> 00:04:09.600
+ and how many times we've played 'em, and how long they are.
 
-00:04:09.640 --> 00:04:13.000
- That's the data that our application needs to represent.
+00:04:09.600 --> 00:04:11.720
+ Well, that's the data that our application
+
+00:04:11.720 --> 00:04:13.000
+ needs to represent.
 
 00:04:13.000 --> 00:04:15.800
  And we've done testing on this and wireframes,
@@ -339,19 +315,16 @@ WEBVTT
 00:04:29.600 --> 00:04:31.120
  and look at each of the columns,
 
-00:04:31.120 --> 00:04:32.860
- and we're going to ask ourselves,
+00:04:31.120 --> 00:04:34.700
+ and we're going to ask ourselves, is this column part
 
-00:04:32.860 --> 00:04:37.520
- is this column part of one of our existing objects,
+00:04:34.700 --> 00:04:38.940
+ of one of our existing objects, our existing tables,
 
-00:04:37.520 --> 00:04:41.520
- our existing tables, or has this object
+00:04:38.940 --> 00:04:43.200
+ or has this object have to create a new table?
 
-00:04:41.520 --> 00:04:43.180
- have to create a new table?
-
-00:04:43.180 --> 00:04:45.500
+00:04:43.200 --> 00:04:45.500
  And then, once we find those different objects,
 
 00:04:45.500 --> 00:04:48.360
@@ -360,10 +333,10 @@ WEBVTT
 00:04:48.360 --> 00:04:51.360
  Now, a little trick to kind of make it a little easier
 
-00:04:51.360 --> 00:04:54.080
- on ourselves is we can look in these columns,
+00:04:51.360 --> 00:04:54.100
+ on ourselves is we can look in these columns
 
-00:04:54.080 --> 00:04:56.600
+00:04:54.100 --> 00:04:56.600
  and look in the columns that have duplicate information
 
 00:04:56.600 --> 00:04:58.560
@@ -372,17 +345,17 @@ WEBVTT
 00:04:58.560 --> 00:05:01.500
  So, a rating is just a number like zero through five.
 
-00:05:01.500 --> 00:05:03.360
- So, we don't worry too much about integers,
+00:05:01.500 --> 00:05:04.040
+ So, we don't worry too much about integers and numbers
 
-00:05:03.360 --> 00:05:06.120
- and numbers, and that kind of stuff, or whatever,
+00:05:04.040 --> 00:05:06.120
+ and that kind of stuff, or whatever,
 
 00:05:06.120 --> 00:05:07.360
  but we do look for strings.
 
 00:05:07.360 --> 00:05:08.800
- And the problem here is we got like,
+ And the problem here is we got, like,
 
 00:05:08.800 --> 00:05:11.080
  these strings occur many times.
@@ -396,13 +369,13 @@ WEBVTT
 00:05:14.800 --> 00:05:17.200
  where there is replication of string data
 
-00:05:17.200 --> 00:05:18.760
+00:05:17.200 --> 00:05:18.780
  kind of in the vertical dimension.
 
-00:05:18.760 --> 00:05:22.160
+00:05:18.780 --> 00:05:22.200
  We have to put those in different tables.
 
-00:05:22.160 --> 00:05:23.880
+00:05:22.200 --> 00:05:23.880
  And so, we'll start out.
 
 00:05:23.880 --> 00:05:26.280
@@ -417,10 +390,10 @@ WEBVTT
 00:05:29.300 --> 00:05:32.160
  and connect it together, is what is the first one
 
-00:05:32.160 --> 00:05:33.800
+00:05:32.160 --> 00:05:33.820
  that you're going to write down?
 
-00:05:33.800 --> 00:05:35.360
+00:05:33.820 --> 00:05:35.360
  And this is an interesting debate,
 
 00:05:35.360 --> 00:05:36.880
@@ -486,10 +459,10 @@ WEBVTT
 00:06:29.080 --> 00:06:31.280
  not that one. (laughs)
 
-00:06:31.280 --> 00:06:33.660
+00:06:31.280 --> 00:06:33.680
  They just go along with track, and so we'll put that in.
 
-00:06:33.660 --> 00:06:36.460
+00:06:33.680 --> 00:06:36.460
  We got the track title, rating, length, and count,
 
 00:06:36.460 --> 00:06:38.060
@@ -501,99 +474,98 @@ WEBVTT
 00:06:42.560 --> 00:06:44.720
  we've got the artist, we've got the album,
 
-00:06:44.720 --> 00:06:46.200
+00:06:44.720 --> 00:06:46.240
  and we've got the genre.
 
-00:06:46.200 --> 00:06:48.960
+00:06:46.240 --> 00:06:48.980
  And so, we can say, okay, well, we can't,
 
-00:06:48.960 --> 00:06:50.700
+00:06:48.980 --> 00:06:50.740
  we've got some vertical duplication,
 
-00:06:50.700 --> 00:06:53.480
+00:06:50.740 --> 00:06:53.480
  so we're going to say, okay, this track probably
 
-00:06:53.480 --> 00:06:56.600
+00:06:53.480 --> 00:06:56.580
  belongs to an album, so let's pull out the album
 
-00:06:56.600 --> 00:06:58.100
+00:06:56.580 --> 00:06:58.160
  into its own table.
 
-00:06:58.100 --> 00:07:00.600
+00:06:58.160 --> 00:07:00.600
  Oops.
 
-00:07:00.600 --> 00:07:05.080
+00:07:00.600 --> 00:07:05.120
  Pull the album out into its own table.
 
-00:07:05.080 --> 00:07:05.900
+00:07:05.120 --> 00:07:05.940
  And so,
 
-00:07:15.420 --> 00:07:18.420
+00:07:15.420 --> 00:07:18.340
  pull the album out into its own table.
 
-00:07:18.420 --> 00:07:20.720
+00:07:18.340 --> 00:07:20.600
  And so, that pulls that out, and then you say, okay,
 
-00:07:20.720 --> 00:07:22.860
+00:07:20.600 --> 00:07:22.740
  what would be the next thing that we're going to pull out?
 
-00:07:22.860 --> 00:07:25.720
+00:07:22.740 --> 00:07:25.560
  So, we pulled out the track, we've got this taken care of,
 
-00:07:25.720 --> 00:07:28.900
+00:07:25.560 --> 00:07:28.800
  this taken care of, that taken, now we've got the album.
 
-00:07:28.900 --> 00:07:31.380
+00:07:28.800 --> 00:07:31.380
  Well, albums belong to artists, so let's take out
 
 00:07:31.380 --> 00:07:35.560
  the artist, and then we'll pick where the genre belongs,
 
-00:07:35.560 --> 00:07:38.080
+00:07:35.560 --> 00:07:38.200
  and we'll just say that the genre belongs to the track,
 
-00:07:38.080 --> 00:07:40.780
+00:07:38.200 --> 00:07:40.760
  and so, because there might be albums with more than
 
-00:07:40.780 --> 00:07:43.780
+00:07:40.760 --> 00:07:43.960
  one different genre, so it either belongs to the album,
 
-00:07:43.780 --> 00:07:45.920
- or a different genre, so each album is not necessarily
+00:07:43.960 --> 00:07:46.000
+ or to a different genre, so each album is not necessarily
 
-00:07:45.920 --> 00:07:47.660
+00:07:46.000 --> 00:07:47.680
  a rock album, it could have a rock track,
 
-00:07:47.660 --> 00:07:50.240
+00:07:47.680 --> 00:07:50.360
  and a country track, et cetera, et cetera, et cetera.
 
-00:07:50.240 --> 00:07:53.020
+00:07:50.360 --> 00:07:53.160
  And so, now what we've got is we've got four tables, right?
 
-00:07:53.020 --> 00:07:54.840
+00:07:53.160 --> 00:07:54.940
  We've got a track table, we've got an album table,
 
-00:07:54.840 --> 00:07:57.360
+00:07:54.940 --> 00:07:57.480
  an artist table, and a genre table, and if we sort of
 
-00:07:57.360 --> 00:07:59.500
+00:07:57.480 --> 00:07:59.620
  double check, all of the columns that had vertical
 
-00:07:59.500 --> 00:08:03.660
+00:07:59.620 --> 00:08:03.780
  duplication in them now have their own little table.
 
-00:08:03.660 --> 00:08:07.800
+00:08:03.780 --> 00:08:07.940
  So, we can eliminate, the next thing we'll do is to show
 
-00:08:07.800 --> 00:08:11.960
+00:08:07.940 --> 00:08:12.100
  how we're going to eliminate this vertical data replication
 
-00:08:14.640 --> 00:08:16.900
+00:08:14.640 --> 00:08:16.840
  by showing how you represent these relationships
 
-00:08:16.900 --> 00:08:20.820
+00:08:16.840 --> 00:08:20.760
  that we just created inside of the database.
 
-00:08:20.820 --> 00:08:23.820
- (heavy metal music)
-
+00:08:20.760 --> 00:08:24.680
+ (heavy rock music)

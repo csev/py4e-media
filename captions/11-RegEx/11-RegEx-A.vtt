@@ -1,333 +1,342 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.400
- - Hello, and welcome to Chapter 11, Regular Expressions.
+00:00:00.000 --> 00:00:03.540
+ Hello, and welcome to chapter 11, regular expressions.
 
-00:00:03.400 --> 00:00:06.160
- The fun thing about this chapter is unlike all the rest
+00:00:03.540 --> 00:00:05.300
+ The fun thing about this chapter is,
 
-00:00:06.160 --> 00:00:09.000
- of the chapters, you sort of had to really understand
+00:00:05.300 --> 00:00:06.820
+ unlike all the rest of the chapters,
 
-00:00:09.000 --> 00:00:11.720
- every single thing in chapters one through 11,
+00:00:06.820 --> 00:00:10.040
+ you sort of had to really understand every single thing
 
-00:00:11.720 --> 00:00:14.440
- built on one another, one through 10, built on one another,
+00:00:10.040 --> 00:00:12.640
+ in chapters one through 11, built on one another,
 
-00:00:14.440 --> 00:00:17.920
- but you can really get along without using Chapter 11.
+00:00:12.640 --> 00:00:14.500
+ one through 10, built on one another,
 
-00:00:17.920 --> 00:00:21.420
- It's not a really required topic, but it's a fun topic
+00:00:14.500 --> 00:00:17.980
+ but you can really get along without using chapter 11.
 
-00:00:21.420 --> 00:00:25.040
- and an interesting topic, so you can relax a little bit
+00:00:17.980 --> 00:00:20.460
+ It's not a really required topic,
 
-00:00:25.040 --> 00:00:28.040
+00:00:20.460 --> 00:00:22.640
+ but it's a fun topic and an interesting topic,
+
+00:00:22.640 --> 00:00:25.120
+ so you can relax a little bit
+
+00:00:25.120 --> 00:00:28.120
  and realize that you may or may not like regular expressions,
 
-00:00:28.040 --> 00:00:29.400
- and if you don't like 'em, that's okay.
+00:00:28.120 --> 00:00:29.440
+ and if you don't like them, that's okay.
 
-00:00:29.400 --> 00:00:30.240
- You don't have to use 'em.
+00:00:29.440 --> 00:00:30.320
+ You don't have to use them.
 
-00:00:30.240 --> 00:00:31.800
+00:00:30.320 --> 00:00:31.840
  You can go for your whole life
 
-00:00:31.800 --> 00:00:33.880
+00:00:31.840 --> 00:00:33.920
  without using regular expressions.
 
-00:00:33.880 --> 00:00:36.160
+00:00:33.920 --> 00:00:36.360
  The idea of a regular expression is that
 
-00:00:36.160 --> 00:00:39.320
+00:00:36.360 --> 00:00:39.360
  you come up with a language.
 
-00:00:39.320 --> 00:00:41.400
+00:00:39.360 --> 00:00:41.440
  It's a little character-based programming language
 
-00:00:41.400 --> 00:00:45.440
+00:00:41.440 --> 00:00:45.480
  where you can, you know, do smart searching, basically.
 
-00:00:45.440 --> 00:00:47.180
+00:00:45.480 --> 00:00:47.200
  Start searching, and as you'll see in a bit,
 
-00:00:47.180 --> 00:00:50.400
+00:00:47.200 --> 00:00:50.440
  well, smart extraction.
 
-00:00:50.400 --> 00:00:53.920
+00:00:50.440 --> 00:00:53.960
  And it's really almost programmable wild card expressions.
 
-00:00:53.920 --> 00:00:55.660
+00:00:53.960 --> 00:00:55.680
  There's no looping, but there is looping,
 
-00:00:55.660 --> 00:00:57.080
+00:00:55.680 --> 00:00:57.120
  and there's all this implicit thing,
 
-00:00:57.080 --> 00:00:59.000
+00:00:57.120 --> 00:00:59.040
  and you say, look for patterns that look like this,
 
-00:00:59.000 --> 00:01:02.000
+00:00:59.040 --> 00:01:01.960
  and then you get back things that match those patterns.
 
-00:01:02.000 --> 00:01:04.160
+00:01:01.960 --> 00:01:04.120
  You know, we do searching for everything.
 
-00:01:04.160 --> 00:01:06.320
+00:01:04.120 --> 00:01:06.280
  We're looking through large blocks of text.
 
-00:01:06.320 --> 00:01:08.800
+00:01:06.280 --> 00:01:08.760
  Say, go find me everything that has the word Python in it
 
-00:01:08.800 --> 00:01:09.720
+00:01:08.760 --> 00:01:09.680
  or something like that.
 
-00:01:09.720 --> 00:01:11.520
+00:01:09.680 --> 00:01:11.520
  So that's just such a common thing to do,
 
-00:01:11.520 --> 00:01:14.400
+00:01:11.520 --> 00:01:14.360
  and regular expressions are a very structured way
 
-00:01:14.400 --> 00:01:16.620
+00:01:14.360 --> 00:01:16.580
  to go about searching for information.
 
-00:01:16.620 --> 00:01:18.620
+00:01:16.580 --> 00:01:18.600
  They're very powerful, but they're also very cryptic,
 
-00:01:18.620 --> 00:01:20.680
- and you may not like them, but they're a lot of fun,
+00:01:18.600 --> 00:01:19.720
+ and you may not like them,
 
-00:01:20.680 --> 00:01:22.000
- actually, once you understand them.
+00:01:19.720 --> 00:01:20.960
+ but they're a lot of fun, actually,
 
-00:01:22.000 --> 00:01:24.760
+00:01:20.960 --> 00:01:21.960
+ once you understand them.
+
+00:01:21.960 --> 00:01:24.760
  Learning how to program them takes a while.
 
-00:01:24.760 --> 00:01:27.880
- Writing good regular expression programs requires some
+00:01:24.760 --> 00:01:26.640
+ Writing good regular expression programs
 
-00:01:27.880 --> 00:01:30.040
- try it, play with it, check it, try it,
+00:01:26.640 --> 00:01:29.640
+ requires some try it, play with it, check it,
 
-00:01:30.040 --> 00:01:31.680
- check it, try it, check it, but once you get them,
+00:01:29.640 --> 00:01:30.920
+ try it, check it, try it, check it,
 
-00:01:31.680 --> 00:01:33.640
- they're really quite cool.
+00:01:30.920 --> 00:01:33.600
+ but once you get them, they're really quite cool.
 
-00:01:33.640 --> 00:01:36.680
+00:01:33.600 --> 00:01:36.640
  It's a very old programming language.
 
-00:01:36.680 --> 00:01:39.400
+00:01:36.640 --> 00:01:39.360
  You know, it comes almost from the 1960s.
 
-00:01:39.400 --> 00:01:41.800
- The concept of, it's a theory of computing,
+00:01:39.360 --> 00:01:41.780
+ The concept of, it's a theory of computing
 
-00:01:41.800 --> 00:01:43.640
- where they were trying to come up with theory of languages,
+00:01:41.780 --> 00:01:42.620
+ where they were trying to come up
 
-00:01:43.640 --> 00:01:46.620
- and regular expressions was one form of languages
+00:01:42.620 --> 00:01:44.560
+ with theory of languages, and regular expressions
 
-00:01:46.620 --> 00:01:48.800
- that computers could understand,
+00:01:44.560 --> 00:01:48.760
+ was one form of languages that computers could understand,
 
-00:01:48.800 --> 00:01:51.360
+00:01:48.760 --> 00:01:51.320
  and so it has some fun old words.
 
-00:01:51.360 --> 00:01:55.720
+00:01:51.320 --> 00:01:55.680
  And one of the advantages of knowing regular expressions
 
-00:01:55.720 --> 00:01:58.300
+00:01:55.680 --> 00:01:58.160
  is that you're kind of a cool person.
 
-00:01:58.300 --> 00:02:01.560
+00:01:58.160 --> 00:02:01.440
  You can take a quick look at this XKCD
 
-00:02:01.560 --> 00:02:04.900
+00:02:01.440 --> 00:02:04.800
  that sort of captures the devil may care,
 
-00:02:04.900 --> 00:02:08.400
+00:02:04.800 --> 00:02:08.320
  awesome power that regular expressions do.
 
-00:02:08.400 --> 00:02:11.400
+00:02:08.320 --> 00:02:11.960
  And while we're at it, you know,
 
-00:02:11.400 --> 00:02:13.200
+00:02:11.960 --> 00:02:13.120
  while we're talking about awesome,
 
-00:02:13.200 --> 00:02:14.620
+00:02:13.120 --> 00:02:14.480
  I do want to take this moment
 
-00:02:14.620 --> 00:02:16.320
- and show you my awesome tattoos.
+00:02:14.480 --> 00:02:16.200
+ and show you my awesome tattoos,
 
-00:02:16.320 --> 00:02:18.560
- And so, you may not know this,
+00:02:16.200 --> 00:02:18.480
+ and so you may not know this,
 
-00:02:18.560 --> 00:02:20.000
+00:02:18.480 --> 00:02:19.880
  but I got a couple tattoos here.
 
-00:02:20.000 --> 00:02:21.520
+00:02:19.880 --> 00:02:21.400
  Here's the first tattoo.
 
-00:02:21.520 --> 00:02:23.520
- This is where I went to, got my PhD,
+00:02:21.400 --> 00:02:23.400
+ This is where I went to got my PhD,
 
-00:02:23.520 --> 00:02:26.640
- this is my University of Michigan faculty member position.
+00:02:23.400 --> 00:02:26.600
+ and this is my University of Michigan faculty member position.
 
-00:02:26.640 --> 00:02:28.280
+00:02:26.600 --> 00:02:28.280
  I got PhD in engineering,
 
-00:02:28.280 --> 00:02:31.560
+00:02:28.280 --> 00:02:31.520
  and I teach in a school of information in library science.
 
-00:02:31.560 --> 00:02:33.320
+00:02:31.520 --> 00:02:33.280
  And then I have this other tattoo,
 
-00:02:33.320 --> 00:02:37.200
+00:02:33.280 --> 00:02:37.160
  and this tattoo is what I call the ring of compliance.
 
-00:02:37.200 --> 00:02:38.800
+00:02:37.160 --> 00:02:38.780
  I work on learning management systems
 
-00:02:38.800 --> 00:02:41.000
+00:02:38.780 --> 00:02:40.960
  and educational technology and standards,
 
-00:02:41.000 --> 00:02:42.040
+00:02:40.960 --> 00:02:42.000
  and there's this standard called
 
-00:02:42.040 --> 00:02:43.220
+00:02:42.000 --> 00:02:43.200
  learning tools interoperability,
 
-00:02:43.220 --> 00:02:46.680
+00:02:43.200 --> 00:02:46.660
  which if you're using this course and doing the autograder,
 
-00:02:46.680 --> 00:02:48.360
+00:02:46.660 --> 00:02:48.340
  it uses learning tools interoperability
 
-00:02:48.360 --> 00:02:50.440
+00:02:48.340 --> 00:02:50.400
  to integrate into whatever learning management system
 
-00:02:50.440 --> 00:02:51.920
+00:02:50.400 --> 00:02:51.900
  you happen to be using.
 
-00:02:51.920 --> 00:02:53.680
+00:02:51.900 --> 00:02:53.640
  And one of those learning management systems
 
-00:02:53.680 --> 00:02:55.320
+00:02:53.640 --> 00:02:55.280
  is the open source learning management system
 
-00:02:55.320 --> 00:02:57.000
- that I helped write called Sakai.
+00:02:55.280 --> 00:02:56.980
+ that I helped write called Sakai,
 
-00:02:57.000 --> 00:02:59.520
- And these are the rest of the major vendors.
+00:02:56.980 --> 00:02:59.500
+ and these are the rest of the major vendors.
 
-00:02:59.520 --> 00:03:02.760
+00:02:59.500 --> 00:03:02.720
  And the idea of that tattoo was that
 
-00:03:02.760 --> 00:03:05.560
+00:03:02.720 --> 00:03:05.520
  I would put the tattoo of every vendor
 
-00:03:05.560 --> 00:03:07.520
+00:03:05.520 --> 00:03:07.480
  that would comply with learning tools interoperability.
 
-00:03:07.520 --> 00:03:08.480
- So you'll notice Coursera.
+00:03:07.480 --> 00:03:08.440
+ And so you'll notice Coursera.
 
-00:03:08.480 --> 00:03:11.080
+00:03:08.440 --> 00:03:11.040
  I helped Coursera put learning tools interoperability in,
 
-00:03:11.080 --> 00:03:13.320
+00:03:11.040 --> 00:03:13.280
  and so the autograder is integrated into Coursera,
 
-00:03:13.320 --> 00:03:15.760
+00:03:13.280 --> 00:03:15.720
  or Blackboard, or Canvas, or Sakai, or Moodle,
 
-00:03:15.760 --> 00:03:16.840
+00:03:15.720 --> 00:03:16.800
  or half of those are other things.
 
-00:03:16.840 --> 00:03:20.600
+00:03:16.800 --> 00:03:20.560
  So it's just like a cool techno thing,
 
-00:03:20.600 --> 00:03:22.920
+00:03:20.560 --> 00:03:22.880
  just like regular expressions.
 
-00:03:22.920 --> 00:03:26.040
+00:03:22.880 --> 00:03:26.000
  So I've got a URL here for regular expression quick guide.
 
-00:03:26.040 --> 00:03:27.840
+00:03:26.000 --> 00:03:27.800
  You might want to print this out
 
-00:03:27.840 --> 00:03:30.280
+00:03:27.800 --> 00:03:30.240
  so that you can look at it
 
-00:03:30.280 --> 00:03:32.700
+00:03:30.240 --> 00:03:32.660
  even while you're watching this lecture,
 
-00:03:32.700 --> 00:03:34.640
+00:03:32.660 --> 00:03:34.600
  because it's a little programming language,
 
-00:03:34.640 --> 00:03:35.880
+00:03:34.600 --> 00:03:35.840
  except that it's character-based,
 
-00:03:35.880 --> 00:03:37.680
+00:03:35.840 --> 00:03:37.640
  not line-based and not keyword-based.
 
-00:03:37.680 --> 00:03:39.880
+00:03:37.640 --> 00:03:39.840
  It has certain active characters
 
-00:03:39.880 --> 00:03:42.360
+00:03:39.840 --> 00:03:42.320
  that the character means something
 
-00:03:42.360 --> 00:03:46.280
+00:03:42.320 --> 00:03:46.160
  versus the character represents the character itself.
 
-00:03:46.280 --> 00:03:47.560
+00:03:46.160 --> 00:03:47.520
  And so the regular expressions
 
-00:03:47.560 --> 00:03:49.120
+00:03:47.520 --> 00:03:49.080
  is not part of the base Python,
 
-00:03:49.120 --> 00:03:50.440
+00:03:49.080 --> 00:03:50.400
  but it's distributed with Python,
 
-00:03:50.440 --> 00:03:53.040
- so you have to put import re at the top
+00:03:50.400 --> 00:03:53.000
+ so you have to put an import re at the top
 
-00:03:53.040 --> 00:03:54.400
+00:03:53.000 --> 00:03:54.360
  to say that's really saying
 
-00:03:54.400 --> 00:03:56.400
+00:03:54.360 --> 00:03:56.360
  pull in the regular expression library.
 
-00:03:56.400 --> 00:03:59.200
- And there is a couple of functions inside that.
+00:03:56.360 --> 00:03:59.160
+ And there is a couple of functions inside that,
 
-00:03:59.200 --> 00:04:02.000
+00:03:59.160 --> 00:04:01.960
  re.search, which is kind of like a really smart version
 
-00:04:02.000 --> 00:04:04.520
+00:04:01.960 --> 00:04:04.240
  of the find method inside of strings,
 
-00:04:04.520 --> 00:04:08.160
+00:04:04.240 --> 00:04:08.120
  and re.findall, which is kind of like
 
-00:04:08.160 --> 00:04:10.520
+00:04:08.120 --> 00:04:10.480
  taking and stamping your way through a loop,
 
-00:04:10.520 --> 00:04:13.340
+00:04:10.480 --> 00:04:13.300
  through a string, and finding all of the things
 
-00:04:13.340 --> 00:04:17.400
+00:04:13.300 --> 00:04:17.360
  that match a particular pattern and then extracting those.
 
-00:04:17.400 --> 00:04:20.560
+00:04:17.360 --> 00:04:20.560
  And we'll talk about both of these in this lecture.
 
 00:04:20.560 --> 00:04:24.040
@@ -342,20 +351,20 @@ WEBVTT
 00:04:27.080 --> 00:04:29.960
  So here's a thing where we're looking for lines
 
-00:04:29.960 --> 00:04:31.440
- that begin with from colon.
+00:04:29.960 --> 00:04:31.480
+that begin with from:
 
-00:04:31.440 --> 00:04:34.360
+00:04:31.480 --> 00:04:34.360
  And so we open a file, we loop through the whole file,
 
 00:04:34.360 --> 00:04:36.360
  we strip off the lines text,
 
-00:04:36.360 --> 00:04:39.080
- and then we say if line.find from
+00:04:36.360 --> 00:04:39.760
+and then we say if line.find("From") is greater than or equal
 
-00:04:39.080 --> 00:04:41.640
- is greater than or equal to zero, then we print it.
+00:04:39.760 --> 00:04:41.640
+ to zero, then we print it.
 
 00:04:41.640 --> 00:04:43.200
  It gives you negative one if it's not found,
@@ -367,10 +376,10 @@ WEBVTT
  and once in a while it'll print it out,
 
 00:04:45.760 --> 00:04:47.520
- and reads all the lines once in a while it'll print it out.
+ it reads all the lines once in a while it'll print it out.
 
 00:04:47.520 --> 00:04:50.320
- So that's kind of like a needle in the haystack.
+ So that's kind of like a needle in a haystack.
 
 00:04:50.320 --> 00:04:51.760
  To use regular expressions to do that,
@@ -381,17 +390,17 @@ WEBVTT
 00:04:54.120 --> 00:04:55.760
  These lines are the same, we're going to loop through,
 
-00:04:55.760 --> 00:04:59.540
+00:04:55.760 --> 00:04:59.520
  we're going to strip, and now we're going to say if re.search.
 
-00:04:59.540 --> 00:05:02.440
+00:04:59.520 --> 00:05:02.440
  The way to say this is within the library regular expressions,
 
 00:05:02.440 --> 00:05:04.760
  go find the search function,
 
 00:05:04.760 --> 00:05:09.720
- and search for the string from in the string line, okay?
+and search for the string "from" in the string line, okay?
 
 00:05:09.720 --> 00:05:10.880
  So this is the line to search,
@@ -436,7 +445,7 @@ WEBVTT
  and so here we have the same basic code,
 
 00:05:37.880 --> 00:05:40.320
- except now we're saying if line starts with from.
+except now we're saying if line starts with "from".
 
 00:05:40.320 --> 00:05:41.920
  So we're not using find anymore,
@@ -448,7 +457,7 @@ WEBVTT
  in the first position,
 
 00:05:46.520 --> 00:05:50.000
- not like blah, blah, blah, blah from colon.
+not like blah, blah, blah, blah from:
 
 00:05:50.000 --> 00:05:50.960
  We don't want that to match.
@@ -457,7 +466,7 @@ WEBVTT
  We only want it to match here at the beginning of the line,
 
 00:05:53.240 --> 00:05:54.760
- and so that's what we use line starts with.
+and so that's what we use line.startswith.
 
 00:05:54.760 --> 00:05:55.920
  So it's going to do the same thing
@@ -513,17 +522,17 @@ WEBVTT
 00:06:30.560 --> 00:06:32.520
  Same thing, line is what we're searching,
 
-00:06:32.520 --> 00:06:34.480
- and then from is what we caret from,
+00:06:32.520 --> 00:06:34.520
+ and then from is what we caret from.
 
-00:06:34.480 --> 00:06:37.480
- line at the beginning is what we're looking for,
+00:06:34.520 --> 00:06:37.480
+ Line from at the beginning is what we're looking for,
 
 00:06:37.480 --> 00:06:39.480
  and so again it does the exact same thing,
 
 00:06:39.480 --> 00:06:41.080
- and only prints lines that have from colon
+and only prints lines that have from:
 
 00:06:41.080 --> 00:06:43.320
  as the first character in the line.
@@ -561,11 +570,11 @@ WEBVTT
 00:07:10.360 --> 00:07:12.800
  and then some of the characters in regular expressions
 
-00:07:12.800 --> 00:07:15.080
- modify the immediately preceding character,
+00:07:12.800 --> 00:07:15.040
+ modify the immediately preceding character.
 
-00:07:15.080 --> 00:07:18.720
- and so that says look for a line that starts with X
+00:07:15.040 --> 00:07:18.720
+ And so that says look for a line that starts with X
 
 00:07:18.720 --> 00:07:22.160
  and then has many characters, that's these two things,
@@ -588,14 +597,17 @@ WEBVTT
 00:07:31.860 --> 00:07:33.480
  I got some characters here, and then I got a colon.
 
-00:07:33.480 --> 00:07:38.040
- That's good, so this is an X, some characters, and a colon.
+00:07:33.480 --> 00:07:34.320
+ That's good.
 
-00:07:38.040 --> 00:07:41.160
- Check, X, some characters, and a colon.
+00:07:34.320 --> 00:07:38.060
+ So this is an X, some characters, and a colon.
+
+00:07:38.060 --> 00:07:41.160
+ Check X, some characters, and a colon.
 
 00:07:41.160 --> 00:07:44.040
- Check, X, and these things, you know, away we go.
+ Check X, and these things, you know, away we go.
 
 00:07:44.040 --> 00:07:46.160
  And so you can, that's what's going to match.
@@ -627,17 +639,20 @@ WEBVTT
 00:08:05.000 --> 00:08:08.120
  that match that particular thing that we just did.
 
-00:08:08.120 --> 00:08:11.040
+00:08:08.120 --> 00:08:11.060
  So we have these two, X-Sieve:,
 
-00:08:11.040 --> 00:08:14.360
- X-DSPAM-Result, like these are from mail messages.
+00:08:11.060 --> 00:08:12.680
+ X-DSPAM-Result.
 
-00:08:14.360 --> 00:08:16.160
+00:08:12.680 --> 00:08:14.360
+ Like these are from mail messages.
+
+00:08:14.360 --> 00:08:16.180
  And then one of the mail messages has a line in it
 
-00:08:16.160 --> 00:08:19.120
- that says X dash plain is behind schedule.
+00:08:16.180 --> 00:08:19.120
+that says X-dash plain is behind schedule.
 
 00:08:19.120 --> 00:08:21.240
  And this matches.
@@ -651,16 +666,16 @@ WEBVTT
 00:08:26.640 --> 00:08:29.560
  this is some number of characters, and that's a colon,
 
-00:08:29.560 --> 00:08:30.800
+00:08:29.560 --> 00:08:30.840
  it matches, it has to match.
 
-00:08:30.800 --> 00:08:34.960
+00:08:30.840 --> 00:08:34.960
  That's this rule applied to this line results in a yes.
 
-00:08:34.960 --> 00:08:35.920
+00:08:34.960 --> 00:08:35.940
  It does.
 
-00:08:35.920 --> 00:08:39.400
+00:08:35.940 --> 00:08:39.400
  And so how can you be a little more clear
 
 00:08:39.400 --> 00:08:40.800
@@ -685,13 +700,13 @@ WEBVTT
  So now we're going to match those first two characters,
 
 00:08:56.320 --> 00:08:58.760
- X dash, at the beginning of the line.
+X-dash, at the beginning of the line.
 
 00:08:58.760 --> 00:09:00.820
  Caret X- says first two characters of the line
 
 00:09:00.820 --> 00:09:02.060
- must be X dash.
+must be X-dash.
 
 00:09:02.060 --> 00:09:03.560
  Now we have another special character.
@@ -702,16 +717,16 @@ WEBVTT
 00:09:05.440 --> 00:09:09.600
  Backslash capital S means a non-white space character.
 
-00:09:09.600 --> 00:09:12.700
+00:09:09.600 --> 00:09:12.680
  Any character other than white space.
 
-00:09:12.700 --> 00:09:15.100
+00:09:12.680 --> 00:09:15.080
  And then plus means one or more times,
 
-00:09:15.100 --> 00:09:17.500
+00:09:15.080 --> 00:09:17.520
  one or more non-white space characters.
 
-00:09:17.500 --> 00:09:19.320
+00:09:17.520 --> 00:09:19.320
  That's what this whole thing says.
 
 00:09:19.320 --> 00:09:21.280
@@ -721,83 +736,79 @@ WEBVTT
  and followed by a colon, which is just a character.
 
 00:09:23.280 --> 00:09:25.640
- So now we have X dash followed by one or more
+So now we have X-dash followed by one or more
 
-00:09:25.640 --> 00:09:27.960
+00:09:25.640 --> 00:09:27.920
  non-white space characters followed by a colon.
 
-00:09:27.960 --> 00:09:30.360
- X dash followed by one or more non-white space characters
+00:09:27.920 --> 00:09:30.360
+X-dash followed by one or more non-white space characters
 
 00:09:30.360 --> 00:09:31.560
  followed by a colon.
 
-00:09:31.560 --> 00:09:33.680
- And here we have X dash followed by one or more,
+00:09:31.560 --> 00:09:33.740
+And here we have X-dash followed by one or more,
 
-00:09:33.680 --> 00:09:35.480
+00:09:33.740 --> 00:09:35.560
  whoops, there's a space there.
 
-00:09:35.480 --> 00:09:36.800
+00:09:35.560 --> 00:09:36.880
  And so this doesn't match.
 
-00:09:36.800 --> 00:09:38.240
+00:09:36.880 --> 00:09:38.360
  Even though there's a colon there,
 
-00:09:38.240 --> 00:09:40.680
+00:09:38.360 --> 00:09:40.760
  it means that between the dash and the colon,
 
-00:09:40.680 --> 00:09:43.660
+00:09:40.760 --> 00:09:43.740
  you can only have some number of non-white space characters.
 
-00:09:43.660 --> 00:09:47.160
+00:09:43.740 --> 00:09:47.240
  So this is a no, it does not match.
 
-00:09:47.160 --> 00:09:50.520
+00:09:47.240 --> 00:09:50.600
  And so you just can, if you didn't want to match this,
 
-00:09:50.520 --> 00:09:53.760
+00:09:50.600 --> 00:09:53.840
  you then sort of create a more precise,
 
-00:09:53.760 --> 00:09:56.800
+00:09:53.840 --> 00:09:56.880
  you know, we could even have a thing that said
 
-00:09:56.800 --> 00:09:59.560
- I want X dash with an uppercase character,
+00:09:56.880 --> 00:09:59.620
+I want X-dash with an uppercase character,
 
-00:09:59.560 --> 00:10:01.360
+00:09:59.620 --> 00:10:01.440
  uppercase letter, if you wanted to.
 
-00:10:01.360 --> 00:10:03.120
- So there's all kind of fine-tuning
+00:10:01.440 --> 00:10:04.600
+ There's all kind of fine-tuning if you sort of learn
 
-00:10:03.120 --> 00:10:07.520
- if you sort of learn the structure that you've got to do.
+00:10:04.600 --> 00:10:07.600
+ the structure that you've got to do.
 
-00:10:07.520 --> 00:10:09.360
+00:10:07.600 --> 00:10:09.440
  And so that's kind of the matching
 
-00:10:09.360 --> 00:10:10.760
- where you're taking a whole line
+00:10:09.440 --> 00:10:12.160
+ where you're taking a whole line and taking this template
 
-00:10:10.760 --> 00:10:12.680
- and taking this template and deciding
+00:10:12.160 --> 00:10:15.880
+ and deciding if the template anywhere in that line matches.
 
-00:10:12.680 --> 00:10:15.440
- if the template anywhere in that line matches.
-
-00:10:15.440 --> 00:10:17.000
+00:10:15.880 --> 00:10:17.080
  And now what we're going to do is use this
 
-00:10:17.000 --> 00:10:20.220
+00:10:17.080 --> 00:10:20.320
  to actually pull data out of strings
 
-00:10:20.220 --> 00:10:22.120
+00:10:20.320 --> 00:10:23.400
  using the regular expression library.
 
-00:10:22.120 --> 00:10:27.840
+00:10:23.400 --> 00:10:27.880
  (upbeat rock music)
 
-00:10:31.360 --> 00:10:34.360
+00:10:31.440 --> 00:10:34.440
  (upbeat rock music)
-

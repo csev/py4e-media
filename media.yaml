@@ -2263,7 +2263,7 @@ entries:
     title: 'Counting Word Frequency using a Dictionary (14:06)'
     title_ai: 'PY 09 04 Python for Everybody: Chapter 1 Throwback (14:06)'
     tags: dictionary, file, string, split, counting, py4e, py4e-lecture
-    tags_ai: file handling, dictionary, word counting, text processing, loops, data structures, python programming, code examples, file reading, word frequency, py4e, py4e-lecture
+    tags_ai: file handling, string manipulation, word frequency, dictionary, loops, text processing, py4e, py4e-lecture
     size: 133966384
     sha256: 7eb8482a1ba100bb96928f633d251a257d567dbe930e01886967c909c19107c0
     md5: f496f80bb80a8aa696e00310fab8d829
@@ -2272,12 +2272,12 @@ entries:
     added_at: 2026-12-23
     container_creation: '2026-12-23T15:50:19.000000Z'
     caption_media_size: 133966384
-    caption_at: 2026-12-23
+    caption_at: 2026-12-24
     caption_by: whisper
-    ai_caption_sha256: 001e8d18780cfaf84c2c8b9cd692d9b0efe655445fa67edcd7f67aa0eb93eaba
+    ai_caption_sha256: 88d48f5c5ea44b362600215d019ffcccbaaff1838de499eee873486f5630babf
     kaltura_id: null
     description_ai: |
-      This video revisits Chapter 1 of the Python for Everybody course, focusing on reading and processing text files to count word frequencies and find the most common word. It demonstrates basic Python syntax, file handling, and dictionary operations.
+      This video revisits Chapter 1 of the Python for Everybody course, focusing on basic file handling, string manipulation, and word frequency counting in Python. The video demonstrates how to read a text file, split words, count occurrences, and find the most frequent word using loops and dictionaries.
     description: |
       This video revisits Chapter 1 of the Python for Everybody course, focusing on reading and processing text files to count word frequencies and find the most common word. It demonstrates basic Python syntax, file handling, and dictionary operations.
 

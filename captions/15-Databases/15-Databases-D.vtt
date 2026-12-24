@@ -1,15 +1,15 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.720
+00:00:00.000 --> 00:00:03.700
  Now we're going to represent these relationships in the database.
 
-00:00:03.720 --> 00:00:05.720
+00:00:03.700 --> 00:00:05.720
  And again, what we're trying to solve here
 
-00:00:05.720 --> 00:00:08.080
+00:00:05.720 --> 00:00:08.060
  is this notion of database normalization.
 
-00:00:08.080 --> 00:00:09.320
+00:00:08.060 --> 00:00:09.320
  Third normal form.
 
 00:00:09.320 --> 00:00:11.480
@@ -33,67 +33,67 @@ WEBVTT
 00:00:27.600 --> 00:00:29.600
  from one row to another using those integers.
 
-00:00:29.600 --> 00:00:32.880
+00:00:29.600 --> 00:00:32.920
  And so we're going to add these special key columns
 
-00:00:32.880 --> 00:00:35.200
+00:00:32.920 --> 00:00:35.200
  to each of the tables and help in the database
 
-00:00:35.200 --> 00:00:37.960
+00:00:35.200 --> 00:00:37.980
  will even give us help managing those.
 
-00:00:37.960 --> 00:00:41.240
+00:00:37.980 --> 00:00:41.280
  Now, and so we still need to keep track of, you know,
 
-00:00:41.240 --> 00:00:43.480
+00:00:41.280 --> 00:00:43.480
  who is the creator of the album,
 
 00:00:43.480 --> 00:00:44.920
  which album a track belongs to.
 
-00:00:44.920 --> 00:00:47.440
+00:00:44.920 --> 00:00:47.460
  We've got to create these relationships
 
-00:00:47.440 --> 00:00:50.680
+00:00:47.460 --> 00:00:50.720
  and we have to come up with ways to store those relationships.
 
-00:00:50.680 --> 00:00:54.440
+00:00:50.720 --> 00:00:54.080
  And so the idea is, is we're going to have a column
 
-00:00:54.440 --> 00:00:56.280
+00:00:54.080 --> 00:00:56.300
  and a table which is the key column.
 
-00:00:56.280 --> 00:00:58.200
+00:00:56.300 --> 00:00:58.240
  And we're going to call this the ID column.
 
-00:00:58.200 --> 00:00:59.080
+00:00:58.240 --> 00:00:59.080
  And so this is a row.
 
-00:00:59.080 --> 00:01:00.420
+00:00:59.080 --> 00:01:00.440
  It might have many bits of data here,
 
-00:01:00.420 --> 00:01:02.920
+00:01:00.440 --> 00:01:02.940
  but in this case, it's just the name of an artist.
 
-00:01:02.920 --> 00:01:06.040
+00:01:02.940 --> 00:01:06.040
  So this album is going to belong to an artist.
 
-00:01:06.040 --> 00:01:08.680
+00:01:06.040 --> 00:01:08.700
  And we're going to assign a number inside the database.
 
-00:01:08.680 --> 00:01:12.760
+00:01:08.700 --> 00:01:12.760
  And so that Led Zeppelin is one and ACDC is two.
 
-00:01:12.760 --> 00:01:15.760
+00:01:12.760 --> 00:01:16.000
  And so we have this key, this is called a primary key.
 
-00:01:15.760 --> 00:01:19.980
+00:01:16.000 --> 00:01:20.000
  And then later when we want to say that the Who Made Who album
 
-00:01:19.980 --> 00:01:24.540
+00:01:20.000 --> 00:01:24.560
  really was done by ACDC, we put the number two in.
 
-00:01:24.540 --> 00:01:28.240
+00:01:24.560 --> 00:01:28.240
  And so the difference here is instead of saying ACDC,
 
 00:01:28.240 --> 00:01:31.040
@@ -105,20 +105,23 @@ WEBVTT
 00:01:32.760 --> 00:01:35.720
  So we assign keys and then we have these pointers
 
-00:01:35.720 --> 00:01:39.440
- that point back and so that's how we model a relationship
+00:01:35.720 --> 00:01:36.560
+ that point back.
 
-00:01:39.440 --> 00:01:42.120
+00:01:36.560 --> 00:01:39.440
+ And so that's how we model a relationship
+
+00:01:39.440 --> 00:01:42.080
  with these small integer numbers.
 
-00:01:42.120 --> 00:01:44.680
+00:01:42.080 --> 00:01:44.680
  And so there are three basic kind of keys that we use.
 
-00:01:44.680 --> 00:01:48.320
- One is the primary key and that is that little ID column
+00:01:44.680 --> 00:01:46.560
+ One is the primary key.
 
-00:01:48.320 --> 00:01:49.620
- that is just a number.
+00:01:46.560 --> 00:01:49.620
+ And that is that little ID column that is just a number.
 
 00:01:49.620 --> 00:01:51.820
  But once we give Led Zeppelin the number one,
@@ -129,88 +132,88 @@ WEBVTT
 00:01:54.120 --> 00:01:57.180
  for the rest of that database.
 
-00:01:57.180 --> 00:02:00.240
+00:01:57.180 --> 00:02:00.280
  The logical key is the text area that we use
 
-00:02:00.240 --> 00:02:01.280
+00:02:00.280 --> 00:02:01.280
  that you might look up.
 
-00:02:01.280 --> 00:02:03.780
+00:02:01.280 --> 00:02:03.840
  So the title of the band or the title of the album,
 
-00:02:03.780 --> 00:02:05.160
+00:02:03.840 --> 00:02:05.120
  that's logical key.
 
-00:02:05.160 --> 00:02:06.800
+00:02:05.120 --> 00:02:06.840
  And then the foreign key is one of these keys
 
-00:02:06.800 --> 00:02:09.940
+00:02:06.840 --> 00:02:09.920
  that is really pointing to the primary key of another row.
 
-00:02:09.940 --> 00:02:13.100
+00:02:09.920 --> 00:02:11.760
  So that's called a foreign key.
 
-00:02:13.100 --> 00:02:16.280
+00:02:11.760 --> 00:02:16.360
  And you might think that you want to use something
 
-00:02:16.280 --> 00:02:18.280
- like an email address as the primary key
+00:02:16.360 --> 00:02:19.120
+ like an email address as the primary key for a user table
 
-00:02:18.280 --> 00:02:20.080
- for a user table or something like that.
+00:02:19.120 --> 00:02:20.120
+ or something like that.
 
-00:02:20.080 --> 00:02:22.360
+00:02:20.120 --> 00:02:22.400
  The logical key should always be separate
 
-00:02:22.360 --> 00:02:24.180
+00:02:22.400 --> 00:02:24.160
  and there should always be a primary key,
 
-00:02:24.180 --> 00:02:25.420
+00:02:24.160 --> 00:02:25.440
  that integer number.
 
-00:02:25.420 --> 00:02:27.100
+00:02:25.440 --> 00:02:27.140
  'Cause things like logical keys do change,
 
-00:02:27.100 --> 00:02:28.740
+00:02:27.140 --> 00:02:28.760
  people do get new email addresses.
 
-00:02:28.740 --> 00:02:30.480
+00:02:28.760 --> 00:02:30.520
  And if you've got that email address
 
-00:02:30.480 --> 00:02:33.320
+00:02:30.520 --> 00:02:33.360
  as a foreign key pointing all over the place,
 
-00:02:33.320 --> 00:02:34.560
+00:02:33.360 --> 00:02:34.600
  it doesn't work out so well.
 
-00:02:34.560 --> 00:02:37.200
+00:02:34.600 --> 00:02:37.240
  And so that's why you use these small integer numbers
 
-00:02:37.200 --> 00:02:39.000
+00:02:37.240 --> 00:02:39.040
  that have no meaning outside.
 
-00:02:39.000 --> 00:02:41.320
+00:02:39.040 --> 00:02:41.360
  So sometimes if you're on a system and you see a URL
 
-00:02:41.320 --> 00:02:44.800
+00:02:41.360 --> 00:02:44.840
  and you see some number like 422,016,
 
-00:02:44.800 --> 00:02:46.240
+00:02:44.840 --> 00:02:46.280
  you're like, oh, that turns out to probably be
 
-00:02:46.240 --> 00:02:48.240
+00:02:46.280 --> 00:02:48.280
  my primary key in their database.
 
-00:02:48.240 --> 00:02:50.440
+00:02:48.280 --> 00:02:50.480
  So sometimes you can look in a URL
 
-00:02:50.440 --> 00:02:52.720
+00:02:50.480 --> 00:02:52.760
  and you can see these primary keys in the URL,
 
-00:02:52.720 --> 00:02:54.640
+00:02:52.760 --> 00:02:54.680
  but they don't mean anything outside
 
-00:02:54.640 --> 00:02:55.960
+00:02:54.680 --> 00:02:56.000
  of that particular system.
 
 00:02:57.200 --> 00:02:58.920
@@ -219,10 +222,10 @@ WEBVTT
 00:02:58.920 --> 00:03:02.000
  that is really pointing at a row in a different table.
 
-00:03:02.000 --> 00:03:05.860
+00:03:02.000 --> 00:03:05.880
  And so we have, the album has a primary key for it,
 
-00:03:05.860 --> 00:03:09.760
+00:03:05.880 --> 00:03:09.760
  but the artist_id points to a row in the artist table,
 
 00:03:09.760 --> 00:03:11.100
@@ -234,17 +237,17 @@ WEBVTT
 00:03:13.760 --> 00:03:16.440
  And in my naming convention, on this lecture,
 
-00:03:16.440 --> 00:03:18.440
- I use ID for the primary key.
+00:03:16.440 --> 00:03:18.480
+ I use id for the primary key.
 
-00:03:18.440 --> 00:03:22.460
+00:03:18.480 --> 00:03:22.460
  And then artist_id, I use uppercase for the table names.
 
 00:03:22.460 --> 00:03:26.240
  And then artist_id says, this is a key,
 
 00:03:26.240 --> 00:03:29.200
- this is just a key that points to the ID key
+ this is just a key that points to the id key
 
 00:03:29.200 --> 00:03:30.600
  of the artist table.
@@ -253,7 +256,7 @@ WEBVTT
  And so that's what I do.
 
 00:03:31.480 --> 00:03:33.600
- So you'll see, in all my stuff I'll use that.
+ So you'll see, in all my stuff, I'll use that.
 
 00:03:33.600 --> 00:03:35.360
  It's a convention.
@@ -280,7 +283,7 @@ WEBVTT
  Some of these, you'll find this used by some people,
 
 00:03:49.880 --> 00:03:51.760
- you'll find completely different conventions
+ you'll find completely different conventions,
 
 00:03:51.760 --> 00:03:52.580
  and that'll be okay.
@@ -299,4 +302,3 @@ WEBVTT
 
 00:04:03.440 --> 00:04:05.280
  from one row to another row.
-

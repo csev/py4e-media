@@ -1,134 +1,134 @@
- Hello, and welcome to another Screen Recording for Python for Everybody. Now, we are in Chapter 9, Dictionaries, but we are going to do a throwback, and we are going to go back to Chapter 1.
- So, if you remember from the Chapter 1 lecture, I didn't explain this program, but we are now, now that you've watched all the dictionary lectures and done all the lectures in between, it is literally time to do this.
- Okay, and yes, I could just copy this from this slide, but what I'm going to do is I'm going to build it slowly but surely in front of you.
- Okay, so let's go into Python Shell, and we have the clown data, and so let's start a new program.
- Let's call it Chapter 1.py.
- Okay, so let's do this. Let's hand equals open clown dot txt.
- Let's for line and hand colon print line dot strip.
- So let's just run it.
- Oh, sorry.
- That is actually printing the built in method of the strip that strip is actually like an attribute but if I call it as a function, then it's going to run as a function see I told you I'd make mistakes right in front of you.
- So there are there are lines there. So let's split. Let's go words equals line dot split.
- I love split and then print words.
- Okay, so let's run that one. Print words.
- There we go. We've got two lines actually got three lines there's a blank line at the end.
- Okay, so let's get rid of this print statement and just print the words.
- Now, I'm going to write a second loop and inside loop and nested loop for word in WDS colon print word.
- We're on that. Let's clear it just to.
- Let's make it big and run it.
- Oh, yeah.
- Word in word that's supposed to be words for word in words print word.
- Let's run that.
- Yeah, let's make it big.
- Let's clear it. Let's run it again.
- So you see I got two lines.
- First, that's the split and then I'm going to is my inner loop the clown ran after the car and ran into the tent.
- Okay, so let's clear that.
- So I'm going to I'm just going to take.
- Okay, let's go ahead and just comment that.
- So now what I'm doing is I've got two two loops that read each line and then read the words in the line.
- Away we go. Okay.
- So let's just for now count the words.
- So let's say count equals zero and then count equals count plus one.
- And then we'll print count word comma word.
- So this is and then let's print print.
- So I'll print how many words?
- Let's print how many words?
- So let's run it and make it big.
- So word one, two, three, four, five, six.
- So we've got twenty four words and there's a total of twenty four words.
- Okay.
- So we're not we don't really need to count them.
- What we want to do is we want to do word frequency like what is the most common word?
- So we are going to create a variable called counts.
- See how mnemonic that is and make an empty dictionary.
- Okay.
- And what we're going to do is we are going to say because it's a dictionary.
- So I'm going to use the word as a key in my dictionary and then set counts to word equal 42.
- We'll see. You'll see the method in my madness.
- Let's clear it and run it.
- So now we have now there's duplicates here.
- Right. So we're not counting how many times, but we do have only one key.
- The clown ran after a car.
- All of those. There's only one key in each dictionary because we're setting it to 42.
- Okay.
- So how about we do this?
- If we say counts word equals counts word plus one.
- Okay.
- And so now the counts starts.
- We'll run this because we want to have a separate counter for each word.
- So that will be the count of the times the word is there.
- So we're going to do that.
- So let's run that clear run.
- And it's like, oh, wait, oh, I typo.
- It'll still blow up.
- Let's clear it and run it again.
- Okay.
- So what it's saying here is saying there is no key.
- The.
- So what we got to do now is we got to say we have to put a guardian here.
- Remember we talked about guardians if word is not in counts.
- Counts.
- Word equals zero.
- So it's kind of like when we set count to zero at the beginning.
- But now what we're seeing is the first time we see a word, we're going to set its count to zero.
- So let's see what happens there for.
- Oh, oh, oh.
- I think the is is wrong.
- There we go.
- I was just writing English.
- Now, I would have caught that for me, but I'm not AI.
- We're doing it without AI.
- So here we go.
- So we see now that the is seven clown is to ran into fell on one.
- Right.
- And so so there we go.
- We have we have counts and we have a frequency of the word we have.
- No, don't give me that.
- We have the frequency of the words.
- That's pretty cool.
- You don't really need this anymore.
- So now we do is want to find the largest, find the largest.
- So first we're going to find the largest count and we're going to say for word count in counts items.
- And then we're going to do we're just going to that's just one.
- And then we're going to print WD comma count.
- So now we're going to loop through this dictionary and we're going to separately on separate lines, print them all out.
- So let's see if I got that right.
- Yeah.
- So now we see this same dictionary, but now we're seeing them on a line.
- OK.
- So I want to find the largest count.
- And this comes back to the iterations chapter.
- Max count equals none.
- And then we say is if Max count is none and again, this is the guardian pattern or Max or count is greater than Max count.
- So that's like the Max Max count is none or count greater than Max count.
- We are going to record the new Max count, so I'm going to take this print statement out and after that, after it's done, so I'm indented back out.
- So I have a simple loop that's going to go through all of the items.
- So the maximum count is seven.
- But now we also need to know what the Max word is.
- And so we're going to also outside the loop, start Max word at none. So it's empty. And then we're going to say Max word equals word.
- So we're going to capture the Max word.
- And so we're going to simply say Max word occurred.
- Max count times. OK, so we're going to go through, we're going to find the Max loop. So let's clear this.
- The occurred seven times. So now I'm even going to comment the print statement out and then clear the shell and then run it again.
- The occurred seven times.
- So Clown is pretty simple. Let's take a look at mbox-short.txt. Oh, let's go to about.txt, right? So we got these.
- It will figure this out. So we're going to switch it to read about.txt.
- Let's run it again. This is a file that's big and long. And whenever let's see what the most common word in about.txt is.
- So A occurred four times.
- So let's do the same thing for mboxshort.
- So change it so it opens mbox-short.txt and then reads the lines, cuts the correct word frequency, then finds the Max word frequency.
- So January occurred three hundred and fifty two times as a word.
- So this is a throwback to how to do the maximum word frequency of a word in a file, splitting it.
- Splitting it out of white space, then looping through all the words with an inner loop and then fixing it.
- Now, the one thing that you're probably jumping up and down and saying, why didn't you use get? Because you spent all this time.
- So it turns out that this pattern of in line seven, eight and nine, if word not in counts, count subword equals zero, count subword equals count subword plus one.
- And so we can use the get.
- So instead of just adding one, we can say count subword.
- We can say counts dot get word comma zero.
- So let's let's run this, make sure I got a syntax right, which usually I do get right.
- But counts now I can delete line seven and eight. Let's hope I got. So I had a syntax error.
- So to go over counts dot get right counts dot get basically says if the word key is in counts, then we get it.
- That's the old count. If it's not there, we return a zero and then we add one to it.
- So it does basically the exact same thing. OK.
- So I hope you like this little throwback to chapter one for Python for everybody. Cheers.
+Hello, and welcome to another screen recording for Python for Everybody. Now, we are in Chapter 9, Dictionaries, but we are going to do a throwback, and we are going to go back to Chapter 1.
+So, if you remember from the Chapter 1 lecture, I didn't explain this program, but we are now, now that you've watched all the dictionary lectures and done all the lectures in between, it is literally time to do this.
+Okay, and yes, I could just copy this from this slide, but what I'm going to do is I'm going to build it slowly but surely in front of you.
+Okay, so let's go into Python Shell, and we have the clown data, and so let's start a new program.
+Let's call it Chapter 1.py.
+Okay, so let's do this. Let's hand = open("clown.txt").
+Let's for line in hand: print(line.strip).
+So let's just run it.
+Oh, sorry.
+That is actually printing the built in method of the strip that strip is actually like an attribute but if I call it as a function, then it's going to run as a function. See I told you I'd make mistakes right in front of you.
+So there are there are lines there. So let's split. Let's go words = line.split.
+I love split and then print(words).
+Okay, so let's run that one. Print(words).
+There we go. We've got two lines actually got three lines there's a blank line at the end.
+Okay, so let's get rid of this print statement and just print the words.
+Now, I'm going to write a second loop and inside loop and nested loop for word in WDS: print(word).
+We're on that. Let's clear it just to.
+Let's make it big and run it.
+Oh, yeah.
+Word in word that's supposed to be words. For word in words: print(word).
+Let's run that.
+Yeah, let's make it big.
+Let's clear it. Let's run it again.
+So you see I got two lines.
+First, that's the split and then I'm going to is my inner loop. The clown ran after the car and ran into the tent.
+Okay, so let's clear that.
+So I'm going to I'm just going to take.
+Okay, let's go ahead and just comment that.
+So now what I'm doing is I've got two two loops that read each line and then read the words in the line.
+Away we go. Okay.
+So let's just for now count the words.
+So let's say count = zero and then count = count plus one.
+And then we'll print(count, word).
+So this is and then let's print(print).
+So I'll print how many words?
+Let's print how many words?
+So let's run it and make it big.
+So word one, two, three, four, five, six.
+So we've got twenty four words and there's a total of twenty four words.
+Okay.
+So we're not we don't really need to count them.
+What we want to do is we want to do word frequency like what is the most common word?
+So we are going to create a variable called counts.
+See how mnemonic that is and make an empty dictionary.
+Okay.
+And what we're going to do is we are going to say because it's a dictionary.
+So I'm going to use the word as a key in my dictionary and then set counts[word] = 42.
+We'll see. You'll see the method in my madness.
+Let's clear it and run it.
+So now we have now there's duplicates here.
+Right. So we're not counting how many times, but we do have only one key.
+The clown ran after a car.
+All of those. There's only one key in each dictionary because we're setting it to 42.
+Okay.
+So how about we do this?
+If we say counts[word] = counts[word] plus one.
+Okay.
+And so now the counts starts.
+We'll run this because we want to have a separate counter for each word.
+So that will be the count of the times the word is there.
+So we're going to do that.
+So let's run that clear run.
+And it's like, oh, wait, oh, I typo.
+It'll still blow up.
+Let's clear it and run it again.
+Okay.
+So what it's saying here is saying there is no key.
+The.
+So what we got to do now is we got to say we have to put a guardian here.
+Remember we talked about guardians. If word not in counts: counts[word] = zero.
+Counts.
+Word = zero.
+So it's kind of like when we set count to zero at the beginning.
+But now what we're seeing is the first time we see a word, we're going to set its count to zero.
+So let's see what happens there for.
+Oh, oh, oh.
+I think the is is wrong.
+There we go.
+I was just writing English.
+Now, I would have caught that for me, but I'm not AI.
+We're doing it without AI.
+So here we go.
+So we see now that the is seven clown is to ran into fell on one.
+Right.
+And so so there we go.
+We have we have counts and we have a frequency of the word we have.
+No, don't give me that.
+We have the frequency of the words.
+That's pretty cool.
+You don't really need this anymore.
+So now we do is want to find the largest, find the largest.
+So first we're going to find the largest count and we're going to say for word, count in counts.items().
+And then we're going to do we're just going to that's just one.
+And then we're going to print(word, count).
+So now we're going to loop through this dictionary and we're going to separately on separate lines, print them all out.
+So let's see if I got that right.
+Yeah.
+So now we see this same dictionary, but now we're seeing them on a line.
+OK.
+So I want to find the largest count.
+And this comes back to the iterations chapter.
+Max_count = none.
+And then we say if Max_count is none and again, this is the guardian pattern or Max or count is greater than Max_count.
+So that's like the Max Max_count is none or count greater than Max_count.
+We are going to record the new Max_count, so I'm going to take this print statement out and after that, after it's done, so I'm indented back out.
+So I have a simple loop that's going to go through all of the items.
+So the maximum count is seven.
+But now we also need to know what the Max word is.
+And so we're going to also outside the loop, start Max_word at none. So it's empty. And then we're going to say Max_word = word.
+So we're going to capture the Max_word.
+And so we're going to simply say Max_word occurred.
+Max_count times. OK, so we're going to go through, we're going to find the Max loop. So let's clear this.
+The occurred seven times. So now I'm even going to comment the print statement out and then clear the shell and then run it again.
+The occurred seven times.
+So Clown is pretty simple. Let's take a look at mbox-short.txt. Oh, let's go to about.txt, right? So we got these.
+It will figure this out. So we're going to switch it to read about.txt.
+Let's run it again. This is a file that's big and long. And whenever let's see what the most common word in about.txt is.
+So A occurred four times.
+So let's do the same thing for mboxshort.
+So change it so it opens mbox-short.txt and then reads the lines, cuts the correct word frequency, then finds the Max word frequency.
+So January occurred three hundred and fifty two times as a word.
+So this is a throwback to how to do the maximum word frequency of a word in a file, splitting it.
+Splitting it out of white space, then looping through all the words with an inner loop and then fixing it.
+Now, the one thing that you're probably jumping up and down and saying, why didn't you use get? Because you spent all this time.
+So it turns out that this pattern of in line seven, eight and nine, if word not in counts, count subword = zero, count subword = count subword plus one.
+And so we can use the get.
+So instead of just adding one, we can say count subword.
+We can say counts.get(word, zero).
+So let's let's run this, make sure I got a syntax right, which usually I do get right.
+But counts now I can delete line seven and eight. Let's hope I got. So I had a syntax error.
+So to go over counts.get right counts.get basically says if the word key is in counts, then we get it.
+That's the old count. If it's not there, we return a zero and then we add one to it.
+So it does basically the exact same thing. OK.
+So I hope you like this little throwback to chapter one for Python for everybody. Cheers.

@@ -1,84 +1,83 @@
 1
-00:00:00,000 --> 00:00:06,200
- So the service-oriented approach is a way we approach solving a complex application
+00:00:00,000 --> 00:00:06,720
+ So the service-oriented approach is a way we approach solving a complex application problem
 
 2
-00:00:06,200 --> 00:00:10,760
- problem where all the data really isn't present in one computer system, it's somehow spread
+00:00:06,720 --> 00:00:11,880
+ where all the data really isn't present in one computer system, it's somehow spread out
 
 3
-00:00:10,760 --> 00:00:17,760
- out over the internet, connected via the internet or internal network, and so the idea is that
+00:00:11,880 --> 00:00:15,880
+ over the internet, connected via the internet or internal network.
 
 4
-00:00:17,760 --> 00:00:24,840
- some applications just can't contain everything. The perfect example is a travel website that
+00:00:15,880 --> 00:00:22,360
+ And so the idea is that some applications just can't contain everything, the perfect
 
 5
-00:00:24,840 --> 00:00:30,720
- can book you a flight, book you a car, buy tickets, book you a hotel, and do all these
+00:00:22,360 --> 00:00:29,040
+ example is a travel website that can book you a flight, book you a car, buy tickets,
 
 6
-00:00:30,720 --> 00:00:36,800
- things. Well, that travel website is neither a hotel nor a rental car company nor an airline,
+00:00:29,040 --> 00:00:34,200
+ book you a hotel and do all these things, well, that travel website is neither a hotel
 
 7
-00:00:36,800 --> 00:00:40,160
- but what it really does is it talks to all these services somewhere else on the web on
+00:00:34,200 --> 00:00:38,520
+ nor a rental car company nor an airline, but what it really does is it talks to all these
 
 8
-00:00:40,160 --> 00:00:44,840
- your behalf, and it makes reservations for you, and so you have this convenient user
+00:00:38,520 --> 00:00:43,080
+ services somewhere else on the web on your behalf and it makes reservations for you,
 
 9
-00:00:44,840 --> 00:00:48,640
- interface that says, oh, here's your whole vacation, I'm going to figure all this stuff
+00:00:43,080 --> 00:00:47,600
+ and so you have this convenient user interface that says oh, here's your whole vacation,
 
 10
-00:00:48,640 --> 00:00:55,360
- out, now you say go, and it goes book, book, book, book, and books on all these other systems.
+00:00:47,600 --> 00:00:52,560
+ I'm going to figure all this stuff out, now you say go and it goes book, book, book, book
 
 11
-00:00:55,360 --> 00:01:00,680
- Now it requires a lot of infrastructure, a lot of coordination, and a lot of effort
+00:00:52,560 --> 00:00:58,020
+ and books on all these other systems. Now it requires a lot of infrastructure, a lot
 
 12
-00:01:00,680 --> 00:01:05,240
- to make sure that your application can talk, and these other services that are out there
+00:00:58,020 --> 00:01:03,800
+ of coordination and a lot of effort to make sure that your application can talk and these
 
 13
-00:01:05,240 --> 00:01:10,880
- in the internet have good contracts, and you know exactly how to send data to them and
+00:01:03,800 --> 00:01:09,040
+ other services that are out there in the internet have good contracts and you know exactly how
 
 14
-00:01:10,880 --> 00:01:16,280
- get data back from them. And so initially, when you're building a service-oriented architecture,
+00:01:09,040 --> 00:01:13,840
+ to send data to them and get data back from them.
 
 15
-00:01:16,280 --> 00:01:21,380
- often you have one application, and it's all internal, often it's all one language, and
+00:01:13,840 --> 00:01:17,920
+ And so initially when you're building a service-oriented architecture often you have one application
 
 16
-00:01:21,380 --> 00:01:25,240
- then maybe you'll say, oh, wait a sec, we want to take part of what we do and put it in
+00:01:17,920 --> 00:01:22,720
+ and it's all internal, often it's all one language and then maybe you'll say oh, wait
 
 17
-00:01:25,240 --> 00:01:29,880
- a second system, and then sort of come up with a set of rules between the systems, and
+00:01:22,720 --> 00:01:27,720
+ a sec, we want to take part of what we do and put it in a second system and then sort of
 
 18
-00:01:29,880 --> 00:01:35,120
- then more and more and more. And this is a video that talks a little bit about the process
+00:01:27,720 --> 00:01:32,000
+ come up with a set of rules between the systems and then more and more and more and this is
 
 19
-00:01:35,120 --> 00:01:41,280
- and complexity about taking these interfaces between applications and applying standards
+00:01:32,000 --> 00:01:38,480
+ a video that talks a little bit about the process and complexity about taking these
 
 20
-00:01:41,280 --> 00:01:42,400
- to those interfaces.
+00:01:38,480 --> 00:01:42,480
+ interfaces between applications and applying standards to those interfaces.
 
 21
-00:01:46,280 --> 00:02:01,280
- [MUSIC]
-
+00:01:57,720 --> 00:02:00,640
+ (soft piano music)

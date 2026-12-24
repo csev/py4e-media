@@ -1,352 +1,532 @@
 1
-00:00:00,000 --> 00:00:04,160
+00:00:00,000 --> 00:00:04,200
  So now we're going to wrap up and talk a little bit about how strings and lists are related.
 
 2
-00:00:04,160 --> 00:00:11,160
- They're sort of related in that they both have zero-based things and we use the square bracket operator to do various things.
+00:00:04,200 --> 00:00:09,120
+ They're sort of related in that they both have zero-based things and we use the square bracket operator
 
 3
-00:00:11,160 --> 00:00:16,760
- But there's a lot of situations where we're looking at our data and we're combining the use of lists and strings.
+00:00:09,120 --> 00:00:10,720
+ to do various things.
 
 4
-00:00:16,760 --> 00:00:20,600
- So let me show you the first thing, probably the coolest thing.
+00:00:10,720 --> 00:00:14,080
+ But there's a lot of situations where we're looking at our data and we're
 
 5
-00:00:20,600 --> 00:00:24,480
- We're going to use it a lot, the rest of the class, and that is the split function.
+00:00:14,080 --> 00:00:16,800
+ combining the use of lists and strings.
 
 6
-00:00:24,480 --> 00:00:27,960
- So let's take a string, we've got ABC here, it's with three words.
+00:00:16,800 --> 00:00:20,040
+ So let me show you the first thing, probably the coolest thing.
 
 7
-00:00:27,960 --> 00:00:31,560
- What we're interested in in the fact is that there's spaces in this word.
+00:00:20,040 --> 00:00:24,520
+ We're going to use it a lot, the rest of the class, and that is the split function.
 
 8
-00:00:31,560 --> 00:00:37,640
- And what split does is says, you know, I'm going to look through this thing, I'm going to find this, and I'm going to break this into pieces.
+00:00:24,520 --> 00:00:28,600
+ So let's take a string, we've got ABC here, it's with three words. What we're interested
 
 9
+00:00:28,600 --> 00:00:31,560
+ in the fact is that there's spaces in this word.
+
+10
+00:00:31,560 --> 00:00:34,160
+ And what split does, it says, you know, I'm going to look through this thing,
+
+11
+00:00:34,160 --> 00:00:37,640
+ I'm going to find this, and I'm going to break this into pieces.
+
+12
 00:00:37,640 --> 00:00:41,160
  And I'm going to return you a list of the separate individual pieces.
 
-10
+13
 00:00:41,160 --> 00:00:46,000
- So read, look for blanks, and break it in pieces, and give me back the pieces.
+ So, read, look for blanks, and break it in pieces, and give me back the pieces.
 
-11
-00:00:46,000 --> 00:00:50,680
- So I'll print these out and now you see that it's a list with three items, with three words.
+14
+00:00:46,000 --> 00:00:49,760
+ So I'll print these out, and now you see that it's a list with three items,
 
-12
+15
+00:00:49,760 --> 00:00:50,680
+ with three words.
+
+16
 00:00:50,680 --> 00:00:53,600
  The spaces are gone, but it's given it to us.
 
-13
+17
 00:00:53,600 --> 00:00:56,800
  So it's like, split this into words, please, and give me the individual words.
 
-14
-00:00:56,800 --> 00:01:01,400
- And give me a list of individual words, rather than a big long string with spaces in the middle of it.
+18
+00:00:56,800 --> 00:00:58,840
+ And give me a list of individual words,
 
-15
-00:01:01,400 --> 00:01:06,960
+19
+00:00:58,840 --> 00:01:01,400
+ rather than a big long string with spaces in the middle of it.
+
+20
+00:01:01,400 --> 00:01:07,000
  And that is a quick way to go from a line, and it's really common.
 
-16
-00:01:06,960 --> 00:01:10,480
- A lot of things are gone, like go get the second thing, or the third thing, or whatever.
+21
+00:01:07,000 --> 00:01:09,960
+ A lot of things are gone, like go get the second thing, or the third thing,
 
-17
+22
+00:01:09,960 --> 00:01:10,480
+ or whatever.
+
+23
 00:01:10,480 --> 00:01:13,360
- So the split's really nice, because then you can just grab stuff.
+ So the split's really nice, cuz then you can just grab stuff.
 
-18
+24
 00:01:13,360 --> 00:01:15,200
  And so you say, oh, how many things did I get?
 
-19
+25
 00:01:15,200 --> 00:01:15,960
  Well, I got three.
 
-20
+26
 00:01:15,960 --> 00:01:18,000
  The len function tells us that.
 
-21
-00:01:18,000 --> 00:01:22,480
- And I can print the first word I got, which is, and with the sub zero.
-
-22
-00:01:22,480 --> 00:01:26,960
- And that'll be like with, will be the first word, because that's the sub zero position.
-
-23
-00:01:26,960 --> 00:01:31,320
- So I read something, I split it, I can say there's three things,
-
-24
-00:01:31,320 --> 00:01:35,240
- and I can look at stuff, the first word, basically, without really knowing much.
-
-25
-00:01:35,240 --> 00:01:42,000
- Now if you remember earlier, and we'll see this, we used find and slicing to do a similar kind of thing.
-
-26
-00:01:42,000 --> 00:01:45,720
- But people tend to prefer the split.
-
 27
+00:01:18,000 --> 00:01:22,480
+ And I can print the first word I got, which is, and with a sub zero.
+
+28
+00:01:22,480 --> 00:01:26,960
+ And that'll be like with, will be the first word, cuz that's the sub zero position.
+
+29
+00:01:26,960 --> 00:01:31,400
+ So I read something, I split it, I can say there's three things, and
+
+30
+00:01:31,400 --> 00:01:35,200
+ I can look at stuff the first word, basically, without really knowing much.
+
+31
+00:01:35,200 --> 00:01:40,040
+ Now, if you remember earlier, and we'll see this, we used find and
+
+32
+00:01:40,040 --> 00:01:45,720
+ slicing to do a similar kind of thing, but people tend to prefer the split.
+
+33
 00:01:45,720 --> 00:01:50,560
  And you can, oops, go back.
 
-28
-00:01:50,560 --> 00:01:54,600
+34
+00:01:50,560 --> 00:01:54,560
  You can also then loop through them.
 
-29
-00:01:54,600 --> 00:01:59,760
+35
+00:01:54,560 --> 00:01:59,720
  So you can split these things into stuff as a word, and then go through with w.
 
-30
-00:01:59,760 --> 00:02:05,520
+36
+00:01:59,720 --> 00:02:05,480
  And then it's going to go through, w is going to take the successive with three words.
 
-31
-00:02:05,520 --> 00:02:10,240
- And so you can make a loop by reading some data, splitting it, and then writing a for loop.
-
-32
-00:02:10,240 --> 00:02:14,000
- And then it's effectively going through the words in that line of data.
-
-33
-00:02:14,000 --> 00:02:19,960
- And so that's a really powerful concept that we'll use in a lot of the programs that we're going to write.
-
-34
-00:02:19,960 --> 00:02:23,840
- Just a couple of bits about this and how it works.
-
-35
-00:02:23,840 --> 00:02:30,680
- Split with no parameters here, it looks for spaces, but it also treats a bunch of spaces as a single space.
-
-36
-00:02:30,680 --> 00:02:32,680
- And so it's pretty smart about that.
-
 37
-00:02:32,680 --> 00:02:39,040
- And so even though this has a lot of spaces between lot and of, you only see lot of, all the spaces are gone.
+00:02:05,480 --> 00:02:09,600
+ And so you can make a loop by reading some data, splitting it, then writing
 
 38
-00:02:39,040 --> 00:02:41,120
- It does something special about spaces.
+00:02:09,600 --> 00:02:13,960
+ a for loop, and then it's effectively going through the words in that line of data.
 
 39
-00:02:41,120 --> 00:02:49,160
- It's really white space, so tabs or new lines or other characters would also qualify in split, basically.
+00:02:13,960 --> 00:02:17,120
+ And so that's a really powerful concept that we'll use
 
 40
-00:02:49,160 --> 00:02:54,160
- Now, you don't always have to split based on spaces, and a lot of data that you're going to run into,
+00:02:17,120 --> 00:02:19,960
+ in a lot of the programs that we're going to write.
 
 41
-00:02:54,160 --> 00:02:55,680
- you're going to want to split on something else.
+00:02:19,960 --> 00:02:25,320
+ Just a couple of bits about this and how it works, split with no parameters here,
 
 42
-00:02:55,680 --> 00:03:01,400
- And so here's some data that looks like we're using colons to separate the first, second, and third piece.
+00:02:25,320 --> 00:02:30,720
+ it looks for spaces, but it also treats a bunch of spaces as a single space.
 
 43
-00:03:01,400 --> 00:03:04,800
- Now if you just call split, split's looking for spaces.
+00:02:30,720 --> 00:02:34,480
+ And so it's pretty smart about that, and so even though this has a lot of spaces
 
 44
-00:03:04,800 --> 00:03:11,120
- And so split gives you back a list of the things broken apart with spaces, but there's not a single space in that line.
+00:02:34,480 --> 00:02:39,040
+ between lot and of, you only see lot of, all the spaces are gone.
 
 45
-00:03:11,120 --> 00:03:16,240
- And so we get a list, see it's a list, but there's only one item, and the semicolons are sitting there.
+00:02:39,040 --> 00:02:43,600
+ It does something special about spaces, it's really white space, so tabs or
 
 46
-00:03:16,240 --> 00:03:19,520
- Split doesn't go like, "Oh, this looks like it should be semicolons."
+00:02:43,600 --> 00:02:49,160
+ new lines or other characters would also qualify in split, basically.
 
 47
-00:03:19,520 --> 00:03:25,080
- Split's job is to use spaces and split the string based on spaces, okay?
+00:02:49,160 --> 00:02:52,120
+ Now, you don't always have to split based on spaces, and
 
 48
-00:03:25,080 --> 00:03:32,240
- But given that this is something we like to do, you can tell split what character you'd actually like to split on.
+00:02:52,120 --> 00:02:55,680
+ a lot of data that you're going to run into, you're going to want to split on something else.
 
 49
+00:02:55,680 --> 00:02:59,720
+ And so here's some data that looks like we're using colons to separate the first,
+
+50
+00:02:59,720 --> 00:03:01,440
+ second, and third piece.
+
+51
+00:03:01,440 --> 00:03:04,800
+ Now if you just call split, split's looking for spaces.
+
+52
+00:03:04,800 --> 00:03:09,080
+ And so split gives you back a list of the things broken apart with spaces, but
+
+53
+00:03:09,080 --> 00:03:11,120
+ there's not a single space in that line.
+
+54
+00:03:11,120 --> 00:03:14,920
+ And so we get a list, see it's a list, but there's only one item, and
+
+55
+00:03:14,920 --> 00:03:16,240
+ the semicolons are sitting there.
+
+56
+00:03:16,240 --> 00:03:19,520
+ Split doesn't go like, whoa, this looks like it should be semicolons.
+
+57
+00:03:19,520 --> 00:03:25,100
+ Split's job is to use spaces and split the string based on spaces, okay?
+
+58
+00:03:25,100 --> 00:03:28,520
+ But given that this is something we like to do,
+
+59
+00:03:28,520 --> 00:03:32,240
+ you can tell split what character you'd actually like to split on.
+
+60
 00:03:32,240 --> 00:03:35,800
  Now it's not quite as clever when splitting on something other than spaces.
 
-50
-00:03:35,800 --> 00:03:42,840
- It doesn't understand that if there's a bunch of semicolons in a row, it still thinks of those as points to split.
-
-51
-00:03:42,840 --> 00:03:47,200
- But in this particular case where there's no spaces, and it's going to split that.
-
-52
-00:03:47,200 --> 00:03:54,360
- So it says split this based on the semicolon, instead of being based on the space.
-
-53
-00:03:54,360 --> 00:04:01,840
- And so if you take a look at what comes out of this, we split on semicolon, now we have a three-item list, and we get first, second, and third.
-
-54
-00:04:01,840 --> 00:04:09,240
- And a lot of your data comes out of some logging system or some router status updates, who knows what you're looking at.
-
-55
-00:04:09,240 --> 00:04:17,120
- But the delimiter is often something other than space, and you can do that with split.
-
-56
-00:04:17,120 --> 00:04:21,640
- So this is a useful thing when parsing things like our email address, right?
-
-57
-00:04:21,640 --> 00:04:28,600
- We wanted to get things like the email address, this second piece, off of the line.
-
-58
-00:04:28,600 --> 00:04:33,320
- And so we can use split to take advantage of this.
-
-59
-00:04:33,320 --> 00:04:39,600
- And so here's a little loop that's just going to print out not the email addresses, but instead, the day of the week.
-
-60
-00:04:39,600 --> 00:04:42,160
- We're going to print the day of the week out for all these things.
-
 61
-00:04:42,160 --> 00:04:43,040
- How do we do that?
+00:03:35,800 --> 00:03:39,240
+ It doesn't understand that if there's a bunch of semicolons in a row,
 
 62
-00:04:43,040 --> 00:04:56,520
- Well, we can observe really quickly that if we split based on spaces, it's the 0, 1, 2, it's the 2 position.
+00:03:39,240 --> 00:03:42,840
+ it still thinks of those as points to split.
 
 63
-00:04:56,520 --> 00:05:05,240
- So we can quickly write a bit of code that opens the file, then loops through the lines, we do this all the time now.
+00:03:42,840 --> 00:03:47,160
+ But in this particular case where there's no spaces, and it's going to split that.
 
 64
-00:05:05,240 --> 00:05:08,240
- A strip takes off the end of the new lines.
+00:03:47,160 --> 00:03:50,200
+ So it says split this based on the semicolon,
 
 65
+00:03:50,200 --> 00:03:54,320
+ instead of being based on the space.
+
+66
+00:03:54,320 --> 00:03:57,880
+ And so if you take a look at what comes out of this, we split on semicolon, now we
+
+67
+00:03:57,880 --> 00:04:01,800
+ have a three item list, and we get first, second, and third.
+
+68
+00:04:01,800 --> 00:04:04,640
+ And a lot of your data comes out of some logging system, or
+
+69
+00:04:04,640 --> 00:04:09,200
+ some router status updates, who knows what you're looking at.
+
+70
+00:04:09,200 --> 00:04:12,200
+ But the delimiter's often something other than space, and
+
+71
+00:04:12,200 --> 00:04:14,320
+ you can do that with split.
+
+72
+00:04:14,320 --> 00:04:21,560
+ So this is a useful thing when parsing things like our email address, right?
+
+73
+00:04:21,560 --> 00:04:24,040
+ We wanted to get things like the email address,
+
+74
+00:04:24,040 --> 00:04:26,920
+ this second piece, off of the line.
+
+75
+00:04:26,920 --> 00:04:33,280
+ And so we can use split to take advantage of this.
+
+76
+00:04:33,280 --> 00:04:36,080
+ And so here's a little loop that's just going to print out,
+
+77
+00:04:36,080 --> 00:04:39,400
+ not the email addresses, but instead the day of the week.
+
+78
+00:04:39,400 --> 00:04:42,120
+ We're going to print the day of the week out for all these things.
+
+79
+00:04:42,120 --> 00:04:43,040
+ How do we do that?
+
+80
+00:04:43,040 --> 00:04:46,280
+ Well, we can observe really quickly that
+
+81
+00:04:46,280 --> 00:04:56,480
+ if we split based on spaces, it's the 0, 1, 2, it's the 2 position.
+
+82
+00:04:56,480 --> 00:05:02,320
+ So we can quickly write a bit of code that opens the file,
+
+83
+00:05:02,320 --> 00:05:05,320
+ then loops through the lines, we do this all the time now.
+
+84
+00:05:05,320 --> 00:05:08,240
+ Strip takes off the end of the new lines.
+
+85
 00:05:08,240 --> 00:05:10,920
  We can check to see if it starts with from space, right?
 
-66
-00:05:10,920 --> 00:05:16,320
- From space is our key, so we're ignoring all of the lines that don't start with from space.
+86
+00:05:10,920 --> 00:05:12,400
+ From space is our key, so
 
-67
-00:05:16,320 --> 00:05:22,040
- But then we find a line that starts with from space, and we split it, and then we just print out the second word.
+87
+00:05:12,400 --> 00:05:16,320
+ we're ignoring all of the lines that don't start with from space.
 
-68
-00:05:22,040 --> 00:05:32,260
- And so we get the second word of the lines that start with from, and that's how this thing works.
+88
+00:05:16,320 --> 00:05:19,880
+ But then we find a line that starts with from space, and we split it, and
 
-69
-00:05:32,260 --> 00:05:40,800
- Now, sometimes we want to dig into deeper, and we will take something, split it, and then split another piece of it again with a different delimiter.
+89
+00:05:19,880 --> 00:05:22,080
+ then we just print out the second word.
 
-70
-00:05:40,800 --> 00:05:46,920
- So let's just say that the thing that we want to achieve is getting the part after the @ sign for email addresses.
+90
+00:05:22,080 --> 00:05:24,840
+ And so we get the second word of the lines that start with from, and
 
-71
-00:05:46,920 --> 00:05:52,760
- And we did this with, again, find and pos and stuff like that, but you can use split to do this as well.
+91
+00:05:24,840 --> 00:05:26,560
+ that's how this thing works.
 
-72
-00:05:52,760 --> 00:05:56,760
- So the first thing we're going to do is we're going to take this line, we're going to split it based on spaces, right?
+92
+00:05:26,560 --> 00:05:37,480
+ Now, sometimes we want to dig into deeper, and we will take something, split it, and
 
-73
-00:05:56,760 --> 00:06:04,520
- Chop, chop, chop, chop, chop, and the fact that there's an extra space there doesn't matter, split happily just like zooms through that.
+93
+00:05:37,480 --> 00:05:40,800
+ then split another piece of it again with a different delimiter.
 
-74
-00:06:04,520 --> 00:06:12,840
- And then words sub 1, 0, 1, 2, words sub 1 is this email address, so we'll put that in a variable called email.
+94
+00:05:40,800 --> 00:05:44,480
+ So let's just say that the thing that we want to achieve is getting the part after
 
-75
-00:06:12,840 --> 00:06:20,160
- And so email will be a string that's just this, so in two lines we've pulled out the second address into a variable.
+95
+00:05:44,480 --> 00:05:46,920
+ the @ sign for email addresses.
 
-76
+96
+00:05:46,920 --> 00:05:50,480
+ And we did this with, again, find and pos and stuff like that, but
+
+97
+00:05:50,480 --> 00:05:52,760
+ you can use split to do this as well.
+
+98
+00:05:52,760 --> 00:05:54,640
+ So the first thing we're going to do is we're going to take this line,
+
+99
+00:05:54,640 --> 00:05:56,760
+ we're going to split it based on spaces, right?
+
+100
+00:05:56,760 --> 00:05:59,760
+ Chop, chop, chop, chop, chop.
+
+101
+00:05:59,760 --> 00:06:02,040
+ And the fact that there's an extra space there doesn't matter,
+
+102
+00:06:02,040 --> 00:06:04,520
+ split happily just like zooms through that.
+
+103
+00:06:04,520 --> 00:06:10,440
+ And then words sub 1, 0, 1, 2, words sub 1 is this email address.
+
+104
+00:06:10,440 --> 00:06:12,840
+ So we'll put that in a variable called email.
+
+105
+00:06:12,840 --> 00:06:15,400
+ And so email will be a string that's just this.
+
+106
+00:06:15,400 --> 00:06:20,160
+ So in two lines, we've pulled out the second address into a variable.
+
+107
 00:06:20,160 --> 00:06:24,320
  Then what we're going to do is we're going to re-split that.
 
-77
-00:06:24,320 --> 00:06:29,720
- We're going to take this string we've got and split it based on @ sign, because we know it's an email address.
+108
+00:06:24,320 --> 00:06:26,600
+ We're going to take this string we've got and
 
-78
-00:06:29,720 --> 00:06:39,280
- So we get a new set of pieces, the first part is the person's name, and the second part is the host name that their email is hosted on.
+109
+00:06:26,600 --> 00:06:29,720
+ split it based on @ sign cuz we know it's an email address.
 
-79
-00:06:39,280 --> 00:06:49,720
- And then what we can do then is we just happen to know that this is the zero item and this is the one item, so we can get at that.
+110
+00:06:29,720 --> 00:06:31,480
+ So we get a new set of pieces.
 
-80
-00:06:49,720 --> 00:06:58,160
- So the interesting thing of going here, if you think back to how we did this before with find and pos and all that stuff, it's really a lot cleaner.
+111
+00:06:31,480 --> 00:06:33,440
+ The first part is the person's name and
 
-81
-00:06:58,160 --> 00:07:04,880
- And we don't, for me, I can look at this after you understand it and it's easy for me to understand that it's correct.
+112
+00:06:33,440 --> 00:06:38,200
+ the second part is the host name that their email is hosted on.
 
-82
-00:07:04,880 --> 00:07:11,000
- Whereas that pos stuff, you've got to add one and start the second find after, just remember that.
+113
+00:06:39,280 --> 00:06:42,080
+ And then what we can do then is we just happen to know that,
 
-83
-00:07:11,000 --> 00:07:18,560
- And this is a lot cleaner way, and this is a more typical way of pulling this kind of information out of a line.
+114
+00:06:42,080 --> 00:06:47,360
+ we just happen to know that this is the zero item and
 
-84
-00:07:18,560 --> 00:07:23,360
- So in this chapter we've talked about lists, we've talked about the concept of collections, that's our first data structure.
+115
+00:06:47,360 --> 00:06:49,680
+ this is the one item, so we can get at that.
 
-85
-00:07:23,360 --> 00:07:28,320
- We're not just doing algorithms, we kind of know algorithms now, but now we're going to do data structures.
+116
+00:06:49,680 --> 00:06:53,640
+ So the interesting thing of going here, if you think back to how we did this
 
-86
-00:07:28,320 --> 00:07:32,240
+117
+00:06:53,640 --> 00:06:58,080
+ before with find and pos and all that stuff, it's really a lot cleaner.
+
+118
+00:06:58,080 --> 00:07:02,800
+ And we don't, for me, I can look at this after you understand it, and
+
+119
+00:07:02,800 --> 00:07:04,800
+ it's easy for me to understand that it's correct.
+
+120
+00:07:04,800 --> 00:07:07,760
+ Whereas that pos stuff, you got to add one and
+
+121
+00:07:07,760 --> 00:07:11,000
+ start the second find after, just remember that.
+
+122
+00:07:11,000 --> 00:07:12,640
+ And this is a lot cleaner way.
+
+123
+00:07:12,640 --> 00:07:17,160
+ And this is a more typical way of pulling this kind of information out of a line.
+
+124
+00:07:17,160 --> 00:07:20,320
+ So in this chapter, we've talked about lists,
+
+125
+00:07:20,320 --> 00:07:22,000
+ we've talked about the concept of collections.
+
+126
+00:07:22,000 --> 00:07:23,320
+ That's our first data structure.
+
+127
+00:07:23,320 --> 00:07:27,040
+ We're not just doing algorithms, we kind of know algorithms now.
+
+128
+00:07:27,040 --> 00:07:28,320
+ But now we're going to do data structures.
+
+129
+00:07:28,320 --> 00:07:32,280
  And this chapter and the next two chapters are our foundational data structures.
 
-87
-00:07:32,240 --> 00:07:38,480
- And then we'll, like everything, we'll make more complex data structures by composing those data structures together.
+130
+00:07:32,280 --> 00:07:35,920
+ And then we'll, like everything, we'll make more complex data structures
 
-88
-00:07:38,480 --> 00:07:47,040
- We've looked at how strings and lists connect together and how split works, and these are all really powerful tools that we're going to use going forward.
+131
+00:07:35,920 --> 00:07:38,520
+ by composing those data structures together.
+
+132
+00:07:38,520 --> 00:07:43,400
+ We've looked at how strings and lists connect together and how split works and
+
+133
+00:07:43,400 --> 00:07:47,040
+ these are all really powerful tools that we're going to use going forward.
 

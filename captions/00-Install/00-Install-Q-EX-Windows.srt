@@ -1,284 +1,187 @@
 1
-00:00:00,000 --> 00:00:05,280
- Hello, and welcome to an installation video for Python for Everybody.
+00:00:00,000 --> 00:00:05,340
+ Hello and welcome to an installation video for Python for Everybody. Today
 
 2
-00:00:05,280 --> 00:00:11,320
- Today we're going to do installing Python on Windows, okay?
+00:00:05,340 --> 00:00:12,140
+ we're going to do installing Python on Windows, okay? So, I'm going to start by
 
 3
-00:00:11,320 --> 00:00:15,840
- So I'm going to start by downloading the Python from python.org.
+00:00:12,140 --> 00:00:16,980
+downloading the Python from python.org. So, I'm going to go ahead and click this.
 
 4
-00:00:15,840 --> 00:00:17,360
- So I'm going to go ahead and click this.
+00:00:16,980 --> 00:00:24,460
+ I'm going to download the Python 3.14 and I go down here and I install the Python
 
 5
-00:00:17,360 --> 00:00:24,760
- I'm going to download the Python 3.14, and I go down here and I install the Python install
+00:00:24,460 --> 00:00:34,460
+installer. Download installer. So, this is going to... this isn't actual Python,
 
 6
-00:00:24,760 --> 00:00:32,040
- manager, download installer.
+00:00:34,460 --> 00:00:44,780
+ I'm guessing. This is just going to be, okay, install Python. Networks are fast,
 
 7
-00:00:32,040 --> 00:00:35,200
- So this is an actual Python, I'm guessing.
+00:00:44,780 --> 00:00:56,460
+ fast, fast, fast these days. Okay. So, we're just going to say "yes" here. I'm going to say
 
 8
-00:00:35,200 --> 00:00:44,240
- This is just going to be, okay, install Python.
+00:00:56,460 --> 00:01:08,980
+ "yes" here. We're going to say "yes" here. I'm going to say "yes" here. So, it looks like it's
 
 9
-00:00:44,240 --> 00:00:49,480
- Networks are fast, fast, fast, fast these days, okay.
+00:01:08,980 --> 00:01:26,980
+ installing Python 3.14. I'm not going to view the L9 help for now. So, now we're
 
 10
-00:00:49,480 --> 00:01:00,160
- So we're just going to say yes here, going to say yes here.
+00:01:26,980 --> 00:01:35,900
+ going to open the terminal or command line or shell. So, we have Python. We run
 
 11
-00:01:00,160 --> 00:01:08,320
- We're going to say yes here, I'm going to say yes here.
+00:01:35,900 --> 00:01:42,860
+ it with Python. Hit CTRL+C or type "quit" to get out of it. So, the next thing we're
 
 12
-00:01:08,320 --> 00:01:23,160
- So it looks like it's installing Python 3.14.
+00:01:42,860 --> 00:01:47,260
+ going to do is need a text editor. So, there's a couple different ones that I
 
 13
-00:01:23,160 --> 00:01:26,640
- I'm not going to view the L9 help for now.
+00:01:47,260 --> 00:01:51,720
+ sort of recommend. Phoenix, I find it a little complex, but Phoenix is a good
 
 14
-00:01:26,640 --> 00:01:34,280
- So now we're going to open the terminal or command line or shell.
+00:01:51,720 --> 00:01:57,700
+ free one. You can say, you know, "free programmer editor" if Phoenix doesn't
 
 15
-00:01:34,280 --> 00:01:37,240
- So we have Python, we run it with Python.
+00:01:57,700 --> 00:02:03,140
+ seem to suit your needs. Visual Studio, Visual Studio Code, this is free from
 
 16
-00:01:37,240 --> 00:01:42,360
- Hit control C or type quit to get out of it.
+00:02:03,140 --> 00:02:06,980
+ Microsoft and a lot of people love it. And, if you're going to be a sophisticated
 
 17
-00:01:42,360 --> 00:01:45,840
- So the next thing we're going to do is need a text editor.
+00:02:06,980 --> 00:02:12,160
+ programmer, this is a great one to use. I use it myself. I'm going to go and the
 
 18
-00:01:45,840 --> 00:01:49,300
- So there's a couple of different ones that I sort of recommend, Phoenix.
+00:02:12,160 --> 00:02:20,100
+ simplest free version of this Thonny. It's open source. It's free. And so, I'm
 
 19
-00:01:49,300 --> 00:01:53,320
- I find it a little complex, but Phoenix is a good free one.
+00:02:20,100 --> 00:02:27,140
+ going to download that right now. Okay. So, that actually includes a
 
 20
-00:01:53,320 --> 00:02:00,080
- You can say, you know, free programmer editor if Phoenix doesn't seem to suit your needs.
+00:02:27,140 --> 00:02:35,300
+ Python on its own. So, let's go ahead and open this from the downloads. Install for
 
 21
-00:02:00,080 --> 00:02:05,040
- Visual Studio, Visual Studio Code, this is free from Microsoft and a lot of people love
+00:02:35,300 --> 00:02:45,700
+ me. Next. Next. Next. Create it from the start menu. Thonny. Yeah. We'll create
 
 22
-00:02:05,040 --> 00:02:06,040
- it.
+00:02:45,700 --> 00:03:04,060
+ a desktop icon also. There we go. Install. So, this was built in Estonia. Okay. Let's
 
 23
-00:02:06,040 --> 00:02:07,760
- I'm a big sophisticated programmer.
+00:03:04,060 --> 00:03:15,620
+ go to my start menu. And we got Thonny. So, I'm going to start it. Pick my language.
 
 24
-00:02:07,760 --> 00:02:08,960
- This is a great one to use.
+00:03:16,020 --> 00:03:33,300
+ Okay. So, here we have it. And so, I am going to create the classic print, and
 
 25
-00:02:08,960 --> 00:02:10,560
- I use it myself.
+00:03:33,300 --> 00:03:46,100
+ I'm going to save it. And I'm going to save it in my desktop. I am going to make
 
 26
-00:02:10,560 --> 00:02:17,320
- I'm going to go the simplest free version of this Thani.
+00:03:46,100 --> 00:03:57,380
+ a new folder. No. There might be an easier way. I'm going to call this PY4E in my
 
 27
-00:02:17,320 --> 00:02:26,000
- It's open source, it's free, and so I'm going to download that right now, okay.
+00:03:57,380 --> 00:04:03,700
+ folder. So, whenever you are using, and now I'm going to change the theme of my
 
 28
-00:02:26,000 --> 00:02:28,800
- So that actually includes a Python on its own.
+00:04:03,700 --> 00:04:14,020
+ file called hello.py. Okay. Now, I can run this. And you'll see it's got this
 
 29
-00:02:28,800 --> 00:02:35,040
- So let's go ahead and open this from the downloads.
+00:04:14,020 --> 00:04:17,860
+ little running thing. It's got Python built right in, which is really cool. It
 
 30
-00:02:35,040 --> 00:02:45,720
- All for me, next, next, next, create it from the start menu, Thani, yeah, we'll create
+00:04:17,860 --> 00:04:24,100
+ can run it. And so, it said hello world. I'm going to show you a different way to
 
 31
-00:02:45,720 --> 00:02:47,680
- desktop icon also.
+00:04:24,100 --> 00:04:29,700
+ run it. I'm going to open my terminal. So, this is my home directory. If you look,
 
 32
-00:02:47,680 --> 00:02:54,980
- There we go, install.
+00:04:29,700 --> 00:04:35,540
+ I saved this onto my OneDrive personal. So, I'm going to go into that folder in
 
 33
-00:02:54,980 --> 00:02:59,120
- So this was built in Estonia.
+00:04:35,540 --> 00:04:40,500
+ the browser. So, I'm going to say CD OneDrive. You may be going to your desktop
 
 34
-00:02:59,120 --> 00:03:09,320
- Okay, let's go to my start menu, and we got Thani.
+00:04:40,500 --> 00:04:47,140
+ and do a dir. See what I got. CD desktop. It's an important part of always in
 
 35
-00:03:09,320 --> 00:03:15,680
- So I'm going to start it, pick my language.
+00:04:47,140 --> 00:04:56,180
+ computers is to know where you're at. And in Windows, you say CD and it tells you
 
 36
-00:03:15,680 --> 00:03:19,200
- Okay, so here we have it.
+00:04:56,180 --> 00:05:00,020
+where you're at. And I'm going to go into the PY4E folder, which is the folder that
 
 37
-00:03:19,200 --> 00:03:34,120
- And so I am going to create the classic print.
+00:05:00,020 --> 00:05:06,740
+ I made. And I'm going to do a dir. There's hello.py. Now, to run that, sometimes
 
 38
-00:03:34,120 --> 00:03:44,440
- And now I'm going to save it, and I'm going to save it in my desktop.
+00:05:06,740 --> 00:05:10,260
+ later in the course, we'll have text files, et cetera, in the same folders. And
 
 39
-00:03:44,440 --> 00:03:55,500
- I am going to make a new folder, new, there might be an easier way, I'm going to call
+00:05:10,260 --> 00:05:14,740
+ it's important to know how to navigate into a folder and run your code. And then
 
 40
-00:03:55,500 --> 00:03:58,600
- this py4e in my folder.
+00:05:14,740 --> 00:05:24,900
+you type the command python hello.py and it runs there. And with Thonny, you can also
 
 41
-00:03:58,600 --> 00:04:07,160
- So whenever you are using, and now I'm going to change the name of my file called hello.py.
+00:05:24,900 --> 00:05:30,340
+ just run it and it runs as well. And so, for simple things, you can just run it
 
 42
-00:04:07,160 --> 00:04:15,680
- Okay, now I can run this, and you'll see it's got this little running thing, it's got Python
+00:05:30,340 --> 00:05:33,700
+ this way. If you were using a different text editor, there would be different
 
 43
-00:04:15,680 --> 00:04:17,920
- built right in, which is really cool.
+00:05:33,700 --> 00:05:38,420
+ ways of running it. But when in doubt, you can always go into the PowerShell,
 
 44
-00:04:17,920 --> 00:04:21,200
- It can run it.
+00:05:38,420 --> 00:05:45,940
+ the terminal, and you can CD into the right folder and away you go. Okay. So I
 
 45
-00:04:21,200 --> 00:04:24,720
- And so it said hello world, I'm going to show you a different way to run it.
+00:05:45,940 --> 00:05:52,340
+ hope this was useful to you as you get yourself started on Python for Everybody.
 
 46
-00:04:24,720 --> 00:04:27,160
- I'm going to open my terminal.
+00:05:52,340 --> 00:05:57,140
+ And I just want to say welcome to the course and keep working at it and you too
 
 47
-00:04:27,160 --> 00:04:29,440
- So this is my home directory.
-
-48
-00:04:29,440 --> 00:04:35,040
- If you look, I saved this onto my OneDrive personal, so I'm going to go into that folder
-
-49
-00:04:35,040 --> 00:04:36,040
- in the browser.
-
-50
-00:04:36,040 --> 00:04:38,980
- So I'm going to say cd OneDrive.
-
-51
-00:04:38,980 --> 00:04:45,600
- You may be going to your desktop and do a dir, see what I got, cd desktop.
-
-52
-00:04:45,600 --> 00:04:49,120
- It's an important part of all those in computers is to know where you're at.
-
-53
-00:04:49,120 --> 00:04:56,800
- And in Linux, I mean in Windows, and in Windows, you can say cd and it tells you where you're
-
-54
-00:04:56,800 --> 00:04:57,800
- at.
-
-55
-00:04:57,800 --> 00:05:01,160
- And I'm going to go into the py3 folder, which is the folder that I made, and I'm going
-
-56
-00:05:01,160 --> 00:05:03,200
- to do a dir.
-
-57
-00:05:03,200 --> 00:05:04,200
- There's hello.py.
-
-58
-00:05:04,200 --> 00:05:10,120
- Now to run that, sometimes later in the course, we'll have text files, et cetera, in the same
-
-59
-00:05:10,120 --> 00:05:14,720
- folders, and it's important to know how to navigate into a folder and run your code.
-
-60
-00:05:14,720 --> 00:05:23,360
- And then you type the command py hello.py, and it runs there.
-
-61
-00:05:23,360 --> 00:05:28,800
- And with Thani, you can also just run it, and it runs as well.
-
-62
-00:05:28,800 --> 00:05:31,640
- So for simple things, you can just run it this way.
-
-63
-00:05:31,640 --> 00:05:35,000
- If you were using a different text editor, there would be different ways of running it.
-
-64
-00:05:35,000 --> 00:05:40,640
- But when in doubt, you can always go into the PowerShell, the terminal, and you can
-
-65
-00:05:40,640 --> 00:05:44,320
- cd into the right folder, and away you go.
-
-66
-00:05:44,320 --> 00:05:45,360
- Okay?
-
-67
-00:05:45,360 --> 00:05:52,360
- So I hope this was useful to you as you get yourself started on Python for everybody.
-
-68
-00:05:52,360 --> 00:05:58,120
- And I just want to say welcome to the course, and keep working at it, and you too will become
-
-69
-00:05:58,120 --> 00:05:59,960
- eventually a master programmer.
-
-70
-00:05:59,960 --> 00:06:00,600
- Cheers.
-
-71
-00:06:01,800 --> 00:06:15,800
- [MUSIC]
-
+00:05:57,140 --> 00:06:16,100
+ will become eventually a master programmer. Cheers.

@@ -1,33 +1,33 @@
- Hello, and welcome to a walkthrough on Python for Everybody.
- I'm Dr. Chuck, I'm your instructor, and I'd like you to welcome you to the course.
- So the topic for today's walkthrough is at some point you have to do an assignment.
- The first 10 chapters use this autograder to help you do your assignment.
- And so you have three areas here. On some assignments you'll have a fourth area, which is the input to the program.
- And then you have the desired output, you have the output that your program is creating, and you have your code.
- And so if you check the code, it runs an internal compiler inside this web page, check code, and you got an error.
- Print queue is not defined on line 2, and so you're watching the lecture, and you're like, "Oh, that should be a print."
- So you check your code, and you say, "Hello, world."
- And so now you got a grade that's sent to the server, and you finish that assignment.
- Of course, the very first assignment is a traditional Hello, world assignment.
- While you're doing this, I'd like to call your attention to this, the Python Shell integrated development environment.
- A big problem we've had throughout the life of the course was having a easy-to-use text editor where you could experiment with Python.
- And so this is Python Shell. I've developed it specifically for this course, but you can really use anything you like.
- It's a simple integrated development environment, but you'll notice it's running in the Shell.
- It is saved in the browser. The data is not actually saved on your computer.
- And so I've got a bunch of files. There's some that it puts in.
- So this one says, "Hello, world 123." And so there is a file area with upload and download, delete, or create new.
- And then there's the top that has the files. We're looking at hello.py right now.
- And then there's a little shell down here where you can type help.
- And you can take "python hello.py" and this will--oops, doesn't have one--"python hello.py" and it runs Python.
- And then this is real Python if there is a syntax error like in that other one.
- If I say "print q" and then I say "python hello.py," this is the real error message from Python.
- Let's see if I got Python minus minus version. Does that work?
- Well, it's not. Oh, no. I got the typo.
- There we go. This is Python 3.1. Now, through the miracle of WebAssembly and many other things,
- Python is in this web page. There is nothing on your computer, et cetera, et cetera.
- And so you can do an assignment. So let's do the assignment where we're supposed to print hello world.
- I would rather you spent a little time with this because it's more like running real code in the real world.
- The autograder--so now I--like, there you go. That's hello.py and it works.
- And then you can copy and paste back here and paste it in and check your code and get your grade.
- So that is a quick tour of the autograder for Python for everybody and Python Shell.
- And I'll see you in the next demo for the autograder and Python Shell. Cheers.
+Hello, and welcome to a walkthrough on Python for Everybody.
+I'm Dr. Chuck, I'm your instructor, and I'd like you to welcome you to the course.
+So the topic for today's walkthrough is at some point you have to do an assignment.
+The first 10 chapters use this autograder to help you do your assignment.
+And so you have three areas here. On some assignments you'll have a fourth area, which is the input to the program.
+And then you have the desired output, you have the output that your program is creating, and you have your code.
+And so if you check the code, it runs an internal compiler inside this web page, check code, and you got an error.
+Print queue is not defined on line 2, and so you're watching the lecture, and you're like, "Oh, that should be a print."
+So you check your code, and you say, "Hello, world."
+And so now you got a grade that's sent to the server, and you finish that assignment.
+Of course, the very first assignment is a traditional Hello, world assignment.
+While you're doing this, I'd like to call your attention to this, the Python Shell integrated development environment.
+A big problem we've had throughout the life of the course was having an easy-to-use text editor where you could experiment with Python.
+And so this is Python Shell. I've developed it specifically for this course, but you can really use anything you like.
+It's a simple integrated development environment, but you'll notice it's running in the Shell.
+It is saved in the browser. The data is not actually saved on your computer.
+And so I've got a bunch of files. There's some that it puts in.
+So this one says, "Hello, world 123." And so there is a file area with upload and download, delete, or create new.
+And then there's the top that has the files. We're looking at hello.py right now.
+And then there's a little shell down here where you can type help.
+And you can take "python hello.py" and this will--oops, doesn't have one--"python hello.py" and it runs Python.
+And then this is real Python if there is a syntax error like in that other one.
+If I say "print q" and then I say "python hello.py," this is the real error message from Python.
+Let's see if I got Python minus minus version. Does that work?
+Well, it's not. Oh, no. I got the typo.
+There we go. This is Python 3.1. Now, through the miracle of WebAssembly and many other things,
+Python is in this web page. There is nothing on your computer, et cetera, et cetera.
+And so you can do an assignment. So let's do the assignment where we're supposed to print hello world.
+I would rather you spent a little time with this because it's more like running real code in the real world.
+The autograder--so now I--like, there you go. That's hello.py and it works.
+And then you can copy and paste back here and paste it in and check your code and get your grade.
+So that is a quick tour of the autograder for Python for everybody and Python Shell.
+And I'll see you in the next demo for the autograder and Python Shell. Cheers.
