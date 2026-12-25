@@ -35,5 +35,5 @@ And so, this is a very simple program, but I'm sort of showing you how you can b
 your solutions to your assignments in the shell, and then paste them into the autograder.
 Although you can, if you want, write these simple programs in the autograder.
 So, there you go.
-I hope this Python for everybody walkthrough was useful.
+I hope this Python for Everybody walkthrough was useful.
 Cheers. See you on the net.

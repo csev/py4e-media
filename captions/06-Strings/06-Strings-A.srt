@@ -4,7 +4,7 @@
 
 2
 00:00:17,860 --> 00:00:29,080
-So we actually have been using strings from the very first lecture, because if you print "hello world", well, that's a string, and so we've been doing things, this slide here is all review,
+ So we actually have been using strings from the very first lecture, because if you print hello world, well, that's a string, and so we've been doing things, this slide here is all review,
 
 3
 00:00:29,080 --> 00:00:37,960
@@ -12,7 +12,7 @@ So we actually have been using strings from the very first lecture, because if y
 
 4
 00:00:37,960 --> 00:00:54,940
-We can put digits in strings, but we can't add to them, by now you've figured this out, but you can use things like int to convert the strings to integers, and then print things out, so, you know, we've been doing this for a while, and we've been talking about strings all along.
+ We can put digits in strings, but we can't add to them, by now you've figured this out, but you can use things like ints to convert the strings to integers, and then print things out, so, you know, we've been doing this for a while, and we've been talking about strings all along.
 
 5
 00:00:54,940 --> 00:01:20,620
@@ -32,15 +32,15 @@ We can put digits in strings, but we can't add to them, by now you've figured th
 
 9
 00:02:18,860 --> 00:02:39,300
-And so we have this operator called the index operator, and it's square brackets, so, you know, fruit is a variable that contains the string "banana", and then fruit[1] is the character that's in position one, now that actually is the second character, I'll keep reminding you until I get tired of reminding you,
+ And so we have this operator called the index operator, and it's square brackets, so, you know, fruit is a variable that contains the string banana, and then fruit sub one is the character that's in position one, now that actually is the second character, I'll keep reminding you until I get tired of reminding you,
 
 10
 00:02:39,300 --> 00:03:07,800
-and so that assigns A, the letter A, into, I mean A, the letter A into the variable letter, of course that's a badly chosen, it's either a well chosen variable name or a badly chosen variable name, and the thing that goes inside this can either be a constant or it can be an expression, so this is x equals three, and then fruit[x minus one], well that means two, which is position two, which is an N, and so that gives us an N.
+ and so that assigns A, the letter A, into, I mean A, the letter A into the variable letter, of course that's a badly chosen, it's either a well chosen variable name or a badly chosen variable name, and the thing that goes inside this can either be a constant or it can be an expression, so this is X equals three, and then fruit sub X minus one, well that means two, which is position two, which is an N, and so that gives us an N.
 
 11
 00:03:07,800 --> 00:03:37,760
-So the index is an operator and you can add this bracket syntax to the end of a string variable, you can't index beyond the length of the string, so if I say zot[5], well there's only three characters, which means zero, one, two, but sub five doesn't work, and of course we get a happy little traceback, so you have to be careful when you're starting to pull stuff out of string, so some of the things allow it, some of them don't, and you'll kind of get used to that.
+ So the index is an operator and you can add this bracket syntax to the end of a string variable, you can't index beyond the length of the string, so if I say Zot sub five, well there's only three characters, which means zero, one, two, but sub five doesn't work, and of course we get a happy little traceback, so you have to be careful when you're starting to pull stuff out of string, so some of the things allow it, some of them don't, and you'll kind of get used to that.
 
 12
 00:03:37,760 --> 00:03:57,700
@@ -48,11 +48,11 @@ So the index is an operator and you can add this bracket syntax to the end of a 
 
 13
 00:03:57,700 --> 00:04:14,740
-So length is just another function that we've been doing functions now for a while, you pass in a parameter, and then len does some work, and out comes six, and that goes back into x, because the function has a residual value, it just happens to be a built-in function.
+ So length is just another function that we've been doing functions now for a while, you pass in a parameter, and then len does some work, and out comes six, and that goes back into X, because the function has a residual value, it just happens to be a built-in function.
 
 14
 00:04:14,740 --> 00:04:35,700
-And so somewhere deep inside Python, there is code that takes this, and somebody wrote a loop, or looked something up, and then returned a return value, and sent back a six to go into our x variable, and so a function is there, and like I said, we've been using this for a while.
+ And so somewhere deep inside Python, there is code that takes this, and somebody wrote a loop, or looked something up, and then returned a return value, and sent back a six to go into our X variable, and so a function is there, and like I said, we've been using this for a while.
 
 15
 00:04:35,700 --> 00:04:56,600
@@ -64,7 +64,7 @@ And so somewhere deep inside Python, there is code that takes this, and somebody
 
 17
 00:05:14,960 --> 00:05:33,400
-and then we can look up one at a time, pull out fruit[index], so fruit[0], fruit[1], 2, 3, 4, 5, and then print out the position and the letter, index, and then add one to index, and it runs, this will run six times, zero through five, and out we go to produce this output right here.
+ and then we can look up one at a time, pull out fruit sub index, so fruit sub zero, fruit sub one, two, three, four, five, and then print out the position and the letter, index, and then add one to index, and it runs, this will run six times, zero through five, and out we go to produce this output right here.
 
 18
 00:05:33,400 --> 00:05:51,000
@@ -128,7 +128,7 @@ and then we can look up one at a time, pull out fruit[index], so fruit[0], fruit
 
 33
 00:09:06,680 --> 00:09:28,360
-So again, it's for iteration variable letter, again, don't get stuck with letter, I just happen to be using it here, in "banana", and that is for each character in the string banana, run this loop once, changing the variable letter to be the particular character that we're pointing at.
+ So again, it's for iteration variable letter, again, don't get stuck with letter, I just happen to be using it here, in banana, and that is for each character in the string banana, run this loop once, changing the variable letter to be the particular character that we're pointing at.
 
 34
 00:09:28,360 --> 00:09:42,600

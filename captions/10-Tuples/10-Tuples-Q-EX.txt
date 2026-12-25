@@ -1,105 +1,105 @@
- Hello everybody, and welcome to another code walkthrough for Python for Everybody.
- In this walkthrough, we are up to chapter 10, and it's tuples.
- And the tuple chapter is pretty short, because tuples and lists are very, very similar.
- And that is, the difference between them is what this chapter really focuses on.
- So, we're going to work on tuples, and we're going to play with sorting from a dictionary.
- So, if you remember, our last walkthrough was to work through the chapter 1 and kind of chapter 9 example to read words.
- Let's go back to the clown data. Well, let's make a new one.
- Let's make chapter.py. We'll go from chapter 1 to chapter 10.
- Let's cut and paste this stuff. Let's go to chapter 10 and get rid of that.
- Go back to clown. And then run the code.
- Now, you'll notice something that I type the code and then I hit run.
- Because this is really just a web page and it's storing in the browser, it actually is autosaving.
- So, as soon as I leave, it's autosaved it.
- It's really inexpensive and it's not living on your disk drive.
- So, it's not autosaving to disk, it's autosaving into your browser.
- Okay. So, you see that that was our max.
- So, what I'm going to do is I'm going to print the counts and I'm going to get rid of this stuff at the bottom.
- Because we're going to sort this in reverse frequency order.
- So, let's go back to just seeing the counts.
- This is a dictionary with a key of the seven, clown two, ran two.
- Now, this dictionary is in the order of the insertion of the keys.
- So, but then I can get the key value pairs.
- Well, no, first let's use sorted to sort the dictionary.
- And so, let's run that.
- And this is really weird because sorted takes in effect a list.
- And when you turn a dictionary into a list, it shows you the keys.
- So, I can say this, print list counts.
- I'll put this second actually.
- So, we'll print a list, then we'll print the sorted list.
- So, this is the dictionary, the clown ran two, then the list is just the keys of the dictionary.
- And the sorted is just sorting it.
- Kind of like you say list count dot keys, because that's a method in count that shows a dictionary's keys.
- Okay, and then I can also, if I want, you can see the values.
- So, the values, there they are.
- And then there is this thing which we're about to use, list, I mean, count items.
- Counts dot items, typographical there.
- And items is basically a list that is the key value pairs in the same order in the dictionary, but not sorted.
- So, if we sort counts dot items, that will sort, but it's sorted by key order and I want to sort it by value order.
- So, what we have to do is we have to flip these around, flip these backwards so the item has one comma fell.
- And there's a lot of ways to do this.
- If you like AI, go ask it.
- But I'm going to go through sort of the simplest way to do it, but it's a little iffy.
- It means little, not iffy.
- It's not the fanciest way to do it, it's not the quickest way to do it, but it's probably the most obvious, simple way to do it.
- So, for, and then word comma count, and that's a tuple in counts items.
- So, I'm going to get rid of a lot of this stuff.
- No sorting.
- And then I'm going to just print word comma count.
- So, let's run that one.
- Let's go to screen.
- Run that one.
- So, that is just going through this in order.
- The items becomes a list of key value pairs of tuples.
- So, what I'm going to do is I'm going to append make new tuples.
- So, it turns out that I can make this into a tuple.
- WD count by putting another parenthesis.
- Whoops, come back.
- So, now what I'm printing is a two tuple, which is the and seven.
- But look what happens when I switch the order.
- So, now I have a tuple, except the count is first.
- Let's clear it and run it again.
- Okay, so now you see the count.
- It's in the same order.
- Okay, it's in the same order.
- Now what happens if I say, well, no.
- So, what I'm going to do is I'm going to make a new list.
- And then I am going to lst.append.
- And then I actually have to put the tuple in there like this, an internal tuple.
- So, oops, I need another parenthesis there.
- So, the inside of this parenthesis count comma WD, well, that is a tuple.
- Single tuple, and we're appending that to our list, and then I'm going to print the list when it's done.
- Okay, we'll run it once with the print statement in.
- Now let's clear it.
- Let's make it big.
- Oh, I got a typo.
- Do I mean list?
- Let's go back. What did I do here?
- Oh, no, I meant list.
- Okay, let's run it and take a look at this.
- So, we see a situation where we have the dictionary, then we flip them.
- And now I have something that I think will sort correctly because now I got value comma key.
- And so now I can, let's clear this, and I can go back and I can say sorted list parenthesis.
- So, that will take that list.
- Well, let's print it before we sort it.
- I've got to get my indent right.
- Let's print the list.
- And then print it sorted.
- That way it'll be kind of obvious what's going on.
- Let's take this print statement out.
- Let's clear the screen, run it again.
- So, now we have the dictionary, print counts.
- We have the list appended tuples in reverse order, and then we have the flipped tuples in a list that are now sorted.
- So, what we've done is we've sorted in reverse order, so the 7, 3, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1.
- So, there we go.
- So, we have now sorted that.
- Now, I can put that in a variable.
- Result equals sorted list, reverse equals true, then I can print result.
- And then I can print.
- So, if I want to then just print, say, the first 5, I can print the first 5.
- There's the first 5.
- So, the key trick in this whole thing was making a new list with the value and the key flipped.
- So, I had an original, had a new list, and I sorted it, and I sorted in reverse order, and then I get my sorted by frequencies.
- Okay.
- So, I hope that that helps you see some of the tuples, et cetera, et cetera, et cetera.
- Cheers. Thanks for listening.
+Hello everybody, and welcome to another code walkthrough for Python for Everybody.
+In this walkthrough, we are up to chapter 10, and it's tuples.
+And the tuple chapter is pretty short, because tuples and lists are very, very similar.
+And that is, the difference between them is what this chapter really focuses on.
+So, we're going to work on tuples, and we're going to play with sorting from a dictionary.
+So, if you remember, our last walkthrough was to work through the chapter 1 and kind of chapter 9 example to read words.
+Let's go back to the clown data. Well, let's make a new one.
+Let's make chapter.py. We'll go from chapter 1 to chapter 10.
+Let's cut and paste this stuff. Let's go to chapter 10 and get rid of that.
+Go back to clown. And then run the code.
+Now, you'll notice something that I type the code and then I hit run.
+Because this is really just a web page and it's storing in the browser, it actually is autosaving.
+So, as soon as I leave, it's autosaved it.
+It's really inexpensive and it's not living on your disk drive.
+So, it's not autosaving to disk, it's autosaving into your browser.
+Okay. So, you see that that was our max.
+So, what I'm going to do is I'm going to print the counts and I'm going to get rid of this stuff at the bottom.
+Because we're going to sort this in reverse frequency order.
+So, let's go back to just seeing the counts.
+This is a dictionary with a key of the seven, clown two, ran two.
+Now, this dictionary is in the order of the insertion of the keys.
+So, but then I can get the key value pairs.
+Well, no, first let's use sorted to sort the dictionary.
+And so, let's run that.
+And this is really weird because sorted takes in effect a list.
+And when you turn a dictionary into a list, it shows you the keys.
+So, I can say this, print list counts.
+I'll put this second actually.
+So, we'll print a list, then we'll print the sorted list.
+So, this is the dictionary, the clown ran two, then the list is just the keys of the dictionary.
+And the sorted is just sorting it.
+Kind of like you say list count dot keys, because that's a method in count that shows a dictionary's keys.
+Okay, and then I can also, if I want, you can see the values.
+So, the values, there they are.
+And then there is this thing which we're about to use, list, I mean, count items.
+Counts dot items, typographical there.
+And items is basically a list that is the key value pairs in the same order in the dictionary, but not sorted.
+So, if we sort counts dot items, that will sort, but it's sorted by key order and I want to sort it by value order.
+So, what we have to do is we have to flip these around, flip these backwards so the item has one comma fell.
+And there's a lot of ways to do this.
+If you like AI, go ask it.
+But I'm going to go through sort of the simplest way to do it, but it's a little iffy.
+It means little, not iffy.
+It's not the fanciest way to do it, it's not the quickest way to do it, but it's probably the most obvious, simple way to do it.
+So, for, and then word comma count, and that's a tuple in counts items.
+So, I'm going to get rid of a lot of this stuff.
+No sorting.
+And then I'm going to just print word comma count.
+So, let's run that one.
+Let's go to screen.
+Run that one.
+So, that is just going through this in order.
+The items becomes a list of key value pairs of tuples.
+So, what I'm going to do is I'm going to append make new tuples.
+So, it turns out that I can make this into a tuple.
+WD count by putting another parenthesis.
+Whoops, come back.
+So, now what I'm printing is a two tuple, which is the and seven.
+But look what happens when I switch the order.
+So, now I have a tuple, except the count is first.
+Let's clear it and run it again.
+Okay, so now you see the count.
+It's in the same order.
+Okay, it's in the same order.
+Now what happens if I say, well, no.
+So, what I'm going to do is I'm going to make a new list.
+And then I am going to lst.append.
+And then I actually have to put the tuple in there like this, an internal tuple.
+So, oops, I need another parenthesis there.
+So, the inside of this parenthesis count comma WD, well, that is a tuple.
+Single tuple, and we're appending that to our list, and then I'm going to print the list when it's done.
+Okay, we'll run it once with the print statement in.
+Now let's clear it.
+Let's make it big.
+Oh, I got a typo.
+Do I mean list?
+Let's go back. What did I do here?
+Oh, no, I meant list.
+Okay, let's run it and take a look at this.
+So, we see a situation where we have the dictionary, then we flip them.
+And now I have something that I think will sort correctly because now I got value comma key.
+And so now I can, let's clear this, and I can go back and I can say sorted list parenthesis.
+So, that will take that list.
+Well, let's print it before we sort it.
+I've got to get my indent right.
+Let's print the list.
+And then print it sorted.
+That way it'll be kind of obvious what's going on.
+Let's take this print statement out.
+Let's clear the screen, run it again.
+So, now we have the dictionary, print counts.
+We have the list appended tuples in reverse order, and then we have the flipped tuples in a list that are now sorted.
+So, what we've done is we've sorted in reverse order, so the 7, 3, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1.
+So, there we go.
+So, we have now sorted that.
+Now, I can put that in a variable.
+Result equals sorted list, reverse equals true, then I can print result.
+And then I can print.
+So, if I want to then just print, say, the first 5, I can print the first 5.
+There's the first 5.
+So, the key trick in this whole thing was making a new list with the value and the key flipped.
+So, I had an original, had a new list, and I sorted it, and I sorted in reverse order, and then I get my sorted by frequencies.
+Okay.
+So, I hope that that helps you see some of the tuples, et cetera, et cetera, et cetera.
+Cheers. Thanks for listening.

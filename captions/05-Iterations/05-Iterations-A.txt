@@ -1,10 +1,10 @@
-Hello and welcome to chapter five, Loops and Iteration.
+- Hello and welcome to chapter five, Loops and Iteration.
 Now we're going to work on our fourth basic pattern
 on sequential, conditional, store and reuse,
 and loops and iteration.
 And this is the one where we teach the computer
 how to do things a lot.
-We can tell it to do something a million times.
+We can tell to do something a million times.
 And so that's where we get the doggedness of computers,
 or the fact that they're so good at doing work for us
 because we can set them off to a task

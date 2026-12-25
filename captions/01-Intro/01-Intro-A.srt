@@ -12,7 +12,7 @@
 
 4
 00:00:25,000 --> 00:00:35,000
-So the first thing to understand is that the purpose of learning to program is because computers want to do things for us.
+ So the first thing to understand is that the purpose to learn to program is because computers want to do things for us.
 
 5
 00:00:35,000 --> 00:00:45,000
@@ -40,7 +40,7 @@ So the first thing to understand is that the purpose of learning to program is b
 
 11
 00:01:48,000 --> 00:02:04,000
-Although with these cell phones we're starting to see little bits where they can begin to understand, but you would be amazed at the 40 or 50 years that it takes us to understand how to build programs to begin to understand.
+ Although with these cell phones we're starting to see little bits where they can begin to understand, but you would be amazed at the 40 or 50 years that it takes has taken us to understand how to build programs to begin to understand.
 
 12
 00:02:04,000 --> 00:02:23,000
@@ -228,7 +228,7 @@ Although with these cell phones we're starting to see little bits where they can
 
 58
 00:11:21,000 --> 00:11:34,000
-And in this clown file the word "the" is the most common it happened seven times and here's another large file called words.txt and the word "to" is the most common thing and our goal is to get to the point where you can write this on your own.
+ And in this clown file the word is the most common it happened seven times and here's another large file called words dot text and the word to is the most common thing and our goal is to get to the point where you can write this on your own.
 
 59
 00:11:34,000 --> 00:11:47,000

@@ -67,7 +67,7 @@ WEBVTT
  So the application might be on your side. This might be your browser, Chrome, Firefox, Internet Explorer.
 
 00:02:44.000 --> 00:02:54.000
-On the other side, this is a web server. It might be IIS, or Apache, or Java Tomcat.
+ On the other side, this is a web server. It might be Internet IIS, Internet something-something from Microsoft, or Apache, or Java Tomcat.
 
 00:02:54.000 --> 00:02:58.000
  There's another program, and you are making phone calls between these programs.
@@ -197,3 +197,4 @@ On the other side, this is a web server. It might be IIS, or Apache, or Java Tom
 
 00:07:20.000 --> 00:07:25.000
  and then what kind of data are we going to expect to receive across that socket.
+

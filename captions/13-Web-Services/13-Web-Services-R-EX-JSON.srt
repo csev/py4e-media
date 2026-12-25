@@ -8,11 +8,11 @@
 
 3
 00:00:10,720 --> 00:00:14,060
-We're playing with the web services chapter right now.
+ We're playing with the web services chapter right now
 
 4
 00:00:14,060 --> 00:00:18,220
-And if you want to get the materials for this course,
+ and if you want to get the materials for this course,
 
 5
 00:00:18,220 --> 00:00:24,780
@@ -28,7 +28,7 @@ And if you want to get the materials for this course,
 
 8
 00:00:30,320 --> 00:00:31,760
-I also have the whole thing in GitHub,
+ I also have the whole thing in GitHub
 
 9
 00:00:31,760 --> 00:00:33,580
@@ -124,7 +124,7 @@ And all these little curly brace guys have to,
 
 32
 00:01:36,140 --> 00:01:39,020
-load JSON.loadS says go into the JSON library,
+Load JSON.loads says go into the JSON library,
 
 33
 00:01:39,020 --> 00:01:41,480
@@ -176,7 +176,7 @@ load JSON.loadS says go into the JSON library,
 
 45
 00:02:12,340 --> 00:02:14,740
-And we can say info["name"],
+And we can say info['name'],
 
 46
 00:02:14,740 --> 00:02:17,100
@@ -196,11 +196,11 @@ And we can say info["name"],
 
 50
 00:02:23,100 --> 00:02:25,660
-we can say info["email"],
+we can say info['email'],
 
 51
 00:02:25,660 --> 00:02:28,560
-and that's what info["email"] is right there.
+and that's what info['email'] is right there.
 
 52
 00:02:28,560 --> 00:02:31,140
@@ -304,7 +304,7 @@ and that's what info["email"] is right there.
 
 77
 00:03:40,020 --> 00:03:41,900
-It's like this loadS blows up.
+ It's like this load s blows up.
 
 78
 00:03:41,900 --> 00:03:44,340
@@ -388,7 +388,7 @@ It's like this loadS blows up.
 
 98
 00:04:31,080 --> 00:04:35,200
-So the first time, it's item["name"],
+So the first time, it's item['name'],
 
 99
 00:04:35,200 --> 00:04:37,040
@@ -396,7 +396,7 @@ So the first time, it's item["name"],
 
 100
 00:04:37,040 --> 00:04:39,960
-and then item["id"], which is this value.
+and then item['id'], which is this value.
 
 101
 00:04:39,960 --> 00:04:41,820

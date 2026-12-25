@@ -4,7 +4,7 @@ WEBVTT
  So now we're going to talk about loop idioms and loop idioms are patterns that have to do with how we construct loops.
 
 00:00:07.540 --> 00:00:13.740
-We have the mechanics of "for" and "while" loops, but ultimately we want to get something done.
+We have the mechanics of "for" and "while" loops but ultimately we want to get something done.
 
 00:00:13.740 --> 00:00:22.900
  We want to solve a problem with a loop and often what we have to do is if we have a set of things whether it's lines or strings or characters or numbers,
@@ -70,7 +70,7 @@ We have the mechanics of "for" and "while" loops, but ultimately we want to get 
  That's not how computers do it. That is not how computers do it. They do not move fluidly. But they are highly dedicated. They're going to do something, 74, but how would you construct a loop to achieve this?
 
 00:04:19.400 --> 00:04:32.400
-So let's take a look. You could create a variable called largest_so_far, and this is the largest variable, the value that you've seen in the list so far. Now I haven't shown you any numbers yet, so we'll just set this to negative one to get us started.
+ So let's take a look. You could create a variable called largestsofar, and this is the largest variable, the value that you've seen in the list so far. Now I haven't shown you any numbers yet, so we'll just set this to negative one to get us started.
 
 00:04:32.400 --> 00:04:41.400
  So now we see three, and we're like, oh, that's better than negative one. It's our first number, so it's probably the largest we've seen so far, right? Great.
@@ -88,28 +88,28 @@ So let's take a look. You could create a variable called largest_so_far, and thi
  So if you look at all the numbers, keeping track of the largest so far, at the end of all the numbers, the largest so far and the largest are the same thing. And so that's how you get this idea of something you're doing during the loop is not really the answer, but by the time the loop is done, you will have the answer.
 
 00:05:37.400 --> 00:05:53.400
-And so here's a bit of code that does this, use it with our numbers, right? So let's take a look. So I have this variable called largest_so_far, I set it to negative one, before the loop, remember there's a loop before and a loop after and loop in the middle, before it's negative one.
+ And so here's a bit of code that does this, use it with our numbers, right? So let's take a look. So I have this variable called largest so far, I set it to negative one, before the loop, remember there's a loop before and a loop after and loop in the middle, before it's negative one.
 
 00:05:53.400 --> 00:06:07.400
-So now the num, remember underscores are okay, that's my iteration variable, if nine is greater than largest_so_far, well largest_so_far is negative one, so that's true, so this code's going to run, so we're going to remember the new number.
+ So now the num, remember underscores are okay, that's my iteration variable, if nine is greater than largest so far, well largest so far is negative one, so that's true, so this code's going to run, so we're going to remember the new number.
 
 00:06:07.400 --> 00:06:36.400
-So this is nine, and so nine ends up in largest_so_far, and then print it out, and so largest_so_far is nine, after we saw the number nine. Then we do it again. So now 41 comes in. And is 41 greater than nine? The answer is yes it is, so we're going to run this code, copy 41 into largest_so_far, and then print it out, and largest_so_far is 41 after we saw the number 41.
+ So this is nine, and so nine ends up in largest so far, and then print it out, and so largest so far is nine, after we saw the number nine. Then we do it again. So now 41 comes in. And is 41 greater than nine? The answer is yes it is, so we're going to run this code, copy 41 into largest so far, and then print it out, and largest so far is 41 after we saw the number 41.
 
 00:06:36.400 --> 00:06:55.400
-Now we're going to run the loop again with 12, okay, and you get the idea, I hope. Is 12 greater than 41, which is the largest we've seen so far, and the answer is no it is not, so we skip. So the largest_so_far stays 41 even though we saw 12, meaning we're sort of like ratcheting up, but we never ratchet back down.
+ Now we're going to run the loop again with 12, okay, and you get the idea, I hope. Is 12 greater than 41, which is the largest we've seen so far, and the answer is no it is not, so we skip. So the largest so far stays 41 even though we saw 12, meaning we're sort of like ratcheting up, but we never ratchet back down.
 
 00:06:55.400 --> 00:07:17.400
-So we run it again with three and 41, and we skip this, and then the largest_so_far is 41 even though we just saw three, and now we see 74. Is 74 greater than 41? See we never are looking at all the numbers, we're only looking at the window on the numbers of the current number that we're looking at.
+ So we run it again with three and 41, and we skip this, and then the largest so far is 41 even though we just saw three, and now we see 74. Is 74 greater than 41? See we never are looking at all the numbers, we're only looking at the window on the numbers of the current number that we're looking at.
 
 00:07:17.400 --> 00:07:36.400
-So is 74 greater than 41? The answer is yes, so we run this code, and then we capture the 74. So we've seen, we just saw 74, and it is the largest_so_far. And then we run it again with 15, but 74 is our largest_so_far, and so it skips.
+ So is 74 greater than 41? The answer is yes, so we run this code, and then we capture the 74. So we've seen, we just saw 74, and it is the largest so far. And then we run it again with 15, but 74 is our largest so far, and so it skips.
 
 00:07:36.400 --> 00:07:53.400
-So 74 remains largest_so_far after 15, and now we're finished because we just ran the last thing, the for loop takes care of everything, and jumps to this print statement and says afterwards, largest_so_far is 74, but at this point, it's also the largest.
+ So 74 remains largest so far after 15, and now we're finished because we just ran the last thing, the for loop takes care of everything, and jumps to this print statement and says afterwards, largest so far is 74, but at this point, it's also the largest.
 
 00:07:53.400 --> 00:08:10.400
-So largest_so_far became largest when our loop finished. So that sort of gives you this notion of how we construct something at the beginning, some kind of thing that we're going to do over and over and over again, and then something at the end.
+ So largest so far became largest when our loop finished. So that sort of gives you this notion of how we construct something at the beginning, some kind of thing that we're going to do over and over and over again, and then something at the end.
 
 00:08:10.400 --> 00:08:16.400
  And we put some print statements in just so we can watch it and see what's going on.

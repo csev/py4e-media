@@ -46,7 +46,7 @@ I prefer to keep it simple, download and unzip this file
 and put it in the same folder as this code
 and away you go.
 So from the previous example,
-we're going to use urllib, of course.
+we're going to use url_lib, of course.
 And then we're going to pull in the Beautiful Soup,
 from the Beautiful Soup for library,
 we're going to get the Beautiful Soup object.
@@ -81,7 +81,7 @@ with Unicode strings.
 So what we're saying is Beautiful Soup,
 read through and deal with all the nasty bits, right?
 So HTML is like very, very flexible.
-drchuck.com/page1.html.
+Drchuck.com/page1html.
 And so if we take a look at the source of this,
 view page source, make this bigger.
 You know, you might be able to do regular expressions,

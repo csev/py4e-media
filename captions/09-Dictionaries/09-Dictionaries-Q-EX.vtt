@@ -1,7 +1,7 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:14.000
-Hello, and welcome to another screen recording for Python for Everybody. Now, we are in Chapter 9, Dictionaries, but we are going to do a throwback, and we are going to go back to Chapter 1.
+ Hello, and welcome to another Screen Recording for Python for Everybody. Now, we are in Chapter 9, Dictionaries, but we are going to do a throwback, and we are going to go back to Chapter 1.
 
 00:00:14.000 --> 00:00:28.000
  So, if you remember from the Chapter 1 lecture, I didn't explain this program, but we are now, now that you've watched all the dictionary lectures and done all the lectures in between, it is literally time to do this.
@@ -16,10 +16,10 @@ Hello, and welcome to another screen recording for Python for Everybody. Now, we
  Let's call it Chapter 1.py.
 
 00:00:52.000 --> 00:01:05.000
-Okay, so let's do this. Let's hand = open("clown.txt").
+Okay, so let's do this. Let's hand equals open clown.txt.
 
 00:01:05.000 --> 00:01:17.000
-Let's for line in hand: print(line.strip).
+ Let's for line and hand colon print line dot strip.
 
 00:01:17.000 --> 00:01:22.000
  So let's just run it.
@@ -28,16 +28,16 @@ Let's for line in hand: print(line.strip).
  Oh, sorry.
 
 00:01:24.000 --> 00:01:35.000
-That is actually printing the built in method of the strip that strip is actually like an attribute but if I call it as a function, then it's going to run as a function. See I told you I'd make mistakes right in front of you.
+ That is actually printing the built in method of the strip that strip is actually like an attribute but if I call it as a function, then it's going to run as a function see I told you I'd make mistakes right in front of you.
 
 00:01:35.000 --> 00:01:44.000
-So there are there are lines there. So let's split. Let's go words = line.split.
+ So there are there are lines there. So let's split. Let's go words equals line dot split.
 
 00:01:44.000 --> 00:01:51.000
-I love split and then print(words).
+ I love split and then print words.
 
 00:01:51.000 --> 00:01:55.000
-Okay, so let's run that one. Print(words).
+ Okay, so let's run that one. Print words.
 
 00:01:55.000 --> 00:02:00.000
  There we go. We've got two lines actually got three lines there's a blank line at the end.
@@ -46,7 +46,7 @@ Okay, so let's run that one. Print(words).
  Okay, so let's get rid of this print statement and just print the words.
 
 00:02:05.000 --> 00:02:19.000
-Now, I'm going to write a second loop and inside loop and nested loop for word in WDS: print(word).
+ Now, I'm going to write a second loop and inside loop and nested loop for word in WDS colon print word.
 
 00:02:19.000 --> 00:02:23.000
  We're on that. Let's clear it just to.
@@ -58,7 +58,7 @@ Now, I'm going to write a second loop and inside loop and nested loop for word i
  Oh, yeah.
 
 00:02:30.000 --> 00:02:36.000
-Word in word that's supposed to be words. For word in words: print(word).
+ Word in word that's supposed to be words for word in words print word.
 
 00:02:36.000 --> 00:02:38.000
  Let's run that.
@@ -73,7 +73,7 @@ Word in word that's supposed to be words. For word in words: print(word).
  So you see I got two lines.
 
 00:02:44.000 --> 00:02:52.000
-First, that's the split and then I'm going to is my inner loop. The clown ran after the car and ran into the tent.
+ First, that's the split and then I'm going to is my inner loop the clown ran after the car and ran into the tent.
 
 00:02:52.000 --> 00:02:59.000
  Okay, so let's clear that.
@@ -94,13 +94,13 @@ First, that's the split and then I'm going to is my inner loop. The clown ran af
  So let's just for now count the words.
 
 00:03:20.000 --> 00:03:30.000
-So let's say count = zero and then count = count plus one.
+ So let's say count equals zero and then count equals count plus one.
 
 00:03:30.000 --> 00:03:35.000
-And then we'll print(count, word).
+ And then we'll print count word comma word.
 
 00:03:35.000 --> 00:03:49.000
-So this is and then let's print(print).
+ So this is and then let's print print.
 
 00:03:49.000 --> 00:03:51.000
  So I'll print how many words?
@@ -139,7 +139,7 @@ So this is and then let's print(print).
  And what we're going to do is we are going to say because it's a dictionary.
 
 00:04:49.000 --> 00:05:03.000
-So I'm going to use the word as a key in my dictionary and then set counts[word] = 42.
+ So I'm going to use the word as a key in my dictionary and then set counts to word equal 42.
 
 00:05:03.000 --> 00:05:05.000
  We'll see. You'll see the method in my madness.
@@ -166,7 +166,7 @@ So I'm going to use the word as a key in my dictionary and then set counts[word]
  So how about we do this?
 
 00:05:40.000 --> 00:05:47.000
-If we say counts[word] = counts[word] plus one.
+ If we say counts word equals counts word plus one.
 
 00:05:47.000 --> 00:05:48.000
  Okay.
@@ -208,13 +208,13 @@ If we say counts[word] = counts[word] plus one.
  So what we got to do now is we got to say we have to put a guardian here.
 
 00:06:31.000 --> 00:06:43.000
-Remember we talked about guardians. If word not in counts: counts[word] = zero.
+ Remember we talked about guardians if word is not in counts.
 
 00:06:43.000 --> 00:06:48.000
  Counts.
 
 00:06:48.000 --> 00:06:51.000
-Word = zero.
+ Word equals zero.
 
 00:06:51.000 --> 00:06:54.000
  So it's kind of like when we set count to zero at the beginning.
@@ -274,13 +274,13 @@ Word = zero.
  So now we do is want to find the largest, find the largest.
 
 00:08:04.000 --> 00:08:19.000
-So first we're going to find the largest count and we're going to say for word, count in counts.items().
+ So first we're going to find the largest count and we're going to say for word count in counts items.
 
 00:08:19.000 --> 00:08:24.000
  And then we're going to do we're just going to that's just one.
 
 00:08:24.000 --> 00:08:29.000
-And then we're going to print(word, count).
+ And then we're going to print WD comma count.
 
 00:08:29.000 --> 00:08:38.000
  So now we're going to loop through this dictionary and we're going to separately on separate lines, print them all out.
@@ -304,16 +304,16 @@ And then we're going to print(word, count).
  And this comes back to the iterations chapter.
 
 00:09:00.000 --> 00:09:05.000
-Max_count = none.
+ Max count equals none.
 
 00:09:05.000 --> 00:09:29.000
-And then we say if Max_count is none and again, this is the guardian pattern or Max or count is greater than Max_count.
+ And then we say is if Max count is none and again, this is the guardian pattern or Max or count is greater than Max count.
 
 00:09:29.000 --> 00:09:37.000
-So that's like the Max Max_count is none or count greater than Max_count.
+ So that's like the Max Max count is none or count greater than Max count.
 
 00:09:37.000 --> 00:10:05.000
-We are going to record the new Max_count, so I'm going to take this print statement out and after that, after it's done, so I'm indented back out.
+ We are going to record the new Max count, so I'm going to take this print statement out and after that, after it's done, so I'm indented back out.
 
 00:10:05.000 --> 00:10:12.000
  So I have a simple loop that's going to go through all of the items.
@@ -325,16 +325,16 @@ We are going to record the new Max_count, so I'm going to take this print statem
  But now we also need to know what the Max word is.
 
 00:10:20.000 --> 00:10:35.000
-And so we're going to also outside the loop, start Max_word at none. So it's empty. And then we're going to say Max_word = word.
+ And so we're going to also outside the loop, start Max word at none. So it's empty. And then we're going to say Max word equals word.
 
 00:10:35.000 --> 00:10:39.000
-So we're going to capture the Max_word.
+ So we're going to capture the Max word.
 
 00:10:39.000 --> 00:10:54.000
-And so we're going to simply say Max_word occurred.
+ And so we're going to simply say Max word occurred.
 
 00:10:54.000 --> 00:11:13.000
-Max_count times. OK, so we're going to go through, we're going to find the Max loop. So let's clear this.
+ Max count times. OK, so we're going to go through, we're going to find the Max loop. So let's clear this.
 
 00:11:13.000 --> 00:11:25.000
  The occurred seven times. So now I'm even going to comment the print statement out and then clear the shell and then run it again.
@@ -373,7 +373,7 @@ Max_count times. OK, so we're going to go through, we're going to find the Max l
  Now, the one thing that you're probably jumping up and down and saying, why didn't you use get? Because you spent all this time.
 
 00:12:51.000 --> 00:13:03.000
-So it turns out that this pattern of in line seven, eight and nine, if word not in counts, count subword = zero, count subword = count subword plus one.
+ So it turns out that this pattern of in line seven, eight and nine, if word not in counts, count subword equals zero, count subword equals count subword plus one.
 
 00:13:03.000 --> 00:13:06.000
  And so we can use the get.
@@ -382,7 +382,7 @@ So it turns out that this pattern of in line seven, eight and nine, if word not 
  So instead of just adding one, we can say count subword.
 
 00:13:14.000 --> 00:13:21.000
-We can say counts.get(word, zero).
+ We can say counts dot get word comma zero.
 
 00:13:21.000 --> 00:13:28.000
  So let's let's run this, make sure I got a syntax right, which usually I do get right.
@@ -391,7 +391,7 @@ We can say counts.get(word, zero).
  But counts now I can delete line seven and eight. Let's hope I got. So I had a syntax error.
 
 00:13:37.000 --> 00:13:45.000
-So to go over counts.get right counts.get basically says if the word key is in counts, then we get it.
+ So to go over counts dot get right counts dot get basically says if the word key is in counts, then we get it.
 
 00:13:45.000 --> 00:13:52.000
  That's the old count. If it's not there, we return a zero and then we add one to it.

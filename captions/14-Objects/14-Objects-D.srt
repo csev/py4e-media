@@ -176,7 +176,7 @@
 
 45
 00:02:43,240 --> 00:02:49,940
-And then we call S.party, oops, better change that color, starts out at zero.
+ And then we call S party, oops, better change that color, starts out at zero.
 
 46
 00:02:49,940 --> 00:02:53,460
@@ -184,7 +184,7 @@ And then we call S.party, oops, better change that color, starts out at zero.
 
 47
 00:02:53,460 --> 00:02:57,900
-So this bit of code, it's as if this part doesn't matter at all,
+ And so this bit of code, it's as if this part doesn't matter at all,
 
 48
 00:02:57,900 --> 00:03:01,020
@@ -228,11 +228,11 @@ So that actually uses the __init__ from party animal,
 
 58
 00:03:37,580 --> 00:03:40,460
-And so we can call the J.party.
+ And so we can call the J party.
 
 59
 00:03:40,460 --> 00:03:46,140
-And if we call J.party, that goes here and adds one to X, right?
+ And if we call J party, that goes here and adds one to X, right?
 
 60
 00:03:46,140 --> 00:03:47,420
@@ -240,7 +240,7 @@ And if we call J.party, that goes here and adds one to X, right?
 
 61
 00:03:47,420 --> 00:03:49,100
-And then we call J.touchdown.
+ And then we call J touchdown.
 
 62
 00:03:49,100 --> 00:03:54,720

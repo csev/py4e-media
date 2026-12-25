@@ -28,13 +28,13 @@ WEBVTT
  So here's a bit of code that we've got, it's our party animal and a lot of it is the same as what we've been doing so far.
 
 00:01:04.600 --> 00:01:12.320
-So we have this variable x and the constructor has a special name, underscore underscore init underscore.
+ So we have this variable x and the constructor has a special name, underscore, underscore, init, underscore.
 
 00:01:12.320 --> 00:01:19.640
  Again, we pass in the instance of the object, self, and in this one all we're going to do is print out that you're constructed.
 
 00:01:19.640 --> 00:01:26.640
-And here's this code that we've had before and now we have underscore underscore del and then we pass in self and we'll just print out
+ And here's this code that we've had before and now we have underscore, underscore, del and then we pass in self and we'll just print out
 
 00:01:26.640 --> 00:01:35.200
  that we're being destructed and what the current value of x is for that particular instance.
@@ -43,7 +43,7 @@ And here's this code that we've had before and now we have underscore underscore
  So let's go ahead and run this, this is the constructing of it, and so in this case, this line right here is causing the I am constructed message to come out.
 
 00:01:46.200 --> 00:01:52.080
-Then we do an party, and party, and that says, you know, one and two.
+ Then we do and party, and party, and that says, you know, one and two.
 
 00:01:52.080 --> 00:02:00.280
  And here's an interesting thing, we're actually going to destroy this variable by throwing away an no longer points at that object.

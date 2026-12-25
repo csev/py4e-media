@@ -7,10 +7,10 @@ WEBVTT
  - Hello everybody, welcome to Python for Everybody.
 
 00:00:10.720 --> 00:00:14.060
-We're playing with the web services chapter right now.
+ We're playing with the web services chapter right now
 
 00:00:14.060 --> 00:00:18.220
-And if you want to get the materials for this course,
+ and if you want to get the materials for this course,
 
 00:00:18.220 --> 00:00:24.780
  you can go here and download the sample zip,
@@ -22,7 +22,7 @@ And if you want to get the materials for this course,
  I've got this all sitting already on my computer.
 
 00:00:30.320 --> 00:00:31.760
-I also have the whole thing in GitHub,
+ I also have the whole thing in GitHub
 
 00:00:31.760 --> 00:00:33.580
  if you want to get it out of GitHub.
@@ -94,7 +94,7 @@ And all these little curly brace guys have to,
  but for now we're just going to have it in there.
 
 00:01:36.140 --> 00:01:39.020
-load JSON.loadS says go into the JSON library,
+Load JSON.loads says go into the JSON library,
 
 00:01:39.020 --> 00:01:41.480
  pull out load string and parse this,
@@ -133,7 +133,7 @@ load JSON.loadS says go into the JSON library,
  And so once we have this, this is a dictionary.
 
 00:02:12.340 --> 00:02:14.740
-And we can say info["name"],
+And we can say info['name'],
 
 00:02:14.740 --> 00:02:17.100
  and that's the exact syntax that we would use
@@ -148,10 +148,10 @@ And we can say info["name"],
  And if we want to go in deeper,
 
 00:02:23.100 --> 00:02:25.660
-we can say info["email"],
+we can say info['email'],
 
 00:02:25.660 --> 00:02:28.560
-and that's what info["email"] is right there.
+and that's what info['email'] is right there.
 
 00:02:28.560 --> 00:02:31.140
  And then sub hide, so that's like,
@@ -229,7 +229,7 @@ and that's what info["email"] is right there.
  It blows up at line 15, which is right here.
 
 00:03:40.020 --> 00:03:41.900
-It's like this loadS blows up.
+ It's like this load s blows up.
 
 00:03:41.900 --> 00:03:44.340
  Now you could put a try except around it to save it,
@@ -292,13 +292,13 @@ It's like this loadS blows up.
  that dictionary followed by that dictionary.
 
 00:04:31.080 --> 00:04:35.200
-So the first time, it's item["name"],
+So the first time, it's item['name'],
 
 00:04:35.200 --> 00:04:37.040
  which is this value right here,
 
 00:04:37.040 --> 00:04:39.960
-and then item["id"], which is this value.
+and then item['id'], which is this value.
 
 00:04:39.960 --> 00:04:41.820
  So you can dig right into this,

@@ -1,53 +1,53 @@
- Hello, and welcome to another screen recording for Python for Everybody. In this recording,
- we're going to work on problem 4.6. Now, I'm sure that at this point in the course, you've
- been using some of these walkthroughs. The key thing is to get to the point where you
- don't use the walkthroughs. So this assignment, we are going to write a program to prompt the
- user for hours and rate, just like the last one we did, and normal up to 40 hours and
- time and a half for worked over 40, except you're supposed to do the computation in a
- function called compute pay and return the value. Okay? Okay, so I'm going to be using
- the Python shell like usual and previous ones, but I'll point one thing out, right? This
- is a thing called a Parsons problem. And it basically gives you chunks of this code. And
- it, you know, it, it's out of order, it's chunked, it's random, the solution is in here.
- And maybe this is a good way to go about learning it if you're having trouble, right? I think
- might be able to reorder this stuff. Look at that. Yeah. So this is wrong, but this these,
- the answer is in here. It's like a puzzle. So I just brought take your attention to that.
- So let's continue and walk through. So I'm going to grab this, grab the sample code.
- If you run it, I leave these sample codes like with something that sort of runs that
- sort of shows the things you're supposed to do. And I've got these little coaching moments.
- So I am going to open this up and because I'm using Python shell. Now remember that
- this Python shell only works on one computer in one browser. And so I happen to be using
- Firefox on this computer. So all my files are here. And so I am going to create exercise
- 4.6 EX0406.py. And then I'm going to paste in the sample code from the auto grader and
- we can run it. So there you go. Now just return 42.37. It's a hard coded thing. Now here's
- the interesting thing. We, as long as you're using Python shell or you're running this
- on your own computer, you should have all your solutions up to this point. So I'm going
- to go back to exercise one and I'm going to grab this code 3.1 and this is the valid code
- to do time and a half for overtime. Okay. And then what I'm going to do is I'm going
- to go to exercise 4.6 and I'll put it in this function. Now the problem here is it's not
- indented correctly. Okay. So I got to indent it right. So everything in a function after
- the colon is indented and this if after the if it's indented twice and then else is indented
- once and then the next line is indented twice. And then I've got to put a return statement
- return pay. Okay. Does that have a parenthesis or not? Let's run it. Ten, hundred. Oh, wait,
- wait, wait. I need to pull this part out. Yeah. I need to pull this part out. I need
- to pull lines four and five. Hours and rate. And I need to put those here and not indent
- them. So line 10 and 11, hours equals float input enter hours and rate equals float input
- enter rate are on lines nine and 10, 10 and 11. The first actual executed line on this
- is line 10. So it'll ask for the hours. It'll ask for the rate. And then I have to match
- the two function parameters. So I have to pass in hours and rate and then pay comes
- back. So I think I got it. The main program says hours equals float input, enter hours,
- rate equals float input, enter rate, p equals compute pay hours rate and pay print p print
- pay comma p and a compute pay. Oh, I still got another mistake. These are the the formal
- arguments. And so H is hours and R is rate H and then R is rate and H is hours H and
- R. So now inside the function, we have the formal arguments H and R and the computation
- with the if then else is done with R and H. And so let me see if I can run this and see
- how it works. Hours is 10, rate is $100,000. Let's go. Let's run it again. I'll run this
- time from the command line Python ex 0406.py, which is how you'd run it on your own computer.
- And so let's let's come up with some hours. Let's go with 45 hours and 10 dollars an hour.
- That's a really easy computation we can do in our head. So that should be 450 plus 22.5.
- So for for 475. Yeah. So it looks good to me. So I am now going to copy and I'm going
- to paste this back into the auto grader and then I'm going to run it. So there it is.
- Worked just fine. So I hope you found this walkthrough useful. And and again, I didn't
- do this to teach you functions. I did this to show you how to write that code. But I'd
- like you to give it a try and then maybe use the Parsons problem to help you figure it
- out and struggle a little bit. Struggling is OK. But eventually I want to give you enough
- so that you are successful. OK. Cheers and thanks for watching.
+Hello, and welcome to another screen recording for Python for Everybody. In this recording,
+we're going to work on problem 4.6. Now, I'm sure that at this point in the course, you've
+been using some of these walkthroughs. The key thing is to get to the point where you
+don't use the walkthroughs. So this assignment, we are going to write a program to prompt the
+user for hours and rate, just like the last one we did, and normal up to 40 hours and
+time and a half for worked over 40, except you're supposed to do the computation in a
+function called compute pay and return the value. Okay? Okay, so I'm going to be using
+the Python shell like usual and previous ones, but I'll point one thing out, right? This
+is a thing called a Parsons problem. And it basically gives you chunks of this code. And
+it, you know, it, it's out of order, it's chunked, it's random, the solution is in here.
+And maybe this is a good way to go about learning it if you're having trouble, right? I think
+might be able to reorder this stuff. Look at that. Yeah. So this is wrong, but this these,
+the answer is in here. It's like a puzzle. So I just brought take your attention to that.
+So let's continue and walk through. So I'm going to grab this, grab the sample code.
+If you run it, I leave these sample codes like with something that sort of runs that
+sort of shows the things you're supposed to do. And I've got these little coaching moments.
+So I am going to open this up and because I'm using Python shell. Now remember that
+this Python shell only works on one computer in one browser. And so I happen to be using
+Firefox on this computer. So all my files are here. And so I am going to create exercise
+4.6 EX0406.py. And then I'm going to paste in the sample code from the auto grader and
+we can run it. So there you go. Now just return 42.37. It's a hard coded thing. Now here's
+the interesting thing. We, as long as you're using Python shell or you're running this
+on your own computer, you should have all your solutions up to this point. So I'm going
+to go back to exercise one and I'm going to grab this code 3.1 and this is the valid code
+to do time and a half for overtime. Okay. And then what I'm going to do is I'm going
+to go to exercise 4.6 and I'll put it in this function. Now the problem here is it's not
+indented correctly. Okay. So I got to indent it right. So everything in a function after
+the colon is indented and this if after the if it's indented twice and then else is indented
+once and then the next line is indented twice. And then I've got to put a return statement
+return pay. Okay. Does that have a parenthesis or not? Let's run it. Ten, hundred. Oh, wait,
+wait, wait. I need to pull this part out. Yeah. I need to pull this part out. I need
+to pull lines four and five. Hours and rate. And I need to put those here and not indent
+them. So line 10 and 11, hours equals float input enter hours and rate equals float input
+enter rate are on lines nine and 10, 10 and 11. The first actual executed line on this
+is line 10. So it'll ask for the hours. It'll ask for the rate. And then I have to match
+the two function parameters. So I have to pass in hours and rate and then pay comes
+back. So I think I got it. The main program says hours equals float input, enter hours,
+rate equals float input, enter rate, p equals compute pay hours rate and pay print p print
+pay comma p and a compute pay. Oh, I still got another mistake. These are the the formal
+arguments. And so H is hours and R is rate H and then R is rate and H is hours H and
+R. So now inside the function, we have the formal arguments H and R and the computation
+with the if then else is done with R and H. And so let me see if I can run this and see
+how it works. Hours is 10, rate is $100,000. Let's go. Let's run it again. I'll run this
+time from the command line Python ex 0406.py, which is how you'd run it on your own computer.
+And so let's let's come up with some hours. Let's go with 45 hours and 10 dollars an hour.
+That's a really easy computation we can do in our head. So that should be 450 plus 22.5.
+So for for 475. Yeah. So it looks good to me. So I am now going to copy and I'm going
+to paste this back into the auto grader and then I'm going to run it. So there it is.
+Worked just fine. So I hope you found this walkthrough useful. And and again, I didn't
+do this to teach you functions. I did this to show you how to write that code. But I'd
+like you to give it a try and then maybe use the Parsons problem to help you figure it
+out and struggle a little bit. Struggling is OK. But eventually I want to give you enough
+so that you are successful. OK. Cheers and thanks for watching.

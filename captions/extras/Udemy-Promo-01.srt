@@ -1,140 +1,91 @@
 1
-00:00:00,000 --> 00:00:01,940
- - Hello, I'm Dr. Charles Severance
+00:00:00,000 --> 00:00:04,880
+ Hello, I'm Dr. Charles Severance from the University of Michigan School of Information.
 
 2
-00:00:01,940 --> 00:00:04,720
- from the University of Michigan School of Information.
-
-3
-00:00:04,720 --> 00:00:08,220
+00:00:04,880 --> 00:00:09,400
  Welcome to my introductory Python course on Udemy.
 
+3
+00:00:09,400 --> 00:00:13,800
+ This course is designed for people who want to learn programming even if they've never
+
 4
-00:00:08,220 --> 00:00:11,140
- This course is designed for people
+00:00:13,800 --> 00:00:15,680
+ written a line of code.
 
 5
-00:00:11,140 --> 00:00:12,940
- who want to learn programming,
-
-6
-00:00:12,940 --> 00:00:15,580
- even if they've never written a line of code.
-
-7
-00:00:15,580 --> 00:00:18,540
+00:00:15,680 --> 00:00:18,640
  There is no math and no algebra.
 
+6
+00:00:18,640 --> 00:00:25,720
+ All you need is curiosity and a willingness to be patient with yourself as you learn.
+
+7
+00:00:25,720 --> 00:00:29,940
+ I've taught Python to millions of learners around the world and my goal is to explain
+
 8
-00:00:18,540 --> 00:00:21,580
- All you need is curiosity and a willingness
+00:00:29,940 --> 00:00:35,600
+ not only what to type, but why programming works the way it does.
 
 9
-00:00:21,580 --> 00:00:24,720
- to be patient with yourself as you learn.
+00:00:35,600 --> 00:00:41,680
+ These days, artificial intelligence can make typing code trivial, but you still need to
 
 10
-00:00:24,720 --> 00:00:28,700
- I've taught Python to millions of learners around the world,
+00:00:41,680 --> 00:00:47,160
+ understand how programming works if you want to use AI effectively in software development.
 
 11
-00:00:28,700 --> 00:00:31,900
- and my goal is to explain not only what to type
+00:00:47,160 --> 00:00:52,720
+ Learning to program is hard and I have never forgotten how difficult and confusing my first
 
 12
-00:00:31,900 --> 00:00:35,420
- but why programming works the way that it does.
+00:00:52,720 --> 00:00:54,600
+ programming course was.
 
 13
-00:00:35,420 --> 00:00:37,660
- These days, artificial intelligence
+00:00:54,600 --> 00:00:59,300
+ This course addresses that difficulty directly throughout the course and helps you work through
 
 14
-00:00:37,660 --> 00:00:40,980
- can make typing code trivial,
+00:00:59,300 --> 00:01:05,180
+ it step by step until you begin to feel and think like a programmer.
 
 15
-00:00:40,980 --> 00:00:43,160
- but you still need to understand how programming works
+00:01:05,180 --> 00:01:10,200
+ We begin with basic ideas of variables and expressions, conditional execution, functions
 
 16
-00:00:43,160 --> 00:00:46,100
- if you want to use AI effectively in software development.
+00:01:10,200 --> 00:01:11,200
+ and loops.
 
 17
-00:00:46,100 --> 00:00:48,420
- Learning to program is hard,
-
-18
-00:00:48,420 --> 00:00:51,220
- and I have never forgotten how difficult
-
-19
-00:00:51,220 --> 00:00:54,540
- and confusing my first programming course was.
-
-20
-00:00:54,540 --> 00:00:56,340
- This course addresses that difficulty
-
-21
-00:00:56,340 --> 00:00:59,660
- directly throughout the course and helps you work through it
-
-22
-00:00:59,660 --> 00:01:02,820
- step by step until you begin to feel
-
-23
-00:01:02,820 --> 00:01:05,140
- and think like a programmer.
-
-24
-00:01:05,140 --> 00:01:08,660
- We begin with basic ideas of variables and expressions,
-
-25
-00:01:08,660 --> 00:01:11,300
- conditional execution, functions, and loops.
-
-26
-00:01:11,300 --> 00:01:14,520
+00:01:11,200 --> 00:01:15,440
  Then we move into strings, data structures, and files.
 
-27
-00:01:14,520 --> 00:01:18,500
- You'll watch short lectures, examine working examples,
+18
+00:01:15,440 --> 00:01:21,360
+ You'll watch short lectures, examine working examples, and write Python programs yourself.
 
-28
-00:01:18,500 --> 00:01:21,340
- and write Python programs yourself.
+19
+00:01:21,360 --> 00:01:25,240
+ This course is designed to take you from a complete beginner to someone who is ready
 
-29
-00:01:21,340 --> 00:01:24,460
- This course is designed to take you from a complete beginner
+20
+00:01:25,240 --> 00:01:32,760
+ to write simple Python programs, and more importantly, someone who feels confident enough
 
-30
-00:01:24,460 --> 00:01:28,220
- to someone who is ready to write simple Python programs,
-
-31
-00:01:28,220 --> 00:01:32,840
- and more importantly, someone who feels confident enough
-
-32
-00:01:32,840 --> 00:01:35,600
+21
+00:01:32,760 --> 00:01:35,640
  to take another programming course.
 
-33
-00:01:35,600 --> 00:01:37,900
- So please watch my free preview lectures,
+22
+00:01:35,640 --> 00:01:40,240
+ So please watch my free preview lectures and I hope you will join me in this introductory
 
-34
-00:01:37,900 --> 00:01:39,380
- and I hope you will join me
-
-35
-00:01:39,380 --> 00:01:42,220
- in this introductory Python course on Udemy.
-
+23
+00:01:40,240 --> 00:01:41,760
+ Python course on Udemy.

@@ -37,7 +37,7 @@ let's look for non-blank characters.
 This is a set of characters. This caret as the first one means not a blank.
 So that's another way to do non-blank. Not a set of characters which are everything but blank.
 That's what this little bit is saying.
-Star means zero or more times, which means it's going to run, run, run, run, run until it finds a blank, which is going to stop it.
+Star means zero more times, which means it's going to run, run, run, run, run until it finds a blank, which is going to stop it.
 The greediness is what keeps pushing it, right?
 This is a greedy match. That asterisk is greedy because there's no question mark after it.
 And so that does go and starts at the @ sign

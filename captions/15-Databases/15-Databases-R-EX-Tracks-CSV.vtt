@@ -7,7 +7,7 @@ WEBVTT
  walkthrough of the Tracks CSV application and you go to www.py4e.com/code3 and you will find a file
 
 00:00:17.120 --> 00:00:24.480
- named tracks.zip. Tracks.zip. Download this and extract it and you will have all the code
+named tracks.zip. Download this and extract it and you will have all the code
 
 00:00:24.480 --> 00:00:30.160
  that I am working with. So here I am in that file. Let's take a look at the, let's take a
@@ -148,7 +148,7 @@ doing a many to one relationship into that. So I just immediately print those th
  doing album, and then we're do track. That's kind of outward in. And then we're going to insert the
 
 00:04:43.680 --> 00:04:49.680
-foreign key album ID, title, length, rating, count into the table. And then we commit it
+ foreign key album ID, title, length, rating, account into the table. And then we commit it
 
 00:04:49.680 --> 00:04:58.080
  so that we write it all to the database. So let's go ahead and run this code, Python tracks.py.

@@ -5,7 +5,7 @@ expressions is operators. And then operators in computer programming are often v
 But we don't have all the fancy characters that we have in mathematics and so
 we have to choose what's on the keyboard. And then we really go back to the 1960s and 1970s and then we used
 what was on the keyboard in the 1960s and the 1970s to make these operators. So plus is addition, minus is subtraction.
-We don't have a times sign or a dot in the middle, so we use the asterisk as multiplication.
+We don't have a time sign or a dot in the middle, so we use the asterisk as multiplication.
 Division, we can't put two things over top of each other, so we use slash for division.
 Raising to the power, because it didn't have little characters back then, is star star, which is raising to the power. And then remainder, remainder is
 the, when you do integer division, it's also called the modulo operator. It's the remainder, not the quotient.

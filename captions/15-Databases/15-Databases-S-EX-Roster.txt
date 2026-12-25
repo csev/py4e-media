@@ -88,7 +88,7 @@ there while avoiding SQL injection.
 So this runs, it may or may not insert a new record, but if this Chuck or
 whomever the name is is not there, it will give us a new record.
 And then we are going to get back the ID.
-So this is the logical key and this is the primary key.
+And so this is the logical key and this is the primary key.
 And that primary key is going to be auto constructed for us.
 And so we need to know what it is.
 So we say select ID from user where name equals and then that same name.

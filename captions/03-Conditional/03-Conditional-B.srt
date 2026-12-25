@@ -16,7 +16,7 @@ It introduces a new concept called the ELIF. The ELIF is another reserved word i
 
 5
 00:00:28,000 --> 00:00:36,000
-And the way it works is, it's probably best to look at this here, where it checks the first one, and if it's true, then it runs that, and then it's done.
+ And the way it works is, it's probably best to look at this here, where it checks the first one, and if it's a true, then it runs that, and then it's done.
 
 6
 00:00:36,000 --> 00:00:41,000
@@ -656,7 +656,7 @@ We talked about try and except, how important indentation
 
 165
 00:13:26,000 --> 00:13:28,000
-and an elif, and try except.
+ and an else if, and try except.
 
 166
 00:13:28,000 --> 00:13:33,000

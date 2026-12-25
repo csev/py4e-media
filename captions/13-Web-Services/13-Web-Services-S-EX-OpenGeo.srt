@@ -232,7 +232,7 @@ You can get it from www.py4e.com/code3/opengeo.py.
 
 59
 00:03:41,920 --> 00:03:48,880
-So the prefix for this is http://drchuck.net/opengeo?q=.
+So the prefix for this is http://py4e.com/code3/opengeo.py.
 
 60
 00:03:48,880 --> 00:03:52,760
@@ -260,7 +260,7 @@ So the prefix for this is http://drchuck.net/opengeo?q=.
 
 66
 00:04:04,000 --> 00:04:08,560
-And the percent 2C is URL encoded comma.
+ And the percent to C is URL encoded comma.
 
 67
 00:04:08,560 --> 00:04:10,800
@@ -448,7 +448,7 @@ Or I could call a library called urllib.parse.urlencode,
 
 113
 00:06:29,160 --> 00:06:32,080
-And then I use urllib.request.urlopen with that URL, context
+And then I use urllib.request.open with that URL, context
 
 114
 00:06:32,080 --> 00:06:33,320
@@ -660,7 +660,7 @@ So JSON loads is a parse and might fail.
 
 166
 00:09:12,600 --> 00:09:18,160
-And I'm going to say Python opengeo.py.
+And I'm going to say python3 opengeo.py.
 
 167
 00:09:18,160 --> 00:09:24,000
@@ -1312,7 +1312,7 @@ because the thing that came back from js['features']
 
 329
 00:18:50,020 --> 00:18:54,180
-And that's because you're in JS features sub-zero sub-lat.
+ And that's because you're in JS feature sub-zero sub-lat.
 
 330
 00:18:54,180 --> 00:18:56,100

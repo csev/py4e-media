@@ -133,13 +133,13 @@ WEBVTT
  And with an X starting out at zero.
 
 00:02:43.240 --> 00:02:49.940
-And then we call S.party, oops, better change that color, starts out at zero.
+ And then we call S party, oops, better change that color, starts out at zero.
 
 00:02:49.940 --> 00:02:53.460
  And then we call the party method and that changes it to one, okay?
 
 00:02:53.460 --> 00:02:57.900
-So this bit of code, it's as if this part doesn't matter at all,
+ And so this bit of code, it's as if this part doesn't matter at all,
 
 00:02:57.900 --> 00:03:01.020
  because it is a party animal, it's not a football fan.
@@ -172,16 +172,16 @@ So that actually uses the __init__ from party animal,
  So this J variable has more things in it than the S variable has.
 
 00:03:37.580 --> 00:03:40.460
-And so we can call the J.party.
+ And so we can call the J party.
 
 00:03:40.460 --> 00:03:46.140
-And if we call J.party, that goes here and adds one to X, right?
+ And if we call J party, that goes here and adds one to X, right?
 
 00:03:46.140 --> 00:03:47.420
  So that adds one to X.
 
 00:03:47.420 --> 00:03:49.100
-And then we call J.touchdown.
+ And then we call J touchdown.
 
 00:03:49.100 --> 00:03:54.720
  Well, that comes down in here and adds seven to the points, right?

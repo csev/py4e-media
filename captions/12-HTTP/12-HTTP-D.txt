@@ -1,126 +1,126 @@
- okay so now it's time to teach you a bit of complexity about text processing up
- till now we've kind of been ignoring the complexity of text processing everything
- that I have been doing most of what I've been doing is in ASCII the Latin
- character set the character set that you know United States Europe lots of
- Western civilizations use this character set and if you go back to the 1950s and
- 1960s they we were happy to have one computer and we didn't care what the
- character set was as long as what you typed on the keyboard came out on the
- printer the internal representation didn't matter and as the 70s and 80s
- came along certainly 70s we needed some interoperability and so they standardized
- that character set but they standardized that character set certainly in the West
- that did not represent anything and so if you look at this at this sheet
- basically what it's telling you is for the various characters there's some
- non-printing characters white space non-printing characters and then here's
- some printing characters like the and key the zero and then the uppercase
- characters and then the lowercase characters and there's 128 of these
- possible values and there are nothing even for Spanish or French in here and
- it's also why by the way uppercase lower letters in Latin sort lower than
- lowercase letters and we saw that in some of the string stuff and what these
- do is it maps and says okay and a lowercase a maps to the number integer
- number 97 which in base 16 is 6 1 and in octalids 141 but in binary this is that
- it's 8-bit numbers and so these are 8 bits otherwise known as a byte and
- they're very efficient like you know when you buy a by a disk drive it's
- megabytes or gigabytes or whatever that's how many of these kind of
- characters that can store but unfortunately this doesn't work for more
- complex characters you can figure out these numbers inside of Python by by
- using the ord function and so you say what is the ordinal or the numeric
- representation of the uppercase H or case E and new line is a character as
- well and so like 10 is the ordinal position of new line and this actually
- has to do with sorting so that E lowercase E is higher than uppercase H and
- that's just because in the simplest of sorts we just sort them numerically so
- new line if you go back to the previous little sheet new line is this 10 right
- here it's that 10 which is a line feed and that's a 10 and that's why when we
- print new line out we get a 10 and so again we in the early days when
- strings were simple we just represented them as one byte per character but the
- problem is is that you know as we have gotten more complex and in today's
- modern world it's simply unacceptable to say that the only thing computers can
- understand is ASCII and so this leads to a very very from the simplest of
- character sets to a super complex character set called Unicode which
- basically is billions of characters potential billions of characters for
- every language and every character set and because there's so much space in
- Unicode it's easy to take very small variations of characters and give them a
- space it's so large that you can have you can have you can have pretty much
- any character that you want so that's Unicode the problem is is that if we
- sent Unicode across the network it would be way too large it'd be this UTF 32
- which instead of being eight bytes per character would be four bytes per
- character and so it would take all of the data that we build and make it four
- times larger and and it'd be very difficult and so what they've come up
- with is ways to compress this and UTF 16 is this weird thing UTF 32 is really
- sort of the full Unicode pretty much UTF 16 is a subset of Unicode it's it's
- it's used in some countries but the best practice for moving data across the
- internet or in a file that you're going to move between computers is what's
- called UTF 8 and so what happens is is that UTF 32 is fixed length ASCII ASCII
- is 1 1 byte UTF 16 is 2 bytes UTF 32 is 4 bytes and UTF 8 is dynamically has
- dynamic length meaning that it is 1 to 4 bytes and if it's only 1 byte long it's
- perfectly compatible with ASCII meaning that an ASCII file is also UTF 8 and so
- here's this little sheet it's not critical that you understand this graph
- too much but basically as time passed 2000 internets coming coming coming
- coming out 2014 pretty much overwhelmingly the documents on the
- internet that you might retrieve are UTF 8 now so UTF 8 is the recommended
- practice and it's sort of a compression of UTF 8 can represent all the things
- UTF 32 can represent it's just a compression of it so that and with an
- overlap of ASCII which is awesome it's what you want I don't need to talk
- anymore so in Python we have always had sort of two ways of representing strings
- in Python 2 the normal string was a byte string was an ASCII string was a Latin
- string and if you wanted to represent Unicode there was a separate kind of
- object that we had and and so you would you would do that and in Python 3.0 or
- later one of the main features of Python 3 was to make Unicode and string the
- same so that that means inside of Python when you have a string variable it's a
- Unicode whereas inside of Python 2 it was byte variable and so now we have
- this notion separately in Python 2 and on Python 3 where we have byte variables
- and so byte variables are in effect an array of bytes so if there's through ABC
- that means it's three bytes it's three bytes long whereas a string might be
- three if three character string might be anywhere from three to twelve bytes long
- so Python 2 had bytes and strings that were the same bytes and strings are the
- same and Unicode is weird and in Python 3
- strings and Unicode are the same and bytes are weird okay and so that's that's
- what we've got to deal with and there'll be times when we get bytes from APIs
- when we call things we have to then figure out what kind of thing those
- bytes contain because the bytes might contain ASCII they might contain UTF-8
- they might contain various things and so internally all the strings in Python 3
- are Unicode most of the time if you're inside the program or reading and
- writing files we just work and that's why we haven't mentioned it but now that
- we're talking over sockets and we're talking to the sort of random world out
- there we have to be a little more aware of the data we're dealing with now the
- good news is 98% of the time or 95% of the time it's UTF-8 which might also
- include ASCII and so it's quite nice but we have to we have to be aware of this
- and so if we are going to take data that comes off of the network in the bytes
- then we have to make sure that we interpret it or decode it and in the
- right way so that internally the strings which are Unicode are properly
- represented and so that's why when we read data in from a network connection
- like a socket we have to say hey decode it now there's a couple things going on
- at that moment of decode and so this is where we're doing it we see this we have
- to manage this in this code where we before we send this stuff we're going to
- encode it which takes a Unicode string and turns it into UTF-8 bytes there's
- actually parameter here that you could do a different than UTF-8 but no one
- ever does you might have to for certain situations but so that says that we're
- going to encode this into UTF-8 before we send it and then when we get
- something back before we print it we're going to decode it and that's how this
- ends up working out and if you look at the documentation you will see that
- sometimes it says it's a string or it's bytes and so so the you take a byte
- array and you decode it to get a string and you take a string and encode it to
- get a byte array and so that's what we're doing so you can think of the
- process as this way and that is the network has these UTF-8 mostly UTF-8
- resources not ASCII if it's ASCII it's okay so you read with the receive so
- this receive here pulls date art well that's we have a Unicode string we're
- going to let's start with the send so up here we have a Unicode string that's a
- Unicode string even though there's no special characters in it no Asian
- characters or French characters that's a that's a that's a Unicode string and
- before we can send it we have to send it in UTF-8 if that was if that had Asian
- characters it'd be okay because and that would be set up just right so that the
- UTF-8 would be right so we encode it first and that's the CMD this is now
- bytes okay CMD is bytes and then we actually send the bytes and that goes
- across the network we get back our thing and we receive and we receive into data
- well data is bytes not string it's bytes we can say how big it is functions kind
- of like a string and it has len except that it is one byte per character which
- means some of it might be UTF-8 and then all we have to do is say decode again
- you could if you were dealing with a situation where you weren't expecting it
- to typically be UTF-8 or ASCII you could tell it UTF-16 or something and it's
- more complex but the simple thing is do you just say I'm going to clean up my data
- on the way in I'm going to clean it up by running it through decode and I'm going to
- encode stuff on the way out and so sockets are the place where this comes
- into play and so you'll see we'll always do this in code and decode every time
- we're sending data kind of outside of Python and inside of Python so now that
- we've talked a little bit about character sets we're going to make this
- even easier so you don't have to use sockets we're going to URL lib is a bit of
- Python code in the library that does all the socket stuff for you
+okay so now it's time to teach you a bit of complexity about text processing up
+till now we've kind of been ignoring the complexity of text processing everything
+that I have been doing most of what I've been doing is in ASCII the Latin
+character set the character set that you know United States Europe lots of
+Western civilizations use this character set and if you go back to the 1950s and
+1960s they we were happy to have one computer and we didn't care what the
+character set was as long as what you typed on the keyboard came out on the
+printer the internal representation didn't matter and as the 70s and 80s
+came along certainly 70s we needed some interoperability and so they standardized
+that character set but they standardized that character set certainly in the West
+that did not represent anything and so if you look at this at this sheet
+basically what it's telling you is for the various characters there's some
+non-printing characters white space non-printing characters and then here's
+some printing characters like the and key the zero and then the uppercase
+characters and then the lowercase characters and there's 128 of these
+possible values and there are nothing even for Spanish or French in here and
+it's also why by the way uppercase lower letters in Latin sort lower than
+lowercase letters and we saw that in some of the string stuff and what these
+do is it maps and says okay and a lowercase a maps to the number integer
+number 97 which in base 16 is 6 1 and in octalids 141 but in binary this is that
+it's 8-bit numbers and so these are 8 bits otherwise known as a byte and
+they're very efficient like you know when you buy a by a disk drive it's
+megabytes or gigabytes or whatever that's how many of these kind of
+characters that can store but unfortunately this doesn't work for more
+complex characters you can figure out these numbers inside of Python by by
+using the ord function and so you say what is the ordinal or the numeric
+representation of the uppercase H or case E and new line is a character as
+well and so like 10 is the ordinal position of new line and this actually
+has to do with sorting so that E lowercase E is higher than uppercase H and
+that's just because in the simplest of sorts we just sort them numerically so
+new line if you go back to the previous little sheet new line is this 10 right
+here it's that 10 which is a line feed and that's a 10 and that's why when we
+print new line out we get a 10 and so again we in the early days when
+strings were simple we just represented them as one byte per character but the
+problem is is that you know as we have gotten more complex and in today's
+modern world it's simply unacceptable to say that the only thing computers can
+understand is ASCII and so this leads to a very very from the simplest of
+character sets to a super complex character set called Unicode which
+basically is billions of characters potential billions of characters for
+every language and every character set and because there's so much space in
+Unicode it's easy to take very small variations of characters and give them a
+space it's so large that you can have you can have you can have pretty much
+any character that you want so that's Unicode the problem is is that if we
+sent Unicode across the network it would be way too large it'd be this UTF 32
+which instead of being eight bytes per character would be four bytes per
+character and so it would take all of the data that we build and make it four
+times larger and and it'd be very difficult and so what they've come up
+with is ways to compress this and UTF 16 is this weird thing UTF 32 is really
+sort of the full Unicode pretty much UTF 16 is a subset of Unicode it's it's
+it's used in some countries but the best practice for moving data across the
+internet or in a file that you're going to move between computers is what's
+called UTF 8 and so what happens is is that UTF 32 is fixed length ASCII ASCII
+is 1 1 byte UTF 16 is 2 bytes UTF 32 is 4 bytes and UTF 8 is dynamically has
+dynamic length meaning that it is 1 to 4 bytes and if it's only 1 byte long it's
+perfectly compatible with ASCII meaning that an ASCII file is also UTF 8 and so
+here's this little sheet it's not critical that you understand this graph
+too much but basically as time passed 2000 internets coming coming coming
+coming out 2014 pretty much overwhelmingly the documents on the
+internet that you might retrieve are UTF 8 now so UTF 8 is the recommended
+practice and it's sort of a compression of UTF 8 can represent all the things
+UTF 32 can represent it's just a compression of it so that and with an
+overlap of ASCII which is awesome it's what you want I don't need to talk
+anymore so in Python we have always had sort of two ways of representing strings
+in Python 2 the normal string was a byte string was an ASCII string was a Latin
+string and if you wanted to represent Unicode there was a separate kind of
+object that we had and and so you would you would do that and in Python 3.0 or
+later one of the main features of Python 3 was to make Unicode and string the
+same so that that means inside of Python when you have a string variable it's a
+Unicode whereas inside of Python 2 it was byte variable and so now we have
+this notion separately in Python 2 and on Python 3 where we have byte variables
+and so byte variables are in effect an array of bytes so if there's through ABC
+that means it's three bytes it's three bytes long whereas a string might be
+three if three character string might be anywhere from three to twelve bytes long
+so Python 2 had bytes and strings that were the same bytes and strings are the
+same and Unicode is weird and in Python 3
+strings and Unicode are the same and bytes are weird okay and so that's that's
+what we've got to deal with and there'll be times when we get bytes from APIs
+when we call things we have to then figure out what kind of thing those
+bytes contain because the bytes might contain ASCII they might contain UTF-8
+they might contain various things and so internally all the strings in Python 3
+are Unicode most of the time if you're inside the program or reading and
+writing files we just work and that's why we haven't mentioned it but now that
+we're talking over sockets and we're talking to the sort of random world out
+there we have to be a little more aware of the data we're dealing with now the
+good news is 98% of the time or 95% of the time it's UTF-8 which might also
+include ASCII and so it's quite nice but we have to we have to be aware of this
+and so if we are going to take data that comes off of the network in the bytes
+then we have to make sure that we interpret it or decode it and in the
+right way so that internally the strings which are Unicode are properly
+represented and so that's why when we read data in from a network connection
+like a socket we have to say hey decode it now there's a couple things going on
+at that moment of decode and so this is where we're doing it we see this we have
+to manage this in this code where we before we send this stuff we're going to
+encode it which takes a Unicode string and turns it into UTF-8 bytes there's
+actually parameter here that you could do a different than UTF-8 but no one
+ever does you might have to for certain situations but so that says that we're
+going to encode this into UTF-8 before we send it and then when we get
+something back before we print it we're going to decode it and that's how this
+ends up working out and if you look at the documentation you will see that
+sometimes it says it's a string or it's bytes and so so the you take a byte
+array and you decode it to get a string and you take a string and encode it to
+get a byte array and so that's what we're doing so you can think of the
+process as this way and that is the network has these UTF-8 mostly UTF-8
+resources not ASCII if it's ASCII it's okay so you read with the receive so
+this receive here pulls date art well that's we have a Unicode string we're
+going to let's start with the send so up here we have a Unicode string that's a
+Unicode string even though there's no special characters in it no Asian
+characters or French characters that's a that's a that's a Unicode string and
+before we can send it we have to send it in UTF-8 if that was if that had Asian
+characters it'd be okay because and that would be set up just right so that the
+UTF-8 would be right so we encode it first and that's the CMD this is now
+bytes okay CMD is bytes and then we actually send the bytes and that goes
+across the network we get back our thing and we receive and we receive into data
+well data is bytes not string it's bytes we can say how big it is functions kind
+of like a string and it has len except that it is one byte per character which
+means some of it might be UTF-8 and then all we have to do is say decode again
+you could if you were dealing with a situation where you weren't expecting it
+to typically be UTF-8 or ASCII you could tell it UTF-16 or something and it's
+more complex but the simple thing is do you just say I'm going to clean up my data
+on the way in I'm going to clean it up by running it through decode and I'm going to
+encode stuff on the way out and so sockets are the place where this comes
+into play and so you'll see we'll always do this in code and decode every time
+we're sending data kind of outside of Python and inside of Python so now that
+we've talked a little bit about character sets we're going to make this
+even easier so you don't have to use sockets we're going to URL lib is a bit of
+Python code in the library that does all the socket stuff for you

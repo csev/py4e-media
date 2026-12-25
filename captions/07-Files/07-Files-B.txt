@@ -22,10 +22,10 @@ Well, this is a basic loop counting pattern.
 So we open the file, and then like in all these loops, we do something to sort of prime the loop to get it started,
 set a variable count to zero, and I'm going to use the variable line that's going to go through each of the lines in the file,
 for line in fhand, down the file, and it's going to run this loop once for each line in the file, and the variable line is going to change.
-But all I'm going to do is add count = count + 1, and so that's just, like from counters, that's just how you detect.
+But all I'm going to do is add count equals count plus one, and so that's just, like from counters, that's just how you detect.
 So every time we see a line, we're just going to add one to the counter.
 We're not printing the line, we're not even looking at its data at this point.
-And then when the line is done, however many times it has to go, out it comes, and we print out line count = count.
+And then when the line is done, however many times it has to go, out it comes, and we print out line count equals count.
 And so if we open inbox.txt, this is going to do all this work, and then print this line out, and say line count is 132,045.
 So this is a little five line program that shows you how to count the lines in a text file using Python.
 Again, simple and elegant, and not too much syntax for you to have to learn.
@@ -138,7 +138,7 @@ And rstrip does it from the right end.
 So it's the right end of the string.
 And so if we just are going to loop
 through all the lines in the file,
-we say line = line.rstrip,
+we say line equals line rstrip,
 and then this variable no longer has the new line
 at the end of it.
 We have our little if statement.
@@ -200,7 +200,7 @@ So we're basically going to use the continue skipping method.
 So we're going to read all the lines, these first few lines.
 If uct.ac.za is not in the line, skip it.
 And so this is going to print out all the lines
-that have the string uct.ac.za in them.
+that have the string uctacza in them.
 And so you see this is the output of the program,
 dot, dot, dot, dot, dot.
 Sometimes you'll have programs
@@ -219,7 +219,7 @@ and then that shows up in this variable F name.
 It's a course of string all the time.
 And we pass that into open, and then we open it,
 and then we do, you know, the count operation.
-So if we enter mbox.txt,
+So if we enter nbox.txt,
 it counts 1797 subject lines in mbox.
 And if we give it mbox-short,
 it says there are 27 subject lines in mbox.
@@ -238,7 +238,7 @@ The rest of this program is exactly the same.
 The only thing's different is we've got this line.
 We took out insurance on it,
 and we know that it might blow up,
-and so we have it in a try and accept block.
+and so we have it in a try except block.
 So here's how the code runs.
 So, you know, the input runs.
 We type in a good file name.

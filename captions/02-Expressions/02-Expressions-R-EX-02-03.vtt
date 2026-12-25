@@ -103,7 +103,7 @@ WEBVTT
  I mean, that that's a it's a type of a string. OK. And so now I'm going to say rate equals float.
 
 00:03:52.000 --> 00:04:05.000
- Call the float function float paren rate S.T.R. So now then I'm going to say print hello to.
+Call the float function float paren rate S.T.R. close paren. So now then I'm going to say print hello to.
 
 00:04:05.000 --> 00:04:13.000
  Rate. So the rate string rate S.T.R. variable will be a string and the rate will be a float.
@@ -284,4 +284,3 @@ WEBVTT
 
 00:11:15.000 --> 00:11:19.000
  Thanks for watching. Cheers.
-

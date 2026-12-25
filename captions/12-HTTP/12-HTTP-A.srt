@@ -88,7 +88,7 @@
 
 23
 00:02:44,000 --> 00:02:54,000
-On the other side, this is a web server. It might be IIS, or Apache, or Java Tomcat.
+ On the other side, this is a web server. It might be Internet IIS, Internet something-something from Microsoft, or Apache, or Java Tomcat.
 
 24
 00:02:54,000 --> 00:02:58,000
@@ -261,3 +261,4 @@ On the other side, this is a web server. It might be IIS, or Apache, or Java Tom
 66
 00:07:20,000 --> 00:07:25,000
  and then what kind of data are we going to expect to receive across that socket.
+

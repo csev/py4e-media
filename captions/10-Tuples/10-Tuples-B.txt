@@ -149,7 +149,7 @@ And so this is like a for loop that is sort of driving this.
 Think of this as like stamp, stamp, stamp, stamp, stamp, however many times it has to make a stamp.
 So that's producing a list, right?
 It just manufactures this list.
-And then that list is sort of manufactured in the moment.
+And then this list is sort of manufactured in the moment.
 It's not put in a variable.
 Python makes that list according to the stamping pattern that you've told it to stamp out this list.
 And then it passes that stamped out list without even storing it in a variable into sorted.

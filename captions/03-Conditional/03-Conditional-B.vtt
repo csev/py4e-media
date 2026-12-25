@@ -13,7 +13,7 @@ WEBVTT
 It introduces a new concept called the ELIF. The ELIF is another reserved word inside Python.
 
 00:00:28.000 --> 00:00:36.000
-And the way it works is, it's probably best to look at this here, where it checks the first one, and if it's true, then it runs that, and then it's done.
+ And the way it works is, it's probably best to look at this here, where it checks the first one, and if it's a true, then it runs that, and then it's done.
 
 00:00:36.000 --> 00:00:41.000
  It doesn't check them all. It's not like it sees that there are two logical conditions.
@@ -493,7 +493,7 @@ We talked about try and except, how important indentation
  is to mark blocks where they begin in the end,
 
 00:13:26.000 --> 00:13:28.000
-and an elif, and try except.
+ and an else if, and try except.
 
 00:13:28.000 --> 00:13:33.000
  So up next, we're going to talk about loops and iteration.

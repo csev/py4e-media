@@ -8,7 +8,7 @@ Hello and welcome back to Python for Everybody.
 
 3
 00:00:08,000 --> 00:00:13,000
-You're not probably going to build any hardware, although it's fun stuff to do
+ You're not, probably you're not going to build any hardware, although it's fun stuff to do
 
 4
 00:00:13,000 --> 00:00:17,000

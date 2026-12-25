@@ -1,4 +1,4 @@
-Hello and welcome to Chapter 13, Web Services.
+- Hello and welcome to Chapter 13, Web Services.
 So what we've been doing so far is we've been using
 the request-response cycle, we've learned about sockets,
 we've learned about URL lib, and we've actually learned

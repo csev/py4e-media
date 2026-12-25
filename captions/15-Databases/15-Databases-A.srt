@@ -1,6 +1,6 @@
 1
 00:00:00,000 --> 00:00:03,640
-Hello, and welcome to our chapter on databases.
+ - Hello, and welcome to our chapter on databases.
 
 2
 00:00:03,640 --> 00:00:05,840

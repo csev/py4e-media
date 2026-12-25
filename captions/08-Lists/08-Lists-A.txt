@@ -111,7 +111,7 @@ print out, you know, happy new year, Joseph, Glen, and Sally.
 It runs three times, once for each of the values,
 and the iteration variable advances.
 Now, I do want to make it really clear
-that the choice of friends and friend,
+that the choice of friends-a and friend-a,
 singular and plural, is arbitrary and capricious.
 It happens to be convenient and intuitive
 that the iteration variable is one,

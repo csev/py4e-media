@@ -28,7 +28,7 @@
 
 8
 00:00:38,900 --> 00:00:44,360
-We don't have a times sign or a dot in the middle, so we use the asterisk as multiplication.
+ We don't have a time sign or a dot in the middle, so we use the asterisk as multiplication.
 
 9
 00:00:44,360 --> 00:00:48,680

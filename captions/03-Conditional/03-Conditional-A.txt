@@ -11,7 +11,7 @@ And then we begin an indented block of text.
 And the way this works in this particular thing is this line is the conditional line.
 If the question is true, the line executes. And if the question is false, the line is skipped.
 And you can think of it the way this is, right?
-x is 5, ask a question. Is it less than 10 or not?
+x is 5, ask a question. Is it 10 or not?
 These questions do not harm the value of x. If it is, then we run this code,
 and then we sort of rejoin here, and then we test this next "if."
 And if that's true, we do this code, and then we do there.
@@ -66,7 +66,7 @@ and then deindent, so all this stuff is running, right?
 And then it says if x equals 6, well, that was false, so that skips all of them.
 So none of these lines of code run, so these actually don't run,
 and it says afterwards 6, so that's a mistake.
-Those don't run right there, okay, because x is not equal to 6, okay?
+Those don't run right there, okay, because x is not equal 6, okay?
 And so here is a bit of code, it's got some nested, it's got a nested block,
 but it gives you the sense that you have to be very explicit when you're reading Python code
 of whether the indent is the same between two lines, the same, increased or decreased.
@@ -136,7 +136,7 @@ And the way to think about it is depending on the output of this question,
 we're going to pick one or two of these, but if we pick one,
 the other one's never going to happen, so it's like an either or.
 We're either going to go one way, or we're going to go the other way,
-but there is no path where we somehow go both through both of them.
+but there is no path where we somehow go boot through both of them.
 That doesn't happen.
 And the syntax that we use for this is what we call the if then else.
 And so the first part is normal if with an indent, and then we deindent,

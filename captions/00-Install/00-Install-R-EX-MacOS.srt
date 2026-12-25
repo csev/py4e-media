@@ -44,7 +44,7 @@
 
 12
 00:00:43,720 --> 00:00:49,980
-Now, I always keep the terminal program in my doc 'cause I use it so much.
+ Now, I always keep the terminal program in my doc cuz I use it so much.
 
 13
 00:00:49,980 --> 00:00:52,000
@@ -56,7 +56,7 @@ Now, I always keep the terminal program in my doc 'cause I use it so much.
 
 15
 00:00:57,560 --> 00:01:03,320
- have, so the quickest way to do this is type Python 3.
+have, so the quickest way to do this is type python3.
 
 16
 00:01:03,320 --> 00:01:07,640
@@ -72,7 +72,7 @@ Now, I always keep the terminal program in my doc 'cause I use it so much.
 
 19
 00:01:12,560 --> 00:01:17,560
-And so, print("hello world").
+ And so, print hello world.
 
 20
 00:01:17,560 --> 00:01:24,160
@@ -252,7 +252,7 @@ Now, IDLE is an editor that it built in.
 
 64
 00:03:53,120 --> 00:03:59,640
- And if you recall before I did this Python, I typed Python 3 and then the Tab key.
+And if you recall before I did this Python, I typed python3 and then the Tab key.
 
 65
 00:03:59,640 --> 00:04:01,960
@@ -260,7 +260,7 @@ Now, IDLE is an editor that it built in.
 
 66
 00:04:01,960 --> 00:04:06,880
-You see the original Python 3, which if we ran that, Python 3 -- version.
+You see the original Python 3, which if we ran that, python3 --version.
 
 67
 00:04:09,040 --> 00:04:12,400
@@ -276,11 +276,11 @@ You see the original Python 3, which if we ran that, Python 3 -- version.
 
 70
 00:04:18,960 --> 00:04:26,440
- If you have multiple ones, you can type Python 3.14, oops.
+If you have multiple ones, you can type python3.14, oops.
 
 71
 00:04:26,440 --> 00:04:28,280
-0.14 -- version.
+0.14 --version.
 
 72
 00:04:28,280 --> 00:04:33,000
@@ -408,7 +408,7 @@ www.py4e.com/editors.php.
 
 103
 00:06:18,760 --> 00:06:29,280
-Okay, I am going to enter the password off screen.
+ Okay, I am going to enter the password offline, I mean off the screen.
 
 104
 00:06:31,400 --> 00:06:34,120
@@ -572,7 +572,7 @@ It's print working directory, which is my home folder plus desktop plus py4e.
 
 144
 00:09:15,060 --> 00:09:19,920
- Now, if you remember, we did Python 3 is in your path, so you can type Python 3.
+Now, if you remember, we did python3 is in your path, so you can type python3.
 
 145
 00:09:19,920 --> 00:09:30,000

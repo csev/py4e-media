@@ -1,6 +1,6 @@
 1
 00:00:00,000 --> 00:00:02,920
-So now we're going to write a search engine,
+ - So now we're going to write a search engine,
 
 2
 00:00:02,920 --> 00:00:04,920

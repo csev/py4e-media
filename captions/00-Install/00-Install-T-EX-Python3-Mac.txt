@@ -57,7 +57,7 @@ Now there are ways to run this, and I really don't,
 I really want you to learn the terminal
 so that you really know what you're doing.
 And so here we are, we are in the folder that has the Python,
-and then all we do to run it is we say, python3 hello.py,
+and then all we do to run it is we say, python3, hello.py,
 and there we go.
 And of course this is Python 3,
 because I'm using parentheses there.

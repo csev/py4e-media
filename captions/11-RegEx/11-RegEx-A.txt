@@ -115,10 +115,10 @@ So here's a really simple piece of code
 where I'm just going to sort of show you
 sort of before and after.
 So here's a thing where we're looking for lines
-that begin with from:
+that begin with from colon.
 And so we open a file, we loop through the whole file,
 we strip off the lines text,
-and then we say if line.find("From") is greater than or equal
+and then we say if line.find('From') is greater than or equal
 to zero, then we print it.
 It gives you negative one if it's not found,
 and so reads all the lines,
@@ -131,7 +131,7 @@ These lines are the same, we're going to loop through,
 we're going to strip, and now we're going to say if re.search.
 The way to say this is within the library regular expressions,
 go find the search function,
-and search for the string "from" in the string line, okay?
+and search for the string 'from' in the string line, okay?
 So this is the line to search,
 whereas here it was more object-oriented
 where we say line.find.
@@ -146,11 +146,11 @@ with the find operation with regular expressions.
 Now, searching with regular expressions
 has these special characters,
 and so here we have the same basic code,
-except now we're saying if line starts with "from".
+except now we're saying if line starts with 'from'.
 So we're not using find anymore,
 and that way we're only going to get that thing
 in the first position,
-not like blah, blah, blah, blah from:
+not like blah, blah, blah, blah from colon.
 We don't want that to match.
 We only want it to match here at the beginning of the line,
 and so that's what we use line.startswith.
@@ -175,7 +175,7 @@ Same thing, line is what we're searching,
 and then from is what we caret from.
 Line from at the beginning is what we're looking for,
 and so again it does the exact same thing,
-and only prints lines that have from:
+and only prints lines that have from colon
 as the first character in the line.
 So the difference is is we look for a method,
 and the other one is we program the regular expression.
@@ -215,7 +215,7 @@ So we have these two, X-Sieve:,
 X-DSPAM-Result.
 Like these are from mail messages.
 And then one of the mail messages has a line in it
-that says X-dash plain is behind schedule.
+that says X dash plain is behind schedule.
 And this matches.
 Is that what you really wanted?
 And so what we can basically say is because this is an X,
@@ -231,9 +231,9 @@ So now what we're going to say is
 we want to match the beginning of the line,
 and we want to capital X, and we want to dash.
 So now we're going to match those first two characters,
-X-dash, at the beginning of the line.
+X dash, at the beginning of the line.
 Caret X- says first two characters of the line
-must be X-dash.
+must be X dash.
 Now we have another special character.
 Now again, refer to your cheat sheet.
 Backslash capital S means a non-white space character.
@@ -243,11 +243,11 @@ one or more non-white space characters.
 That's what this whole thing says.
 One or more non-white space characters,
 and followed by a colon, which is just a character.
-So now we have X-dash followed by one or more
+So now we have X dash followed by one or more
 non-white space characters followed by a colon.
-X-dash followed by one or more non-white space characters
+X dash followed by one or more non-white space characters
 followed by a colon.
-And here we have X-dash followed by one or more,
+And here we have X dash followed by one or more,
 whoops, there's a space there.
 And so this doesn't match.
 Even though there's a colon there,
@@ -257,7 +257,7 @@ So this is a no, it does not match.
 And so you just can, if you didn't want to match this,
 you then sort of create a more precise,
 you know, we could even have a thing that said
-I want X-dash with an uppercase character,
+I want X dash with an uppercase character,
 uppercase letter, if you wanted to.
 There's all kind of fine-tuning if you sort of learn
 the structure that you've got to do.

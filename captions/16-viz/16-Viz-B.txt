@@ -1,4 +1,4 @@
-So now we're going to write a search engine,
+- So now we're going to write a search engine,
 do some of the things, we're going to do page rank
 and we're going to visualize it in a web browser
 and show the weights.

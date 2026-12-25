@@ -10,7 +10,7 @@ WEBVTT
  No matter how old you are or what your background is, we want to teach you how to program. So welcome to the course. Welcome to chapter one.
 
 00:00:25.000 --> 00:00:35.000
-So the first thing to understand is that the purpose of learning to program is because computers want to do things for us.
+ So the first thing to understand is that the purpose to learn to program is because computers want to do things for us.
 
 00:00:35.000 --> 00:00:45.000
  They are built and created and designed and their hardware is set up so that they basically ask us what do you want to do next.
@@ -31,7 +31,7 @@ So the first thing to understand is that the purpose of learning to program is b
  And so, as we'll see, computers aren't very smart on their own. We humans are the ones that imbue them with knowledge and what we need to learn to speak their language. It is much easier for us to learn to speak their language than it is for them to learn to speak our language.
 
 00:01:48.000 --> 00:02:04.000
-Although with these cell phones we're starting to see little bits where they can begin to understand, but you would be amazed at the 40 or 50 years that it takes us to understand how to build programs to begin to understand.
+ Although with these cell phones we're starting to see little bits where they can begin to understand, but you would be amazed at the 40 or 50 years that it takes has taken us to understand how to build programs to begin to understand.
 
 00:02:04.000 --> 00:02:23.000
  So, I'm bringing you into something where you are going to learn the ways of programming and the ways of the computer, because it's easier to teach you how to program than it is to teach this, how to work in your world, even though ultimately the goal is to get this to do work for you.
@@ -172,7 +172,7 @@ Although with these cell phones we're starting to see little bits where they can
  Now I'm not going to have you look at this code. I'm not going to this code you will understand in a few weeks but basically this is a set of instructions to open a file read that file read all the words in the file create a histogram of all the words in the file and then search through that histogram to find the most common word and tell us what the most common word is in the file.
 
 00:11:21.000 --> 00:11:34.000
-And in this clown file the word "the" is the most common it happened seven times and here's another large file called words.txt and the word "to" is the most common thing and our goal is to get to the point where you can write this on your own.
+ And in this clown file the word is the most common it happened seven times and here's another large file called words dot text and the word to is the most common thing and our goal is to get to the point where you can write this on your own.
 
 00:11:34.000 --> 00:11:47.000
  So you can say you know what I got a problem to solve. That is what's the most common word in this file. I know how to start and then I know how to finish. I know how to do the stuff in the middle and we have to learn this kind of weird language.

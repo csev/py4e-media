@@ -10,7 +10,7 @@ So you check your code, and you say, "Hello, world."
 And so now you got a grade that's sent to the server, and you finish that assignment.
 Of course, the very first assignment is a traditional Hello, world assignment.
 While you're doing this, I'd like to call your attention to this, the Python Shell integrated development environment.
-A big problem we've had throughout the life of the course was having an easy-to-use text editor where you could experiment with Python.
+A big problem we've had throughout the life of the course was having a easy-to-use text editor where you could experiment with Python.
 And so this is Python Shell. I've developed it specifically for this course, but you can really use anything you like.
 It's a simple integrated development environment, but you'll notice it's running in the Shell.
 It is saved in the browser. The data is not actually saved on your computer.

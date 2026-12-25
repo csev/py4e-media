@@ -36,7 +36,7 @@
 
 10
 00:01:04,600 --> 00:01:12,320
-So we have this variable x and the constructor has a special name, underscore underscore init underscore.
+ So we have this variable x and the constructor has a special name, underscore, underscore, init, underscore.
 
 11
 00:01:12,320 --> 00:01:19,640
@@ -44,7 +44,7 @@ So we have this variable x and the constructor has a special name, underscore un
 
 12
 00:01:19,640 --> 00:01:26,640
-And here's this code that we've had before and now we have underscore underscore del and then we pass in self and we'll just print out
+ And here's this code that we've had before and now we have underscore, underscore, del and then we pass in self and we'll just print out
 
 13
 00:01:26,640 --> 00:01:35,200
@@ -56,7 +56,7 @@ And here's this code that we've had before and now we have underscore underscore
 
 15
 00:01:46,200 --> 00:01:52,080
-Then we do an party, and party, and that says, you know, one and two.
+ Then we do and party, and party, and that says, you know, one and two.
 
 16
 00:01:52,080 --> 00:02:00,280

@@ -1,13 +1,13 @@
 Hello, and welcome to my video that shows how to get started and install Python on Microsoft Windows, okay?
-So it's not too hard, we're going to both install Python 3 and we're going to install a text editor.
+So it's not too hard, we're going to both install Python 3 and we're going to install Text Editor.
 And so I'm just going to go into Google and I'm going to install Python 3.
 And my top link is downloading Python, and there is my link for downloading Python 3.5.2.
 This version of my class uses Python 3.
 I have an earlier class that you may have seen that uses Python 2, but in this class we're going to do this.
 Now it might take you a while to download this, I've actually already downloaded it.
 Now the other thing we need is a programmer text editor.
-And you can really use any programmer text editor, we've used Notepad++ in the past, we've used J-Edit in the past.
-I like Atom, atom.io, A-T-O-M dot I-O, mostly because it works the same on Windows and Mac and Linux.
+And you can really use any programmer text editor, we've used Notepad Plus in the past, we've used J-Edit in the past.
+I like Atom, Atom.io, A-T-O-M dot I-O, mostly because it works the same on Windows and Mac and Linux.
 But you can really use any text editor that you like, just don't use Word or TextEdit that comes with the operating system.
 You need a programming editor that doesn't mess with weird characters or weird lines or strange formats.
 You must have a real programmer editor.
@@ -105,6 +105,6 @@ Another way you can do this is you can type first.py.
 And that's because this file association has happened in Windows.
 This doesn't work in Macintosh, this only works in Windows.
 That all files with .py are expected to be Python, and it knows the Python interpreter where to run it.
-Okay, and so I've got Python 3.5 installed, and that gets me started.
+Okay, and so I've got Python 3.0 installed, and that gets me started.
 And so I hope that this little introduction about getting things started
 and writing your first Python program has been helpful to you.

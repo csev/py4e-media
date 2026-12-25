@@ -944,11 +944,11 @@ or we'll see for loops and whiles that they end in a colon
 
 237
 00:09:56,320 --> 00:09:59,160
- You don't want your program to stop, trace backs,
+You don't want your program to stop, tracebacks,
 
 238
 00:09:59,160 --> 00:10:02,080
- and you can, of course, deal with that with try and accept.
+and you can, of course, deal with that with try and except.
 
 239
 00:10:02,080 --> 00:10:03,800

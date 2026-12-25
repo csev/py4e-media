@@ -1,6 +1,6 @@
 1
 00:00:00,000 --> 00:00:03,100
-Hello and welcome to chapter five, Loops and Iteration.
+ - Hello and welcome to chapter five, Loops and Iteration.
 
 2
 00:00:03,100 --> 00:00:07,720
@@ -24,7 +24,7 @@ Hello and welcome to chapter five, Loops and Iteration.
 
 7
 00:00:17,360 --> 00:00:19,400
-We can tell it to do something a million times.
+ We can tell to do something a million times.
 
 8
 00:00:19,400 --> 00:00:24,160

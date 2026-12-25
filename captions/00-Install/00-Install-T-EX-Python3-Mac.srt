@@ -236,7 +236,7 @@ with Python 2, so if I type python -- version,
 
 60
 00:03:17,140 --> 00:03:21,300
-and then all we do to run it is we say, python3 hello.py,
+ and then all we do to run it is we say, python3, hello.py,
 
 61
 00:03:21,300 --> 00:03:24,500

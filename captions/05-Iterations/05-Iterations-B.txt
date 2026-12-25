@@ -75,7 +75,7 @@ The for loop sets I to four, runs our code.
 The for loop sets I to three, runs our code.
 The for loop sets I to two, runs our code.
 For loop sets I to one, and runs our code.
-All we know is our code was run five times, and by contract, each successive
+All we know is our code was run five, ran five times, and by contract, each successive
 time, we get a different value for I, and the value for I is taken from this set.
 So this is just one way to think about it to say to yourself, oh yeah, this is one way
 to think about it as it's actually, and this is how it really works, but this is also kind

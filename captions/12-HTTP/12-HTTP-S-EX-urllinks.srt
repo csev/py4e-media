@@ -192,7 +192,7 @@ from bs4 import BeautifulSoup,
 
 49
 00:02:09,920 --> 00:02:11,960
-we're going to use urllib, of course.
+ we're going to use url_lib, of course.
 
 50
 00:02:11,960 --> 00:02:13,960
@@ -332,7 +332,7 @@ we're going to use urllib, of course.
 
 84
 00:03:48,280 --> 00:03:50,600
-drchuck.com/page1.html.
+ Drchuck.com/page1html.
 
 85
 00:03:50,600 --> 00:03:56,280

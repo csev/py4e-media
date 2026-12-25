@@ -1,35 +1,35 @@
- Hello, and welcome to another code walkthrough for Python for Everybody. In this walkthrough,
- we are not using an autograder. We are simply going to do an exercise from the book that's
- not autograded. This is exercise two. So we just did exercise one, rewrite your pay computation
- to give the employee 1.5 times the hourly rate for hours worked above 40 hours. Two,
- rewrite your pay program using try and accept so the program handles non-numeric input gracefully
- by printing a message and exiting a program. So the learning objective of exercise two
- is to use try and accept so if you make a mistake. So we're going to go to the Python
- shell, shell.pyfree.com. So these are the programs I've written and so what we're supposed
- to do for exercise three two is rewrite exercise three one but deal with errors on input, okay,
- with a try and accept. So we're going to, let's copy this, copy three one, let's make
- another one called exercise 03 02.py. Now this one we're not doing an autograder, we're
- just going to write the code. And let's put that in there, get rid of the comments. And
- so let's run this. So if I go 10 hours at $5 an hour, our pay is $50, okay. Now the
- problem is if I run it again and I say 10 hours and Bob is the pay, oops, and Bob is
- the pay, then it messes up, okay. Let's make this a little smaller, there we go. And this
- is the error we're going to catch. Now you might think that you would put an if statement
- somehow here, okay. But what we do, the more Pythonic way to do this, and of course this
- is covered in the lectures, so watch the lectures if this doesn't make any sense, is to take
- the lines of code that are dangerous and in a sense purchase an insurance policy.
- So what this trine accept does, it says there might be an error somewhere in here in these
- two lines, in lines three and four. Lines three and four are hours, float, input, enter
- hours, rate, float, input, enter rate. And if it works, the accept is skipped, right.
- If it works, it skips the accept and continues down and does all the work that we did before.
- But it says print, whoa. So let's go ahead and run this. And go ten hours and a rate
- of Bob. It says, whoa. Okay, you'll see that, so I gave it Bob as a rate and that blew up
- line four, okay. And, but it printed, whoa, the problem is I've got to exit the program.
- So I don't know, I'll just put quit here. And run that, let's see what happens. So if
- I put in ten hours and I say Bob, it's, whoa, and then it stops. Okay, so that is exercise
- 3.2. I'm not going to auto grade it, I just wanted to show you, let me move this a little
- bit, is that you wrap the hours prompt and the rate prompt in a try and then they accept,
- wait a second, it was supposed to print something else out. Where were we here? It was error,
- please enter numeric input. So let's do this. Let's say error, please enter numeric input.
- So let's run that and run the example. Was 40. Boom, error, please enter numeric input.
- So there you go. Hope you found this useful. This was from the textbook of Python for everybody.
- Exercise 3.2. Cheers.
+Hello, and welcome to another code walkthrough for Python for Everybody. In this walkthrough,
+we are not using an autograder. We are simply going to do an exercise from the book that's
+not autograded. This is exercise two. So we just did exercise one, rewrite your pay computation
+to give the employee 1.5 times the hourly rate for hours worked above 40 hours. Two,
+rewrite your pay program using try and except so the program handles non-numeric input gracefully
+by printing a message and exiting a program. So the learning objective of exercise two
+is to use try and except so if you make a mistake. So we're going to go to the Python
+shell, shell.py4e.com. So these are the programs I've written and so what we're supposed
+to do for exercise three two is rewrite exercise three one but deal with errors on input, okay,
+with a try and except. So we're going to, let's copy this, copy three one, let's make
+another one called exercise 03 02.py. Now this one we're not doing an autograder, we're
+just going to write the code. And let's put that in there, get rid of the comments. And
+so let's run this. So if I go 10 hours at $5 an hour, our pay is $50, okay. Now the
+problem is if I run it again and I say 10 hours and Bob is the pay, oops, and Bob is
+the pay, then it messes up, okay. Let's make this a little smaller, there we go. And this
+is the error we're going to catch. Now you might think that you would put an if statement
+somehow here, okay. But what we do, the more Pythonic way to do this, and of course this
+is covered in the lectures, so watch the lectures if this doesn't make any sense, is to take
+the lines of code that are dangerous and in a sense purchase an insurance policy.
+So what this try except does, it says there might be an error somewhere in here in these
+two lines, in lines three and four. Lines three and four are hours, float, input, enter
+hours, rate, float, input, enter rate. And if it works, the except is skipped, right.
+If it works, it skips the except and continues down and does all the work that we did before.
+But it says print, whoa. So let's go ahead and run this. And go ten hours and a rate
+of Bob. It says, whoa. Okay, you'll see that, so I gave it Bob as a rate and that blew up
+line four, okay. And, but it printed, whoa, the problem is I've got to exit the program.
+So I don't know, I'll just put quit here. And run that, let's see what happens. So if
+I put in ten hours and I say Bob, it's, whoa, and then it stops. Okay, so that is exercise
+3.2. I'm not going to auto grade it, I just wanted to show you, let me move this a little
+bit, is that you wrap the hours prompt and the rate prompt in a try and then they except,
+wait a second, it was supposed to print something else out. Where were we here? It was error,
+please enter numeric input. So let's do this. Let's say error, please enter numeric input.
+So let's run that and run the example. Was 40. Boom, error, please enter numeric input.
+So there you go. Hope you found this useful. This was from the textbook of Python for everybody.
+Exercise 3.2. Cheers.

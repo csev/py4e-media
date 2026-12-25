@@ -139,7 +139,7 @@ WEBVTT
  do whatever we pull out a list of them and and so you can think of data as moving between these
 
 00:04:26.480 --> 00:04:32.880
-objects and like I say even strings in the first week first lecture the first week first everything
+ objects and like i say even strings in the first week first lecture the first week first everything
 
 00:04:32.880 --> 00:04:39.440
  we um we were using objects and we've been using them all along and so you can think of
@@ -166,16 +166,16 @@ objects and like I say even strings in the first week first lecture the first we
  oriented pattern is that they form boundaries and within the boundary if you're inside the object
 
 00:05:19.600 --> 00:05:24.480
-you can say look I'm going to build you a string object or a database object or a beautiful soup
+ you can say look i'm going to build you a string object or a database object or a beautiful soup
 
 00:05:24.480 --> 00:05:27.920
-object and I'm going to build this capability and I'm going to give it to you in the form of
+ object and i'm going to build this capability and i'm going to give it to you in the form of
 
 00:05:27.920 --> 00:05:33.760
-an interface and I'm not really going to care how you use it and so we have this sort of visibility
+ an interface and i'm not really going to care how you use it and so we have this sort of visibility
 
 00:05:33.760 --> 00:05:38.320
-wall where I'm going to make an object and I'm going to let you use it and the maker of the object
+ wall where i'm going to make an object and i'm going to let you use it and the maker of the object
 
 00:05:38.320 --> 00:05:44.080
  doesn't necessarily have to know every single thing about the use of that object but so just like
@@ -208,7 +208,7 @@ wall where I'm going to make an object and I'm going to let you use it and the m
  going to group it together and then we're going to be using it sort of as a big blob of stuff
 
 00:06:30.640 --> 00:06:36.160
-so some definitions in this space words that I want you to understand
+ so some definitions in this space words that i want you to understand
 
 00:06:38.880 --> 00:06:45.280
  when we're going to create one of these things one of these objects instances that has some
@@ -220,7 +220,7 @@ so some definitions in this space words that I want you to understand
  each object have in it and what data will each object have in it and that's called a class the
 
 00:06:56.640 --> 00:07:01.840
-key to a class and this little picture that I've got up here in all these slides is a key the class
+ key to a class and this little picture that i've got up here in all these slides is a key the class
 
 00:07:01.840 --> 00:07:07.120
  is a template it's not the thing itself so it's a cookie cutter it knows a lot about how cookies
@@ -286,7 +286,7 @@ key to a class and this little picture that I've got up here in all these slides
  of data that's in the object that may you may or may not have the right to access
 
 00:09:00.560 --> 00:09:07.280
-so like I said a class is a template it defines the characteristics
+ so like i said a class is a template it defines the characteristics
 
 00:09:07.280 --> 00:09:10.720
  of the objects that we're going to use to make it it is the cookie cutter

@@ -16,7 +16,7 @@
 
 5
 00:00:31,160 --> 00:00:37,640
- rewrite your pay program using try and accept so the program handles non-numeric input gracefully
+rewrite your pay program using try and except so the program handles non-numeric input gracefully
 
 6
 00:00:37,640 --> 00:00:43,960
@@ -24,11 +24,11 @@
 
 7
 00:00:43,960 --> 00:00:51,200
- is to use try and accept so if you make a mistake. So we're going to go to the Python
+is to use try and except so if you make a mistake. So we're going to go to the Python
 
 8
 00:00:51,200 --> 00:00:59,400
- shell, shell.pyfree.com. So these are the programs I've written and so what we're supposed
+shell, shell.py4e.com. So these are the programs I've written and so what we're supposed
 
 9
 00:00:59,400 --> 00:01:10,400
@@ -36,7 +36,7 @@
 
 10
 00:01:10,400 --> 00:01:17,820
- with a try and accept. So we're going to, let's copy this, copy three one, let's make
+with a try and except. So we're going to, let's copy this, copy three one, let's make
 
 11
 00:01:17,820 --> 00:01:24,840
@@ -76,7 +76,7 @@
 
 20
 00:02:41,040 --> 00:02:47,080
- So what this trine accept does, it says there might be an error somewhere in here in these
+So what this try except does, it says there might be an error somewhere in here in these
 
 21
 00:02:47,080 --> 00:02:51,760
@@ -84,11 +84,11 @@
 
 22
 00:02:51,760 --> 00:02:59,240
- hours, rate, float, input, enter rate. And if it works, the accept is skipped, right.
+hours, rate, float, input, enter rate. And if it works, the except is skipped, right.
 
 23
 00:02:59,240 --> 00:03:05,000
- If it works, it skips the accept and continues down and does all the work that we did before.
+If it works, it skips the except and continues down and does all the work that we did before.
 
 24
 00:03:05,000 --> 00:03:15,760
@@ -116,7 +116,7 @@
 
 30
 00:03:56,120 --> 00:04:05,800
- bit, is that you wrap the hours prompt and the rate prompt in a try and then they accept,
+bit, is that you wrap the hours prompt and the rate prompt in a try and then they except,
 
 31
 00:04:05,800 --> 00:04:13,000
@@ -137,4 +137,3 @@
 35
 00:04:47,120 --> 00:04:49,240
  Exercise 3.2. Cheers.
-

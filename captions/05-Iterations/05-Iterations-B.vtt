@@ -232,7 +232,7 @@ we can iterate through with for, and by the way, while I'm sitting here, don't, 
  For loop sets I to one, and runs our code.
 
 00:05:56.000 --> 00:06:03.800
-All we know is our code was run five times, and by contract, each successive
+ All we know is our code was run five, ran five times, and by contract, each successive
 
 00:06:03.800 --> 00:06:08.520
  time, we get a different value for I, and the value for I is taken from this set.

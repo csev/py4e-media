@@ -56,14 +56,14 @@ And it's also super heavily rate limited, which
 means it slows you down to a crawl if you overuse it.
 The rate limit is designed to allow you to get
 what you need done for this class, but not more.
-So the prefix for this is http://drchuck.net/opengeo?q=.
+So the prefix for this is http://py4e.com/code3/opengeo.py.
 And then afterwards, you put a Q equals query parameter.
 And so I've got this.
 And you see the Q equals.
 This is just URLs and HTTP.
 The plus in that is the space.
 This is called URL encoding.
-And the percent 2C is URL encoded comma.
+And the percent to C is URL encoded comma.
 Because you can't just put a comma there.
 You actually have to take the comma and encode it.
 But if we click on this link, you will get some JSON, right?
@@ -110,7 +110,7 @@ which takes a key value pair in a dictionary.
 So Q equals address.
 And that does all the fancy stuff.
 So I print it.
-And then I use urllib.request.urlopen with that URL, context
+And then I use urllib.request.open with that URL, context
 equals ctx.
 Ignore any certificate problems.
 And then read the data from the URL.
@@ -163,7 +163,7 @@ This sanity checking may or may not sort of work.
 So what I'm going to do is let's just run it.
 I'll just run it without uncommenting anything.
 So let's come back here.
-And I'm going to say Python opengeo.py.
+And I'm going to say python3 opengeo.py.
 And I'm going to type Ann Arbor, Michigan.
 So it's retrieving it.
 Oh, I mistyped it.
@@ -326,7 +326,7 @@ So that means that you're going to go straight into lat.
 And you're going to see what happens then.
 Boom.
 So what it's saying is there is no key lat.
-And that's because you're in JS features sub-zero sub-lat.
+And that's because you're in JS feature sub-zero sub-lat.
 And again, it's easy because I made the mistake.
 I knew it.
 So the 0, this is the sub-zero.

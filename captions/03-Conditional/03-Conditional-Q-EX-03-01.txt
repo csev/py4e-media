@@ -1,47 +1,47 @@
- Hello and welcome to another walkthrough for Python for Everybody. So in this, we're working on Chapter 3, Conditional Execution, and I'm going to show you how to work through Exercise 3.1.
- So here's Exercise 3.1. It's kind of a follow-on to the last one, 2.2, you'll see that.
- And it's going to be hours and rate, and we're going to read input and compute it with float.
- We're going to do time and a half for overtime, which means you pay the hourly rate for hours up to 40 and 1.5 times the hourly rate for hours worked above 40.
- Okay, and so I could write it here in the autograder, but I'm going to pop up the Python shell, and I am going to create a new file.
- Let's see, which one is this, Exercise 3.1. So I'm going to create a new file, EX03_01.py.
- Now, if you note, I have a fine little piece of code already written for Exercise 2.3 that I can reuse for 3.1.
- So let's go paste in the reading of the rates and the floating of it. And so I'm going to combine some of these lines.
- So I've got hours, string equals input, enter hours. Well, what I'm going to do is I am going to call a function that is calling a function.
- That's a shortcut. So we're going to ask the user for the hours, and then we're going to get the input as a string, and then we're going to convert it to a float all in one statement.
- So we're calling float of input, enter hours. And we're going to do the same thing.
- There's still a string happening, but the difference is as soon as it's being prompted for, it's being converted to a float.
- So let's go ahead and run this. So $10 an hour, $5, $50. So that code works.
- So this, of course, is not good enough. This is like the assignment we did before.
- So if I take this back to the autograder and just read for hours rate and compute pay by multiplying rate by hour and print it out, you see it's wrong.
- And it's like you'll notice that this sometimes says, wait a second, you're supposed to do an if statement.
- And yeah, the autograder noticed that you didn't use an if statement, and this purpose of this is to use an if statement.
- So let's go back to Python shell and we're going to say if pay, if hours, sorry, less than or equal to 40.
- Well, let's do this. Let's do this. Let's say pay is rate times hours.
- And if hours is greater than 40, then we have to do overtime.
- And we're going to take this print statement and put this down here.
- But if we go back and look at the assignment, it just wants the number.
- So we're going to take the pay colon out again. Why? Just because you're supposed to look closely.
- So we're going to save this. So now we have an if statement.
- So we can compute the extra. So extra is the amount of hours above 40, which is hours minus 40.0 times 0.5.
- Now they've already been, if they've got 45 hours, they've been paid their base rate and this is their bonus extra rate.
- And now we're going to say pay equals pay plus extra. Whoa.
- There's a bracket in there. Pay plus extra. And let's just for now print pay comma extra to see what's going on.
- Get rid of that comment. OK, so we read the read and convert hours to a float, the rate to a float as we read it and then pay for all the hours below 40 or above 40.
- OK, and so then let's let's run this. What hours are we supposed to use? Forty five and ten point five. Fourty five, ten point five, four seventy five and two dollars and fifty cents.
- Oh, this is wrong. It turns out that that is.
- Oh, we have to multiply this by pay. See that two point five is the wrong number.
- That is half the number of hours. So we need to say pay times zero point five.
- So that's half your pay, not just a dollar. That was a dollar for every hour above. So let's run that one. That was bad.
- So enter hours forty five and a rate ten point five. And that didn't work very good. Oh, no, it's not pay. Look, it's not pay. Pay is way too much. It is rate. I'm making all kinds of mistakes here.
- This is why you should know what the program is supposed to do. So if we have forty five hours and ten dollars and fifty cents per hour for ninety eight seventy five and that looks like the right output, the right input, the right output.
- So we're in pretty good shape. And twenty six, twenty five is the extra that you got, but we're not supposed to print that out. We are only supposed to number of hours forty five, ten point five.
- So I think this is going to pass the auto grader.
- Take that out.
- And let's run it.
- And yay, we passed the auto grader. So that's one solution to this. Another way might be to do this to say if hours less than or equal to forty.
- Pay is right times hours else pay equals rate times hours plus.
- Now we know that rate would be multiplied. The rate times hours would happen first, but we're going to do parentheses to make sure we know what we're doing. So we have this to make sure that this this extra stuff is here.
- So that would be our normal pay. You don't need to do that extra anymore.
- So this is another way to do it. If it's less than 40, it's just rate times hours. If not, it's rate times hours plus hours above 40 hours above 40 times rate times zero point five.
- So we got good data here and forty five hours and ten point five and four ninety eight seventy five. So that's right too. So let's just copy that over and run it in the auto grader to make sure.
- And we are good. Grade one point oh sent to server. So I hope that you you found this conditional execution exercise three point one useful. Cheers.
+Hello and welcome to another walkthrough for Python for Everybody. So in this, we're working on Chapter 3, Conditional Execution, and I'm going to show you how to work through Exercise 3.1.
+So here's Exercise 3.1. It's kind of a follow-on to the last one, 2.2, you'll see that.
+And it's going to be hours and rate, and we're going to read input and compute it with float.
+We're going to do time and a half for overtime, which means you pay the hourly rate for hours up to 40 and 1.5 times the hourly rate for hours worked above 40.
+Okay, and so I could write it here in the autograder, but I'm going to pop up the Python shell, and I am going to create a new file.
+Let's see, which one is this, Exercise 3.1. So I'm going to create a new file, EX03_01.py.
+Now, if you note, I have a fine little piece of code already written for Exercise 2.3 that I can reuse for 3.1.
+So let's go paste in the reading of the rates and the floating of it. And so I'm going to combine some of these lines.
+So I've got hours, string equals input, enter hours. Well, what I'm going to do is I am going to call a function that is calling a function.
+That's a shortcut. So we're going to ask the user for the hours, and then we're going to get the input as a string, and then we're going to convert it to a float all in one statement.
+So we're calling float of input, enter hours. And we're going to do the same thing.
+There's still a string happening, but the difference is as soon as it's being prompted for, it's being converted to a float.
+So let's go ahead and run this. So $10 an hour, $5, $50. So that code works.
+So this, of course, is not good enough. This is like the assignment we did before.
+So if I take this back to the autograder and just read for hours rate and compute pay by multiplying rate by hour and print it out, you see it's wrong.
+And it's like you'll notice that this sometimes says, wait a second, you're supposed to do an if statement.
+And yeah, the autograder noticed that you didn't use an if statement, and this purpose of this is to use an if statement.
+So let's go back to Python shell and we're going to say if pay, if hours, sorry, less than or equal to 40.
+Well, let's do this. Let's do this. Let's say pay is rate times hours.
+And if hours is greater than 40, then we have to do overtime.
+And we're going to take this print statement and put this down here.
+But if we go back and look at the assignment, it just wants the number.
+So we're going to take the pay colon out again. Why? Just because you're supposed to look closely.
+So we're going to save this. So now we have an if statement.
+So we can compute the extra. So extra is the amount of hours above 40, which is hours minus 40.0 times 0.5.
+Now they've already been, if they've got 45 hours, they've been paid their base rate and this is their bonus extra rate.
+And now we're going to say pay equals pay plus extra. Whoa.
+There's a bracket in there. Pay plus extra. And let's just for now print pay comma extra to see what's going on.
+Get rid of that comment. OK, so we read the read and convert hours to a float, the rate to a float as we read it and then pay for all the hours below 40 or above 40.
+OK, and so then let's let's run this. What hours are we supposed to use? Forty five and ten point five. Fourty five, ten point five, four seventy five and two dollars and fifty cents.
+Oh, this is wrong. It turns out that that is.
+Oh, we have to multiply this by pay. See that two point five is the wrong number.
+That is half the number of hours. So we need to say pay times zero point five.
+So that's half your pay, not just a dollar. That was a dollar for every hour above. So let's run that one. That was bad.
+So enter hours forty five and a rate ten point five. And that didn't work very good. Oh, no, it's not pay. Look, it's not pay. Pay is way too much. It is rate. I'm making all kinds of mistakes here.
+This is why you should know what the program is supposed to do. So if we have forty five hours and ten dollars and fifty cents per hour for ninety eight seventy five and that looks like the right output, the right input, the right output.
+So we're in pretty good shape. And twenty six, twenty five is the extra that you got, but we're not supposed to print that out. We are only supposed to number of hours forty five, ten point five.
+So I think this is going to pass the auto grader.
+Take that out.
+And let's run it.
+And yay, we passed the auto grader. So that's one solution to this. Another way might be to do this to say if hours less than or equal to forty.
+Pay is right times hours else pay equals rate times hours plus.
+Now we know that rate would be multiplied. The rate times hours would happen first, but we're going to do parentheses to make sure we know what we're doing. So we have this to make sure that this this extra stuff is here.
+So that would be our normal pay. You don't need to do that extra anymore.
+So this is another way to do it. If it's less than 40, it's just rate times hours. If not, it's rate times hours plus hours above 40 hours above 40 times rate times zero point five.
+So we got good data here and forty five hours and ten point five and four ninety eight seventy five. So that's right too. So let's just copy that over and run it in the auto grader to make sure.
+And we are good. Grade one point oh sent to server. So I hope that you you found this conditional execution exercise three point one useful. Cheers.

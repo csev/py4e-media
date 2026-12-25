@@ -1,17 +1,17 @@
- Hello, and welcome to another code walkthrough for Python for Everybody. In this walkthrough we're in Chapter 6, Strings, and we're going to walk through Exercise 6.5, and this time I'm going to actually walk through the one that you're assigned to.
- Now it's good for you to try to work on these things yourself before you just give up and look at the code walkthrough, but I hope you learn something from the code walkthrough.
- So this one's got some pretty specific instructions from Chapter 6.
- Write code using find, string slicing, and strip (see section 6.10 in the book) to extract the number at the end of the line below. Convert the extracted value to a floating point number and print it out.
- So let me show you just a little something here. You see the output is supposed to be 0.8475. So I can do this. Print 0.8475 and think, "Oh, that's going to be pretty good, right?"
- There's my output, and it's like, "Wait, you didn't use the find function." So it works a little bit to figure out that you actually did it, okay? So I'm going to go over into the text editor, into a Python shell, and we're going to do Exercise 06.05.
- And we're going to put this line in there. And so let's just sort of work through this. We're supposed to use find. So we're going to call position equals text.find.
- Where is the colon? And I'm going to print pause. So I have to do these in a couple of steps, right? So I could try to mentally figure it all out, and then I could let's run it.
- So it says that the colon is in position 18. And so if I go like stuff equals text square bracket, position plus 1 to the end. Now let's print stuff.
- So I'm going 1 beyond the colon to the end of the file. So let's run that. And so that should, but you see that space, right? That space is there.
- I think we could probably do num equals, but this will work. We'll see if this works. Stuff. Float. So num equals float stuff, and then print num. So this is a floating point version of it.
- And it worked. But we could also just add a dot strip at the end, because it said to strip the white space. Now the float is smart enough to skip that white space, but we're being good.
- So there we go. We've done this. We've stripped it. We found the colon. We went 1 beyond the colon, and then we stripped it to throw away white space on the front and back, and then we converted it to a floating point number.
- And I will copy this, and I will go back to the autograder, and I will paste it in. Oh, oh, well that's because all my debug print is still, so it's complaining about the mismatch.
- When I print 18 in the string version of it, and then the 0.875 float version of it, I get in trouble because the desired output is supposed to be just the float.
- And when I was running it, I was testing. So I'm just going to comment my debug print out, and then I'm going to run it again.
- And so now I believe that it should work. Great. 1.0 100% sent to server. Okay. So there is a short walkthrough of the Chapter 6, 6.5 example. Cheers. See you on the net.
+Hello, and welcome to another code walkthrough for Python for Everybody. In this walkthrough we're in Chapter 6, Strings, and we're going to walk through Exercise 6.5, and this time I'm going to actually walk through the one that you're assigned to.
+Now it's good for you to try to work on these things yourself before you just give up and look at the code walkthrough, but I hope you learn something from the code walkthrough.
+So this one's got some pretty specific instructions from Chapter 6.
+Write code using find, string slicing, and strip (see section 6.10 in the book) to extract the number at the end of the line below. Convert the extracted value to a floating point number and print it out.
+So let me show you just a little something here. You see the output is supposed to be 0.8475. So I can do this. Print 0.8475 and think, "Oh, that's going to be pretty good, right?"
+There's my output, and it's like, "Wait, you didn't use the find function." So it works a little bit to figure out that you actually did it, okay? So I'm going to go over into the text editor, into a Python shell, and we're going to do Exercise 06.05.
+And we're going to put this line in there. And so let's just sort of work through this. We're supposed to use find. So we're going to call position equals text.find.
+Where is the colon? And I'm going to print pause. So I have to do these in a couple of steps, right? So I could try to mentally figure it all out, and then I could let's run it.
+So it says that the colon is in position 18. And so if I go like stuff equals text square bracket, position plus 1 to the end. Now let's print stuff.
+So I'm going 1 beyond the colon to the end of the file. So let's run that. And so that should, but you see that space, right? That space is there.
+I think we could probably do num equals, but this will work. We'll see if this works. Stuff. Float. So num equals float stuff, and then print num. So this is a floating point version of it.
+And it worked. But we could also just add a dot strip at the end, because it said to strip the white space. Now the float is smart enough to skip that white space, but we're being good.
+So there we go. We've done this. We've stripped it. We found the colon. We went 1 beyond the colon, and then we stripped it to throw away white space on the front and back, and then we converted it to a floating point number.
+And I will copy this, and I will go back to the autograder, and I will paste it in. Oh, oh, well that's because all my debug print is still, so it's complaining about the mismatch.
+When I print 18 in the string version of it, and then the 0.875 float version of it, I get in trouble because the desired output is supposed to be just the float.
+And when I was running it, I was testing. So I'm just going to comment my debug print out, and then I'm going to run it again.
+And so now I believe that it should work. Great. 1.0 100% sent to server. Okay. So there is a short walkthrough of the Chapter 6, 6.5 example. Cheers. See you on the net.

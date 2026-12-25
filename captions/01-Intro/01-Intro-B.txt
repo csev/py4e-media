@@ -1,6 +1,6 @@
 Hello and welcome back to Python for Everybody.
 Now you might ask, you know, why do I tell you about hardware architecture?
-You're not probably going to build any hardware, although it's fun stuff to do
+You're not, probably you're not going to build any hardware, although it's fun stuff to do
 and if you're going to become a computer scientist, which most of you won't want to be,
 it's a great thing to study and it's a, those who build our hardware are amazingly talented individuals
 and it's a really rewarding job.

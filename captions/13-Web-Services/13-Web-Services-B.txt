@@ -1,7 +1,7 @@
 So one of the two ways that we markup data is XML, the other JSON. First, we'll talk about XML.
 We'll talk about XML more for a longer time than we talk about JSON.
 XML stands for Extensible Markup Language.
-There were a number of markup languages in the '90s that were out there, ways to send data between computers,
+There was a number of markup languages in the '90s that were out there, ways to send data between computers,
 and none of them was like amazingly better than the other, but in the late 1990s, as HTML came out,
 the idea that we could use less than's and greater than's, you know, or angle brackets, some people call them.
 Once HTML made angle brackets popular as a representation format, it was pretty natural that we would find a data

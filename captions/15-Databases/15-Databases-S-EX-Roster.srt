@@ -360,7 +360,7 @@ And so this insert or ignore is a super powerful mechanism, I use it all the tim
 
 91
 00:05:49,120 --> 00:05:52,600
-So this is the logical key and this is the primary key.
+ And so this is the logical key and this is the primary key.
 
 92
 00:05:52,600 --> 00:05:57,000

@@ -103,10 +103,10 @@ WEBVTT
  That's kind of how Python looks at these reserved words. When you say
 
 00:02:14.480 --> 00:02:17.680
-"class," it goes, "class, oh I know what that means." Now
+ "Class," it goes, "Class, oh I know what that means." Now
 
 00:02:17.680 --> 00:02:22.000
-if I say "zap," it's like, "Oh, zap's something that you get to decide," or it's
+ if I say "Zap," it's like, "Oh, Zap's something that you get to decide," or it's
 
 00:02:22.000 --> 00:02:26.320
  maybe a variable name. So reserved words are simply words that
@@ -142,10 +142,10 @@ if I say "zap," it's like, "Oh, zap's something that you get to decide," or it's
  So I already talked about an assignment statement that basically says
 
 00:03:07.760 --> 00:03:11.360
-x = 2. This is not a mathematical statement, this is a
+ x equals 2. This is not a mathematical statement, this is a
 
 00:03:11.360 --> 00:03:14.640
-directive to say, "Take this variable 2,
+ a directive to say, "Take this variable 2,
 
 00:03:14.640 --> 00:03:19.120
  this value 2, this constant 2, and stick it in a location in your memory
@@ -199,7 +199,7 @@ directive to say, "Take this variable 2,
  it's important is I showed you how to do interactive Python. So you just type
 
 00:04:25.040 --> 00:04:28.400
-python and you type a statement and statement and statement.
+ Python and you type a statement and statement and statement.
 
 00:04:28.400 --> 00:04:32.240
  Those get really tiring after about three or four lines of Python because
@@ -463,7 +463,7 @@ over again and this is the essence of how we make
  these two lines. Prints out n, n is five and then it says
 
 00:09:52.480 --> 00:09:56.720
-n = n minus one which makes n be four and it goes back up
+ n equals n minus one which makes n be four and it goes back up
 
 00:09:56.720 --> 00:10:01.040
 and it asks this question again. Is n greater than zero?

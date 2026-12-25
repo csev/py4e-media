@@ -120,7 +120,7 @@
 
 31
 00:02:20,040 --> 00:02:26,940
-62. We get a three. It becomes 65. We get a 74. Running total is 139. How many more,
+ 62. We get a three. It becomes 65. We get 74. Running total is 139. How many more,
 
 32
 00:02:26,940 --> 00:02:29,520
@@ -728,7 +728,7 @@
 
 183
 00:11:17,280 --> 00:11:19,520
-So if we made this be like 100, whoops, come back.
+ So if we made this 100, whoops, come back.
 
 184
 00:11:19,520 --> 00:11:25,600
@@ -1197,3 +1197,4 @@ So if we made this be like 100, whoops, come back.
 300
 00:18:28,840 --> 00:18:38,840
  [MUSIC]
+

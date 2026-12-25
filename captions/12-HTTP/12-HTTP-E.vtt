@@ -10,7 +10,7 @@ WEBVTT
  sockets. Now we're going to do it in four lines with URLlib. So URLlib really is
 
 00:00:14.640 --> 00:00:18.600
-just because the idea of opening a connection, sending a GET request, sending
+ just because the idea of opening a connection, sending a get request, sending
 
 00:00:18.600 --> 00:00:22.000
  the new line, retrieving the stuff, breaking the headers out, doing all this
@@ -31,13 +31,13 @@ just because the idea of opening a connection, sending a GET request, sending
 simple. You say urllib, that's a library, that's a part of a library, a module
 
 00:00:46.040 --> 00:00:50.280
-within the library, and this is a function. So let's call urlopen, and then
+ within the library, and this is a function. So let's call URLOpen, and then
 
 00:00:50.280 --> 00:00:54.520
  give it the URL. Now that's a string which it's going to encode automatically
 
 00:00:54.520 --> 00:00:58.200
-for us, so it's taking care of all kind of pretty things for us. It does the GET,
+ for us, so it's taking care of all kind of pretty things for us. It does the get,
 
 00:00:58.200 --> 00:01:02.080
  it does the encode. Look back at that previous code. That's kind of what URLlib
@@ -46,7 +46,7 @@ for us, so it's taking care of all kind of pretty things for us. It does the GET
  is doing for us, okay? Now what URLlib also does is it makes the connection,
 
 00:01:07.520 --> 00:01:12.480
-encodes the GET request, and then it actually retrieves, at this moment,
+ encodes the get request, and then it actually retrieves, at this moment,
 
 00:01:12.480 --> 00:01:15.400
  it retrieves all the headers and keeps them for you for later. You can get the
@@ -55,7 +55,7 @@ encodes the GET request, and then it actually retrieves, at this moment,
  headers, but we're not going to see the headers. And it returns to you an object
 
 00:01:19.920 --> 00:01:25.120
-that looks pretty much like a file handle, because you can put this in a for loop
+that looks pretty much like a file handle, because you can put this in the for loop
 
 00:01:25.120 --> 00:01:32.480
  after the end. Now it's going to read, run that loop one time for every line of
@@ -151,7 +151,7 @@ that looks pretty much like a file handle, because you can put this in a for loo
  and we read through it, and out comes the HTML. Remember that the headers are there,
 
 00:03:48.440 --> 00:03:52.760
-but they've been eaten by urlopen for us. And now we could write a browser that
+ but they've been eaten by URL open for us. And now we could write a browser that
 
 00:03:52.760 --> 00:04:00.280
  would parse these less than and greater than, and make links, etc., etc., etc. So

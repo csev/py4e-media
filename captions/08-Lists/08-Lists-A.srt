@@ -452,7 +452,7 @@ Hello, and welcome to chapter eight.
 
 114
 00:04:28,800 --> 00:04:33,640
-that the choice of friends and friend,
+ that the choice of friends-a and friend-a,
 
 115
 00:04:33,640 --> 00:04:36,280

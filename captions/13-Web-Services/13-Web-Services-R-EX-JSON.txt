@@ -1,11 +1,11 @@
 (piano music)
 - Hello everybody, welcome to Python for Everybody.
-We're playing with the web services chapter right now.
-And if you want to get the materials for this course,
+We're playing with the web services chapter right now
+and if you want to get the materials for this course,
 you can go here and download the sample zip,
 sample code.zip.
 I've got this all sitting already on my computer.
-I also have the whole thing in GitHub,
+I also have the whole thing in GitHub
 if you want to get it out of GitHub.
 So the thing we're talking about now
 is we're talking about the JSON 1.py example from the book.
@@ -29,7 +29,7 @@ all these little curly brace guys have to line up properly.
 And so, like all the time, this is a string
 which we normally would read and decode from the internet,
 but for now we're just going to have it in there.
-load JSON.loadS says go into the JSON library,
+Load JSON.loads says go into the JSON library,
 pull out load string and parse this,
 which turns this set of curly braces, spaces, commas,
 perhaps syntax errors into a structured object.
@@ -42,13 +42,13 @@ Now the difference between XML and Python, JSON,
 is that this turns into a Python dictionary
 with key value pairs.
 And so once we have this, this is a dictionary.
-And we can say info["name"],
+And we can say info['name'],
 and that's the exact syntax that we would use
 to get the dictionary.
 And that's going to extract this value out of there.
 And if we want to go in deeper,
-we can say info["email"],
-and that's what info["email"] is right there.
+we can say info['email'],
+and that's what info['email'] is right there.
 And then sub hide, so that's like,
 that's a dictionary within a dictionary.
 And so if we run this, Python 3 JSON 1.py,
@@ -74,7 +74,7 @@ so let's just make a syntax error here
 and run Python JSON 2.py,
 and you'll see where it blows up.
 It blows up at line 15, which is right here.
-It's like this loadS blows up.
+It's like this load s blows up.
 Now you could put a try except around it to save it,
 but we're not going to do that.
 And it even complains, it says,
@@ -95,9 +95,9 @@ and we see that there are two things in there,
 and then we're going to iterate through,
 and this item is going to iterate through these dictionaries,
 that dictionary followed by that dictionary.
-So the first time, it's item["name"],
+So the first time, it's item['name'],
 which is this value right here,
-and then item["id"], which is this value.
+and then item['id'], which is this value.
 So you can dig right into this,
 but you're not using get,
 and you're not using the weird extra find

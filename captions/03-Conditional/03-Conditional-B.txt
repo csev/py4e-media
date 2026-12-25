@@ -2,7 +2,7 @@ Welcome back. Let's talk a little bit more about some more complex conditional s
 The first thing we're going to look at is the multi-way branch.
 The idea is it's kind of like the "if then else" where you're going to pick one of two, but now we can pick one of three or one of four or one of five.
 It introduces a new concept called the ELIF. The ELIF is another reserved word inside Python.
-And the way it works is, it's probably best to look at this here, where it checks the first one, and if it's true, then it runs that, and then it's done.
+And the way it works is, it's probably best to look at this here, where it checks the first one, and if it's a true, then it runs that, and then it's done.
 It doesn't check them all. It's not like it sees that there are two logical conditions.
 It actually checks them, the first one, and how you order these matters, as we'll see in a bit.
 And so if the first one is true, it runs. If the first one is false and the second one is true, it runs this one, and it's done.
@@ -162,6 +162,6 @@ So in summary in this, we talked about if statements.
 We talked about else.
 We talked about try and except, how important indentation
 is to mark blocks where they begin in the end,
-and an elif, and try except.
+and an else if, and try except.
 So up next, we're going to talk about loops and iteration.
 [MUSIC PLAYING]

@@ -64,7 +64,7 @@ So please, please, please, don't point this at gmane.org.
 
 17
 00:01:11,160 --> 00:01:16,000
- Point this at the URL here, mvoxdrchuck.net, etc, etc.
+Point this at the URL here, py4e-data.dr-chuck.net, etc, etc.
 
 18
 00:01:16,000 --> 00:01:18,800
@@ -132,7 +132,7 @@ So please, please, please, don't point this at gmane.org.
 
 34
 00:02:22,320 --> 00:02:26,400
- I unboxed drchuck.net, which has a scalable copy of all this information.
+I unboxed dr-chuck.net, which has a scalable copy of all this information.
 
 35
 00:02:26,400 --> 00:02:33,600

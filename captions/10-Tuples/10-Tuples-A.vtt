@@ -22,16 +22,16 @@ There is a parenthesis, round brace, or whatever, and they have positions 0, 1, 
  The difference between tuples are that they are immutable. Once you create the tuple, you can only sort of assign a tuple, but you can't modify it. You can modify a list.
 
 00:01:19.000 --> 00:01:32.000
-So if we take a look at a list here, we make a list that's [9, 8, 7], and we say x[2] equals 6, well, that just means this 7 becomes a 6, and that's just natural, meaning we can reassign slots.
+So if we take a look at a list here, we make a list that's 9, 8, 7, and we say x[2] equals 6, well, that just means this 7 becomes a 6, and that's just natural, meaning we can reassign slots.
 
 00:01:32.000 --> 00:01:41.000
  We can delete things, we can insert things, we can mutate them, we can change them. So they're changeable, right? They're changeable.
 
 00:01:41.000 --> 00:01:55.000
-But if we try to do that same thing with a string, so we say y equals ("a", "b", "c"), and we know that this is position 0, 1, and 2, but if we try to say let's change the c to a d by saying y[2] equals "d", that is not allowed.
+But if we try to do that same thing with a string, so we say y equals a, b, c, and we know that this is position 0, 1, and 2, but if we try to say let's change the c to a d by saying y[2] equals d, that is not allowed.
 
 00:01:55.000 --> 00:02:04.000
-It says it doesn't support item assignment, and this little bracket, you know, x[2], is what they call item assignment inside of Python.
+It says it doesn't support item assignment, and this little bracket, you know, y[2], is what they call item assignment inside of Python.
 
 00:02:04.000 --> 00:02:16.000
  And so if we do the same thing then with a three element tuple, put that in z, and we try to change this slot to be a 0, it's going to blow up because it's the exact same thing.
@@ -52,7 +52,7 @@ It says it doesn't support item assignment, and this little bracket, you know, x
  So there's a lot of things that you can do with lists that you also can't do with tuples, but they're really just a corollary of this notion of non-mutability.
 
 00:02:53.000 --> 00:03:02.000
-And so like you can sort a list, but you can't sort tuples. You can add a 5 to the end of [3, 2, 1], can't do that in a tuple, but you can in a list.
+ And so like you can sort a list, but you can't sort tuples. You can add a 5 to the end of 3, 2, 1, can't do that in a tuple, but you can in a list.
 
 00:03:02.000 --> 00:03:11.000
  And flip the order, dot, dot, dot, dot, dot, dot. So anything that you can do to a list that modifies the list, not allowed for tuples.
@@ -88,7 +88,7 @@ And so like you can sort a list, but you can't sort tuples. You can add a 5 to t
  And this takes a little getting used to, but it's really cool, and no other language that I know of does this.
 
 00:04:33.000 --> 00:04:39.000
-So if we say x, y, that's a two-tuple. Both have to be variables. You can't put constants on this side.
+ So if we say x comma y, that's a two-tuple. Both have to be variables. You can't put constants on this side.
 
 00:04:39.000 --> 00:04:44.000
  You know, it's like saying x equals four, y equals Fred, right?
@@ -133,7 +133,7 @@ So if we say x, y, that's a two-tuple. Both have to be variables. You can't put 
  So we have this, you know, associative mapping between csev and two, and chen1 and four, all stuff we know.
 
 00:06:00.000 --> 00:06:07.000
-And now we say, hey, we're going to loop through the key value pairs here, and we've seen this syntax before, k, v.
+ And now we say, hey, we're going to loop through the key value pairs here, and we've seen this syntax before, k comma v.
 
 00:06:07.000 --> 00:06:13.000
  So this is a tuple. So you can think of this as each one of these things is going to get assigned into this tuple,
@@ -148,7 +148,7 @@ which means the key ends up in k, and the first one's the key, and the second on
  So kv are going to iterate successively through the success of keys and values in that.
 
 00:06:28.000 --> 00:06:33.000
-So this is going to run twice, and k is going to be csev, two, and chen1, four.
+ So this is going to run twice, and k is going to be csev two, and chen1 four.
 
 00:06:33.000 --> 00:06:36.000
  The order just happened to stay the same.

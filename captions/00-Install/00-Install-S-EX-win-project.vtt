@@ -4,7 +4,7 @@ WEBVTT
  Hello, and welcome to my video that shows how to get started and install Python on Microsoft Windows, okay?
 
 00:00:10.000 --> 00:00:17.000
-So it's not too hard, we're going to both install Python 3 and we're going to install a text editor.
+ So it's not too hard, we're going to both install Python 3 and we're going to install Text Editor.
 
 00:00:17.000 --> 00:00:23.000
  And so I'm just going to go into Google and I'm going to install Python 3.
@@ -25,10 +25,10 @@ So it's not too hard, we're going to both install Python 3 and we're going to in
  Now the other thing we need is a programmer text editor.
 
 00:00:48.000 --> 00:00:57.000
-And you can really use any programmer text editor, we've used Notepad++ in the past, we've used J-Edit in the past.
+ And you can really use any programmer text editor, we've used Notepad Plus in the past, we've used J-Edit in the past.
 
 00:00:57.000 --> 00:01:06.000
-I like Atom, atom.io, A-T-O-M dot I-O, mostly because it works the same on Windows and Mac and Linux.
+I like Atom, Atom.io, A-T-O-M dot I-O, mostly because it works the same on Windows and Mac and Linux.
 
 00:01:06.000 --> 00:01:16.000
  But you can really use any text editor that you like, just don't use Word or TextEdit that comes with the operating system.
@@ -322,7 +322,7 @@ So Atom is now installed and is kind of telling us what to do.
  That all files with .py are expected to be Python, and it knows the Python interpreter where to run it.
 
 00:08:01.000 --> 00:08:07.000
-Okay, and so I've got Python 3.5 installed, and that gets me started.
+ Okay, and so I've got Python 3.0 installed, and that gets me started.
 
 00:08:07.000 --> 00:08:13.000
  And so I hope that this little introduction about getting things started

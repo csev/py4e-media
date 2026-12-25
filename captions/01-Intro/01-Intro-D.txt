@@ -32,8 +32,8 @@ that means," and then hits the door, right?
 And so the way the dog sees you is blah blah blah blah walk, blah blah blah blah
 food, blah blah blah blah treat, blah blah blah blah walk.
 That's kind of how Python looks at these reserved words. When you say
-"class," it goes, "class, oh I know what that means." Now
-if I say "zap," it's like, "Oh, zap's something that you get to decide," or it's
+"Class," it goes, "Class, oh I know what that means." Now
+if I say "Zap," it's like, "Oh, Zap's something that you get to decide," or it's
 maybe a variable name. So reserved words are simply words that
 when you use these words in Python, and there's only a few of them
 like "and" or "del" or "if" maybe, "pass" maybe, "in."
@@ -45,8 +45,8 @@ lines. A Python program is a series of statements.
 They have an order because the computer wants to know what next, what next, what
 next. So what next is start at the beginning.
 So I already talked about an assignment statement that basically says
-x = 2. This is not a mathematical statement, this is a
-directive to say, "Take this variable 2,
+x equals 2. This is not a mathematical statement, this is a
+a directive to say, "Take this variable 2,
 this value 2, this constant 2, and stick it in a location in your memory
 and remember that I asked you to name it x." x is a variable, something you made up.
 You chose that, but it's Python's job to remember it.
@@ -64,7 +64,7 @@ the basic building blocks of lines of Python.
 Now as we take these lines of Python and build them up, we end up making
 paragraphs, programming in paragraphs. And so one of the things that
 it's important is I showed you how to do interactive Python. So you just type
-python and you type a statement and statement and statement.
+Python and you type a statement and statement and statement.
 Those get really tiring after about three or four lines of Python because
 you start making mistakes and you have to start over. So that the better thing to
 do is to, as your program gets a little larger,
@@ -152,7 +152,7 @@ have a colon at the end and then you have two lines of code that's indented.
 So that tells us what the loop is and then this is now de-indented.
 And so it comes in and if this is true, if this is true, if this is true, it runs
 these two lines. Prints out n, n is five and then it says
-n = n minus one which makes n be four and it goes back up
+n equals n minus one which makes n be four and it goes back up
 and it asks this question again. Is n greater than zero?
 If it is, continue on and prints four and then subtracts it and it does that.
 Four, three, two and prints out one. Then it comes up and now

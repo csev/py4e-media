@@ -121,10 +121,10 @@ and there is a bit of code, a library that called parse url encode,
  that takes the key and the value, so the address equals, and then whatever this text is that we read in
 
 00:03:30.640 --> 00:03:35.840
-from the user, that goes in here, and it does that URL encoding with the pluses and the percent 2C,
+ from the user, that goes in here, and it does that URL encoding with the pluses and the percent 2c,
 
 00:03:35.840 --> 00:03:41.920
- and all that stuff is taken care of, and that is our URL that we're going to pass to urllopen.
+and all that stuff is taken care of, and that is our URL that we're going to pass to urlopen.
 
 00:03:41.920 --> 00:03:46.080
  So we print out that we're going to retrieve it, it prints this out, and if you look at this,
@@ -133,7 +133,7 @@ from the user, that goes in here, and it does that URL encoding with the pluses 
  it's too long, it has all that fancy stuff on it, and then we read it.
 
 00:03:50.320 --> 00:03:54.880
- I mean we open it with urllopen, and then we read it and decode it.
+I mean we open it with urlopen, and then we read it and decode it.
 
 00:03:54.880 --> 00:04:02.160
  So these two things hit this URL, decode it, and then we retrieved 1669 characters,

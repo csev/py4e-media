@@ -156,7 +156,7 @@
 
 40
 00:02:56,960 --> 00:03:03,480
-Star means zero or more times, which means it's going to run, run, run, run, run until it finds a blank, which is going to stop it.
+ Star means zero more times, which means it's going to run, run, run, run, run until it finds a blank, which is going to stop it.
 
 41
 00:03:03,480 --> 00:03:05,960

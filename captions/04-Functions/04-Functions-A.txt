@@ -234,8 +234,8 @@ You don't want to try to convert something
 that doesn't have digits using int,
 because it'll say, I don't know what to do,
 and then your program quits, right?
-You don't want your program to stop, trace backs,
-and you can, of course, deal with that with try and accept.
+You don't want your program to stop, tracebacks,
+and you can, of course, deal with that with try and except.
 That's like a previous lecture.
 Okay, so up next we're going to talk about
 building our own functions,

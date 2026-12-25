@@ -15,7 +15,7 @@ but for now we're just going to put it
 in a triple-quoted string, so data,
 and we're going to use a built-in XML parser
 in Python called Element Tree,
-and when we say import xml.etree.ElementTree as ET,
+and when we say import xml.etree.ElementTree, Element Tree,
 as ET, this as ET gives us
 basically a shortcut handle for it.
 And so the idea, this is a string,
@@ -47,11 +47,11 @@ So the key is tree.find goes and looks for a tag name find,
 and tree has no longer got less than and greater than in it,
 it is went and turned these into objects
 within objects within objects.
-So tree.find('name') says I would like to find the tag name,
+So tree.find.name says I would like to find the tag name,
 and that's what this bit is right here,
 and then .text is going within that
 and grabbing that text, okay?
-And if we say tree.find('email'),
+And if we say tree.find.email,
 then that's going to give us this,
 and then that's that object,
 and then .get asks for the contents of the hide attribute,
@@ -59,7 +59,7 @@ which is the string yes, okay?
 And so if we run this,
 now that it's fixed, python3 XML1.py,
 it will pull in and get the name and the attribute,
-so it pulled the Chuck out,
+so it pulled the chuck out,
 and so you get this object,
 and then you kind of dive into that object,
 and so that's XML1.py.
@@ -98,7 +98,7 @@ and then the second time it's going to be this tag.
 And so we can do things like find and get,
 just like we did with the, in XML1.
 So running this is not too exciting,
-Python 3 XML2.py.
+Python 3, XML2.py.
 You see that there are two users
 that comes from this print right here.
 There are two users in there.

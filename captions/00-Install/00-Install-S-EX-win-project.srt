@@ -4,7 +4,7 @@
 
 2
 00:00:10,000 --> 00:00:17,000
-So it's not too hard, we're going to both install Python 3 and we're going to install a text editor.
+ So it's not too hard, we're going to both install Python 3 and we're going to install Text Editor.
 
 3
 00:00:17,000 --> 00:00:23,000
@@ -32,11 +32,11 @@ So it's not too hard, we're going to both install Python 3 and we're going to in
 
 9
 00:00:48,000 --> 00:00:57,000
-And you can really use any programmer text editor, we've used Notepad++ in the past, we've used J-Edit in the past.
+ And you can really use any programmer text editor, we've used Notepad Plus in the past, we've used J-Edit in the past.
 
 10
 00:00:57,000 --> 00:01:06,000
-I like Atom, atom.io, A-T-O-M dot I-O, mostly because it works the same on Windows and Mac and Linux.
+I like Atom, Atom.io, A-T-O-M dot I-O, mostly because it works the same on Windows and Mac and Linux.
 
 11
 00:01:06,000 --> 00:01:16,000
@@ -428,7 +428,7 @@ So Atom is now installed and is kind of telling us what to do.
 
 108
 00:08:01,000 --> 00:08:07,000
-Okay, and so I've got Python 3.5 installed, and that gets me started.
+ Okay, and so I've got Python 3.0 installed, and that gets me started.
 
 109
 00:08:07,000 --> 00:08:13,000

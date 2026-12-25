@@ -136,11 +136,11 @@
 
 35
 00:02:14,480 --> 00:02:17,680
-"class," it goes, "class, oh I know what that means." Now
+ "Class," it goes, "Class, oh I know what that means." Now
 
 36
 00:02:17,680 --> 00:02:22,000
-if I say "zap," it's like, "Oh, zap's something that you get to decide," or it's
+ if I say "Zap," it's like, "Oh, Zap's something that you get to decide," or it's
 
 37
 00:02:22,000 --> 00:02:26,320
@@ -188,11 +188,11 @@ if I say "zap," it's like, "Oh, zap's something that you get to decide," or it's
 
 48
 00:03:07,760 --> 00:03:11,360
-x = 2. This is not a mathematical statement, this is a
+ x equals 2. This is not a mathematical statement, this is a
 
 49
 00:03:11,360 --> 00:03:14,640
-directive to say, "Take this variable 2,
+ a directive to say, "Take this variable 2,
 
 50
 00:03:14,640 --> 00:03:19,120
@@ -264,7 +264,7 @@ directive to say, "Take this variable 2,
 
 67
 00:04:25,040 --> 00:04:28,400
-python and you type a statement and statement and statement.
+ Python and you type a statement and statement and statement.
 
 68
 00:04:28,400 --> 00:04:32,240
@@ -616,7 +616,7 @@ over again and this is the essence of how we make
 
 155
 00:09:52,480 --> 00:09:56,720
-n = n minus one which makes n be four and it goes back up
+ n equals n minus one which makes n be four and it goes back up
 
 156
 00:09:56,720 --> 00:10:01,040

@@ -42,9 +42,9 @@ And so we take a look at the code that we can run here.
 We can say, okay, let's make a party animal, Sally.
 And so that constructs an object like this and then stores that in S.
 And with an X starting out at zero.
-And then we call S.party, oops, better change that color, starts out at zero.
+And then we call S party, oops, better change that color, starts out at zero.
 And then we call the party method and that changes it to one, okay?
-So this bit of code, it's as if this part doesn't matter at all,
+And so this bit of code, it's as if this part doesn't matter at all,
 because it is a party animal, it's not a football fan.
 But now if we take a look at this code down here,
 take this code down here, we're going to construct a football fan and pass in gym.
@@ -55,10 +55,10 @@ So there it's going to make a name, a variable X, which is going to start at zer
 A variable name that's going to have gym in it.
 And a variable points that's going to have a zero in it.
 So this J variable has more things in it than the S variable has.
-And so we can call the J.party.
-And if we call J.party, that goes here and adds one to X, right?
+And so we can call the J party.
+And if we call J party, that goes here and adds one to X, right?
 So that adds one to X.
-And then we call J.touchdown.
+And then we call J touchdown.
 Well, that comes down in here and adds seven to the points, right?
 And then calls party within us.
 And so self.party is the current object, i.e. self and J are the same thing, right?

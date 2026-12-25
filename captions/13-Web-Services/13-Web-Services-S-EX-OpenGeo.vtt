@@ -175,7 +175,7 @@ You can get it from www.py4e.com/code3/opengeo.py.
  what you need done for this class, but not more.
 
 00:03:41.920 --> 00:03:48.880
-So the prefix for this is http://drchuck.net/opengeo?q=.
+So the prefix for this is http://py4e.com/code3/opengeo.py.
 
 00:03:48.880 --> 00:03:52.760
  And then afterwards, you put a Q equals query parameter.
@@ -196,7 +196,7 @@ So the prefix for this is http://drchuck.net/opengeo?q=.
  This is called URL encoding.
 
 00:04:04.000 --> 00:04:08.560
-And the percent 2C is URL encoded comma.
+ And the percent to C is URL encoded comma.
 
 00:04:08.560 --> 00:04:10.800
  Because you can't just put a comma there.
@@ -337,7 +337,7 @@ Or I could call a library called urllib.parse.urlencode,
  So I print it.
 
 00:06:29.160 --> 00:06:32.080
-And then I use urllib.request.urlopen with that URL, context
+And then I use urllib.request.open with that URL, context
 
 00:06:32.080 --> 00:06:33.320
  equals ctx.
@@ -496,7 +496,7 @@ So JSON loads is a parse and might fail.
  So let's come back here.
 
 00:09:12.600 --> 00:09:18.160
-And I'm going to say Python opengeo.py.
+And I'm going to say python3 opengeo.py.
 
 00:09:18.160 --> 00:09:24.000
  And I'm going to type Ann Arbor, Michigan.
@@ -985,7 +985,7 @@ because the thing that came back from js['features']
  So what it's saying is there is no key lat.
 
 00:18:50.020 --> 00:18:54.180
-And that's because you're in JS features sub-zero sub-lat.
+ And that's because you're in JS feature sub-zero sub-lat.
 
 00:18:54.180 --> 00:18:56.100
  And again, it's easy because I made the mistake.

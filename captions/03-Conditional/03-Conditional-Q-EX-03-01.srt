@@ -185,4 +185,3 @@
 47
 00:08:13,000 --> 00:08:26,000
  And we are good. Grade one point oh sent to server. So I hope that you you found this conditional execution exercise three point one useful. Cheers.
-

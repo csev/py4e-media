@@ -1,14 +1,14 @@
 Hello everybody and welcome to chapter one of Python for Everybody. I'm Charles Severance. I'm your instructor and I welcome you to this class.
 The basic goal of this class is to teach everybody how to program, regardless of your background. You don't have to be a math whiz, you don't have to be a computer expert.
 No matter how old you are or what your background is, we want to teach you how to program. So welcome to the course. Welcome to chapter one.
-So the first thing to understand is that the purpose of learning to program is because computers want to do things for us.
+So the first thing to understand is that the purpose to learn to program is because computers want to do things for us.
 They are built and created and designed and their hardware is set up so that they basically ask us what do you want to do next.
 If you grab your phone, your phone sort of does nothing until you tell it what to do.
 It waits for you and it's just waiting for you and all the hardware, computer technology around you is generally waiting for you.
 And we can use this for useful things. We could play video games, we could have it help navigate for our cars. Someday we might even have self-driving cars.
 And it's really, in a sense, in my mind, silly if you spend your whole life not really understanding this technology. And I think it's important that we learn to tell these computers what to do rather than just let them increasingly control our lives.
 And so, as we'll see, computers aren't very smart on their own. We humans are the ones that imbue them with knowledge and what we need to learn to speak their language. It is much easier for us to learn to speak their language than it is for them to learn to speak our language.
-Although with these cell phones we're starting to see little bits where they can begin to understand, but you would be amazed at the 40 or 50 years that it takes us to understand how to build programs to begin to understand.
+Although with these cell phones we're starting to see little bits where they can begin to understand, but you would be amazed at the 40 or 50 years that it takes has taken us to understand how to build programs to begin to understand.
 So, I'm bringing you into something where you are going to learn the ways of programming and the ways of the computer, because it's easier to teach you how to program than it is to teach this, how to work in your world, even though ultimately the goal is to get this to do work for you.
 So, part of what I'm trying to do is move you from a user perspective where you just look at the computer as something that someone else has constructed and you are the user of to the point where you construct new things.
 Now, the first kinds of things that you're going to construct are actually things to solve your own problems. And it's very popular now to work on data, and Python is an excellent programming language for data mining and data analysis, and that's a lot of what we're going to do in this course.
@@ -55,7 +55,7 @@ You probably stare at it a couple of times. Your brain is going back and forth a
 And so let's text analysis is one of the great things that computers are very very good at and some of the things that you know they can translate text and that's because they've looked at a lot of information. So looking at text is actually something computers are really good at.
 And so if we take a look at the kind of programs that we're going to write to do this kind of thing this is something that humans are not naturally good at but computers are super good at.
 Now I'm not going to have you look at this code. I'm not going to this code you will understand in a few weeks but basically this is a set of instructions to open a file read that file read all the words in the file create a histogram of all the words in the file and then search through that histogram to find the most common word and tell us what the most common word is in the file.
-And in this clown file the word "the" is the most common it happened seven times and here's another large file called words.txt and the word "to" is the most common thing and our goal is to get to the point where you can write this on your own.
+And in this clown file the word is the most common it happened seven times and here's another large file called words dot text and the word to is the most common thing and our goal is to get to the point where you can write this on your own.
 So you can say you know what I got a problem to solve. That is what's the most common word in this file. I know how to start and then I know how to finish. I know how to do the stuff in the middle and we have to learn this kind of weird language.
 But when we do we can count millions of words as easily as it count 20 words. So that's the fun of all of this is to teach you this language so that you can solve that problem so that you don't have to solve it because you could solve it but it's not something that you're naturally good at and it's hard work.
 So up next we're going to talk a little bit about the hardware architecture that you can you're going to be experiencing as you write programs.

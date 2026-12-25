@@ -148,7 +148,7 @@
 
 38
 00:03:18,000 --> 00:03:22,000
- I hope this Python for everybody walkthrough was useful.
+I hope this Python for Everybody walkthrough was useful.
 
 39
 00:03:22,000 --> 00:03:25,000

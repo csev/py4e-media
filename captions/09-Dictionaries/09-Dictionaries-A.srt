@@ -40,7 +40,7 @@ And you can see that's just very disorganized. And so part of the goal of a coll
 
 11
 00:01:54,260 --> 00:02:10,260
-The new trick is to put all the cables of a certain type into the same bag. And then I would put a label on, and that's the key essence of key-value pairs. The key in this case is HDMI. The value is what's inside of it.
+ The new trick is to put all the cables of a certain type into the same bag. And then I would put a label on, and that's the key essence of key-value pairs. The key in this is HDMI. The value is what's inside of it.
 
 12
 00:02:10,260 --> 00:02:30,260
@@ -52,7 +52,7 @@ The new trick is to put all the cables of a certain type into the same bag. And 
 
 14
 00:02:36,260 --> 00:02:57,260
-Now, the collection, whether it's a bookshelf or a drawer full of bags of cables that are marked, has a key-value pair, but it also then has an order. But the key thing is that in Python, unlike in the real world, the best way to look things up is by the tag or the key, not going all the way through them.
+ Now, the collection, whether it's a bookshelf or a drawer full of bags of cables that are marked, has a key value, but it also then has an order. But the key thing is that in Python, unlike in the real world, the best way to look things up is by the tag or the key, not going all the way through them.
 
 15
 00:02:57,260 --> 00:03:20,260
@@ -116,7 +116,7 @@ Now, the collection, whether it's a bookshelf or a drawer full of bags of cables
 
 30
 00:06:44,260 --> 00:07:02,260
-Doing a similar kind of thing in dictionaries, we make a thing called cabinet, and we call the dictionary constructor, and we say cabinet sub summer equals 12. So just like in my drawer of cables, I had to pick a label before I threw it in.
+ Doing a similar kind of thing in dictionaries, we make a thing called cabinet, and we call the dictionary constructor, and we say cabinet subs summer equals 12. So just like in my drawer of cables, I had to pick a label before I threw it in.
 
 31
 00:07:02,260 --> 00:07:15,260
@@ -144,7 +144,7 @@ Doing a similar kind of thing in dictionaries, we make a thing called cabinet, a
 
 37
 00:08:28,260 --> 00:08:43,260
-And then the way we look things up is by key in dictionaries and by position in lists. And we can both look things up and we can change them in both dictionaries and lists.
+ And then the way we look things up is by key in dictionaries and by position in values. And we can both look things up and we can change them in both dictionaries and lists.
 
 38
 00:08:43,260 --> 00:08:53,260

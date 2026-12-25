@@ -4,7 +4,7 @@
 
 2
 00:00:29,000 --> 00:00:48,000
-If I do an ls, you'll see I've got all these files here. We'll just leave those there. This is the one I want to work through right now. It's the socket1.py code. Basically, what we're doing here is we're simulating what is going to happen in a web browser.
+ If I do an LS, you'll see I've got all these files here. We'll just leave those there. This is the one I want to work through right now. It's the socket1.py code. Basically, what we're doing here is we're simulating what is going to happen in a web browser.
 
 3
 00:00:48,000 --> 00:01:04,000
@@ -16,7 +16,7 @@ If I do an ls, you'll see I've got all these files here. We'll just leave those 
 
 5
 00:01:27,000 --> 00:01:48,000
-I'm going to be able to hand send commands to the web server and retrieve a document. I've already copied this string, this get / HTTP / Rome o.txt. I'm copying that into my buffer because if I wait too long, this won't work. Here I go.
+ I'm going to be able to hand send commands to the web server and retrieve a document. I've already copied this string, this getHttpRomeo.txt. I'm copying that into my buffer because if I wait too long, this won't work. Here I go.
 
 6
 00:01:48,000 --> 00:02:05,000
@@ -52,7 +52,7 @@ I'm going to be able to hand send commands to the web server and retrieve a docu
 
 14
 00:03:52,000 --> 00:04:07,000
-The only other thing that's kind of weird here is we have to add this .encode. And that's because there are strings inside of Python that are in Unicode and we have to send them out as what's called UTF-8.
+ The only other thing that's kind of weird here is we have to add this dot encode. And that's because there are strings inside of Python that are in Unicode and we have to send them out as what's called UTF-8.
 
 15
 00:04:07,000 --> 00:04:20,000
@@ -60,7 +60,7 @@ The only other thing that's kind of weird here is we have to add this .encode. A
 
 16
 00:04:20,000 --> 00:04:32,000
-After we've made the connection, we're going to send these two things and then we're going to wait. And my soc is like a file handle at that point because it's been opened and we've sent data.
+ After we've made the connection, we're going to send these two things and then we're going to wait. And my SOC is like a file handle at that point because it's been opened and we've sent data.
 
 17
 00:04:32,000 --> 00:04:47,000
@@ -80,7 +80,7 @@ After we've made the connection, we're going to send these two things and then w
 
 21
 00:05:22,000 --> 00:05:35,000
-And so it's not too exciting. Python 3 socket1.py. And you'll see that it's just going to, Python is now going to do what I did by hand.
+ And so it's not too exciting. Python 3 socket 1.py. And you'll see that it's just going to, Python is now going to do what I did by hand.
 
 22
 00:05:35,000 --> 00:05:43,000

@@ -1,6 +1,6 @@
 1
 00:00:00,000 --> 00:00:08,000
-Okay, so we've taken a look at loops, and now we're going to just take a little bit of a look at some of the operations that you can do with loops.
+ Okay, so we've taken a look at loops, and now we're going to just take a little, a bit of a look at some of the operations that you can do with loops.
 
 2
 00:00:08,000 --> 00:00:16,000
@@ -48,7 +48,7 @@ Okay, so we've taken a look at loops, and now we're going to just take a little 
 
 13
 00:01:14,000 --> 00:01:22,000
-There's one, two, three. So this goes up two, but not including three, and that's why we get 4, 1, 1, 2 out of that.
+ There's one, two, three. So this goes up two, but not including three, and that's why we get 41.12 out of that.
 
 14
 00:01:22,000 --> 00:01:26,000
@@ -128,11 +128,11 @@ There's one, two, three. So this goes up two, but not including three, and that'
 
 33
 00:03:30,000 --> 00:03:42,000
-And we print it out, and we got book, 99, reminding ourselves that lists, while they're often the same types of variables, same types of values in the various positions in the list, it doesn't always have to be that way.
+ And we print it out, and we got book a 99, reminding ourselves that lists, while they're often the same types of variables, same types of values in the various positions in the list, it doesn't always have to be that way.
 
 34
 00:03:42,000 --> 00:03:50,000
-Then we say, oh, we'll stuff.append cookie. You can keep on going. And then we end up with three things and the cookie.
+ Then we say, oh, we'll stuff that append cookie. You can keep on going. And then we end up with three things and the cookie.
 
 35
 00:03:50,000 --> 00:04:01,000
@@ -220,7 +220,7 @@ We already talked about the len function, tells you how many items there are. Th
 
 56
 00:06:55,000 --> 00:07:02,000
-And so using sort of the stuff from the loop chapter, we start with a total variable and count variable, set them to zero.
+ And so using sort of the stuff from the loop chapter, we start with a total variable and account variable, set them to zero.
 
 57
 00:07:02,000 --> 00:07:09,000
@@ -252,7 +252,7 @@ And so using sort of the stuff from the loop chapter, we start with a total vari
 
 64
 00:07:44,000 --> 00:07:49,000
-It has nothing in it, right? But it is a list, has nothing in it, into the variable num_list.
+ It has nothing in it, right? But it is a list, has nothing in it, into the variable num list.
 
 65
 00:07:49,000 --> 00:07:54,000

@@ -184,7 +184,7 @@
 
 47
 00:04:26,480 --> 00:04:32,880
-objects and like I say even strings in the first week first lecture the first week first everything
+ objects and like i say even strings in the first week first lecture the first week first everything
 
 48
 00:04:32,880 --> 00:04:39,440
@@ -220,19 +220,19 @@ objects and like I say even strings in the first week first lecture the first we
 
 56
 00:05:19,600 --> 00:05:24,480
-you can say look I'm going to build you a string object or a database object or a beautiful soup
+ you can say look i'm going to build you a string object or a database object or a beautiful soup
 
 57
 00:05:24,480 --> 00:05:27,920
-object and I'm going to build this capability and I'm going to give it to you in the form of
+ object and i'm going to build this capability and i'm going to give it to you in the form of
 
 58
 00:05:27,920 --> 00:05:33,760
-an interface and I'm not really going to care how you use it and so we have this sort of visibility
+ an interface and i'm not really going to care how you use it and so we have this sort of visibility
 
 59
 00:05:33,760 --> 00:05:38,320
-wall where I'm going to make an object and I'm going to let you use it and the maker of the object
+ wall where i'm going to make an object and i'm going to let you use it and the maker of the object
 
 60
 00:05:38,320 --> 00:05:44,080
@@ -276,7 +276,7 @@ wall where I'm going to make an object and I'm going to let you use it and the m
 
 70
 00:06:30,640 --> 00:06:36,160
-so some definitions in this space words that I want you to understand
+ so some definitions in this space words that i want you to understand
 
 71
 00:06:38,880 --> 00:06:45,280
@@ -292,7 +292,7 @@ so some definitions in this space words that I want you to understand
 
 74
 00:06:56,640 --> 00:07:01,840
-key to a class and this little picture that I've got up here in all these slides is a key the class
+ key to a class and this little picture that i've got up here in all these slides is a key the class
 
 75
 00:07:01,840 --> 00:07:07,120
@@ -380,7 +380,7 @@ key to a class and this little picture that I've got up here in all these slides
 
 96
 00:09:00,560 --> 00:09:07,280
-so like I said a class is a template it defines the characteristics
+ so like i said a class is a template it defines the characteristics
 
 97
 00:09:07,280 --> 00:09:10,720

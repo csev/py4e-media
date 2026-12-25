@@ -308,7 +308,7 @@ we can iterate through with for, and by the way, while I'm sitting here, don't, 
 
 78
 00:05:56,000 --> 00:06:03,800
-All we know is our code was run five times, and by contract, each successive
+ All we know is our code was run five, ran five times, and by contract, each successive
 
 79
 00:06:03,800 --> 00:06:08,520

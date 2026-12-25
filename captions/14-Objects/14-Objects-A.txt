@@ -44,7 +44,7 @@ and we have a string object a dictionary object maybe eventually some objects li
 object or an object that we eventually define and you can think of us we're receiving data it comes
 in an object which is a string object or you start putting the strings in dictionaries and
 do whatever we pull out a list of them and and so you can think of data as moving between these
-objects and like I say even strings in the first week first lecture the first week first everything
+objects and like i say even strings in the first week first lecture the first week first everything
 we um we were using objects and we've been using them all along and so you can think of
 every string and every dictionary as a little program all by itself that has a bit of code
 and a bit of data and so a string has the data which includes all the characters that make up
@@ -53,10 +53,10 @@ off the right a white space from the right and so it's it's like they're almost 
 that have inputs and outputs themselves and we can make lots of them and there's lots of
 cooperating objects that make up an application um and one of the nice things about the object
 oriented pattern is that they form boundaries and within the boundary if you're inside the object
-you can say look I'm going to build you a string object or a database object or a beautiful soup
-object and I'm going to build this capability and I'm going to give it to you in the form of
-an interface and I'm not really going to care how you use it and so we have this sort of visibility
-wall where I'm going to make an object and I'm going to let you use it and the maker of the object
+you can say look i'm going to build you a string object or a database object or a beautiful soup
+object and i'm going to build this capability and i'm going to give it to you in the form of
+an interface and i'm not really going to care how you use it and so we have this sort of visibility
+wall where i'm going to make an object and i'm going to let you use it and the maker of the object
 doesn't necessarily have to know every single thing about the use of that object but so just like
 inside the object they don't have to worry about what you're doing with the object outside of it
 when you're outside the object you don't have to worry about what's going on inside of it we
@@ -67,11 +67,11 @@ to do this this and this and away you go and so it is a it is sort of this isola
 that works both for the programmer who's writing the object and the programmer who's using the object
 and so it's a it's a very nice pattern and so you'll see how we're going to build code and we're
 going to group it together and then we're going to be using it sort of as a big blob of stuff
-so some definitions in this space words that I want you to understand
+so some definitions in this space words that i want you to understand
 when we're going to create one of these things one of these objects instances that has some
 data in it and some code in it we have to be able to define the shape of this object what code will
 each object have in it and what data will each object have in it and that's called a class the
-key to a class and this little picture that I've got up here in all these slides is a key the class
+key to a class and this little picture that i've got up here in all these slides is a key the class
 is a template it's not the thing itself so it's a cookie cutter it knows a lot about how cookies
 are made and if you have cookie dough and you hit the thing then you make as many cookies as you want
 and so this nice little cookie picture is a great you know mental model of how it works the class
@@ -93,7 +93,7 @@ what i'll probably use if you look in some object oriented patterns like small t
 often don't call these messages so you can either like access a method inside of a class or an object
 or you can send a message to the object the same is true for field and attribute it's just a chunk
 of data that's in the object that may you may or may not have the right to access
-so like I said a class is a template it defines the characteristics
+so like i said a class is a template it defines the characteristics
 of the objects that we're going to use to make it it is the cookie cutter
 so dog is sort of the exemplar lassie is a particular dog and so dog has fur
 and dog barks and dogs do all these things and so we know something about dogs but it doesn't mean

@@ -16,25 +16,25 @@ WEBVTT
  There we are.
 
 00:00:26.000 --> 00:00:34.000
- Write a program to open the file mboxshorttext and print the file line by line in all uppercase.
+Write a program to open the file mbox-short.txt and print the file line by line in all uppercase.
 
 00:00:34.000 --> 00:00:38.000
  Executing the program will look as follows.
 
 00:00:38.000 --> 00:00:48.000
- Okay, you can download it, but conveniently, if you use my browser-based Python environment, the mboxshorttext is right there.
+Okay, you can download it, but conveniently, if you use my browser-based Python environment, the mbox-short.txt is right there.
 
 00:00:48.000 --> 00:00:57.000
  So it's already there, so all we have to do is, let's close a few of these, we're done with some of these.
 
 00:00:57.000 --> 00:01:07.000
- So we've got mboxshorttext and then we're going to do Exercise 07.01.py.
+So we've got mbox-short.txt and then we're going to do Exercise 07.01.py.
 
 00:01:07.000 --> 00:01:15.000
  And so we've got to open mbox-short.txt, so we're going to do this.
 
 00:01:15.000 --> 00:01:23.000
- So we're going to just open it. Hand equals open mbox-short.txt.
+So we're going to just open it. hand = open mbox-short.txt.
 
 00:01:23.000 --> 00:01:25.000
  So there it is.
@@ -169,7 +169,7 @@ WEBVTT
  And then upper converts the entire string to uppercase.
 
 00:03:53.000 --> 00:03:57.000
- And then we print lin.strip.upper out.
+And then we print lin.strip().upper() out.
 
 00:03:57.000 --> 00:03:59.000
  And then we've got the solution.
@@ -194,4 +194,3 @@ WEBVTT
 
 00:04:21.000 --> 00:04:24.680
  Useful and good luck working on the exercise that you've been assigned.
-

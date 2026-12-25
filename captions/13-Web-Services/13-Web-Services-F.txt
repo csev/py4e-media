@@ -38,11 +38,11 @@ that's going to ask for a location, and we can type that location in.
 And we've got to concatenate with this URL, the location equals,
 and there is a bit of code, a library that called parse url encode,
 that takes the key and the value, so the address equals, and then whatever this text is that we read in
-from the user, that goes in here, and it does that URL encoding with the pluses and the percent 2C,
-and all that stuff is taken care of, and that is our URL that we're going to pass to urllopen.
+from the user, that goes in here, and it does that URL encoding with the pluses and the percent 2c,
+and all that stuff is taken care of, and that is our URL that we're going to pass to urlopen.
 So we print out that we're going to retrieve it, it prints this out, and if you look at this,
 it's too long, it has all that fancy stuff on it, and then we read it.
-I mean we open it with urllopen, and then we read it and decode it.
+I mean we open it with urlopen, and then we read it and decode it.
 So these two things hit this URL, decode it, and then we retrieved 1669 characters,
 because it's just a, in this case, because we've decoded it, data is a string now,
 that's read as bytes and data is a string.

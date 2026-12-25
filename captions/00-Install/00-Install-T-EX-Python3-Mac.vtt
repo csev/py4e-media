@@ -178,7 +178,7 @@ with Python 2, so if I type python -- version,
  And so here we are, we are in the folder that has the Python,
 
 00:03:17.140 --> 00:03:21.300
-and then all we do to run it is we say, python3 hello.py,
+ and then all we do to run it is we say, python3, hello.py,
 
 00:03:21.300 --> 00:03:24.500
  and there we go.

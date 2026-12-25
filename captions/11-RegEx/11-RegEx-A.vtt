@@ -352,7 +352,7 @@ WEBVTT
  So here's a thing where we're looking for lines
 
 00:04:29.960 --> 00:04:31.480
-that begin with from:
+ that begin with from colon.
 
 00:04:31.480 --> 00:04:34.360
  And so we open a file, we loop through the whole file,
@@ -361,7 +361,7 @@ that begin with from:
  we strip off the lines text,
 
 00:04:36.360 --> 00:04:39.760
-and then we say if line.find("From") is greater than or equal
+and then we say if line.find('From') is greater than or equal
 
 00:04:39.760 --> 00:04:41.640
  to zero, then we print it.
@@ -400,7 +400,7 @@ and then we say if line.find("From") is greater than or equal
  go find the search function,
 
 00:05:04.760 --> 00:05:09.720
-and search for the string "from" in the string line, okay?
+and search for the string 'from' in the string line, okay?
 
 00:05:09.720 --> 00:05:10.880
  So this is the line to search,
@@ -445,7 +445,7 @@ and search for the string "from" in the string line, okay?
  and so here we have the same basic code,
 
 00:05:37.880 --> 00:05:40.320
-except now we're saying if line starts with "from".
+except now we're saying if line starts with 'from'.
 
 00:05:40.320 --> 00:05:41.920
  So we're not using find anymore,
@@ -457,7 +457,7 @@ except now we're saying if line starts with "from".
  in the first position,
 
 00:05:46.520 --> 00:05:50.000
-not like blah, blah, blah, blah from:
+ not like blah, blah, blah, blah from colon.
 
 00:05:50.000 --> 00:05:50.960
  We don't want that to match.
@@ -532,7 +532,7 @@ and so that's what we use line.startswith.
  and so again it does the exact same thing,
 
 00:06:39.480 --> 00:06:41.080
-and only prints lines that have from:
+ and only prints lines that have from colon
 
 00:06:41.080 --> 00:06:43.320
  as the first character in the line.
@@ -652,7 +652,7 @@ and only prints lines that have from:
  And then one of the mail messages has a line in it
 
 00:08:16.180 --> 00:08:19.120
-that says X-dash plain is behind schedule.
+ that says X dash plain is behind schedule.
 
 00:08:19.120 --> 00:08:21.240
  And this matches.
@@ -700,13 +700,13 @@ that says X-dash plain is behind schedule.
  So now we're going to match those first two characters,
 
 00:08:56.320 --> 00:08:58.760
-X-dash, at the beginning of the line.
+ X dash, at the beginning of the line.
 
 00:08:58.760 --> 00:09:00.820
  Caret X- says first two characters of the line
 
 00:09:00.820 --> 00:09:02.060
-must be X-dash.
+ must be X dash.
 
 00:09:02.060 --> 00:09:03.560
  Now we have another special character.
@@ -736,19 +736,19 @@ must be X-dash.
  and followed by a colon, which is just a character.
 
 00:09:23.280 --> 00:09:25.640
-So now we have X-dash followed by one or more
+ So now we have X dash followed by one or more
 
 00:09:25.640 --> 00:09:27.920
  non-white space characters followed by a colon.
 
 00:09:27.920 --> 00:09:30.360
-X-dash followed by one or more non-white space characters
+ X dash followed by one or more non-white space characters
 
 00:09:30.360 --> 00:09:31.560
  followed by a colon.
 
 00:09:31.560 --> 00:09:33.740
-And here we have X-dash followed by one or more,
+ And here we have X dash followed by one or more,
 
 00:09:33.740 --> 00:09:35.560
  whoops, there's a space there.
@@ -778,7 +778,7 @@ And here we have X-dash followed by one or more,
  you know, we could even have a thing that said
 
 00:09:56.880 --> 00:09:59.620
-I want X-dash with an uppercase character,
+ I want X dash with an uppercase character,
 
 00:09:59.620 --> 00:10:01.440
  uppercase letter, if you wanted to.

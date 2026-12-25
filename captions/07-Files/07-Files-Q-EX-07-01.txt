@@ -1,65 +1,65 @@
- Hello and welcome to another code walk-through for Python for Everybody.
- Now we're working in Chapter 7.
- In this one I'm going to work through Exercise 7.1 and you're going to work yourself on Exercise 7.2 without my help.
- So let's go into Chapter 7 and go find 7.1.
- There we are.
- Write a program to open the file mboxshorttext and print the file line by line in all uppercase.
- Executing the program will look as follows.
- Okay, you can download it, but conveniently, if you use my browser-based Python environment, the mboxshorttext is right there.
- So it's already there, so all we have to do is, let's close a few of these, we're done with some of these.
- So we've got mboxshorttext and then we're going to do Exercise 07.01.py.
- And so we've got to open mbox-short.txt, so we're going to do this.
- So we're going to just open it. Hand equals open mbox-short.txt.
- So there it is.
- Let's print the file handle out.
- Recall that the file handle is not the data.
- It is kind of like, as I talk in the lecture, it's like a porthole to it.
- So let's go ahead and print the handler out.
- Let's run the code.
- So you see that it's an object and it's talking what the file name is, but it's not the actual data itself.
- So we are going to loop through for line in hand.
- Oh, lin, for lin in hand, that's fine.
- Print lin.
- So let's just, this isn't the answer, but now I can prove that I've opened the file and I can read the whole line.
- So let's run it.
- And there you go.
- So let's maximize this.
- So we've got these things.
- Remember, it gives the blank line.
- We'll show you how to fix that in a second.
- You can go to the beginning, you can go to the end.
- And then the other thing we're going to do is I'm going to turn paging on this next time.
- So this is a feature.
- If you're in Linux, you'd use more or less.
- Those are two commands.
- I'm going to clear the screen and I'm going to run it again.
- And now what it does is it pauses at the bottom and you get the space bar to go forward.
- And then you can say Q to quit.
- And I go to the bottom and I quit.
- So it blew up.
- So this is paging.
- So we'll leave paging on and let's go back.
- Let's get rid of these blank lines.
- Let's turn paging off.
- Line.strip.
- Because that deletes the white space.
- Because the new lines are like a little hidden backslash n at the end of each of these lines.
- So let's run that code.
- So now it looks right.
- The spacing is right.
- There are blank lines in there, but they're not two blank lines.
- And then the other thing we can do is we can just type o and then run it.
- So now it is shouting.
- It's all uppercase.
- So it took the object lin.
- We ran the strip method, but that returns a stripped version of the string.
- And then upper converts the entire string to uppercase.
- And then we print lin.strip.upper out.
- And then we've got the solution.
- So we're not doing an autograder.
- So there you go.
- It was a simple thing.
- You open the file, get a handle, you loop through all the lines, and then you strip the lines and you convert them to uppercase.
- OK, sounds good.
- I hope you found this very short walkthrough for exercise 7.1 useful.
- Useful and good luck working on the exercise that you've been assigned.
+Hello and welcome to another code walk-through for Python for Everybody.
+Now we're working in Chapter 7.
+In this one I'm going to work through Exercise 7.1 and you're going to work yourself on Exercise 7.2 without my help.
+So let's go into Chapter 7 and go find 7.1.
+There we are.
+Write a program to open the file mbox-short.txt and print the file line by line in all uppercase.
+Executing the program will look as follows.
+Okay, you can download it, but conveniently, if you use my browser-based Python environment, the mbox-short.txt is right there.
+So it's already there, so all we have to do is, let's close a few of these, we're done with some of these.
+So we've got mbox-short.txt and then we're going to do Exercise 07.01.py.
+And so we've got to open mbox-short.txt, so we're going to do this.
+So we're going to just open it. hand = open mbox-short.txt.
+So there it is.
+Let's print the file handle out.
+Recall that the file handle is not the data.
+It is kind of like, as I talk in the lecture, it's like a porthole to it.
+So let's go ahead and print the handler out.
+Let's run the code.
+So you see that it's an object and it's talking what the file name is, but it's not the actual data itself.
+So we are going to loop through for line in hand.
+Oh, lin, for lin in hand, that's fine.
+Print lin.
+So let's just, this isn't the answer, but now I can prove that I've opened the file and I can read the whole line.
+So let's run it.
+And there you go.
+So let's maximize this.
+So we've got these things.
+Remember, it gives the blank line.
+We'll show you how to fix that in a second.
+You can go to the beginning, you can go to the end.
+And then the other thing we're going to do is I'm going to turn paging on this next time.
+So this is a feature.
+If you're in Linux, you'd use more or less.
+Those are two commands.
+I'm going to clear the screen and I'm going to run it again.
+And now what it does is it pauses at the bottom and you get the space bar to go forward.
+And then you can say Q to quit.
+And I go to the bottom and I quit.
+So it blew up.
+So this is paging.
+So we'll leave paging on and let's go back.
+Let's get rid of these blank lines.
+Let's turn paging off.
+Line.strip.
+Because that deletes the white space.
+Because the new lines are like a little hidden backslash n at the end of each of these lines.
+So let's run that code.
+So now it looks right.
+The spacing is right.
+There are blank lines in there, but they're not two blank lines.
+And then the other thing we can do is we can just type o and then run it.
+So now it is shouting.
+It's all uppercase.
+So it took the object lin.
+We ran the strip method, but that returns a stripped version of the string.
+And then upper converts the entire string to uppercase.
+And then we print lin.strip().upper() out.
+And then we've got the solution.
+So we're not doing an autograder.
+So there you go.
+It was a simple thing.
+You open the file, get a handle, you loop through all the lines, and then you strip the lines and you convert them to uppercase.
+OK, sounds good.
+I hope you found this very short walkthrough for exercise 7.1 useful.
+Useful and good luck working on the exercise that you've been assigned.

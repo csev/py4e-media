@@ -1,229 +1,229 @@
 1
-00:00:00,000 --> 00:00:03,000
- (light piano music)
+00:00:00,000 --> 00:00:02,920
+ (soft piano music)
 
 2
-00:00:03,000 --> 00:00:10,080
+00:00:02,920 --> 00:00:10,040
  - Hello everybody, welcome to Python for Everybody.
 
 3
-00:00:10,080 --> 00:00:12,360
+00:00:10,040 --> 00:00:12,300
  We're doing a bit of code walkthrough.
 
 4
-00:00:12,360 --> 00:00:15,520
+00:00:12,300 --> 00:00:15,460
  If you want to follow along, you can download the zip file
 
 5
-00:00:15,520 --> 00:00:18,160
+00:00:15,460 --> 00:00:18,080
  for the code from our website.
 
 6
-00:00:18,160 --> 00:00:20,680
+00:00:18,080 --> 00:00:20,640
  We are in the process of retrieving data
 
 7
-00:00:20,680 --> 00:00:25,120
- from this Gmail server, one that I made a copy of,
+00:00:20,640 --> 00:00:23,780
+ from this Gmail server, one that I made a copy of.
 
 8
-00:00:25,120 --> 00:00:27,880
- and we have so far spidered it all.
+00:00:23,780 --> 00:00:27,760
+ And we have so far spidered it all.
 
 9
-00:00:27,880 --> 00:00:30,800
- We ended up with 600 megabytes of spidered information.
+00:00:27,760 --> 00:00:30,600
+ Ended up with 600 megabytes of spidered information.
 
 10
-00:00:30,800 --> 00:00:34,160
+00:00:30,600 --> 00:00:34,080
  We have ran a rather complex cleanup process
 
 11
-00:00:34,160 --> 00:00:36,680
+00:00:34,080 --> 00:00:36,320
  that you probably don't need to fully understand.
 
 12
-00:00:36,680 --> 00:00:39,600
+00:00:36,320 --> 00:00:39,800
  You can look at it for patterns, but in general,
 
 13
-00:00:39,600 --> 00:00:44,080
+00:00:39,800 --> 00:00:42,560
  the cleanup process will be very sensitive to the data.
 
 14
-00:00:44,080 --> 00:00:45,840
+00:00:42,560 --> 00:00:45,640
  And then we have this index.sqlite,
 
 15
-00:00:45,840 --> 00:00:48,560
- which is 260 megabytes right now,
+00:00:45,640 --> 00:00:48,360
+ which is 260 megabytes right now.
 
 16
-00:00:48,560 --> 00:00:52,720
- and we're going to now do the easy, the fun easy bits here,
+00:00:48,360 --> 00:00:53,360
+ And we are going to now do the easy, the fun easy bits here,
 
 17
-00:00:52,720 --> 00:00:56,760
+00:00:53,360 --> 00:00:56,560
  where we're going to run little queries that just pull data out.
 
 18
-00:00:56,760 --> 00:00:58,440
- These are much simpler.
+00:00:56,560 --> 00:00:58,240
+ So these are much simpler.
 
 19
-00:00:58,440 --> 00:01:01,240
+00:00:58,240 --> 00:01:01,120
  So part of what I wrote when I was doing this
 
 20
-00:01:01,240 --> 00:01:05,440
- is I wanted to do some simple, basic calculations
+00:01:01,120 --> 00:01:05,320
+ is I wanted to do some simple basic calculations
 
 21
-00:01:05,440 --> 00:01:08,040
- on the data to make sure, I really was sort of
+00:01:05,320 --> 00:01:06,880
+ on the data to make sure,
 
 22
-00:01:08,040 --> 00:01:09,680
- looking for anomalies, right?
+00:01:06,880 --> 00:01:09,520
+ I really was sort of looking for anomalies, right?
 
 23
-00:01:09,680 --> 00:01:11,880
+00:01:09,520 --> 00:01:11,760
  What was working, what wasn't working.
 
 24
-00:01:11,880 --> 00:01:14,160
+00:01:11,760 --> 00:01:14,000
  So I wrote a series of really simple things
 
 25
-00:01:14,160 --> 00:01:17,560
+00:01:14,000 --> 00:01:17,440
  like this gbasic, the gbasic code,
 
 26
-00:01:17,560 --> 00:01:21,040
+00:01:17,440 --> 00:01:20,920
  just give me some basic data, right?
 
 27
-00:01:21,040 --> 00:01:23,640
- So I wrote things down, and I counted things,
+00:01:20,920 --> 00:01:23,520
+ So I wrote things down and I counted things.
 
 28
-00:01:23,640 --> 00:01:27,520
- and so, do I need urllibrequest in this one?
+00:01:23,520 --> 00:01:27,440
+And so do I need urllib.request in this one?
 
 29
-00:01:27,520 --> 00:01:29,080
+00:01:27,440 --> 00:01:28,960
  I don't think so.
 
 30
-00:01:29,080 --> 00:01:31,520
+00:01:28,960 --> 00:01:31,440
  Let's fix that bug, it's not there.
 
 31
-00:01:31,520 --> 00:01:34,240
+00:01:31,440 --> 00:01:34,120
  No reason to put any of that stuff in there.
 
 32
-00:01:34,240 --> 00:01:37,080
+00:01:34,120 --> 00:01:37,000
  So it just, it reads that index.sqlite,
 
 33
-00:01:37,080 --> 00:01:39,320
+00:01:37,000 --> 00:01:39,200
  which is our cleaned up data.
 
 34
-00:01:39,320 --> 00:01:41,400
+00:01:39,200 --> 00:01:41,320
  It reads through and makes a dictionary.
 
 35
-00:01:41,400 --> 00:01:42,880
- This pattern you're going to see a lot,
+00:01:41,320 --> 00:01:42,800
+ This pattern you're going to see a lot
 
 36
-00:01:42,880 --> 00:01:47,960
+00:01:42,800 --> 00:01:47,880
  where I'm going to make a dictionary of ID to senders,
 
 37
-00:01:47,960 --> 00:01:50,640
+00:01:47,880 --> 00:01:50,540
  save myself repeatedly looking at things.
 
 38
-00:01:50,640 --> 00:01:53,360
+00:01:50,540 --> 00:01:53,280
  I'm going to grab the subjects, I've cached them all.
 
 39
-00:01:53,360 --> 00:01:55,200
+00:01:53,280 --> 00:01:55,040
  I could have done this all with SQL,
 
 40
-00:01:55,200 --> 00:01:58,360
+00:01:55,040 --> 00:01:58,220
  but I just wanted to do things faster.
 
 41
-00:01:58,360 --> 00:02:03,160
+00:01:58,220 --> 00:02:03,000
  And now I'm going to go through each of these messages
 
 42
-00:02:03,160 --> 00:02:05,160
+00:02:03,000 --> 00:02:04,960
  and make a dictionary of them.
 
 43
-00:02:05,160 --> 00:02:07,080
- Gonna put a lot of stuff in memory,
+00:02:04,960 --> 00:02:06,920
+ Gonna put a lot of stuff in memory.
 
 44
-00:02:07,080 --> 00:02:09,480
- and then I'm going to do some counts.
+00:02:06,920 --> 00:02:09,320
+ And then I'm going to do some counts.
 
 45
-00:02:09,480 --> 00:02:12,280
+00:02:09,320 --> 00:02:12,120
  I'm going to see who is sent the most, right?
 
 46
-00:02:12,280 --> 00:02:14,840
- The organizations, and so now I've got to
+00:02:12,120 --> 00:02:13,600
+ The organizations.
 
 47
-00:02:14,840 --> 00:02:17,180
- go through all the messages.
+00:02:13,600 --> 00:02:17,680
+ And so now I've got to go through all the messages.
 
 48
-00:02:17,180 --> 00:02:22,600
- I am not actually, so you'll notice that I'm not
+00:02:17,680 --> 00:02:21,940
+ I am not actually, so you'll notice
 
 49
-00:02:22,600 --> 00:02:25,520
- selecting the body or the headers here.
+00:02:21,940 --> 00:02:25,520
+ that I'm not selecting the body or the headers here.
 
 50
-00:02:25,520 --> 00:02:29,600
+00:02:25,520 --> 00:02:29,560
  I am just getting sender ID, subject ID.
 
 51
-00:02:29,600 --> 00:02:31,120
+00:02:29,560 --> 00:02:31,140
  I probably could have done this with a join,
 
 52
-00:02:31,120 --> 00:02:32,760
+00:02:31,140 --> 00:02:32,520
  it would have been cleaner.
 
 53
-00:02:32,760 --> 00:02:35,320
+00:02:32,520 --> 00:02:35,360
  You can do that, you can make that change.
 
 54
-00:02:35,320 --> 00:02:38,320
+00:02:35,360 --> 00:02:38,440
  Do that with a join so it's cleaner.
 
 55
-00:02:38,320 --> 00:02:43,600
- So I'm going through all the messages except not the body,
+00:02:38,440 --> 00:02:43,620
+ So I'm going through all the messages except not the body.
 
 56
-00:02:43,600 --> 00:02:45,400
- so this is going to be really quick.
+00:02:43,620 --> 00:02:45,380
+ So this is going to be really quick.
 
 57
-00:02:45,400 --> 00:02:48,560
+00:02:45,380 --> 00:02:48,560
  And I'm pulling out the sender's ID.
 
 58
@@ -232,717 +232,736 @@
 
 59
 00:02:50,640 --> 00:02:52,080
- See my data's clean now.
+ And my data's clean now.
 
 60
-00:02:52,080 --> 00:02:54,640
+00:02:52,080 --> 00:02:54,600
  I cleaned it all up in the previous processes.
 
 61
-00:02:54,640 --> 00:02:56,360
+00:02:54,600 --> 00:02:56,340
  And if I don't have two pieces,
 
 62
-00:02:56,360 --> 00:02:58,600
+00:02:56,340 --> 00:02:58,580
  I continue and I get the domain name.
 
 63
-00:02:58,600 --> 00:03:00,000
- So I have the person.
+00:02:58,580 --> 00:03:01,920
+ So I have the person, I'm doing a basic
 
 64
-00:03:00,000 --> 00:03:04,160
- I'm doing a basic dictionary histogram for the people
+00:03:01,920 --> 00:03:07,200
+ dictionary histogram for the people and the domains.
 
 65
-00:03:04,160 --> 00:03:07,240
- and the domains.
-
-66
-00:03:07,240 --> 00:03:10,400
+00:03:07,200 --> 00:03:10,360
  And then I'm going to sort them, right?
 
-67
-00:03:10,400 --> 00:03:16,920
+66
+00:03:10,360 --> 00:03:16,920
  With a sorted, and we're going to grab the key.
 
-68
-00:03:16,920 --> 00:03:20,800
+67
+00:03:16,920 --> 00:03:20,760
  We're going to sort it by the how many there are, reverse,
 
-69
-00:03:20,800 --> 00:03:25,120
+68
+00:03:20,760 --> 00:03:25,080
  and then print out the top few of the organizations
 
-70
-00:03:25,120 --> 00:03:27,560
+69
+00:03:25,080 --> 00:03:27,560
  and the top few of the people, okay?
 
-71
-00:03:27,560 --> 00:03:29,960
+70
+00:03:27,560 --> 00:03:29,940
  So we'll just run that code.
 
+71
+00:03:29,940 --> 00:03:34,100
+ Python gbasic.py, let's type, dump out the top 10.
+
 72
-00:03:29,960 --> 00:03:31,540
- Python g basic.py.
-
-73
-00:03:31,540 --> 00:03:36,360
- Let's type, dump out the top 10.
-
-74
-00:03:36,360 --> 00:03:40,920
+00:03:34,100 --> 00:03:40,940
  So we loaded 59,000 messages, 29,000 subjects,
 
-75
-00:03:40,920 --> 00:03:45,360
+73
+00:03:40,940 --> 00:03:45,360
  and 1,800 senders, and figured out the top 10 people
 
-76
-00:03:45,360 --> 00:03:47,360
+74
+00:03:45,360 --> 00:03:47,460
  and the top 10 organizations.
 
-77
-00:03:47,360 --> 00:03:50,560
+75
+00:03:47,460 --> 00:03:50,640
  And you can write various things like that
 
-78
-00:03:50,560 --> 00:03:53,040
- to just sort of scream through your data
+76
+00:03:50,640 --> 00:03:53,080
+ that just sort of scream through your data
 
-79
-00:03:53,040 --> 00:03:57,360
+77
+00:03:53,080 --> 00:03:57,400
  and it's good to get sanity checking on your data.
 
+78
+00:03:57,400 --> 00:04:00,120
+ Okay, so that's gbasic.
+
+79
+00:04:00,120 --> 00:04:04,280
+ Now I want to do gword.py, because that's kind of fun.
+
 80
-00:03:57,360 --> 00:04:00,080
- Okay, so that's g basic.
+00:04:04,280 --> 00:04:09,040
+Gword.py, I don't need urllib.
 
 81
-00:04:00,080 --> 00:04:04,240
- Now I want to do g word.py, because that's kind of fun.
+00:04:09,040 --> 00:04:11,460
+Why do I keep putting urllib in all these things?
 
 82
-00:04:04,240 --> 00:04:09,000
- G word.py, I don't need urllib.
-
-83
-00:04:09,000 --> 00:04:11,400
- Why do I keep putting urllib in all these things?
-
-84
-00:04:11,400 --> 00:04:13,840
+00:04:11,460 --> 00:04:13,840
  So we'll get rid of that.
 
-85
-00:04:13,840 --> 00:04:16,720
- So this is really simple because I'm just going to go
+83
+00:04:13,840 --> 00:04:16,680
+ So this is really simple, because I'm just going to go
 
-86
-00:04:16,720 --> 00:04:18,800
+84
+00:04:16,680 --> 00:04:18,800
  for the words in the subject line.
 
+85
+00:04:18,800 --> 00:04:21,520
+And so I go through index.sqlite,
+
+86
+00:04:21,520 --> 00:04:24,100
+ I read in all of the subjects,
+
 87
-00:04:18,800 --> 00:04:22,960
- So I go through index.sqli, I read in all of the subjects.
+00:04:24,100 --> 00:04:28,060
+ and I make a dictionary of those,
 
 88
-00:04:22,960 --> 00:04:27,940
- And I make a dictionary of those,
-
-89
-00:04:27,940 --> 00:04:31,160
+00:04:28,060 --> 00:04:31,240
  and then I go and find all the subjects.
 
-90
-00:04:31,160 --> 00:04:33,940
- This, and then I'm doing this code right here.
+89
+00:04:31,240 --> 00:04:34,060
+ This, and then I'm doing this code right here,
 
-91
-00:04:33,940 --> 00:04:38,020
+90
+00:04:34,060 --> 00:04:38,140
  I'm pulling out the subject based on the message.
 
+91
+00:04:38,140 --> 00:04:42,580
+ And I'm doing this so that I,
+
 92
-00:04:38,020 --> 00:04:42,960
- And I'm doing this so that when the subjects
+00:04:42,580 --> 00:04:44,080
+ the subjects are used more than once,
 
 93
-00:04:42,960 --> 00:04:46,640
- are used more than once, I count the words more than once.
+00:04:44,080 --> 00:04:46,680
+ I count the words more than once.
 
 94
-00:04:46,640 --> 00:04:50,440
- This str make trans, I talked about that in an earlier
+00:04:46,680 --> 00:04:50,860
+This str.translate, I talked about that in an earlier chapter.
 
 95
-00:04:50,440 --> 00:04:54,600
- chapter, this basically throws away a punctuation in numbers
+00:04:50,860 --> 00:04:55,620
+ This basically throws away a punctuation in numbers
 
 96
-00:04:54,600 --> 00:04:58,680
- so that when I make my words, I don't end up with words
+00:04:55,620 --> 00:04:57,000
+ so that when I make my words,
 
 97
-00:04:58,680 --> 00:05:01,920
- that are like dashes, it compresses them down.
+00:04:57,000 --> 00:04:59,800
+ I don't end up with words that are like dashes,
 
 98
-00:05:01,920 --> 00:05:05,160
- Then I strip it, I convert everything to lowercase.
+00:04:59,800 --> 00:05:01,900
+ it compresses them down.
 
 99
-00:05:05,160 --> 00:05:07,240
- This is basically just to keep too many words
+00:05:01,900 --> 00:05:05,140
+ Then I strip it, I convert everything to lowercase,
 
 100
-00:05:07,240 --> 00:05:09,560
- from showing up, then I do a split,
+00:05:05,140 --> 00:05:07,240
+ this is basically just to keep too many words
 
 101
-00:05:09,560 --> 00:05:12,200
- and then I got accounts, a dictionary.
+00:05:07,240 --> 00:05:09,540
+ from showing up, then I do a split,
 
 102
-00:05:12,200 --> 00:05:16,360
- So, this is a no punctuation, no numbers dictionary count.
+00:05:09,540 --> 00:05:12,180
+ and then I've got accounts, a dictionary.
 
 103
-00:05:16,360 --> 00:05:25,160
- And then I just take the, and do a dictionary.
+00:05:12,180 --> 00:05:16,340
+ So, this is a no punctuation, no numbers dictionary count.
 
 104
-00:05:25,160 --> 00:05:28,320
- And then I sort them in reverse order.
+00:05:16,340 --> 00:05:24,340
+ And then I just take the, and do a dictionary,
 
 105
-00:05:28,320 --> 00:05:31,820
- And then I figure out what the highest and lowest is
+00:05:24,340 --> 00:05:28,340
+ and then I sort them in reverse order.
 
 106
-00:05:31,820 --> 00:05:36,020
- by running through a, I could have probably done this
+00:05:28,340 --> 00:05:31,860
+ And then I figure out what the highest and lowest is
 
 107
-00:05:36,020 --> 00:05:39,180
- with a max and a min if I felt like it.
+00:05:31,860 --> 00:05:33,700
+ by running through a,
 
 108
-00:05:41,680 --> 00:05:46,180
- And so now I have the highest and the lowest.
+00:05:33,700 --> 00:05:38,300
+ I could have probably done this with a max and a min
 
 109
-00:05:46,180 --> 00:05:48,920
- Yeah, I should have done a max and a min on that one.
+00:05:38,300 --> 00:05:39,800
+ if I felt like it.
 
 110
-00:05:48,920 --> 00:05:50,040
- Why did I do that?
+00:05:41,700 --> 00:05:46,200
+ And so, now I have the highest and the lowest.
 
 111
-00:05:50,040 --> 00:05:51,040
- But oh well.
+00:05:46,200 --> 00:05:48,940
+ Yeah, I should have done a max and a min on that one.
 
 112
-00:05:51,040 --> 00:05:55,760
- And now I've got to spread out the size,
+00:05:48,940 --> 00:05:50,060
+ Why did I do that?
 
 113
-00:05:55,760 --> 00:05:57,920
- and so I'm going to produce this file gword.js,
+00:05:50,060 --> 00:05:51,060
+ But oh well.
 
 114
-00:05:57,920 --> 00:06:01,500
- which is needed by the visualization,
+00:05:51,060 --> 00:05:55,760
+ And now I've got to spread out the size,
 
 115
-00:06:01,500 --> 00:06:05,200
- because it's going to use d3.js, a word visualizer,
+00:05:55,760 --> 00:05:57,940
+ and so I'm going to produce this file gword.js,
 
 116
-00:06:05,200 --> 00:06:09,220
- and gword.js, I have to tell it how big the text is,
+00:05:57,940 --> 00:06:01,520
+ which is needed by the visualization,
 
 117
-00:06:09,220 --> 00:06:11,760
- and so I'm doing some text normalization,
+00:06:01,520 --> 00:06:05,220
+ because it's going to use d3.js, a word visualizer,
 
 118
-00:06:11,760 --> 00:06:13,920
- took me a little experimentation.
+00:06:05,220 --> 00:06:09,220
+ and gword.js, I have to tell it how big the text is,
 
 119
-00:06:13,920 --> 00:06:18,000
- So if I run this now, and I say python gword.js,
+00:06:09,220 --> 00:06:11,780
+ and so I'm doing some text normalization,
 
 120
-00:06:18,000 --> 00:06:28,200
- and I say python3 gword.js, which is a lot better.
+00:06:11,780 --> 00:06:13,940
+ took me a little experimentation.
 
 121
-00:06:28,200 --> 00:06:30,140
- Oh, not,
+00:06:13,940 --> 00:06:18,020
+ So, if I run this now, and I say python gword.js,
 
 122
-00:06:30,140 --> 00:06:33,560
- python.
+00:06:18,020 --> 00:06:28,240
+and I say python3 gword.py, which is a lot better.
 
 123
-00:06:33,560 --> 00:06:38,660
- Okay, so now I can go look at the gword.js,
+00:06:28,240 --> 00:06:30,140
+ Oh, not,
 
 124
-00:06:38,660 --> 00:06:42,060
- wherever that is, gword.js, yep.
+00:06:30,140 --> 00:06:33,580
+ python.
 
 125
-00:06:42,060 --> 00:06:46,220
- And so this is basically, it normalized all the frequencies
+00:06:33,580 --> 00:06:38,660
+ Okay, so now I can go look at the gword.js,
 
 126
-00:06:46,220 --> 00:06:51,300
- and made it font size, these are font sizes now.
+00:06:38,660 --> 00:06:41,960
+ wherever that is, gword.js, yep.
 
 127
-00:06:51,300 --> 00:06:55,460
- And so this is just the data that's needed by this gword.jm,
+00:06:41,960 --> 00:06:46,120
+ And so this is basically, it normalized all the frequencies
 
 128
-00:06:55,460 --> 00:07:00,380
- which uses this d3 visualization word cloud code.
+00:06:46,120 --> 00:06:50,280
+ and made it font size, these are font sizes now, okay?
 
 129
-00:07:00,380 --> 00:07:03,620
- So this pulls in all my data,
+00:06:50,280 --> 00:06:55,340
+And so this is just the data that's needed by this gword.js,
 
 130
-00:07:03,620 --> 00:07:07,780
- and then this is just some JavaScript that draws the picture,
+00:06:55,340 --> 00:06:59,420
+ which uses this d3 visualization, word cloud code.
 
 131
-00:07:09,300 --> 00:07:11,360
- on the page, okay?
+00:06:59,420 --> 00:07:03,580
+ So this pulls in all my data,
 
 132
-00:07:11,360 --> 00:07:15,520
- And so the easy part now is to just open gword.htm,
+00:07:03,580 --> 00:07:08,620
+ and then this is just some JavaScript that draws the picture,
 
 133
-00:07:15,520 --> 00:07:21,380
- in a browser, it just so happens on a Mac I can do this.
+00:07:08,620 --> 00:07:11,300
+ in, on the page, okay?
 
 134
-00:07:21,380 --> 00:07:25,540
- And so that gives me a word cloud based on that data.
+00:07:11,300 --> 00:07:15,460
+ And so, the easy part now is to just open gword.htm,
 
 135
-00:07:25,540 --> 00:07:30,260
- It kind of randomizes it, it shows different stuff,
+00:07:15,460 --> 00:07:21,340
+ in a browser, it just so happens on a Mac I can do this.
 
 136
-00:07:30,260 --> 00:07:32,340
- but it's using this, oops,
+00:07:21,340 --> 00:07:25,500
+ And so that gives me a word cloud based on that data.
 
 137
-00:07:34,900 --> 00:07:39,260
- using this data to generate how big those things are,
+00:07:25,500 --> 00:07:30,220
+ It kind of randomizes it, it shows different stuff,
 
 138
-00:07:39,260 --> 00:07:40,500
- and then using a bit of randomness
+00:07:30,220 --> 00:07:32,300
+ but it's using this, oops,
 
 139
-00:07:40,500 --> 00:07:42,500
- and simulated annealing to lay it out,
+00:07:34,860 --> 00:07:39,200
+ using this data to generate how big those things are,
 
 140
-00:07:42,500 --> 00:07:45,980
- that's not stuff that we actually have to worry about, okay?
+00:07:39,200 --> 00:07:40,460
+ and then using a bit of randomness
 
 141
-00:07:45,980 --> 00:07:47,780
- So that's how we get to the point
+00:07:40,460 --> 00:07:42,460
+ and simulated annealing to lay it out,
 
 142
-00:07:47,780 --> 00:07:51,280
- where we're seeing a word cloud from this.
+00:07:42,460 --> 00:07:45,940
+ that's not stuff that we actually have to worry about, okay?
 
 143
-00:07:51,280 --> 00:07:55,160
- Now, we're going to do another visualization,
+00:07:45,940 --> 00:07:47,740
+ So that's how we get to the point
 
 144
-00:07:55,160 --> 00:07:58,080
- and this time we're going to do a line visualization,
+00:07:47,740 --> 00:07:51,240
+ where we're seeing a word cloud from this.
 
 145
-00:07:58,080 --> 00:08:00,660
- and we're going to create a thing called gline.js
+00:07:51,240 --> 00:07:55,100
+ Now, we're going to do another visualization,
 
 146
-00:08:00,660 --> 00:08:03,060
- and produce, with another HTML file,
+00:07:55,100 --> 00:07:58,040
+ and this time we're going to do a line visualization,
 
 147
-00:08:03,060 --> 00:08:06,920
- we're going to use D3 and produce that output.
+00:07:58,040 --> 00:08:00,620
+ and we're going to create a thing called gline.js
 
 148
-00:08:06,920 --> 00:08:11,100
- So let's say goodbye here, goodbye, goodbye,
+00:08:00,620 --> 00:08:03,020
+ and produce, with another HTML file,
 
 149
-00:08:11,100 --> 00:08:15,260
- goodbye, goodbye, so gline.py, get rid of that file.
+00:08:03,020 --> 00:08:06,860
+ we're going to use d3 and produce that output.
 
 150
-00:08:15,260 --> 00:08:22,920
- So again, I'm going to preload all of the senders,
+00:08:06,860 --> 00:08:11,080
+ So, let's say goodbye here, goodbye, goodbye,
 
 151
-00:08:22,920 --> 00:08:25,840
- in this case, and again, I could've done this with a join,
+00:08:11,080 --> 00:08:13,280
+ goodbye, goodbye.
 
 152
-00:08:25,840 --> 00:08:27,740
- probably should've done this with a join.
+00:08:13,280 --> 00:08:16,200
+ So, gline.py, get rid of that file.
 
 153
-00:08:27,740 --> 00:08:30,740
- I'm going to preload all the messages,
+00:08:16,200 --> 00:08:22,900
+ So again, I'm going to preload all of the senders,
 
 154
-00:08:32,400 --> 00:08:35,240
- the sender ID, subject ID, et cetera,
+00:08:22,900 --> 00:08:25,800
+ in this case, and again, I could've done this with a join,
 
 155
-00:08:35,240 --> 00:08:39,960
- I'll load those up, and now I'm going to read through,
+00:08:25,800 --> 00:08:27,740
+ probably should've done this with a join.
 
 156
-00:08:39,960 --> 00:08:44,140
- I'm going to have the sending organizations and the senders,
+00:08:27,740 --> 00:08:30,660
+ I'm going to preload all the messages.
 
 157
-00:08:44,140 --> 00:08:49,240
- and I'm going to split the senders,
+00:08:32,380 --> 00:08:36,820
+ The sender ID, subject ID, et cetera, I'll load those up,
 
 158
-00:08:49,240 --> 00:08:51,640
- and I'm going to have the sending organizations,
+00:08:36,820 --> 00:08:39,900
+ and now I'm going to read through,
 
 159
-00:08:51,640 --> 00:08:53,740
- and then I'm going to do a simple dictionary
+00:08:39,900 --> 00:08:44,060
+ I'm going to have the sending organizations and the senders,
 
 160
-00:08:53,740 --> 00:08:56,460
- as I accumulate the sending organizations
+00:08:44,060 --> 00:08:49,220
+ and I'm going to split the senders,
 
 161
-00:08:56,460 --> 00:08:59,560
- by splitting the person's name into at signs,
+00:08:49,220 --> 00:08:51,620
+ and I'm going to have the sending organizations,
 
 162
-00:08:59,560 --> 00:09:01,540
- and then based on the organization,
+00:08:51,620 --> 00:08:53,700
+ and then I'm going to do a simple dictionary
 
 163
-00:09:01,540 --> 00:09:04,620
- I accumulate it, and then I sort them,
+00:08:53,700 --> 00:08:56,380
+ as I accumulate the sending organizations
 
 164
-00:09:04,620 --> 00:09:10,000
- and I pull out the top 10 organizations, print those out,
+00:08:56,380 --> 00:08:59,540
+ by splitting the person's name into at signs,
 
 165
-00:09:10,000 --> 00:09:14,160
- and now I'm going to produce, break this down into months,
+00:08:59,540 --> 00:09:01,500
+ and then based on the organization,
 
 166
-00:09:14,160 --> 00:09:21,260
- and I'll show you what this looks like in a second,
+00:09:01,500 --> 00:09:04,660
+ I accumulate it, and then I sort them,
 
 167
-00:09:21,260 --> 00:09:25,420
- let's go to the gline.js, so the month looks like this,
+00:09:04,660 --> 00:09:10,020
+ and I pull out the top 10 organizations, print those out,
 
 168
-00:09:25,420 --> 00:09:28,440
- okay, so the month looks like that,
+00:09:10,020 --> 00:09:12,440
+ and now I'm going to produce,
 
 169
-00:09:28,440 --> 00:09:31,800
- so that's the first seven characters of the date,
+00:09:12,440 --> 00:09:16,600
+ break this down into months,
 
 170
-00:09:31,800 --> 00:09:33,960
- so if we look at the date,
+00:09:16,600 --> 00:09:21,260
+ and I'll show you what this looks like in a second.
 
 171
-00:09:33,960 --> 00:09:36,500
- the date looks like that,
+00:09:21,260 --> 00:09:23,420
+ Let's go to the gline.js.
 
 172
-00:09:36,500 --> 00:09:39,440
- and the month is the first seven characters,
+00:09:23,420 --> 00:09:27,260
+ So, the month looks like this, okay?
 
 173
-00:09:39,440 --> 00:09:44,060
- and this is the data that I've got to give it,
+00:09:27,260 --> 00:09:28,420
+ So, the month looks like that,
 
 174
-00:09:44,060 --> 00:09:45,340
- we'll clean that up in a second,
+00:09:28,420 --> 00:09:31,820
+ so that's the first seven characters of the date.
 
 175
-00:09:45,340 --> 00:09:48,420
- that data will look better in a moment.
+00:09:31,820 --> 00:09:34,060
+ So, if we look at the date,
 
 176
-00:09:48,420 --> 00:09:52,720
- Go back to gline.py, and so this is,
+00:09:34,060 --> 00:09:36,620
+ the date looks like that,
 
 177
-00:09:56,200 --> 00:10:00,360
- we're doing a, the key is a tuple, which is the month,
+00:09:36,620 --> 00:09:39,460
+ and the month is the first seven characters,
 
 178
-00:10:00,360 --> 00:10:05,380
- and which organization it is, that did it,
+00:09:39,460 --> 00:09:43,140
+ and this is the data that I've got to give it.
 
 179
+00:09:43,140 --> 00:09:45,380
+ We'll clean that up in a second.
+
+180
+00:09:45,380 --> 00:09:48,540
+ That data will look better in a moment.
+
+181
+00:09:48,540 --> 00:09:52,700
+ Go back to gline.py, and so this is,
+
+182
+00:09:56,240 --> 00:10:00,400
+ we're doing a, the key is a tuple, which is the month,
+
+183
+00:10:00,400 --> 00:10:05,380
+ and which organization it is that did it,
+
+184
 00:10:05,380 --> 00:10:08,860
  and it's only in the top 10 organizations,
 
-180
-00:10:08,860 --> 00:10:11,100
+185
+00:10:08,860 --> 00:10:11,020
  and then we're going to do a,
 
-181
-00:10:11,100 --> 00:10:17,800
+186
+00:10:11,020 --> 00:10:17,800
  we're going to basically do a dictionary
 
-182
-00:10:17,800 --> 00:10:20,160
+187
+00:10:17,800 --> 00:10:20,140
  where the key is a tuple,
 
-183
-00:10:20,160 --> 00:10:22,040
+188
+00:10:20,140 --> 00:10:22,060
  and then we're going to sort it,
 
-184
-00:10:22,040 --> 00:10:26,000
- sort by key in this case, not by value,
-
-185
-00:10:26,000 --> 00:10:29,560
- that's in the months, we're going to sort that,
-
-186
-00:10:29,560 --> 00:10:32,780
- and then we're going to write all this data out
-
-187
-00:10:32,780 --> 00:10:36,000
- into gline.js, so let's go ahead and run this,
-
-188
-00:10:36,000 --> 00:10:39,040
- and again, this is just the data that has to be written
-
 189
-00:10:39,040 --> 00:10:43,000
- in a way that the JavaScript can understand it,
+00:10:22,060 --> 00:10:26,020
+ sort by key in this case, not by value.
 
 190
-00:10:43,000 --> 00:10:45,760
- Python, gline, Python 3, gline.py,
+00:10:26,020 --> 00:10:29,600
+ That's in the months, is going to sort that,
 
 191
-00:10:45,760 --> 00:10:52,160
- okay, so top 10 organizations,
+00:10:29,600 --> 00:10:32,780
+ and then we're going to write all this data out
 
 192
-00:10:52,160 --> 00:10:54,600
- so now let's take a look at that JavaScript,
+00:10:32,780 --> 00:10:36,020
+ into gline.js, so let's go ahead and run this,
 
 193
-00:10:54,600 --> 00:10:56,140
- so this is what it looks like,
+00:10:36,020 --> 00:10:39,020
+ and again, this is just the data that has to be written
 
 194
-00:10:56,140 --> 00:11:00,300
- so it just so happens that you got to tell it the,
+00:10:39,020 --> 00:10:43,060
+ in a way that the JavaScript can understand it.
 
 195
-00:11:00,300 --> 00:11:03,980
- these are the data points, these are the lines,
+00:10:43,060 --> 00:10:45,980
+ Python, gline, Python 3, gline.py.
 
 196
-00:11:03,980 --> 00:11:07,520
- so this is the year, the line for University of Michigan,
+00:10:45,980 --> 00:10:52,180
+ Okay, so top 10 organizations,
 
 197
-00:11:07,520 --> 00:11:11,680
- gmail.com, swinsburg.com, so this first column
+00:10:52,180 --> 00:10:54,620
+ so now let's take a look at that JavaScript.
 
 198
-00:11:11,680 --> 00:11:14,640
- is that line points, and the next line points,
+00:10:54,620 --> 00:10:56,260
+ So this is what it looks like.
 
 199
-00:11:14,640 --> 00:11:19,260
- so all this code was to get the data in such a way
+00:10:56,260 --> 00:11:00,420
+ So it just so happens that you got to tell it the,
 
 200
-00:11:19,260 --> 00:11:22,120
- that I could produce this JavaScript file,
+00:11:00,420 --> 00:11:04,100
+ these are the data points, these are the lines,
 
 201
-00:11:22,120 --> 00:11:25,660
- because if I look at gline.htm,
+00:11:04,100 --> 00:11:07,580
+ so this is the year, the line for University of Michigan,
 
 202
-00:11:25,660 --> 00:11:29,320
- I need that data in that particular format,
+00:11:07,580 --> 00:11:11,760
+ gmail.com, swinsburg.com, so this first column
 
 203
-00:11:29,320 --> 00:11:33,360
- and I've got all this stuff, I make a line chart,
+00:11:11,760 --> 00:11:14,720
+ is that line points, and the next line points,
 
 204
-00:11:33,360 --> 00:11:35,880
- and I draw it with this data, that data,
+00:11:14,720 --> 00:11:19,320
+ so all this code was to get the data in such a way
 
 205
-00:11:35,880 --> 00:11:37,680
- I had to go read all the documentation
+00:11:19,320 --> 00:11:22,220
+ that I could produce this JavaScript file,
 
 206
-00:11:37,680 --> 00:11:41,240
- on how to figure this stuff out, right,
+00:11:22,220 --> 00:11:24,800
+ because if I look at gline.htm,
 
 207
-00:11:41,240 --> 00:11:43,200
- and that's the data that I'm going to use,
+00:11:24,800 --> 00:11:29,460
+ I need that data in that particular format,
 
 208
-00:11:43,200 --> 00:11:44,240
- and I had to figure this out,
+00:11:29,460 --> 00:11:33,500
+ and I've got all this stuff, I make a line chart,
 
 209
-00:11:44,240 --> 00:11:46,480
- and I had to transform it and make it pretty,
+00:11:33,500 --> 00:11:36,020
+ and I draw it with this data, that data,
 
 210
-00:11:46,480 --> 00:11:48,400
- it took me quite a while to get this to work,
+00:11:36,020 --> 00:11:37,760
+ I had to go read all the documentation
 
 211
-00:11:48,400 --> 00:11:50,400
- and this is not a JavaScript class,
+00:11:37,760 --> 00:11:41,360
+ on how to figure this stuff out, right,
 
 212
-00:11:50,400 --> 00:11:53,240
- nor a how to visualize in D3,
+00:11:41,360 --> 00:11:43,300
+ and that's the data that I'm going to use,
 
 213
-00:11:53,240 --> 00:11:57,400
- but basically, we pulled all that stuff in,
+00:11:43,300 --> 00:11:44,380
+ and I had to figure this out,
 
 214
-00:11:57,400 --> 00:12:01,840
- and here's the gline that came from the JavaScript,
+00:11:44,380 --> 00:11:46,620
+ and I had to transform it and make it pretty.
 
 215
-00:12:01,840 --> 00:12:03,720
- and then it makes an array to data table,
+00:11:46,620 --> 00:11:48,540
+ It took me quite a while to get this to work,
 
 216
-00:12:03,720 --> 00:12:06,720
- and then that data table is what gline draws,
+00:11:48,540 --> 00:11:50,500
+ and this is not a JavaScript class,
 
 217
-00:12:06,720 --> 00:12:11,720
- so with no further ado, let's open gline.htm
+00:11:50,500 --> 00:11:53,340
+ nor a how to visualize in D3,
 
 218
-00:12:11,720 --> 00:12:13,440
- to show that data.
+00:11:53,340 --> 00:11:57,480
+ but basically, we pulled all that stuff in,
 
 219
-00:12:18,480 --> 00:12:21,640
- So there you go, that's the Sakae developer participation
+00:11:57,480 --> 00:12:01,880
+ and here's the gline that came from the JavaScript,
 
 220
-00:12:21,640 --> 00:12:26,640
- from 2015 through 2005 through 2015,
+00:12:01,880 --> 00:12:03,820
+ and then it makes an arrayed data table,
 
 221
-00:12:26,640 --> 00:12:32,520
- based on which organizations did the most commits in Sakae.
+00:12:03,820 --> 00:12:06,820
+ and then that data table is what gline draws.
 
 222
-00:12:32,520 --> 00:12:35,200
- And so I know that I haven't done this,
+00:12:06,820 --> 00:12:10,820
+ So, with no further ado, let's open gline.htm
 
 223
-00:12:35,200 --> 00:12:38,820
- all this code full justice, there's a lot of code here,
+00:12:10,820 --> 00:12:14,000
+ to show that data.
 
 224
-00:12:38,820 --> 00:12:41,360
- the fun is just to kind of run it and see it,
+00:12:18,580 --> 00:12:21,720
+ So, there you go, that's the Sakai developer participation
 
 225
-00:12:41,360 --> 00:12:43,600
- and then when the time comes,
+00:12:21,720 --> 00:12:24,720
+ from 2015 through 2005 through 2015,
 
 226
-00:12:43,600 --> 00:12:46,560
- to come back and see the techniques that are used,
+00:12:24,720 --> 00:12:32,660
+ based on which organizations did the most commits in Sakai.
 
 227
-00:12:46,560 --> 00:12:50,880
- when you're trying to build your own visualization pipeline.
+00:12:32,660 --> 00:12:36,020
+ And so, I know that I haven't done all this code
 
 228
-00:12:50,880 --> 00:12:54,660
- So I hope that you found this useful.
+00:12:36,020 --> 00:12:38,900
+ full justice, there's a lot of code here.
 
 229
-00:12:54,660 --> 00:12:57,040
- You know, this is a lot of code,
+00:12:38,900 --> 00:12:41,460
+ The fun is just to kind of run it and see it,
 
 230
-00:12:57,040 --> 00:12:59,000
- hard to explain in 15, 20 minutes,
+00:12:41,460 --> 00:12:43,700
+ and then when the time comes,
 
 231
-00:12:59,000 --> 00:13:01,900
- but I hope you take some time and look it over,
+00:12:43,700 --> 00:12:46,660
+ to come back and see the techniques that are used,
 
 232
-00:13:01,900 --> 00:13:05,000
- and I hope you found all these videos,
+00:12:46,660 --> 00:12:51,020
+ when you're trying to build your own visualization pipeline.
 
 233
-00:13:05,000 --> 00:13:06,720
- this is kind of the last walkthrough video
+00:12:51,020 --> 00:12:54,020
+ So, I hope that you found this useful.
 
 234
-00:13:06,720 --> 00:13:08,840
- for chapter 16 of the book,
+00:12:54,020 --> 00:12:57,180
+ You know, this is a lot of code,
 
 235
-00:13:08,840 --> 00:13:11,640
- and so I hope that I will see you on the net.
+00:12:57,180 --> 00:12:59,160
+ hard to explain in 15, 20 minutes,
 
 236
-00:13:11,640 --> 00:13:14,220
- (gentle music)
+00:12:59,160 --> 00:13:02,020
+ but I hope you take some time and look it over,
 
 237
-00:13:16,560 --> 00:13:19,140
- (gentle music)
+00:13:02,020 --> 00:13:05,100
+ and I hope you found all these videos.
 
+238
+00:13:05,100 --> 00:13:06,860
+ This is kind of the last walkthrough video
+
+239
+00:13:06,860 --> 00:13:09,000
+ for chapter 16 of the book,
+
+240
+00:13:09,000 --> 00:13:12,660
+ and so I hope that I will see you on the net.
+
+241
+00:13:12,660 --> 00:13:15,160
+ (piano music)
+
+242
+00:13:16,660 --> 00:13:19,580
+ (soft piano music)

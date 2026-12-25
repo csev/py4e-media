@@ -23,71 +23,71 @@
  And what we are in the middle of
 
 7
-00:00:20,260 --> 00:00:23,220
+00:00:20,260 --> 00:00:23,200
  is we're in the middle of the PageRank code.
 
 8
-00:00:23,220 --> 00:00:25,240
- And we just got done running the PageRank,
+00:00:23,200 --> 00:00:25,240
+ And we just got done running the PageRank.
 
 9
 00:00:25,240 --> 00:00:28,320
- and so we have spidered the code.
+ And so we have spidered the code.
 
 10
-00:00:28,320 --> 00:00:30,480
+00:00:28,320 --> 00:00:30,520
  We've run PageRank a bunch of times.
 
 11
-00:00:30,480 --> 00:00:33,160
+00:00:30,520 --> 00:00:33,200
  SPreset allows us to restart the PageRank algorithm
 
 12
-00:00:33,160 --> 00:00:35,300
+00:00:33,200 --> 00:00:35,320
  if we want, but we're not going to play with that.
 
 13
-00:00:35,300 --> 00:00:37,420
+00:00:35,320 --> 00:00:37,480
  We're just going to play with spdump and spjson
 
 14
-00:00:37,420 --> 00:00:40,540
+00:00:37,480 --> 00:00:40,560
  and do the visualization, which is the fun part.
 
 15
-00:00:40,540 --> 00:00:42,540
+00:00:40,560 --> 00:00:42,480
  So I'll go into spdump.
 
 16
-00:00:42,540 --> 00:00:46,820
+00:00:42,480 --> 00:00:46,880
  So this is simple code, because it's really just running
 
 17
-00:00:46,820 --> 00:00:50,040
+00:00:46,880 --> 00:00:50,060
  a SQL query and then printing stuff out, right?
 
 18
-00:00:50,040 --> 00:00:52,700
+00:00:50,060 --> 00:00:52,720
  So we connect to our database, create a cursor,
 
 19
-00:00:52,700 --> 00:00:55,500
+00:00:52,720 --> 00:00:55,520
  and then just do a select count.
 
 20
-00:00:55,500 --> 00:00:59,880
+00:00:55,520 --> 00:00:59,880
  And we're going to just show the number of links.
 
 21
-00:00:59,880 --> 00:01:02,700
- We're going to order by the number of inbound links descending,
+00:00:59,880 --> 00:01:02,720
+ We're going to order by the number of inbound links descending.
 
 22
-00:01:02,700 --> 00:01:04,600
- so we see the most linked things,
+00:01:02,720 --> 00:01:04,640
+ So we see the most linked things,
 
 23
-00:01:04,600 --> 00:01:06,320
+00:01:04,640 --> 00:01:06,320
  and we'll see the top 50 of that.
 
 24
@@ -107,59 +107,59 @@
  the kinds of things that you want, spdump.py.
 
 28
-00:01:16,720 --> 00:01:18,420
+00:01:16,720 --> 00:01:18,440
  And you just kind of test to make sure.
 
 29
-00:01:18,420 --> 00:01:21,100
+00:01:18,440 --> 00:01:21,120
  It's like, oh, this looks right to me.
 
 30
-00:01:21,100 --> 00:01:23,820
- And so here is the number of inbound links,
+00:01:21,120 --> 00:01:23,840
+ And so here is the number of inbound links.
 
 31
-00:01:23,820 --> 00:01:26,340
- so that's my blog that has the most inbound links,
+00:01:23,840 --> 00:01:26,360
+ So that's my blog that has the most inbound links,
 
 32
-00:01:26,340 --> 00:01:29,440
- followed by my uncategorized, whatever that is,
+00:01:26,360 --> 00:01:29,500
+ followed by my uncategorized, whatever that is.
 
 33
-00:01:29,440 --> 00:01:32,940
- and these are the number of inbound links
+00:01:29,500 --> 00:01:32,960
+ And these are the number of inbound links
 
 34
-00:01:32,940 --> 00:01:35,480
+00:01:32,960 --> 00:01:35,520
  within my own blog somehow, I don't know,
 
 35
-00:01:35,480 --> 00:01:39,640
+00:01:35,520 --> 00:01:39,680
  because this is not looking at the whole internet at all.
 
 36
-00:01:39,640 --> 00:01:42,240
+00:01:39,680 --> 00:01:42,280
  So there we go.
 
 37
-00:01:42,240 --> 00:01:45,560
+00:01:42,280 --> 00:01:45,600
  So that's spdump, pretty straightforward.
 
 38
-00:01:45,560 --> 00:01:48,740
+00:01:45,600 --> 00:01:48,760
  And now we're going to go through the visualization process.
 
 39
-00:01:48,740 --> 00:01:51,340
+00:01:48,760 --> 00:01:51,360
  And so this is going to look at all that data
 
 40
-00:01:51,340 --> 00:01:54,540
+00:01:51,360 --> 00:01:54,520
  and produce some file, a JavaScript file.
 
 41
-00:01:54,540 --> 00:01:56,520
+00:01:54,520 --> 00:01:56,520
  It's going to write a JavaScript file
 
 42
@@ -175,334 +175,337 @@
  It joins the links with the thing,
 
 45
-00:02:10,800 --> 00:02:14,780
+00:02:10,800 --> 00:02:14,800
  and where HTML's not null and error's not null,
 
 46
-00:02:14,780 --> 00:02:16,720
+00:02:14,800 --> 00:02:16,680
  order by the number of inbound links.
 
 47
-00:02:16,720 --> 00:02:18,540
+00:02:16,680 --> 00:02:18,520
  So we're looking at the things that have
 
 48
-00:02:18,540 --> 00:02:22,260
+00:02:18,520 --> 00:02:22,060
  the highest number of inbound links.
 
 49
-00:02:22,260 --> 00:02:26,080
+00:02:22,060 --> 00:02:26,020
  We're going to read all this stuff.
 
 50
-00:02:26,080 --> 00:02:29,300
+00:02:26,020 --> 00:02:29,160
  We're going to read through all those rows
 
 51
-00:02:29,300 --> 00:02:32,700
+00:02:29,160 --> 00:02:32,600
  and pull out the page rank for each one.
 
 52
-00:02:32,700 --> 00:02:35,720
+00:02:32,600 --> 00:02:35,600
  We are looking for the highest and lowest rank,
 
 53
-00:02:35,720 --> 00:02:38,640
+00:02:35,600 --> 00:02:38,560
  because these numbers can vary quite widely.
 
 54
-00:02:38,640 --> 00:02:42,640
- They go all the way from 0.000 to 20 or 30.
+00:02:38,560 --> 00:02:42,360
+ They go all the way from .000 to 20 or 30.
 
 55
-00:02:42,640 --> 00:02:47,020
- And so it asks how many do you want to do,
+00:02:42,360 --> 00:02:46,900
+ And so it asks, "How many do you want to do?"
 
 56
-00:02:47,020 --> 00:02:49,460
- so it only does the top, like 20 or something.
+00:02:46,900 --> 00:02:49,340
+ And so it only does the top, like 20 or something,
 
 57
-00:02:49,460 --> 00:02:53,620
- And you'll see why we need that in the visualization.
+00:02:49,340 --> 00:02:54,220
+ and you'll see why we need that in the visualization.
 
 58
-00:02:53,620 --> 00:02:56,220
+00:02:54,220 --> 00:02:56,100
  And so this is just checking.
 
 59
-00:02:56,220 --> 00:02:57,660
+00:02:56,100 --> 00:02:57,520
  And so we're going to write out a file.
 
 60
-00:02:57,660 --> 00:02:59,240
+00:02:57,520 --> 00:02:59,040
  We'll see what the format of this is.
 
 61
-00:02:59,240 --> 00:03:02,460
+00:02:59,040 --> 00:03:02,340
  It's just a JavaScript file.
 
 62
-00:03:02,460 --> 00:03:05,500
+00:03:02,340 --> 00:03:05,400
  And we're going to write out,
 
 63
-00:03:05,500 --> 00:03:08,540
+00:03:05,400 --> 00:03:08,400
  we're basically normalizing the rank.
 
 64
-00:03:08,540 --> 00:03:10,480
+00:03:08,400 --> 00:03:11,840
  We're subtracting the minimum rank,
 
 65
-00:03:10,480 --> 00:03:14,320
- and because we're going to turn this into line weight,
+00:03:11,840 --> 00:03:14,200
+ because we're going to turn this into line weight,
 
 66
-00:03:14,320 --> 00:03:15,420
+00:03:14,200 --> 00:03:15,240
  the thickness of the line,
 
 67
-00:03:15,420 --> 00:03:20,420
- we're normalizing the rank to be the thickness of the line
+00:03:15,240 --> 00:03:17,580
+ and so we're dividing by,
 
 68
-00:03:20,420 --> 00:03:24,060
- and the size of the ball.
+00:03:17,580 --> 00:03:22,100
+ we're normalizing the rank to be the thickness of the line
 
 69
-00:03:24,060 --> 00:03:28,740
- You'll see all this.
+00:03:22,100 --> 00:03:24,100
+ and the size of the ball.
 
 70
-00:03:28,740 --> 00:03:30,540
- And so this is really just writing some JavaScript
+00:03:24,100 --> 00:03:28,760
+ You'll see all this.
 
 71
-00:03:30,540 --> 00:03:33,680
- with the little strings and stuff like that.
+00:03:28,760 --> 00:03:30,560
+ And so this is really just writing some JavaScript
 
 72
-00:03:33,680 --> 00:03:36,080
- And then we're going to finish the JavaScript.
+00:03:30,560 --> 00:03:33,740
+ with the little strings and stuff like that.
 
 73
-00:03:36,080 --> 00:03:38,040
- And then we're going to write all the links out.
+00:03:33,740 --> 00:03:36,120
+ And then we're going to finish the JavaScript.
 
 74
-00:03:38,040 --> 00:03:40,780
- So these are the balls that you'll see.
+00:03:36,120 --> 00:03:38,040
+ And then we're going to write all the links out.
 
 75
-00:03:40,780 --> 00:03:43,520
- And this is showing what, this is drawing all the lines.
+00:03:38,040 --> 00:03:40,840
+ So these are the balls that you'll see.
 
 76
-00:03:43,520 --> 00:03:46,460
- And this is again normalizing things for thickness
+00:03:40,840 --> 00:03:43,540
+ And this is showing what, this is drawing all the lines,
 
 77
-00:03:46,460 --> 00:03:47,920
- and printing these things out.
+00:03:43,540 --> 00:03:46,480
+ and this is, again, normalizing things for thickness
 
 78
-00:03:47,920 --> 00:03:52,060
- Now I don't want to go through this in tremendous detail.
+00:03:46,480 --> 00:03:48,080
+ and printing these things out.
 
 79
-00:03:52,060 --> 00:03:57,060
- So I'll do python spjson.py.
+00:03:48,080 --> 00:03:51,880
+ Now I don't want to go through this in tremendous detail,
 
 80
-00:03:57,060 --> 00:04:01,860
- Let's do the top 20 nodes.
+00:03:51,880 --> 00:03:54,960
+but so I'll do "python spjson.py".
 
 81
-00:04:01,860 --> 00:04:06,580
- And if I take a look at this file, spider.js,
+00:03:54,960 --> 00:04:01,980
+ Let's do the top 20 nodes.
 
 82
-00:04:06,580 --> 00:04:08,260
- you can see that it's some objects
+00:04:01,980 --> 00:04:06,680
+ And if I take a look at this file, "spider.js",
 
 83
-00:04:08,260 --> 00:04:12,880
- that basically put the page rank in, which ID it is.
+00:04:06,680 --> 00:04:08,300
+ you can see that it's some objects
 
 84
-00:04:12,880 --> 00:04:16,160
- And that's a way for me to be able to link back and forth.
+00:04:08,300 --> 00:04:11,820
+ that basically put the page rank in,
 
 85
-00:04:16,160 --> 00:04:18,760
- Weight is how big the little circle is.
+00:04:11,820 --> 00:04:14,180
+ which ID it is, and that's a way for me
 
 86
-00:04:18,760 --> 00:04:19,780
- And then I have the links.
+00:04:14,180 --> 00:04:16,200
+ to be able to link back and forth.
 
 87
-00:04:19,780 --> 00:04:22,560
- And I only asked for the top 20, right?
+00:04:16,200 --> 00:04:18,800
+ Weight is how big the little circle is,
 
 88
-00:04:22,560 --> 00:04:26,800
- And then this is the thickness of the line,
+00:04:18,800 --> 00:04:19,840
+ and then I have the links.
 
 89
-00:04:26,800 --> 00:04:29,640
- where the line starts, where the line ends, okay?
+00:04:19,840 --> 00:04:22,640
+ And I only asked for the top 20, right?
 
 90
-00:04:29,640 --> 00:04:34,640
- So this is read by this HTML file.
+00:04:22,640 --> 00:04:26,840
+ And then this is the thickness of the line,
 
 91
-00:04:34,640 --> 00:04:40,660
- And it's going to read somewhere, this force.js file.
+00:04:26,840 --> 00:04:29,700
+ where the line starts, where the line ends, okay?
 
 92
-00:04:43,020 --> 00:04:48,020
- And my own spider.js code, this is some JavaScript.
+00:04:29,700 --> 00:04:32,620
+ So this is read by this HTML file,
 
 93
-00:04:48,020 --> 00:04:51,980
- I mean, no, the force.js is the visualization code.
+00:04:32,620 --> 00:04:38,400
+ and it's going to read somewhere,
 
 94
-00:04:51,980 --> 00:04:55,340
- And this is D3, the visualization library.
+00:04:41,080 --> 00:04:45,240
+ this "force.js" file and my own "spider.js" code.
 
 95
-00:04:55,340 --> 00:04:57,820
- So I'm using this D3.js,
+00:04:45,240 --> 00:04:49,000
+ This is some JavaScript, I mean,
 
 96
-00:04:57,820 --> 00:05:00,480
- which is a really great visualization library.
+00:04:49,000 --> 00:04:52,060
+ no, the "force.js" is the visualization code,
 
 97
-00:05:00,480 --> 00:05:02,780
- And this is just drawing the circles
+00:04:52,060 --> 00:04:55,400
+ and this is D3, the visualization library.
 
 98
-00:05:02,780 --> 00:05:04,580
- and making the circles colors
+00:04:55,400 --> 00:04:57,880
+ So I'm using this D3.js,
 
 99
-00:05:04,580 --> 00:05:06,620
- and making the circles bigger and smaller,
+00:04:57,880 --> 00:05:00,560
+ which is a really great visualization library,
 
 100
-00:05:06,620 --> 00:05:08,540
- and then connecting all the lines in between it.
+00:05:00,560 --> 00:05:02,840
+ and this is just drawing the circles
 
 101
-00:05:08,540 --> 00:05:10,700
- So this is just there.
+00:05:02,840 --> 00:05:04,640
+ and making the circles colors
 
 102
-00:05:10,700 --> 00:05:12,780
- This data feeds that thing.
+00:05:04,640 --> 00:05:06,800
+ and making the circles bigger and smaller,
 
 103
-00:05:12,780 --> 00:05:15,540
- And so when we're all done, you simply say open.
+00:05:06,800 --> 00:05:08,640
+ and then connecting all the lines in between it.
 
 104
-00:05:15,540 --> 00:05:17,060
- You don't have to do anything.
+00:05:08,640 --> 00:05:12,880
+ So this is just there, this data feeds that thing,
 
 105
-00:05:17,060 --> 00:05:18,780
- Open force.html.
+00:05:12,880 --> 00:05:15,680
+ and so when we're all done, you simply say open,
 
 106
-00:05:18,780 --> 00:05:24,900
- And so all this beautiful JavaScript stuff is like,
+00:05:15,680 --> 00:05:19,840
+ you don't have to do anything, open "force.html."
 
 107
-00:05:24,900 --> 00:05:25,940
- oh wow, that's really cool.
+00:05:19,840 --> 00:05:25,000
+ And so all this beautiful JavaScript stuff is like,
 
 108
-00:05:25,940 --> 00:05:27,380
- 'Cause you can move these things around.
+00:05:25,000 --> 00:05:26,000
+ oh wow, that's really cool,
 
 109
-00:05:27,380 --> 00:05:28,860
- Whoa.
+00:05:26,000 --> 00:05:28,960
+ because you can move these things around, whoa.
 
 110
-00:05:28,860 --> 00:05:31,420
+00:05:28,960 --> 00:05:31,500
  You can see the circles are bigger.
 
 111
-00:05:31,420 --> 00:05:34,640
- If you hover over it for a while, it shows you the big ones.
+00:05:31,500 --> 00:05:32,960
+ If you hover over it for a while,
 
 112
-00:05:34,640 --> 00:05:37,940
- You can see these things and it's kind of cool.
+00:05:32,960 --> 00:05:35,040
+ it shows you the big ones.
 
 113
-00:05:37,940 --> 00:05:41,500
- So I gave you all this force.js and force.html.
+00:05:35,040 --> 00:05:38,020
+ You know, you can see these things, and it's kind of cool.
 
 114
-00:05:41,500 --> 00:05:44,380
- And so that kind of visualizes the page rank.
+00:05:38,020 --> 00:05:41,600
+ So I gave you all this "force.js" and "force.html,"
 
 115
-00:05:44,380 --> 00:05:48,580
- And you could use this to visualize quite a bit of stuff.
+00:05:41,600 --> 00:05:44,480
+ and so that kind of visualizes the page rank,
 
 116
-00:05:48,580 --> 00:05:52,340
- I, you know, it'll take you a while
+00:05:44,480 --> 00:05:48,640
+ and you could use this to visualize quite a bit of stuff.
 
 117
-00:05:52,340 --> 00:05:56,360
- to pull down enough data from a real website.
+00:05:48,640 --> 00:05:54,140
+ It'll take you a while to pull down enough data
 
 118
-00:05:56,360 --> 00:05:58,860
- But after you pull down four or 500 pages,
+00:05:54,140 --> 00:05:56,460
+ from a real website,
 
 119
-00:05:58,860 --> 00:05:59,700
- if you have some time,
+00:05:56,460 --> 00:05:58,920
+ but after you pull down 400 or 500 pages,
 
 120
-00:05:59,700 --> 00:06:02,160
- and then the visualization is quite interesting.
+00:05:58,920 --> 00:05:59,840
+ if you have some time,
 
 121
-00:06:02,160 --> 00:06:05,740
- But you can see why we had to pull down several hundred pages
+00:05:59,840 --> 00:06:02,260
+ and then the visualization is quite interesting,
 
 122
-00:06:05,740 --> 00:06:08,220
- just to get this much page rank information.
+00:06:02,260 --> 00:06:05,820
+ but you can see why we had to pull down several hundred pages
 
 123
-00:06:10,660 --> 00:06:15,660
- Okay, so that gives you a sense of how to run
+00:06:05,820 --> 00:06:09,400
+ just to get this much page rank information.
 
 124
-00:06:15,660 --> 00:06:20,180
- the page rank code in Python for everybody.
+00:06:09,400 --> 00:06:14,660
+ Okay, so that gives you a sense of how to run
 
 125
-00:06:20,180 --> 00:06:22,820
- So thanks for us, thanks for listening.
+00:06:14,660 --> 00:06:20,260
+the page rank code in Python for Everybody,
 
 126
-00:06:22,820 --> 00:06:25,400
- (gentle music)
+00:06:20,260 --> 00:06:23,040
+ so thanks for us, thanks for listening.
 
 127
-00:06:40,660 --> 00:06:42,420
- (upbeat music)
+00:06:23,040 --> 00:06:26,040
+ (light piano music)
 
+128
+00:06:35,820 --> 00:06:38,820
+ (light piano music)

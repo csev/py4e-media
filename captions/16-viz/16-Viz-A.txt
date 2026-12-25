@@ -1,4 +1,4 @@
-Hello and welcome to our final chapter,
+- Hello and welcome to our final chapter,
 Retrieving and Visualizing Data.
 In this chapter, we are going to basically
 bring this all together, databases, web services,
@@ -10,7 +10,7 @@ and we're going to write a relatively slow process
 that's going to pull data slowly,
 because these are all rate-limited.
 This is a slow and restartable process.
-So you can start this, and what we're going to do
+So you can be a start this, and what we're going to do
 is we're going to have a database that's going to hold
 the data that we're pulling, and so this might take
 several days, actually, if you really have to do it,

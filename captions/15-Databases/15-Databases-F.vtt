@@ -10,25 +10,25 @@ WEBVTT
  And so, we have done this for efficiency of storage, efficiency of scanning, etc., but we do need to traverse these foreign keys at times, and the database software will do this for us all.
 
 00:00:29.700 --> 00:00:43.700
-So, the join operation basically is a way to specify in a select statement that you want to pull data out of more than one table, and then specifying using what's called the ON clause exactly how you want that data pulled out.
+ So, the join operation basically is a way to specify in a select statement that you want to pull data out of more than one table, and then specifying using what's called the on clause exactly how you want that data pulled out.
 
 00:00:43.700 --> 00:00:58.700
  And so, here we go. We already have a table, an album table to the artist table, and the foreign key, and we want to, in effect, pull data from both the album and the artist, the album title and the artist name.
 
 00:00:58.700 --> 00:01:08.700
-And we want to show that, and so we're going to say SELECT, which is the same select statement. Here's a little different syntax. This is the list of fields.
+ And we want to show that, and so we're going to say select, which is the same select statement. Here's a little different syntax. This is the list of fields.
 
 00:01:08.700 --> 00:01:21.700
  This is table.field, so it's the album title and the artist.name, comma there. From the album, and I always start with where the little arrow starts from, album joined with.
 
 00:01:21.700 --> 00:01:35.700
-So, that is going to walk down this connection from album to artist, album joined with artist, don't say with, I just say it, ON, and then this is the conditions upon which that join is going to happen.
+ So, that is going to walk down this connection from album to artist, album joined with artist, don't say with, I just say it, on, and then this is the conditions upon which that join is going to happen.
 
 00:01:35.700 --> 00:01:51.700
  When the album's artist ID, which is this column here, album's artist ID matches, think of that as is equal to or matches the artist's ID, and so it only connects the rows here when there is a match between these two tables.
 
 00:01:51.700 --> 00:02:04.700
-And so, if we look at this, and we see that this one matches this one and this one matches that one, and so it's the join connects conditionally, and it connects when the ON clause is satisfied.
+ And so, if we look at this, and we see that this one matches this one and this one matches that one, and so it's the join connects conditionally, and it connects when the on clause is satisfied.
 
 00:02:04.700 --> 00:02:17.700
  And so, when this whole join runs, this is what we get. So, you select all this stuff. Now, this is an abstraction. Are you writing a loop? Are you doing two nested loops? How are you exactly bringing all this data together?
@@ -37,10 +37,10 @@ And so, if we look at this, and we see that this one matches this one and this o
  We don't care about that because that's the beauty of SQL. That's the beauty of how we do this in a database.
 
 00:02:23.700 --> 00:02:49.700
-So now, if we can just run this command, so let's grab this command, SELECT track title, genre name, FROM track, JOIN genre, that exact query, case of keywords doesn't matter, and we go over here and we run this as SQL, and we run it, we get, oops, I got too far.
+ So now, if we can just run this command, so let's grab this command, select track title, genre name, from track, join genre, that exact query, case of keywords doesn't matter, and we go over here and we run this as SQL, and we run it, we get, oops, I got too far.
 
 00:02:49.700 --> 00:03:00.700
-Let's do this one. So, let's do that one there. SELECT artist name. I have to add that one to my little cheat sheet. The next time you see the cheat sheet, it'll be right.
+ Let's do this one. So, let's do that one there. Select artist name. I have to add that one to my little cheat sheet. The next time you see the cheat sheet, it'll be right.
 
 00:03:00.700 --> 00:03:07.700
  So, the title, so this is coming from one table, and that's coming from another table. Okay?
@@ -52,10 +52,10 @@ Let's do this one. So, let's do that one there. SELECT artist name. I have to ad
  We can say, so this is where the connection, so you can think of the join as sort of spreading one table and connecting it to the other table, and so what we're going to show here is it's exactly the same.
 
 00:03:27.700 --> 00:03:44.700
-The other thing we're going to do is we're going to add these two columns, so you can see where the match happens, and so this is one table, this is another table, and these are the kind of columns in common, even though they're not, they're the columns that match. This is where the ON clause is happening, right?
+ The other thing we're going to do is we're going to add these two columns, so you can see where the match happens, and so this is one table, this is another table, and these are the kind of columns in common, even though they're not, they're the columns that match. This is where the on clause is happening, right?
 
 00:03:44.700 --> 00:04:08.700
-We have taken this table joined with this table on these two things connecting with each other. So, you can almost, in some language, some variance of SQL, this would even be a WHERE clause, so you connect these two rows, but only connect them when those two numbers match.
+ We have taken this table joined with this table on these two things connecting with each other. So, you can almost, in some language, some variance of SQL, this would even be a where clause, so you connect these two rows, but only connect them when those two numbers match.
 
 00:04:08.700 --> 00:04:18.700
  So, you can see, I mean, if we run this, I'll just run this,
@@ -64,34 +64,34 @@ We have taken this table joined with this table on these two things connecting w
  and again, you just see this is where it connects, okay?
 
 00:04:22.700 --> 00:04:32.700
-Now, interestingly, we can see what happens and what the purpose of the ON clause is if we omit it.
+ Now, interestingly, we can see what happens and what the purpose of the on clause is if we omit it.
 
 00:04:32.700 --> 00:04:41.700
-So, this is exactly the same as that previous query, except there's no ON clause, so it's SELECT all four of those fields FROM the track joined with the genre.
+ So, this is exactly the same as that previous query, except there's no on clause, so it's select all four of those fields from the track joined with the genre.
 
 00:04:41.700 --> 00:04:50.700
-So, it's basically taken the track table and the genre with a join, but no ON clause, so it's not filtering for matches.
+ So, it's basically taken the track table and the genre with a join, but no on clause, so it's not filtering for matches.
 
 00:04:50.700 --> 00:05:10.700
-This is a match, this is a match, that's a match, that's a match, but we don't have an ON clause, so the matchiness doesn't matter, and so you're going to get all possible combinations, and literally, if there were, you know, ten on one side and thirty on the other side, you would get three hundred rows in that join.
+ This is a match, this is a match, that's a match, that's a match, but we don't have an on clause, so the matchiness doesn't matter, and so you're going to get all possible combinations, and literally, if there were, you know, 10 on one side and 30 on the other side, you would get 300 rows in that join.
 
 00:05:10.700 --> 00:05:22.700
-So, it'd be all combinations, except the ON clause reduces the combinations, and you might think, whoa, this is really inefficient, and I will say that's what my first reaction was when I first saw this, but it's not inefficient.
+ So, it'd be all combinations, except the on clause reduces the combinations, and you might think, whoa, this is really inefficient, and I will say that's what my first reaction was when I first saw this, but it's not inefficient.
 
 00:05:22.700 --> 00:05:28.700
  That's the beauty of abstraction, that's the beauty of SQL, you say do it, and it just figures that out.
 
 00:05:28.700 --> 00:05:49.700
-So, let me grab this, and you will see that we can run this one as well, and that kind of gives you why the ON clause is important, because now we have a whole bunch of these things, and the ON clause just filters that out, so if we would just add the ON clause back in, then that would only show the ones we showed on the previous slide.
+ So, let me grab this, and you will see that we can run this one as well, and that kind of gives you why the on clause is important, because now we have a whole bunch of these things, and the on clause just filters that out, so if we would just add the on clause back in, then that would only show the ones we showed on the previous slide.
 
 00:05:49.700 --> 00:05:59.700
-So, that's why the ON clause is important, the join is like all possible combinations of all pairs of rows between these two tables, ON is, oh, but only where these two things match.
+ So, that's why the on clause is important, the join is like all possible combinations of all pairs of rows between these two tables, on is, oh, but only where these two things match.
 
 00:05:59.700 --> 00:06:21.700
-Now, you might think that it's inefficient, but the ON clause turns out to be the way it becomes efficient.
+ Now, you might think that it's inefficient, but the on clause turns out to be the way it becomes efficient.
 
 00:06:21.700 --> 00:06:46.700
-So, now we're going to do the same thing, where we're just going to take the track title and the genre, going to connect that together, so we SELECT this, we need to join from one table, JOIN to the genre table with an ON clause, and so we're going to make those connections, and the only thing we're going to look at is the title and the genre name.
+ So, now we're going to do the same thing, where we're just going to take the track title and the genre, going to connect that together, so we select this, we need to join from one table, join to the genre table with an on clause, and so we're going to make those connections, and the only thing we're going to look at is the title and the genre name.
 
 00:06:46.700 --> 00:06:53.700
  Oh, oops, and then run that, and so we got the title and genre name.
@@ -103,10 +103,10 @@ So, now we're going to do the same thing, where we're just going to take the tra
  And so we are going to reconstruct what the user wants to see, which the user originally, all the way back to the beginning, wanted to see the duplicate information in the vertical axis, but now we're reconstructing it, we didn't waste the space or performance in our database, but we still have to show them.
 
 00:07:25.700 --> 00:07:47.700
-And so now the next thing we're going to do is a monster. We are going to reconstruct across all four tables, and you might think this is really hard, and sure it's going to be a little tricky, but as long as you follow the naming convention and the naming convention makes sense, we're going to do a SELECT FROM the track's title, the artist's name, the album's title, and the genre name.
+ And so now the next thing we're going to do is a monster. We are going to reconstruct across all four tables, and you might think this is really hard, and sure it's going to be a little tricky, but as long as you follow the naming convention and the naming convention makes sense, we're going to do a select from the track's title, the artist's name, the album's title, and the genre name.
 
 00:07:47.700 --> 00:08:03.700
-From the track, JOIN genre, JOIN the album, JOIN artist, and so the joins follow the little arrows, right, and then the ON clause qualifies each of those arrows, when to follow the arrow, and then this becomes pretty easy.
+ From the track, join genre, join the album, join artist, and so the joins follow the little arrows, right, and then the on clause qualifies each of those arrows, when to follow the arrow, and then this becomes pretty easy.
 
 00:08:03.700 --> 00:08:28.700
  It's a foreign key, the track's genre ID, that's a foreign key, equals genre.id. That's primary key, that's a foreign key, because I name it that way, and I know that this goes to that genre table because I name it that way, and track's album ID is equal to the album's ID, foreign key, primary key, and album's artist ID is equal to artist ID.
@@ -118,7 +118,7 @@ From the track, JOIN genre, JOIN the album, JOIN artist, and so the joins follow
  So let's go ahead and run that one, and it will, assuming we've done everything right, replicate all the data. So there's all kinds of vertical data now being replicated. Every column has vertical data.
 
 00:08:54.700 --> 00:09:03.700
-Again, it's not in the database, the SELECT and the join are reconstructing vertical data as it needs to be shown to the user.
+ Again, it's not in the database, the select and the join are reconstructing vertical data as it needs to be shown to the user.
 
 00:09:03.700 --> 00:09:17.700
  And so, if you've been following along, probably a couple hours later now, we started with a picture that was our mockup of what we wanted our user interface to look like, and it had vertical stuff, and we're like, ah, we can't put that in a database model.

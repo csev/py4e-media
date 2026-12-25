@@ -1,7 +1,7 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:08.000
-Okay, so we've taken a look at loops, and now we're going to just take a little bit of a look at some of the operations that you can do with loops.
+ Okay, so we've taken a look at loops, and now we're going to just take a little, a bit of a look at some of the operations that you can do with loops.
 
 00:00:08.000 --> 00:00:16.000
  Python has this, as we'll soon learn, object-oriented approach to its operators, and the plus can add strings, and it can add numbers.
@@ -37,7 +37,7 @@ Okay, so we've taken a look at loops, and now we're going to just take a little 
  So one is right there, so it's the zero position, the one position. Start at one, right, but go up two, but not including three.
 
 00:01:14.000 --> 00:01:22.000
-There's one, two, three. So this goes up two, but not including three, and that's why we get 4, 1, 1, 2 out of that.
+ There's one, two, three. So this goes up two, but not including three, and that's why we get 41.12 out of that.
 
 00:01:22.000 --> 00:01:26.000
  So up two, but not including. I'll just say that over and over and over again.
@@ -97,10 +97,10 @@ There's one, two, three. So this goes up two, but not including three, and that'
  And then we say, oh, and that knows how long, the stuff knows how long it is, where the end is, and how to add something to it, and then add a 99 to it.
 
 00:03:30.000 --> 00:03:42.000
-And we print it out, and we got book, 99, reminding ourselves that lists, while they're often the same types of variables, same types of values in the various positions in the list, it doesn't always have to be that way.
+ And we print it out, and we got book a 99, reminding ourselves that lists, while they're often the same types of variables, same types of values in the various positions in the list, it doesn't always have to be that way.
 
 00:03:42.000 --> 00:03:50.000
-Then we say, oh, we'll stuff.append cookie. You can keep on going. And then we end up with three things and the cookie.
+ Then we say, oh, we'll stuff that append cookie. You can keep on going. And then we end up with three things and the cookie.
 
 00:03:50.000 --> 00:04:01.000
  We have an in operator. It works pretty much like the in operator in a string. Is nine in my list? And that's pretty simple, and the answer, of course, is yes, nine is in my list.
@@ -166,7 +166,7 @@ We already talked about the len function, tells you how many items there are. Th
  And then it's going to compute the average and tell us what they are.
 
 00:06:55.000 --> 00:07:02.000
-And so using sort of the stuff from the loop chapter, we start with a total variable and count variable, set them to zero.
+ And so using sort of the stuff from the loop chapter, we start with a total variable and account variable, set them to zero.
 
 00:07:02.000 --> 00:07:09.000
  And then we read a number, we check for done to break out, but then we convert it to a floating point value.
@@ -190,7 +190,7 @@ And so using sort of the stuff from the loop chapter, we start with a total vari
  In the other one, we say let's make an empty list. Remember this is that constructor syntax that says to Python make me an empty list and assign the empty list.
 
 00:07:44.000 --> 00:07:49.000
-It has nothing in it, right? But it is a list, has nothing in it, into the variable num_list.
+ It has nothing in it, right? But it is a list, has nothing in it, into the variable num list.
 
 00:07:49.000 --> 00:07:54.000
  Now we're going to write another loop. We're going to, this part here is the same, these three lines.

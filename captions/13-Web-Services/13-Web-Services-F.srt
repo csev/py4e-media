@@ -160,11 +160,11 @@ and there is a bit of code, a library that called parse url encode,
 
 41
 00:03:30,640 --> 00:03:35,840
-from the user, that goes in here, and it does that URL encoding with the pluses and the percent 2C,
+ from the user, that goes in here, and it does that URL encoding with the pluses and the percent 2c,
 
 42
 00:03:35,840 --> 00:03:41,920
- and all that stuff is taken care of, and that is our URL that we're going to pass to urllopen.
+and all that stuff is taken care of, and that is our URL that we're going to pass to urlopen.
 
 43
 00:03:41,920 --> 00:03:46,080
@@ -176,7 +176,7 @@ from the user, that goes in here, and it does that URL encoding with the pluses 
 
 45
 00:03:50,320 --> 00:03:54,880
- I mean we open it with urllopen, and then we read it and decode it.
+I mean we open it with urlopen, and then we read it and decode it.
 
 46
 00:03:54,880 --> 00:04:02,160

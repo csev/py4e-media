@@ -7,12 +7,12 @@ And we don't actually explicitly call them, they're called automatically by Pyth
 And so the constructor is much more commonly used, it's used to set up any initial values of variables if necessary, etc, etc.
 Destructors will cover them but they're used very rarely.
 So here's a bit of code that we've got, it's our party animal and a lot of it is the same as what we've been doing so far.
-So we have this variable x and the constructor has a special name, underscore underscore init underscore.
+So we have this variable x and the constructor has a special name, underscore, underscore, init, underscore.
 Again, we pass in the instance of the object, self, and in this one all we're going to do is print out that you're constructed.
-And here's this code that we've had before and now we have underscore underscore del and then we pass in self and we'll just print out
+And here's this code that we've had before and now we have underscore, underscore, del and then we pass in self and we'll just print out
 that we're being destructed and what the current value of x is for that particular instance.
 So let's go ahead and run this, this is the constructing of it, and so in this case, this line right here is causing the I am constructed message to come out.
-Then we do an party, and party, and that says, you know, one and two.
+Then we do and party, and party, and that says, you know, one and two.
 And here's an interesting thing, we're actually going to destroy this variable by throwing away an no longer points at that object.
 An is going to point to 42, so we're going to sort of overwrite an and put 42 in it and at that point,
 Python's like, oh, this whole little object that I just created, somewhere it's out here, it's vaporizing it and throwing it away.

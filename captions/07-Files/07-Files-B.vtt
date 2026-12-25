@@ -73,7 +73,7 @@ And we're going to use the definite loop, the for loop, to do this.
  for line in fhand, down the file, and it's going to run this loop once for each line in the file, and the variable line is going to change.
 
 00:02:08.800 --> 00:02:15.000
-But all I'm going to do is add count = count + 1, and so that's just, like from counters, that's just how you detect.
+ But all I'm going to do is add count equals count plus one, and so that's just, like from counters, that's just how you detect.
 
 00:02:15.000 --> 00:02:17.240
  So every time we see a line, we're just going to add one to the counter.
@@ -82,7 +82,7 @@ But all I'm going to do is add count = count + 1, and so that's just, like from 
  We're not printing the line, we're not even looking at its data at this point.
 
 00:02:20.440 --> 00:02:25.920
-And then when the line is done, however many times it has to go, out it comes, and we print out line count = count.
+ And then when the line is done, however many times it has to go, out it comes, and we print out line count equals count.
 
 00:02:25.920 --> 00:02:34.760
  And so if we open inbox.txt, this is going to do all this work, and then print this line out, and say line count is 132,045.
@@ -421,7 +421,7 @@ And then when the line is done, however many times it has to go, out it comes, a
  through all the lines in the file,
 
 00:07:27.440 --> 00:07:29.140
-we say line = line.rstrip,
+ we say line equals line rstrip,
 
 00:07:29.140 --> 00:07:31.660
  and then this variable no longer has the new line
@@ -607,7 +607,7 @@ we say line = line.rstrip,
  And so this is going to print out all the lines
 
 00:09:40.920 --> 00:09:45.600
-that have the string uct.ac.za in them.
+ that have the string uctacza in them.
 
 00:09:45.600 --> 00:09:47.720
  And so you see this is the output of the program,
@@ -664,7 +664,7 @@ that have the string uct.ac.za in them.
  and then we do, you know, the count operation.
 
 00:10:25.520 --> 00:10:27.240
-So if we enter mbox.txt,
+ So if we enter nbox.txt,
 
 00:10:27.240 --> 00:10:32.240
  it counts 1797 subject lines in mbox.
@@ -721,7 +721,7 @@ So if we enter mbox.txt,
  and we know that it might blow up,
 
 00:11:16.280 --> 00:11:19.000
- and so we have it in a try and accept block.
+and so we have it in a try except block.
 
 00:11:19.000 --> 00:11:23.380
  So here's how the code runs.

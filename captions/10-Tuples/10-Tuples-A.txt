@@ -5,17 +5,17 @@ You can assign, you know, make a tuple here, this is the constant syntax for a t
 and a whole bunch of functions that work with lists, work the same way with tuples. You can put a tuple at the end of an end statement into four, as you might expect, and then it iterates through the tuples.
 Tuples maintain order, so it prints out 1, 9, and 2. So literally this bit of code here could be identical, whether it was a list or a tuple. It really would do the exact same thing.
 The difference between tuples are that they are immutable. Once you create the tuple, you can only sort of assign a tuple, but you can't modify it. You can modify a list.
-So if we take a look at a list here, we make a list that's [9, 8, 7], and we say x[2] equals 6, well, that just means this 7 becomes a 6, and that's just natural, meaning we can reassign slots.
+So if we take a look at a list here, we make a list that's 9, 8, 7, and we say x[2] equals 6, well, that just means this 7 becomes a 6, and that's just natural, meaning we can reassign slots.
 We can delete things, we can insert things, we can mutate them, we can change them. So they're changeable, right? They're changeable.
-But if we try to do that same thing with a string, so we say y equals ("a", "b", "c"), and we know that this is position 0, 1, and 2, but if we try to say let's change the c to a d by saying y[2] equals "d", that is not allowed.
-It says it doesn't support item assignment, and this little bracket, you know, x[2], is what they call item assignment inside of Python.
+But if we try to do that same thing with a string, so we say y equals a, b, c, and we know that this is position 0, 1, and 2, but if we try to say let's change the c to a d by saying y[2] equals d, that is not allowed.
+It says it doesn't support item assignment, and this little bracket, you know, y[2], is what they call item assignment inside of Python.
 And so if we do the same thing then with a three element tuple, put that in z, and we try to change this slot to be a 0, it's going to blow up because it's the exact same thing.
 And that has to do with the fact that once this assignment is made, this is not modifiable.
 Now, it turns out that the reason it's not modifiable is for efficiency.
 They take up less storage, they are quicker to access, and they're really designed internally behind the scenes in ways we don't really need to understand.
 They're just more efficient than lists. If all you want to do is store a list and look at it and then throw it away, you probably should use a tuple instead.
 So there's a lot of things that you can do with lists that you also can't do with tuples, but they're really just a corollary of this notion of non-mutability.
-And so like you can sort a list, but you can't sort tuples. You can add a 5 to the end of [3, 2, 1], can't do that in a tuple, but you can in a list.
+And so like you can sort a list, but you can't sort tuples. You can add a 5 to the end of 3, 2, 1, can't do that in a tuple, but you can in a list.
 And flip the order, dot, dot, dot, dot, dot, dot. So anything that you can do to a list that modifies the list, not allowed for tuples.
 And so you can take a look at the kinds of things that are inside, the methods that are part of each list, append, count, extend, index, insert, pop.
 Some of these, many of these are modifying, and then count and index are the only ones that work for tuples.
@@ -27,7 +27,7 @@ And so we tend to use tuples in situations where we're going to make a temporary
 And we tend to use lists to build things up, et cetera, et cetera, et cetera.
 So the other thing that's interesting about tuples, and we've actually sort of seen this, is that you can put a tuple that includes variables on the left side of the assignment.
 And this takes a little getting used to, but it's really cool, and no other language that I know of does this.
-So if we say x, y, that's a two-tuple. Both have to be variables. You can't put constants on this side.
+So if we say x comma y, that's a two-tuple. Both have to be variables. You can't put constants on this side.
 You know, it's like saying x equals four, y equals Fred, right?
 So what happens is, is you can put a tuple on the far side of an assignment statement, and the four goes to x and the Fred goes to y.
 And you say, what's in y? Well, y is indeed Fred. And so this is like two assignment statements.
@@ -42,12 +42,12 @@ So here we make a little dictionary. We make an empty dictionary by constructing
 Stick it in D. So D is sort of like this place that can hold key value pairs.
 And we put csev, and there's a two in there, and chen1, and there's a four in there.
 So we have this, you know, associative mapping between csev and two, and chen1 and four, all stuff we know.
-And now we say, hey, we're going to loop through the key value pairs here, and we've seen this syntax before, k, v.
+And now we say, hey, we're going to loop through the key value pairs here, and we've seen this syntax before, k comma v.
 So this is a tuple. So you can think of this as each one of these things is going to get assigned into this tuple,
 which means the key ends up in k, and the first one's the key, and the second one's the value.
 I use the variable kv all the time in code that I write, just for my own sanity.
 So kv are going to iterate successively through the success of keys and values in that.
-So this is going to run twice, and k is going to be csev, two, and chen1, four.
+So this is going to run twice, and k is going to be csev two, and chen1 four.
 The order just happened to stay the same.
 And so if you say, what is in one of these things, you can actually take d.items(), the items method within that dictionary,
 and say, hey, give me back, give that to me back, and then print tups.

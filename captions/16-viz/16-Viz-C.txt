@@ -14,7 +14,7 @@ And so I've got something that can give you the data super fast and
 has no rate limit on a really good server.
 And it's cached all around the world using a technology called Cloudflare.
 So please, please, please, don't point this at gmane.org.
-Point this at the URL here, mvoxdrchuck.net, etc, etc.
+Point this at the URL here, py4e-data.dr-chuck.net, etc, etc.
 And then you can run this as fast as you like.
 Now, another thing to worry about is if you have a metered connection.
 So don't do this on a cell phone connection, cuz you'll pay thousands of dollars, perhaps.
@@ -31,7 +31,7 @@ This one is you'll see the process in action cuz it'll run for a while.
 Everything, the things will take a long time.
 So here's basically the flow of the data in this particular one.
 You are going to have the restartable spider that talks to the API.
-I unboxed drchuck.net, which has a scalable copy of all this information.
+I unboxed dr-chuck.net, which has a scalable copy of all this information.
 And again, it's going to do kind of a raw database, not a very clean database.
 It's sort of a mess.
 It's just enough columns to keep track of whether or

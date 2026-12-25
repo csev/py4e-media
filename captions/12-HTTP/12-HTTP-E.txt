@@ -1,22 +1,22 @@
 Okay, so now we're going to write a web browser again in Python, but it's going
 to even be shorter than what we did before. We did it in ten lines using
 sockets. Now we're going to do it in four lines with URLlib. So URLlib really is
-just because the idea of opening a connection, sending a GET request, sending
+just because the idea of opening a connection, sending a get request, sending
 the new line, retrieving the stuff, breaking the headers out, doing all this
 stuff. That's so common, why not put it in a library to save ourselves some effort?
 So here's how we do it. We're going to read it in, right? We're going to import
 this library, so it's not part of, we had to import sockets before, but we're going
 to import URLlib now. And so this is really quite simple. It's like elegantly
 simple. You say urllib, that's a library, that's a part of a library, a module
-within the library, and this is a function. So let's call urlopen, and then
+within the library, and this is a function. So let's call URLOpen, and then
 give it the URL. Now that's a string which it's going to encode automatically
-for us, so it's taking care of all kind of pretty things for us. It does the GET,
+for us, so it's taking care of all kind of pretty things for us. It does the get,
 it does the encode. Look back at that previous code. That's kind of what URLlib
 is doing for us, okay? Now what URLlib also does is it makes the connection,
-encodes the GET request, and then it actually retrieves, at this moment,
+encodes the get request, and then it actually retrieves, at this moment,
 it retrieves all the headers and keeps them for you for later. You can get the
 headers, but we're not going to see the headers. And it returns to you an object
-that looks pretty much like a file handle, because you can put this in a for loop
+that looks pretty much like a file handle, because you can put this in the for loop
 after the end. Now it's going to read, run that loop one time for every line of
 this file. And so the lines we're going to get back are bytes, and so we have to
 say decode. It doesn't do that for us automatically. We are going to have to
@@ -48,7 +48,7 @@ of pretty. So one of the things then we can do is read web pages. That was a tex
 file, but you can get HTML. And so here's how you read a web page. And it's the
 same kind of code. We open a, we open a URL. This one happens to have HTML in it,
 and we read through it, and out comes the HTML. Remember that the headers are there,
-but they've been eaten by urlopen for us. And now we could write a browser that
+but they've been eaten by URL open for us. And now we could write a browser that
 would parse these less than and greater than, and make links, etc., etc., etc. So
 if you can come up with ways to find these links, you could actually write a
 bit of code that would then have a loop that would go up and open a new one.

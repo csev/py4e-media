@@ -31,7 +31,7 @@ And you can see that's just very disorganized. And so part of the goal of a coll
  Another thing that you might imagine is, I bet we all have like a box or a drawer that has a bunch of computer cables in it, and I did too. And I used to just throw extra computer cables in, but I had so many extra computer cables, so I came up with a new trick.
 
 00:01:54.260 --> 00:02:10.260
-The new trick is to put all the cables of a certain type into the same bag. And then I would put a label on, and that's the key essence of key-value pairs. The key in this case is HDMI. The value is what's inside of it.
+ The new trick is to put all the cables of a certain type into the same bag. And then I would put a label on, and that's the key essence of key-value pairs. The key in this is HDMI. The value is what's inside of it.
 
 00:02:10.260 --> 00:02:30.260
  So I should be able to go into my junk drawer and say, "Hey, give me my HDMI cables." And I would get them back. Now Python's collection is very efficient at getting it back. So I say like, "Hey, get my firewire cables." And this would just come out, because this is my firewire bag, my bag of firewire cables.
@@ -40,7 +40,7 @@ The new trick is to put all the cables of a certain type into the same bag. And 
  That's how long I've been doing video, is I have a bag of firewire cables that I don't use very often.
 
 00:02:36.260 --> 00:02:57.260
-Now, the collection, whether it's a bookshelf or a drawer full of bags of cables that are marked, has a key-value pair, but it also then has an order. But the key thing is that in Python, unlike in the real world, the best way to look things up is by the tag or the key, not going all the way through them.
+ Now, the collection, whether it's a bookshelf or a drawer full of bags of cables that are marked, has a key value, but it also then has an order. But the key thing is that in Python, unlike in the real world, the best way to look things up is by the tag or the key, not going all the way through them.
 
 00:02:57.260 --> 00:03:20.260
  So dictionaries are Python's most powerful data collection, and they allow us to do fast database-like operations in Python. There are similar concepts in many different programming languages that you may or may not have heard of, like associative arrays, like Perl or PHP, properties, property maps or hash maps or tree maps in Java or property bags.
@@ -88,7 +88,7 @@ Now, the collection, whether it's a bookshelf or a drawer full of bags of cables
  And if we print cards afterwards, we see that the second value has moved from 3 to 5.
 
 00:06:44.260 --> 00:07:02.260
-Doing a similar kind of thing in dictionaries, we make a thing called cabinet, and we call the dictionary constructor, and we say cabinet sub summer equals 12. So just like in my drawer of cables, I had to pick a label before I threw it in.
+ Doing a similar kind of thing in dictionaries, we make a thing called cabinet, and we call the dictionary constructor, and we say cabinet subs summer equals 12. So just like in my drawer of cables, I had to pick a label before I threw it in.
 
 00:07:02.260 --> 00:07:15.260
  And so in this case, summer is the label and 12 is the value. Now they can be much larger than that. I'm using keys as strings and integers as values, because it's a very common use case, but they can be much more complex than that.
@@ -109,7 +109,7 @@ Doing a similar kind of thing in dictionaries, we make a thing called cabinet, a
  So you can kind of see this, right? The only real difference is how we index these things. If we look at them, they kind of accumulate values in order, but in dictionaries we're accumulating keys and values.
 
 00:08:28.260 --> 00:08:43.260
-And then the way we look things up is by key in dictionaries and by position in lists. And we can both look things up and we can change them in both dictionaries and lists.
+ And then the way we look things up is by key in dictionaries and by position in values. And we can both look things up and we can change them in both dictionaries and lists.
 
 00:08:43.260 --> 00:08:53.260
  Like anything, you've got to have a way to put a constant, because you want to say a set of key-value pairs, so it's really simple. The constant looks exactly like the printout.

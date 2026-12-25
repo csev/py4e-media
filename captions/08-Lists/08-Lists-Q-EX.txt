@@ -1,155 +1,155 @@
- So welcome to another Python for Everybody walkthrough.
- In this walkthrough we're going to go into Chapter 8 and we're going to take a look at an example from the textbook.
- So one of the things that's nice about the textbook is there's a little debugging section.
- Debugging is a skill on its own that we should look at and that's like,
- code is not perfect but we've got to figure out why it's broken and then slowly but surely fix it.
- So in this fourth example of debugging in Chapter 8,
- we have this situation where we're going to read and parse files
- and we're going to solve a problem of looking at the day of the week.
- So in this case we got a "from" from Steven Marquardt at UCT, ACZA, SAT, Jan 5th.
- And so it's a very common thing to read a line, split it into words and then index those words.
- And we can see that Saturday, or SAT, is the third word in the line which means you can use bracket to bracket on a list of the pieces.
- Sometimes I use the variable "pieces" when I split something I split it into pieces.
- In this case I'll split it into words.
- And so we have a simple solution to this.
- Let me grab this line and put it in as a comment, let's put it in a comment here.
- So I have a bad version of this, right?
- So we're going to run this and see what goes wrong.
- Okay, and so it looks simple enough.
- We're going to open mbox-short.txt, we're going to loop through all the lines, we're going to split them.
- And if the first word is not "from", so the first word would be "from", continue.
- Otherwise, we're going to print words of two, which is the third word.
- Okay, words of zero is the first word.
- So let's run this and see its fallacy.
- And so you see, now here's the thing, you look at this, let's make this a little taller.
- You look at this and you think, oh, I'm all blown up.
- But it turns out that, look at that, it printed SAT.
- So it did print Saturday, and then it blew up later.
- And so it's blowing up here in line seven, words of zero is not "from".
- Now, one of the first things I do when I'm debugging is I am going to put a print statement.
- Now I'll put a silly print statement and I'll run it.
- So look at this, here, SAT, here, here, here, here, here, here, here, here, blow up.
- So something is wrong here, okay?
- And so it's working.
- But like, wait a sec, what is the line?
- What line are we dealing with here?
- So we can see, like, all it tells me is that reading a bunch of stuff, not blowing up,
- and then it reads something and then it does blow up.
- So now we see each line, and it's working.
- It's working on the first line.
- Let's put a line counter on here, just for yucks.
- Count equals zero, we'll wipe all this stuff out.
- Count equals count plus one, we're going to put comma count.
- So let's run, let's clear it and run it again.
- Okay, so on line one, it's working in line two, and line one says Saturday, because it
- does start with from, right?
- But line two doesn't start with from.
- Line three doesn't start with from.
- On and on and on.
- But then we get to line 47.
- Well let's go take a look at line 47.
- What's weird about line 47?
- There you go, look at line 47.
- Line 47 is a blank line.
- So that, if we look, that's the first blank line we hit.
- So something about this code does not happy about what's going on here.
- And so we're going to print the words out now, because that's the list of words that
- we got back from split, okay?
- So instead of printing the text of the line out, we're going to print the words out.
- Let me clear it and run it again.
- So now, this is what we expected.
- A split will give us words from Stephen Marquardt, UCZA, Sat, Jan, 5.
- And so you see the word sub 0 is from, and the word sub 3 is sat, right?
- And so now you're getting these other things parsed.
- And because we're just continuing every time it's not from, including by the way, from
- colon is not from.
- But now we get no words, okay?
- So the place where we're blowing up is here on line 10.
- So it turns out you cannot ask for words sub 0 if there are no words.
- So the thing we do is we do what's called a guardian, because, wait, that's dangerous.
- What are the conditions in which word sub 0 is going to blow up?
- Call this a guardian pattern.
- If len words less than 1, continue.
- So that means that before we check word sub 0,
- if the word's length is less than 1, we'll continue.
- So let's clear our shell output and then run it.
- So now it ran a bunch, and the way this works is that the output is limited.
- So let's go up to the top and take a look.
- So line 1, we get it.
- Line 2, let's see, line 47, and it just blows right by line 47, okay?
- And so then it works.
- So let's comment this debug print out and then run it again.
- Now let's clear it and then run it again.
- So this in-browser system limits the lines to about 100,000 characters and truncates it.
- But now it's working, right?
- And so you see it makes it all the way through the file and away we go.
- Now, just take a quick static look at this and ask yourself,
- is there any other dangerous condition?
- We didn't experience the dangerous condition, okay?
- But I can introduce something into this file that's going to mess it up.
- And so remember, so these two lines, we have protected line 12.
- But we also need to protect line 13.
- I'll pause just for a second if you want to pause it and
- think what else needs protecting.
- And then you would also think what kind of line would mess it up.
- And so I will tell you.
- So the problem is, is if the word, length of words is less than one,
- but we could have one word and then the third word doesn't exist.
- So I can blow this up by introducing a bad line.
- I'll just introduce it here.
- I'm going to say from, Yada.
- And so it's going to split it, it's going to get two words.
- And it is going to not get the third word cuz I don't have a Saturday here.
- So now let's clear this and run it and it's going to blow up pretty fast.
- It'd be good to say it was on a certain line, but
- I can tell you that this was on line six, from Yada.
- And so it made it past the first guardian, length of words less than one.
- Word sub zero worked.
- But because word sub zero was from in this particular case, I picked from.
- If I just change this to Bob, And then I run it again, it works.
- But when I make this specifically be from, and
- this is the kind of thing that leads to security holes in systems, right?
- Cuz you didn't think it all the way through.
- But what's nice, and actually if you use AI as good at thinking through these
- guardians, you say like word sub two.
- Well, we could say we need at least three words, so if it's less than three, continue.
- So now let's run this one, it's going to work, right?
- So it does work.
- And now what's happening is this one here from Yada is being skipped, right?
- Now if there are three words and
- I run it again, then we're going to see that and we're going to see the date.
- Clear it, run, there we go.
- Well, let me show you another thing we can do here.
- Paging means to pause, so we'll run it.
- So we can see that it says Saturday, ZZZ, then Friday, Friday, Friday, Friday, Friday.
- And I'll just type Q here to get out of it, okay?
- So that's better, okay?
- And so that is a way to protect, let me move this down a little bit.
- That is a way to protect this fact that we're about to use a sub two.
- So we better make sure that the words are less than three.
- Now another way to do this is to combine these with an or, okay?
- So I'm going to take this if statement, if len words is less than three.
- We can put it on the second if statement and then, oops, what's going on here?
- I need to quit out of this, there we go.
- If len words is less than three or.
- Or, then I can delete this.
- So now I have if len words is less than three or
- words sub zero is not equal to from, I'm doing this in an order.
- Because the way the or resolves is if len words less than three is true,
- it doesn't evaluate the second half.
- This is a very precise definition of the Python language.
- So words less than three is evaluated.
- And if len words less than three is false, then the second part is evaluated, okay?
- But words less than three means it's true and it doesn't even check the second one.
- So that is collapsing a guardian pattern into one if.
- I'm going to turn off paging, I'm going to write clear, and I'm going to run it.
- And so it works.
- And my little introduced weird line that I added from yada zzz that is working.
- And I'll just take that line out so I have my file back the way it was.
- So now I can clear it, and I can run it again, and it gives me the correct out.
- So I hope that you found this little section from the debugging and
- how debugging happens.
- So I cover this in the book, but I want you to see it happen live in front of you.
- So you see how debugging is an iterative process that goes round and round.
- So again, I hope you found this Python for everybody debugging walkthrough helpful.
- Cheers.
+So welcome to another Python for Everybody walkthrough.
+In this walkthrough we're going to go into Chapter 8 and we're going to take a look at an example from the textbook.
+So one of the things that's nice about the textbook is there's a little debugging section.
+Debugging is a skill on its own that we should look at and that's like,
+code is not perfect but we've got to figure out why it's broken and then slowly but surely fix it.
+So in this fourth example of debugging in Chapter 8,
+we have this situation where we're going to read and parse files
+and we're going to solve a problem of looking at the day of the week.
+So in this case we got a "from" from Steven Marquardt at UCT, ACZA, SAT, Jan 5th.
+And so it's a very common thing to read a line, split it into words and then index those words.
+And we can see that Saturday, or SAT, is the third word in the line which means you can use bracket to bracket on a list of the pieces.
+Sometimes I use the variable "pieces" when I split something I split it into pieces.
+In this case I'll split it into words.
+And so we have a simple solution to this.
+Let me grab this line and put it in as a comment, let's put it in a comment here.
+So I have a bad version of this, right?
+So we're going to run this and see what goes wrong.
+Okay, and so it looks simple enough.
+We're going to open mbox-short.txt, we're going to loop through all the lines, we're going to split them.
+And if the first word is not "from", so the first word would be "from", continue.
+Otherwise, we're going to print words of two, which is the third word.
+Okay, words of zero is the first word.
+So let's run this and see its fallacy.
+And so you see, now here's the thing, you look at this, let's make this a little taller.
+You look at this and you think, oh, I'm all blown up.
+But it turns out that, look at that, it printed SAT.
+So it did print Saturday, and then it blew up later.
+And so it's blowing up here in line seven, words of zero is not "from".
+Now, one of the first things I do when I'm debugging is I am going to put a print statement.
+Now I'll put a silly print statement and I'll run it.
+So look at this, here, SAT, here, here, here, here, here, here, here, here, blow up.
+So something is wrong here, okay?
+And so it's working.
+But like, wait a sec, what is the line?
+What line are we dealing with here?
+So we can see, like, all it tells me is that reading a bunch of stuff, not blowing up,
+and then it reads something and then it does blow up.
+So now we see each line, and it's working.
+It's working on the first line.
+Let's put a line counter on here, just for yucks.
+Count equals zero, we'll wipe all this stuff out.
+Count equals count plus one, we're going to put comma count.
+So let's run, let's clear it and run it again.
+Okay, so on line one, it's working in line two, and line one says Saturday, because it
+does start with from, right?
+But line two doesn't start with from.
+Line three doesn't start with from.
+On and on and on.
+But then we get to line 47.
+Well let's go take a look at line 47.
+What's weird about line 47?
+There you go, look at line 47.
+Line 47 is a blank line.
+So that, if we look, that's the first blank line we hit.
+So something about this code does not happy about what's going on here.
+And so we're going to print the words out now, because that's the list of words that
+we got back from split, okay?
+So instead of printing the text of the line out, we're going to print the words out.
+Let me clear it and run it again.
+So now, this is what we expected.
+A split will give us words from Stephen Marquardt, UCZA, Sat, Jan, 5.
+And so you see the word sub 0 is from, and the word sub 3 is sat, right?
+And so now you're getting these other things parsed.
+And because we're just continuing every time it's not from, including by the way, from
+colon is not from.
+But now we get no words, okay?
+So the place where we're blowing up is here on line 10.
+So it turns out you cannot ask for words sub 0 if there are no words.
+So the thing we do is we do what's called a guardian, because, wait, that's dangerous.
+What are the conditions in which word sub 0 is going to blow up?
+Call this a guardian pattern.
+If len words less than 1, continue.
+So that means that before we check word sub 0,
+if the word's length is less than 1, we'll continue.
+So let's clear our shell output and then run it.
+So now it ran a bunch, and the way this works is that the output is limited.
+So let's go up to the top and take a look.
+So line 1, we get it.
+Line 2, let's see, line 47, and it just blows right by line 47, okay?
+And so then it works.
+So let's comment this debug print out and then run it again.
+Now let's clear it and then run it again.
+So this in-browser system limits the lines to about 100,000 characters and truncates it.
+But now it's working, right?
+And so you see it makes it all the way through the file and away we go.
+Now, just take a quick static look at this and ask yourself,
+is there any other dangerous condition?
+We didn't experience the dangerous condition, okay?
+But I can introduce something into this file that's going to mess it up.
+And so remember, so these two lines, we have protected line 12.
+But we also need to protect line 13.
+I'll pause just for a second if you want to pause it and
+think what else needs protecting.
+And then you would also think what kind of line would mess it up.
+And so I will tell you.
+So the problem is, is if the word, length of words is less than one,
+but we could have one word and then the third word doesn't exist.
+So I can blow this up by introducing a bad line.
+I'll just introduce it here.
+I'm going to say from, Yada.
+And so it's going to split it, it's going to get two words.
+And it is going to not get the third word cuz I don't have a Saturday here.
+So now let's clear this and run it and it's going to blow up pretty fast.
+It'd be good to say it was on a certain line, but
+I can tell you that this was on line six, from Yada.
+And so it made it past the first guardian, length of words less than one.
+Word sub zero worked.
+But because word sub zero was from in this particular case, I picked from.
+If I just change this to Bob, And then I run it again, it works.
+But when I make this specifically be from, and
+this is the kind of thing that leads to security holes in systems, right?
+Cuz you didn't think it all the way through.
+But what's nice, and actually if you use AI as good at thinking through these
+guardians, you say like word sub two.
+Well, we could say we need at least three words, so if it's less than three, continue.
+So now let's run this one, it's going to work, right?
+So it does work.
+And now what's happening is this one here from Yada is being skipped, right?
+Now if there are three words and
+I run it again, then we're going to see that and we're going to see the date.
+Clear it, run, there we go.
+Well, let me show you another thing we can do here.
+Paging means to pause, so we'll run it.
+So we can see that it says Saturday, ZZZ, then Friday, Friday, Friday, Friday, Friday.
+And I'll just type Q here to get out of it, okay?
+So that's better, okay?
+And so that is a way to protect, let me move this down a little bit.
+That is a way to protect this fact that we're about to use a sub two.
+So we better make sure that the words are less than three.
+Now another way to do this is to combine these with an or, okay?
+So I'm going to take this if statement, if len words is less than three.
+We can put it on the second if statement and then, oops, what's going on here?
+I need to quit out of this, there we go.
+If len words is less than three or.
+Or, then I can delete this.
+So now I have if len words is less than three or
+words sub zero is not equal to from, I'm doing this in an order.
+Because the way the or resolves is if len words less than three is true,
+it doesn't evaluate the second half.
+This is a very precise definition of the Python language.
+So words less than three is evaluated.
+And if len words less than three is false, then the second part is evaluated, okay?
+But words less than three means it's true and it doesn't even check the second one.
+So that is collapsing a guardian pattern into one if.
+I'm going to turn off paging, I'm going to write clear, and I'm going to run it.
+And so it works.
+And my little introduced weird line that I added from yada zzz that is working.
+And I'll just take that line out so I have my file back the way it was.
+So now I can clear it, and I can run it again, and it gives me the correct out.
+So I hope that you found this little section from the debugging and
+how debugging happens.
+So I cover this in the book, but I want you to see it happen live in front of you.
+So you see how debugging is an iterative process that goes round and round.
+So again, I hope you found this Python for everybody debugging walkthrough helpful.
+Cheers.

@@ -52,7 +52,7 @@ WEBVTT
  in Python called Element Tree,
 
 00:00:54.280 --> 00:00:57.740
-and when we say import xml.etree.ElementTree as ET,
+and when we say import xml.etree.ElementTree, Element Tree,
 
 00:00:57.740 --> 00:00:59.780
 as ET, this as ET gives us
@@ -148,7 +148,7 @@ and tree has no longer got less than and greater than in it,
  within objects within objects.
 
 00:02:17.220 --> 00:02:23.020
-So tree.find('name') says I would like to find the tag name,
+So tree.find.name says I would like to find the tag name,
 
 00:02:23.020 --> 00:02:25.300
  and that's what this bit is right here,
@@ -160,7 +160,7 @@ and then .text is going within that
  and grabbing that text, okay?
 
 00:02:30.860 --> 00:02:33.740
-And if we say tree.find('email'),
+And if we say tree.find.email,
 
 00:02:33.740 --> 00:02:36.220
  then that's going to give us this,
@@ -184,7 +184,7 @@ now that it's fixed, python3 XML1.py,
  it will pull in and get the name and the attribute,
 
 00:02:56.180 --> 00:02:58.220
-so it pulled the Chuck out,
+ so it pulled the chuck out,
 
 00:02:58.220 --> 00:02:59.540
  and so you get this object,
@@ -301,7 +301,7 @@ so it pulled the Chuck out,
  So running this is not too exciting,
 
 00:04:53.080 --> 00:04:56.080
-Python 3 XML2.py.
+ Python 3, XML2.py.
 
 00:04:56.080 --> 00:04:59.420
  You see that there are two users

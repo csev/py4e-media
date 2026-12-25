@@ -52,7 +52,7 @@
 
 14
 00:01:00,000 --> 00:01:03,000
-x is 5, ask a question. Is it less than 10 or not?
+ x is 5, ask a question. Is it 10 or not?
 
 15
 00:01:03,000 --> 00:01:08,000
@@ -272,7 +272,7 @@ you can kind of pull it up right on the same line after the "if."
 
 69
 00:04:42,000 --> 00:04:48,000
-Those don't run right there, okay, because x is not equal to 6, okay?
+ Those don't run right there, okay, because x is not equal 6, okay?
 
 70
 00:04:48,000 --> 00:04:53,000
@@ -552,7 +552,7 @@ Those don't run right there, okay, because x is not equal to 6, okay?
 
 139
 00:09:14,000 --> 00:09:17,000
-but there is no path where we somehow go both through both of them.
+ but there is no path where we somehow go boot through both of them.
 
 140
 00:09:17,000 --> 00:09:19,000

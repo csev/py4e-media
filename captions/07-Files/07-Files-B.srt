@@ -96,7 +96,7 @@ And we're going to use the definite loop, the for loop, to do this.
 
 25
 00:02:08,800 --> 00:02:15,000
-But all I'm going to do is add count = count + 1, and so that's just, like from counters, that's just how you detect.
+ But all I'm going to do is add count equals count plus one, and so that's just, like from counters, that's just how you detect.
 
 26
 00:02:15,000 --> 00:02:17,240
@@ -108,7 +108,7 @@ But all I'm going to do is add count = count + 1, and so that's just, like from 
 
 28
 00:02:20,440 --> 00:02:25,920
-And then when the line is done, however many times it has to go, out it comes, and we print out line count = count.
+ And then when the line is done, however many times it has to go, out it comes, and we print out line count equals count.
 
 29
 00:02:25,920 --> 00:02:34,760
@@ -560,7 +560,7 @@ And then when the line is done, however many times it has to go, out it comes, a
 
 141
 00:07:27,440 --> 00:07:29,140
-we say line = line.rstrip,
+ we say line equals line rstrip,
 
 142
 00:07:29,140 --> 00:07:31,660
@@ -808,7 +808,7 @@ we say line = line.rstrip,
 
 203
 00:09:40,920 --> 00:09:45,600
-that have the string uct.ac.za in them.
+ that have the string uctacza in them.
 
 204
 00:09:45,600 --> 00:09:47,720
@@ -884,7 +884,7 @@ that have the string uct.ac.za in them.
 
 222
 00:10:25,520 --> 00:10:27,240
-So if we enter mbox.txt,
+ So if we enter nbox.txt,
 
 223
 00:10:27,240 --> 00:10:32,240
@@ -960,7 +960,7 @@ So if we enter mbox.txt,
 
 241
 00:11:16,280 --> 00:11:19,000
- and so we have it in a try and accept block.
+and so we have it in a try except block.
 
 242
 00:11:19,000 --> 00:11:23,380

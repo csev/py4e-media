@@ -145,7 +145,7 @@ from bs4 import BeautifulSoup,
  So from the previous example,
 
 00:02:09.920 --> 00:02:11.960
-we're going to use urllib, of course.
+ we're going to use url_lib, of course.
 
 00:02:11.960 --> 00:02:13.960
  And then we're going to pull in the Beautiful Soup,
@@ -250,7 +250,7 @@ we're going to use urllib, of course.
  So HTML is like very, very flexible.
 
 00:03:48.280 --> 00:03:50.600
-drchuck.com/page1.html.
+ Drchuck.com/page1html.
 
 00:03:50.600 --> 00:03:56.280
  And so if we take a look at the source of this,

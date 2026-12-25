@@ -1,4 +1,4 @@
-Hello and welcome to chapter seven.
+- Hello and welcome to chapter seven.
 This is the chapter where it all really starts to pay off.
 We have been learning bits and pieces
 and doing little two lines, three lines, four lines of code

@@ -9,14 +9,14 @@ So, but the interesting thing is that Python
 is pre-installed in most modern versions of the Macintosh.
 So I'm going to run the terminal.
 So I just hit the Open Tool, and I'm going to start the terminal program.
-Now, I always keep the terminal program in my doc 'cause I use it so much.
+Now, I always keep the terminal program in my doc cuz I use it so much.
 I'll make it a little bigger here.
 And so the first thing to do is to figure out which Python versions of Python 3 you
-have, so the quickest way to do this is type Python 3.
+have, so the quickest way to do this is type python3.
 Oops, and then press the Tab key.
 And the fact that it's spaced over means that there is a Python 3 application on
 our system.
-And so, print("hello world").
+And so, print hello world.
 This is the, the chevron prompt is,
 it says we're in the Python interpreter.
 To get out of that, you type quit.
@@ -61,14 +61,14 @@ And this new Python may or may not be showing up in the path.
 So I am going to quit the terminal and I'm going to start a new terminal.
 So I start a new port and that just re-checks to see what the anything we've
 installed recently, make sure it's in the path.
-And if you recall before I did this Python, I typed Python 3 and then the Tab key.
+And if you recall before I did this Python, I typed python3 and then the Tab key.
 Now you see that there's a couple of versions.
-You see the original Python 3, which if we ran that, Python 3 -- version.
+You see the original Python 3, which if we ran that, python3 --version.
 You would see, that Python is 3.14.
 And so you can always add the version.
 If you have multiple, oops.
-If you have multiple ones, you can type Python 3.14, oops.
-0.14 -- version.
+If you have multiple ones, you can type python3.14, oops.
+0.14 --version.
 It'll be the same thing because we only have one version and it's Python 3.14.
 So we have a good version of Python now and away we go.
 So the next thing we're going to want to do is install a programmer editor.
@@ -100,7 +100,7 @@ Because if you have nothing, I think Thonny is the right thing to do.
 So we're going to download it, boop, download this.
 It's not very big, and now I'm going to install it.
 Continue, continue, continue, install for all users.
-Okay, I am going to enter the password off screen.
+Okay, I am going to enter the password offline, I mean off the screen.
 Okay, so we're now done.
 Now if you move the installer to the trash, so I'm going to,
 I think I'm done with this for now, I'll make it a little smaller.
@@ -141,7 +141,7 @@ CD stands for change directory, change py4e.
 I can say, which directory am I in?
 It's print working directory, which is my home folder plus desktop plus py4e.
 And then there's first.py.
-Now, if you remember, we did Python 3 is in your path, so you can type Python 3.
+Now, if you remember, we did python3 is in your path, so you can type python3.
 And then you give it the file name, first.py, and it runs, okay?
 And so that is editing and
 running your first Python programmer using Thonny and the terminal.

@@ -1,4 +1,4 @@
-Hello, and welcome to our chapter on databases.
+- Hello, and welcome to our chapter on databases.
 We're going to learn a lot in this chapter,
 learn a whole new programming language, SQL,
 and learn how to use that.

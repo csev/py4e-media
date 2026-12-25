@@ -271,7 +271,7 @@ And so this insert or ignore is a super powerful mechanism, I use it all the tim
  And then we are going to get back the ID.
 
 00:05:49.120 --> 00:05:52.600
-So this is the logical key and this is the primary key.
+ And so this is the logical key and this is the primary key.
 
 00:05:52.600 --> 00:05:57.000
  And that primary key is going to be auto constructed for us.
