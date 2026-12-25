@@ -1,4 +1,4 @@
-# PY4E Whisper replacements
+# PY4E caption replacements
 # Format: incorrect => correct
 # Ordered from most specific / longest phrases to least specific.
 # Apply top-to-bottom. Rules are intentionally conservative.
