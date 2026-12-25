@@ -1,3 +1,205 @@
+# High-priority Whisper vocabulary; the prompt is truncated in this order.
+Tsugi
+Thonny
+Gmane
+gmane.py
+Geoapify
+OpenStreetMap
+BeautifulSoup
+urllib
+urllib.request
+urlopen
+sqlite3
+mbox-short.txt
+X-DSPAM-Confidence
+X-DSPAM-Result
+fhand
+ipos
+PartyAnimal
+FootballFan
+__init__
+re.findall
+re.search
+minOccurs
+maxOccurs
+ElementTree
+sprank.py
+spreset.py
+conn.commit
+shell.py4e.com
+Parsons problem
+Pyodide
+WebAssembly
+
+# Additional vocabulary for Whisper and Ollama
+data.pr4e.org
+Python Shell
+PythonShell
+Tsugi.org
+LTI
+Learning Tools Interoperability
+Coursera
+Udemy
+Visual Studio Code
+VS Code
+Atom
+Notepad++
+jEdit
+TextEdit
+macOS
+python3 --version
+ls -l
+cd
+pwd
+first.py
+hello.py
+ex04.py
+ex_0501.py
+ratestr
+hrstr
+hrsstr
+atpos
+sppos
+spos
+epos
+fname
+fh
+greet
+counts
+largest
+NoneType
+__del__
+dir()
+items()
+dict_keys
+dict_values
+dict_items
+str()
+repr()
+findall
+startswith()
+lstrip()
+rstrip()
+split()
+sort()
+sorted()
+strip()
+readline()
+urlparse
+urljoin
+urllib.parse
+urllib.parse.urlencode
+urllib.request.urlopen
+urllib.error
+mysock
+send()
+recv()
+socket1.py
+socket2.py
+urllib1.py
+urllib2.py
+urllinks.py
+bs4.zip
+HTMLParser
+get()
+href
+ssl.create_default_context
+ssl.CERT_NONE
+ctx.check_hostname
+ctx.verify_mode
+data.py4e.org
+www.py4e.org
+dr-chuck.com
+www.dr-chuck.com
+www.drchuck.com
+mbox.txt
+romeo.txt
+romeo-full.txt
+clown.txt
+X-DSPAM
+X-Sieve
+X-DSPAM-Probability
+X-DSPAM-Processed
+X-Authentication-Warning
+ET.findall
+ET.fromstring
+tree.find
+tree.findall
+xml1.py
+xml2.py
+xml3.py
+xs:schema
+xs:element
+xs:complexType
+xs:simpleType
+xs:positiveInteger
+xs:string
+xs:sequence
+json1.py
+json2.py
+json.loads
+json.dumps
+opengeo.py
+opengeo.zip
+geodata.sqlite
+geoload.py
+geodump.py
+where.data
+where.html
+where.js
+PageRank
+pagerank.zip
+spider.py
+spider.sqlite
+spider.sqlite-journal
+spider.js
+spjson.py
+spdump.py
+sprank
+spreset
+force.js
+force.html
+gmane.org
+gmane.zip
+gmodel.py
+gbasic.py
+gline.py
+gline.htm
+gline.js
+gword.py
+gword.htm
+gword.js
+gyear.py
+content.sqlite
+content.sqlite-journal
+index.sqlite
+mapping.sqlite
+zlib
+D3.js
+DB Browser for SQLite
+sqlite3.connect
+conn.cursor
+cur.execute
+cur.fetchone
+cur.fetchall
+cur.close
+emaildb.py
+emaildb.sqlite
+tracks.csv
+tracks.py
+trackdb.sqlite
+roster.py
+rosterdb.sqlite
+roster_data_sample.json
+INSERT OR IGNORE
+INSERT OR REPLACE
+DROP TABLE IF EXISTS
+CREATE TABLE IF NOT EXISTS
+SELECT DISTINCT
+COUNT(*)
+ON DELETE CASCADE
+DESC
+ASC
 Python for Everybody
 PY4E
 Dr. Chuck
@@ -110,14 +312,11 @@ hash table
 HashMap
 get method
 items method
-dict_items
 tuple
 tuple assignment
 lexicographic order
 regular expression
 regex
-re.search
-re.findall
 greedy matching
 non-greedy matching
 wildcard character
@@ -125,8 +324,6 @@ character set
 escape character
 caret character
 dollar sign
-X-DSPAM-Confidence
-X-DSPAM-Result
 HTTP
 HTTPS
 Hypertext Transfer Protocol
@@ -153,10 +350,6 @@ URI
 HTML
 Hypertext Markup Language
 anchor tag
-href
-urllib
-urllib.request
-BeautifulSoup
 bs4
 web scraping
 web crawler
@@ -168,11 +361,7 @@ XML schema
 XSD
 W3C
 complexType
-minOccurs
-maxOccurs
-ElementTree
 xml.etree.ElementTree
-ET.fromstring
 JSON
 JavaScript Object Notation
 serialize
@@ -185,7 +374,6 @@ REST
 RESTful
 OAuth
 Google Maps API
-OpenStreetMap
 object-oriented programming
 class
 object
@@ -195,9 +383,6 @@ attribute
 constructor
 inheritance
 encapsulation
-PartyAnimal
-FootballFan
-__init__
 self
 SQL
 Structured Query Language
@@ -244,9 +429,7 @@ user_id
 course_id
 geocoding
 data visualization
-D3.js
 JavaScript visualization
 www.py4e.com
-data.pr4e.org
 py4e-data.dr-chuck.net
 Ann Arbor
