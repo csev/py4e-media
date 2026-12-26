@@ -23,6 +23,9 @@
 *.download
 *.crdownload
 
+# Disposable Kaltura upload clones
+kaltura-upload/
+
 # Whisper scratch and Finder metadata
 .whisper-tmp/
 *.log

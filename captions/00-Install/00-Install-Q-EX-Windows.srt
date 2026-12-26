@@ -1,187 +1,416 @@
 1
-00:00:00,000 --> 00:00:05,340
- Hello and welcome to an installation video for Python for Everybody. Today
+00:00:00,000 --> 00:00:05,190
+Hello and welcome to an installation
+video for Python for Everybody.
 
 2
-00:00:05,340 --> 00:00:12,140
- we're going to do installing Python on Windows, okay? So, I'm going to start by
+00:00:05,190 --> 00:00:05,340
+Today
 
 3
-00:00:12,140 --> 00:00:16,980
-downloading the Python from python.org. So, I'm going to go ahead and click this.
+00:00:05,340 --> 00:00:11,860
+we're going to do installing Python
+on Windows, okay? So I'm going to
 
 4
-00:00:16,980 --> 00:00:24,460
- I'm going to download the Python 3.14 and I go down here and I install the Python
+00:00:11,860 --> 00:00:12,140
+start by
 
 5
-00:00:24,460 --> 00:00:34,460
-installer. Download installer. So, this is going to... this isn't actual Python,
+00:00:12,140 --> 00:00:16,260
+downloading the Python from python.org.
+So I'm going to go ahead and
 
 6
-00:00:34,460 --> 00:00:44,780
- I'm guessing. This is just going to be, okay, install Python. Networks are fast,
+00:00:16,260 --> 00:00:16,980
+click this.
 
 7
-00:00:44,780 --> 00:00:56,460
- fast, fast, fast these days. Okay. So, we're just going to say "yes" here. I'm going to say
+00:00:16,980 --> 00:00:23,860
+I'm going to download the Python
+3.14 and I go down here and I install
 
 8
-00:00:56,460 --> 00:01:08,980
- "yes" here. We're going to say "yes" here. I'm going to say "yes" here. So, it looks like it's
+00:00:23,860 --> 00:00:24,460
+the Python
 
 9
-00:01:08,980 --> 00:01:26,980
- installing Python 3.14. I'm not going to view the L9 help for now. So, now we're
+00:00:24,460 --> 00:00:34,620
+install manager. Download installer.
+So this is an actual Python, I'm
 
 10
-00:01:26,980 --> 00:01:35,900
- going to open the terminal or command line or shell. So, we have Python. We run
+00:00:34,620 --> 00:00:44,210
+guessing. This is just going to be,
+okay, install Python. Networks are
 
 11
-00:01:35,900 --> 00:01:42,860
- it with Python. Hit CTRL+C or type "quit" to get out of it. So, the next thing we're
+00:00:44,210 --> 00:00:45,460
+fast, fast,
 
 12
-00:01:42,860 --> 00:01:47,260
- going to do is need a text editor. So, there's a couple different ones that I
+00:00:45,460 --> 00:00:56,020
+fast, fast these days. Okay, so
+we're just going to say yes here. I'm
 
 13
-00:01:47,260 --> 00:01:51,720
- sort of recommend. Phoenix, I find it a little complex, but Phoenix is a good
+00:00:56,020 --> 00:00:56,420
+going to say
 
 14
-00:01:51,720 --> 00:01:57,700
- free one. You can say, you know, "free programmer editor" if Phoenix doesn't
+00:00:56,420 --> 00:01:07,900
+yes here. We're going to say yes here.
+I'm going to say yes here. So it
 
 15
-00:01:57,700 --> 00:02:03,140
- seem to suit your needs. Visual Studio, Visual Studio Code, this is free from
+00:01:07,900 --> 00:01:08,940
+looks like it's
 
 16
-00:02:03,140 --> 00:02:06,980
- Microsoft and a lot of people love it. And, if you're going to be a sophisticated
+00:01:08,940 --> 00:01:26,700
+installing Python 3.14. I'm not
+going to view the L9 help for now. So
 
 17
-00:02:06,980 --> 00:02:12,160
- programmer, this is a great one to use. I use it myself. I'm going to go and the
+00:01:26,700 --> 00:01:26,980
+now we're
 
 18
-00:02:12,160 --> 00:02:20,100
- simplest free version of this Thonny. It's open source. It's free. And so, I'm
+00:01:26,980 --> 00:01:35,740
+going to open the terminal or command
+line or shell. So we have Python.
 
 19
-00:02:20,100 --> 00:02:27,140
- going to download that right now. Okay. So, that actually includes a
+00:01:35,740 --> 00:01:35,900
+We run
 
 20
-00:02:27,140 --> 00:02:35,300
- Python on its own. So, let's go ahead and open this from the downloads. Install for
+00:01:35,900 --> 00:01:42,680
+it with Python. Hit Ctrl C or type
+quit to get out of it. So the next
 
 21
-00:02:35,300 --> 00:02:45,700
- me. Next. Next. Next. Create it from the start menu. Thonny. Yeah. We'll create
+00:01:42,680 --> 00:01:42,860
+thing we're
 
 22
-00:02:45,700 --> 00:03:04,060
- a desktop icon also. There we go. Install. So, this was built in Estonia. Okay. Let's
+00:01:42,860 --> 00:01:46,820
+going to do is need a text editor.
+So there's a couple different ones
 
 23
-00:03:04,060 --> 00:03:15,620
- go to my start menu. And we got Thonny. So, I'm going to start it. Pick my language.
+00:01:46,820 --> 00:01:47,260
+that I
 
 24
-00:03:16,020 --> 00:03:33,300
- Okay. So, here we have it. And so, I am going to create the classic print, and
+00:01:47,260 --> 00:01:51,410
+sort of recommend. Phoenix, I find
+it a little complex, but Phoenix is
 
 25
-00:03:33,300 --> 00:03:46,100
- I'm going to save it. And I'm going to save it in my desktop. I am going to make
+00:01:51,410 --> 00:01:51,720
+a good
 
 26
-00:03:46,100 --> 00:03:57,380
- a new folder. No. There might be an easier way. I'm going to call this PY4E in my
+00:01:51,720 --> 00:01:57,380
+free one. You can say, you know,
+free programmer editor if Phoenix
 
 27
-00:03:57,380 --> 00:04:03,700
- folder. So, whenever you are using, and now I'm going to change the theme of my
+00:01:57,380 --> 00:01:57,860
+doesn't seem
 
 28
-00:04:03,700 --> 00:04:14,020
- file called hello.py. Okay. Now, I can run this. And you'll see it's got this
+00:01:57,860 --> 00:02:02,900
+to suit your needs. Visual Studio,
+Visual Studio Code, this is free
 
 29
-00:04:14,020 --> 00:04:17,860
- little running thing. It's got Python built right in, which is really cool. It
+00:02:02,900 --> 00:02:03,700
+from Microsoft
 
 30
-00:04:17,860 --> 00:04:24,100
- can run it. And so, it said hello world. I'm going to show you a different way to
+00:02:03,700 --> 00:02:06,940
+and a lot of people love it. And if
+you're going to be a sophisticated
 
 31
-00:04:24,100 --> 00:04:29,700
- run it. I'm going to open my terminal. So, this is my home directory. If you look,
+00:02:06,940 --> 00:02:11,510
+programmer, this is a great one to
+use. I use it myself. I'm going to
 
 32
-00:04:29,700 --> 00:04:35,540
- I saved this onto my OneDrive personal. So, I'm going to go into that folder in
+00:02:11,510 --> 00:02:12,120
+go the
 
 33
-00:04:35,540 --> 00:04:40,500
- the browser. So, I'm going to say CD OneDrive. You may be going to your desktop
+00:02:12,120 --> 00:02:19,740
+simplest free version of this Thonny.
+It's open source. It's free. And
 
 34
-00:04:40,500 --> 00:04:47,140
- and do a dir. See what I got. CD desktop. It's an important part of always in
+00:02:19,740 --> 00:02:20,140
+so I'm going
 
 35
-00:04:47,140 --> 00:04:56,180
- computers is to know where you're at. And in Windows, you say CD and it tells you
+00:02:20,140 --> 00:02:27,760
+to download that right now. Okay, so
+that actually includes a Python on
 
 36
-00:04:56,180 --> 00:05:00,020
-where you're at. And I'm going to go into the PY4E folder, which is the folder that
+00:02:27,760 --> 00:02:28,820
+its own. So
 
 37
-00:05:00,020 --> 00:05:06,740
- I made. And I'm going to do a dir. There's hello.py. Now, to run that, sometimes
+00:02:28,820 --> 00:02:37,820
+let's go ahead and open this from
+the downloads. Install for me. Next.
 
 38
-00:05:06,740 --> 00:05:10,260
- later in the course, we'll have text files, et cetera, in the same folders. And
+00:02:37,820 --> 00:02:39,500
+Next.
 
 39
-00:05:10,260 --> 00:05:14,740
- it's important to know how to navigate into a folder and run your code. And then
+00:02:39,500 --> 00:02:46,100
+Next. Create it from the start menu.
+Thonny, yep. We'll create a desktop
 
 40
-00:05:14,740 --> 00:05:24,900
-you type the command python hello.py and it runs there. And with Thonny, you can also
+00:02:46,100 --> 00:02:47,660
+icon also. There
 
 41
-00:05:24,900 --> 00:05:30,340
- just run it and it runs as well. And so, for simple things, you can just run it
+00:02:47,660 --> 00:02:59,540
+we go. Install. So this,
+this was built in Estonia.
 
 42
-00:05:30,340 --> 00:05:33,700
- this way. If you were using a different text editor, there would be different
+00:02:59,540 --> 00:03:09,490
+Okay. Let's go to my start menu.
+And we got Thonny. So I'm going to
 
 43
-00:05:33,700 --> 00:05:38,420
- ways of running it. But when in doubt, you can always go into the PowerShell,
+00:03:09,490 --> 00:03:13,340
+start it. Pick my
 
 44
-00:05:38,420 --> 00:05:45,940
- the terminal, and you can CD into the right folder and away you go. Okay. So I
+00:03:13,340 --> 00:03:20,970
+language. Okay, so here we have it.
+And so I am going to create the
 
 45
-00:05:45,940 --> 00:05:52,340
- hope this was useful to you as you get yourself started on Python for Everybody.
+00:03:20,970 --> 00:03:23,860
+classic print.
 
 46
-00:05:52,340 --> 00:05:57,140
- And I just want to say welcome to the course and keep working at it and you too
+00:03:32,740 --> 00:03:43,970
+And now I'm going to save it. And
+I'm going to save it in my desktop. I
 
 47
-00:05:57,140 --> 00:06:16,100
- will become eventually a master programmer. Cheers.
+00:03:43,970 --> 00:03:44,740
+am
+
+48
+00:03:44,740 --> 00:03:55,300
+going to make a new folder. No, there
+might be an easier way. I'm going
+
+49
+00:03:55,300 --> 00:03:55,620
+to call this
+
+50
+00:03:55,620 --> 00:04:02,810
+py4e in my folder. So whenever
+you are using and now I'm going to
+
+51
+00:04:02,810 --> 00:04:03,300
+change the
+
+52
+00:04:03,300 --> 00:04:13,370
+name of my file called hello.py.
+Okay, now I can run this and you'll
+
+53
+00:04:13,370 --> 00:04:13,780
+see it's
+
+54
+00:04:13,780 --> 00:04:16,510
+got this little running thing. It's
+got Python built right in, which is
+
+55
+00:04:16,510 --> 00:04:16,780
+really
+
+56
+00:04:16,780 --> 00:04:23,300
+cool. It can run it. And so it said
+hello world. I'm going to show you
+
+57
+00:04:23,300 --> 00:04:23,340
+a
+
+58
+00:04:23,340 --> 00:04:27,390
+different way to run it. I'm going
+to open my terminal. So this is my
+
+59
+00:04:27,390 --> 00:04:27,740
+home
+
+60
+00:04:27,740 --> 00:04:33,300
+directory. If you look, I saved this
+onto my OneDrive personal. So I'm
+
+61
+00:04:33,300 --> 00:04:33,580
+going to go
+
+62
+00:04:33,580 --> 00:04:39,020
+into that folder in the browser.
+So I'm going to say CD OneDrive. You
+
+63
+00:04:39,020 --> 00:04:39,620
+may be going to
+
+64
+00:04:39,620 --> 00:04:45,140
+your desktop and do a dir,
+see what I got. CD desktop. It's an
+
+65
+00:04:45,140 --> 00:04:46,500
+important part of
+
+66
+00:04:46,500 --> 00:04:50,500
+always in computers is to know where
+you're at. And in Linux, I mean in
+
+67
+00:04:50,500 --> 00:04:56,660
+Windows, and in Windows, you could
+say CD and it tells you where you're
+
+68
+00:04:56,660 --> 00:04:57,100
+at. And I'm
+
+69
+00:04:57,100 --> 00:05:01,150
+going to go into the py3 folder,
+which is the folder that I made,
+and I'm
+
+70
+00:05:01,150 --> 00:05:01,260
+going to
+
+71
+00:05:01,260 --> 00:05:07,620
+do a dir. There's hello.py. Now to
+run that, sometimes later in the
+
+72
+00:05:07,620 --> 00:05:07,820
+course we'll
+
+73
+00:05:07,820 --> 00:05:11,060
+have text files, etc. in the same
+folders, and it's important to know
+
+74
+00:05:11,060 --> 00:05:11,540
+how to navigate
+
+75
+00:05:11,540 --> 00:05:20,780
+into a folder and run your code.
+And then you type the command py
+hello.py,
+
+76
+00:05:20,780 --> 00:05:21,740
+and it
+
+77
+00:05:21,740 --> 00:05:27,300
+runs there. And with Thonny, you
+can also just run it, and it runs as
+
+78
+00:05:27,300 --> 00:05:28,860
+well. And so
+
+79
+00:05:28,860 --> 00:05:31,980
+for simple things, you can just run
+it this way. If you were using a
+
+80
+00:05:31,980 --> 00:05:32,620
+different
+
+81
+00:05:32,620 --> 00:05:35,120
+text editor, there would be different
+ways of running it. But when in
+
+82
+00:05:35,120 --> 00:05:35,980
+doubt, you
+
+83
+00:05:35,980 --> 00:05:41,210
+can always go into the PowerShell,
+the terminal, and you can CD into
+
+84
+00:05:41,210 --> 00:05:41,740
+the right
+
+85
+00:05:41,740 --> 00:05:50,490
+folder, and away you go. Okay? So I
+hope this was useful to you as you
+
+86
+00:05:50,490 --> 00:05:50,540
+get
+
+87
+00:05:50,540 --> 00:05:53,160
+yourself started on Python for
+everybody. And I just want to say
+
+88
+00:05:53,160 --> 00:05:53,740
+welcome to the
+
+89
+00:05:53,740 --> 00:05:58,700
+course, and keep working at it,
+and you too will become eventually a
+
+90
+00:05:58,700 --> 00:05:59,040
+master
+
+91
+00:05:59,040 --> 00:06:02,380
+programmer. Cheers!
+
+92
+00:06:05,980 --> 00:06:17,980
+[Music]
