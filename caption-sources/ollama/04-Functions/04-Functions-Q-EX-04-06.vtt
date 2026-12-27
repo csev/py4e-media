@@ -1,0 +1,350 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.040
+Hello, and welcome to another screen
+recording for Python for Everybody.
+
+00:00:07.040 --> 00:00:08.000
+In this recording,
+
+00:00:08.000 --> 00:00:16.420
+we're going to work on problem 4.6.
+Now, I'm sure that at this point in
+
+00:00:16.420 --> 00:00:17.520
+the course, you've
+
+00:00:17.520 --> 00:00:21.660
+been using some of these walkthroughs.
+The key thing is to get to the
+
+00:00:21.660 --> 00:00:22.720
+point where you
+
+00:00:22.720 --> 00:00:27.490
+don't use the walkthroughs. So this
+assignment, we are going to write a
+
+00:00:27.490 --> 00:00:28.560
+program to prompt
+
+00:00:28.560 --> 00:00:32.890
+the user for hours and rate, just
+like the last one we did, and normal
+
+00:00:32.890 --> 00:00:34.000
+up to 40 hours,
+
+00:00:34.000 --> 00:00:37.080
+and time and a half for worked over
+40, except you're supposed to do
+
+00:00:37.080 --> 00:00:38.400
+the computation in a
+
+00:00:38.400 --> 00:00:45.930
+function called compute_pay and
+return the value. Okay? Okay, so I'm
+
+00:00:45.930 --> 00:00:48.080
+going to be using
+
+00:00:48.080 --> 00:00:52.440
+the Python shell like usual and
+previous ones, but I'll point one thing
+
+00:00:52.440 --> 00:00:57.040
+out. This is a thing
+
+00:00:57.040 --> 00:01:04.840
+called a Parsons problem, and it
+basically gives you chunks of this
+
+00:01:04.840 --> 00:01:07.520
+code, and it's out of order,
+
+00:01:07.520 --> 00:01:12.880
+it's chunked, it's random. The solution
+is in here, and maybe this is a
+
+00:01:12.880 --> 00:01:14.720
+good way to go about
+
+00:01:14.720 --> 00:01:18.600
+learning it if you're having trouble,
+right? I think you might be able
+
+00:01:18.600 --> 00:01:19.840
+to reorder this stuff.
+
+00:01:19.840 --> 00:01:28.870
+Look at that. Yeah. So this is wrong.
+But the answer is in here. It's
+
+00:01:28.870 --> 00:01:30.320
+like a puzzle. So
+
+00:01:30.320 --> 00:01:34.650
+I just take your attention to that.
+So let's continue and walk through.
+
+00:01:34.650 --> 00:01:35.680
+So I'm going to grab
+
+00:01:35.680 --> 00:01:40.780
+this, I'm going to grab the sample
+code. If you run it, I leave these
+
+00:01:40.780 --> 00:01:42.240
+sample codes like with
+
+00:01:42.240 --> 00:01:45.400
+something that sort of runs,
+that sort of shows the things you're
+
+00:01:45.400 --> 00:01:47.520
+supposed to do, and I've got
+
+00:01:47.520 --> 00:01:54.500
+these little coaching moments.
+So I am going to open this up, and
+
+00:01:54.500 --> 00:01:56.800
+because I'm using Python shell,
+
+00:01:56.800 --> 00:02:00.970
+now remember that this Python shell
+only works on one computer in one
+
+00:02:00.970 --> 00:02:02.320
+browser. And so I happen
+
+00:02:02.320 --> 00:02:08.260
+to be using Firefox on this computer,
+so all my files are here. And so
+
+00:02:08.260 --> 00:02:10.000
+I am going to create
+
+00:02:11.200 --> 00:02:23.220
+exercise 4.6 EX0406.py. And then I'm
+going to paste in the sample code
+
+00:02:23.220 --> 00:02:24.960
+from the autograder,
+
+00:02:24.960 --> 00:02:37.340
+and we can run it. So there you go.
+Now it just returned 42.37. It's a
+
+00:02:37.340 --> 00:02:38.800
+hard-coded thing. Now,
+
+00:02:38.800 --> 00:02:43.130
+here's the interesting thing. As
+long as you're using Python shell or
+
+00:02:43.130 --> 00:02:44.480
+you're running this on your
+
+00:02:44.480 --> 00:02:48.188
+own computer, you should have all
+your solutions up to this point. So
+
+00:02:48.188 --> 00:02:48.350
+I'm
+
+00:02:48.350 --> 00:02:49.520
+going to go back to
+
+00:02:49.520 --> 00:02:55.350
+exercise 1, and I'm going to grab
+this code, 3.1, and this is the valid
+
+00:02:55.350 --> 00:02:56.960
+code to do time and a half
+
+00:02:56.960 --> 00:03:00.450
+for overtime. And then what I'm
+going to do is I'm going to go to
+
+00:03:00.450 --> 00:03:03.200
+exercise 4.6, and I'll put it in
+
+00:03:03.200 --> 00:03:11.280
+this function. Now, the problem here
+is it's not indented correctly, OK?
+
+00:03:11.280 --> 00:03:12.480
+So I've got to indent it
+
+00:03:12.480 --> 00:03:18.400
+right. So everything in a function
+after the colon is indented. And
+
+00:03:18.400 --> 00:03:20.240
+this if, after the if,
+
+00:03:20.240 --> 00:03:25.900
+it's indented twice. And then else
+is indented once. And then the next
+
+00:03:25.900 --> 00:03:27.680
+line is indented twice.
+
+00:03:28.480 --> 00:03:36.720
+And then I've got to put a return
+statement in, return pay, OK?
+
+00:03:36.720 --> 00:03:46.880
+Does that have a parenthesis or not?
+Let's run it. 10, 100.
+
+00:03:56.640 --> 00:04:00.160
+Oh, wait, wait, wait.
+I need to pull this part out.
+
+00:04:00.160 --> 00:04:10.010
+Yeah, I need to pull this part out.
+I need to pull lines 4 and 5, hours
+
+00:04:10.010 --> 00:04:10.880
+and rate.
+
+00:04:10.880 --> 00:04:20.880
+And I need to put those here and
+not indent them. So line 10 and 11,
+
+00:04:20.880 --> 00:04:25.710
+hours equals float, input, enter
+hours, and rate equals float, input,
+
+00:04:25.710 --> 00:04:27.520
+enter rate, are on lines 9
+
+00:04:27.520 --> 00:04:32.000
+and 10-- 10 and 11. The first actual
+executed line on this is line 10.
+
+00:04:32.000 --> 00:04:33.760
+So it'll ask for the hours.
+
+00:04:33.760 --> 00:04:38.090
+It'll ask for the rate. And then
+I have to match the two function
+
+00:04:38.090 --> 00:04:40.240
+parameters. So I have to pass in
+
+00:04:40.240 --> 00:04:48.190
+hours and rate. And then pay comes
+back. So I think I got it. The main
+
+00:04:48.190 --> 00:04:50.240
+program says
+
+00:04:50.240 --> 00:04:55.150
+hours equals float, input, enter
+hours, rate equals float, input, enter
+
+00:04:55.150 --> 00:04:56.880
+rate, p equals compute pay,
+
+00:04:56.880 --> 00:05:04.210
+hours, rate, and print pay, comma,
+p, and then compute pay. Oh, I still
+
+00:05:04.210 --> 00:05:05.120
+got another mistake.
+
+00:05:05.120 --> 00:05:15.280
+These are the formal arguments. And
+so h is hours and r is rate, h. And
+
+00:05:15.280 --> 00:05:19.120
+then r is rate and h is hours.
+
+00:05:20.400 --> 00:05:26.790
+H and r. So now inside the function,
+we have the formal arguments, h
+
+00:05:26.790 --> 00:05:27.600
+and r,
+
+00:05:27.600 --> 00:05:33.100
+and the computation with the
+if-then-else is done with r and h. And so
+
+00:05:33.100 --> 00:05:35.200
+let me see if I can run this
+
+00:05:35.200 --> 00:05:45.540
+and see how it works. Hours is 10.
+Rate is $100,000. Let's go-- let's
+
+00:05:45.540 --> 00:05:47.440
+run it again.
+
+00:05:49.360 --> 00:05:59.930
+I'll run it this time from the command
+line. Python ex0406.py, which is
+
+00:05:59.930 --> 00:06:00.560
+how you'd run it
+
+00:06:00.560 --> 00:06:07.650
+on your own computer. And so let's
+come up with some hours. Let's go
+
+00:06:07.650 --> 00:06:09.440
+with 45 hours
+
+00:06:09.440 --> 00:06:14.320
+and $10 an hour. That's a really easy
+computation we can do in our head.
+
+00:06:14.320 --> 00:06:24.170
+So that should be 450 plus 22.5. So
+475. Yeah. So it looks good to me.
+
+00:06:24.170 --> 00:06:25.840
+So I am now going to copy
+
+00:06:25.840 --> 00:06:32.820
+and I'm going to paste this back
+into the autograder. And then I'm
+
+00:06:32.820 --> 00:06:35.280
+going to run it.
+
+00:06:38.560 --> 00:06:44.360
+So there it is. Worked just fine.
+So I hope you found this walkthrough
+
+00:06:44.360 --> 00:06:47.440
+useful. And again,
+
+00:06:47.440 --> 00:06:51.790
+I didn't do this to teach you functions.
+I did this to show you how to
+
+00:06:51.790 --> 00:06:53.120
+write that code.
+
+00:06:53.120 --> 00:06:57.600
+But I'd like you to give it a try and
+then maybe use the parsons problem
+
+00:06:57.600 --> 00:07:02.870
+to help you figure it out and struggle
+a little bit. Struggling is OK.
+
+00:07:02.870 --> 00:07:04.720
+But eventually,
+
+00:07:04.720 --> 00:07:10.560
+I want to give you enough so that
+you are successful. OK? Cheers. And
+
+00:07:10.560 --> 00:07:12.800
+thanks for watching.

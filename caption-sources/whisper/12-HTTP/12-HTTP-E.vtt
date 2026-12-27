@@ -1,0 +1,432 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.985
+Okay, so now we're going to write
+a web browser again in Python, but
+
+00:00:03.985 --> 00:00:04.220
+it's
+
+00:00:04.220 --> 00:00:05.040
+going to even be
+
+00:00:05.040 --> 00:00:09.440
+shorter than what we did before. We
+did it in ten lines using sockets.
+
+00:00:09.440 --> 00:00:09.760
+Now we're going
+
+00:00:09.760 --> 00:00:15.370
+to do it in four lines with urllib.
+So urllib really is just because
+
+00:00:15.370 --> 00:00:16.760
+the idea of opening
+
+00:00:16.760 --> 00:00:19.770
+a connection, sending a get request,
+sending the new line, retrieving
+
+00:00:19.770 --> 00:00:20.760
+the stuff, breaking
+
+00:00:20.760 --> 00:00:24.520
+the headers out, doing all this stuff.
+That's so common, why not put it
+
+00:00:24.520 --> 00:00:25.380
+in a library to
+
+00:00:25.380 --> 00:00:30.340
+save ourselves some effort. So,
+here's how we do it. We're going to
+
+00:00:30.340 --> 00:00:32.080
+read it in, all right?
+
+00:00:32.080 --> 00:00:35.040
+We're gonna import this library,
+so it's not part, we had to import
+
+00:00:35.040 --> 00:00:35.350
+sockets
+
+00:00:35.350 --> 00:00:36.000
+before, but
+
+00:00:36.000 --> 00:00:39.960
+we're gonna import urllib now. And
+so this is really quite simple, it's
+
+00:00:39.960 --> 00:00:40.880
+like elegantly
+
+00:00:40.880 --> 00:00:45.390
+simple. You say urllib, that's a
+library, that's a part of a module
+
+00:00:45.390 --> 00:00:46.760
+within the library
+
+00:00:46.760 --> 00:00:51.960
+and this is a function. So let's call
+urllopen and then give it the url.
+
+00:00:51.960 --> 00:00:52.640
+Now that's a string
+
+00:00:52.640 --> 00:00:55.880
+which it's gonna encode automatically
+for us, so it's taking care of
+
+00:00:55.880 --> 00:00:56.800
+all kind of pretty
+
+00:00:56.800 --> 00:01:00.210
+things for us. It does the get, it
+does the encode. Look back at that
+
+00:01:00.210 --> 00:01:01.120
+previous code, that's
+
+00:01:01.120 --> 00:01:05.690
+kind of what urllib is doing for us,
+okay? Now what urllib also does is
+
+00:01:05.690 --> 00:01:06.360
+it makes the
+
+00:01:06.360 --> 00:01:11.530
+connection, encodes the get request,
+and then it actually retrieves, at
+
+00:01:11.530 --> 00:01:12.880
+this moment it retrieves
+
+00:01:12.880 --> 00:01:15.400
+all the headers and keeps them
+for you for later. You can get the
+
+00:01:15.400 --> 00:01:16.260
+headers, but we're
+
+00:01:16.260 --> 00:01:19.890
+not gonna see the headers. And it
+returns to you an object that looks
+
+00:01:19.890 --> 00:01:20.860
+pretty much like
+
+00:01:20.860 --> 00:01:26.400
+a file handle, because you can put
+this in the for clause after the end.
+
+00:01:26.400 --> 00:01:26.800
+Now it's going
+
+00:01:26.800 --> 00:01:32.700
+to read, run that loop one time for
+every line of this file. And so the
+
+00:01:32.700 --> 00:01:33.800
+lines we're
+
+00:01:33.800 --> 00:01:38.100
+gonna get back are bytes, and so we
+have to say decode. It doesn't do
+
+00:01:38.100 --> 00:01:40.040
+that for us automatically.
+
+00:01:40.040 --> 00:01:42.880
+We are gonna have to decode them,
+and that's because we might need to
+
+00:01:42.880 --> 00:01:43.680
+decode them with
+
+00:01:43.680 --> 00:01:46.370
+a particular character set here. And
+then we're gonna do our strip and
+
+00:01:46.370 --> 00:01:47.080
+we're gonna just
+
+00:01:47.080 --> 00:01:50.420
+print this out. So that's just,
+that's like open a file, read through
+
+00:01:50.420 --> 00:01:51.320
+it and print it.
+
+00:01:51.320 --> 00:01:56.300
+This is open a url, read through and
+print it. And that's as simple as
+
+00:01:56.300 --> 00:01:57.200
+it is. And so
+
+00:01:57.200 --> 00:02:01.940
+that's what happens. This is romeo.txt
+and it prints out. Now the thing
+
+00:02:01.940 --> 00:02:02.560
+to notice is
+
+00:02:02.560 --> 00:02:06.620
+that there are no headers here. The
+headers have been sort of consumed
+
+00:02:06.620 --> 00:02:07.840
+in the urllopen.
+
+00:02:07.840 --> 00:02:11.970
+Again there is a way to say, hey,
+give me my headers, but for now this
+
+00:02:11.970 --> 00:02:12.880
+is just gonna
+
+00:02:12.880 --> 00:02:16.510
+eat the headers and keep them and
+then you get to read all the data and
+
+00:02:16.510 --> 00:02:17.280
+the loop runs
+
+00:02:17.280 --> 00:02:20.440
+and this loop runs four times and
+out come the four lines. You can go
+
+00:02:20.440 --> 00:02:21.200
+ahead and run this
+
+00:02:21.200 --> 00:02:27.140
+one. It's super easy. I mean literally
+super easy. And if you can do
+
+00:02:27.140 --> 00:02:28.200
+anything you want,
+
+00:02:28.200 --> 00:02:31.870
+I mean treat it like a file, you just
+have to remember to do the decode
+
+00:02:31.870 --> 00:02:32.600
+bit when you
+
+00:02:32.600 --> 00:02:36.580
+treat it like a file. And so we,
+that code imported, we're gonna open
+
+00:02:36.580 --> 00:02:37.460
+it, we're going
+
+00:02:37.460 --> 00:02:41.220
+to make a dictionary, we're gonna
+loop through, we're gonna split it,
+
+00:02:41.220 --> 00:02:42.240
+we have to add the decode
+
+00:02:42.240 --> 00:02:47.090
+just to make sure because that line
+is bytes, not string. And then we're
+
+00:02:47.090 --> 00:02:48.040
+gonna go, you know,
+
+00:02:48.040 --> 00:02:51.470
+our words, we're gonna go through
+the line and then each line we're
+
+00:02:51.470 --> 00:02:52.400
+gonna bounce through
+
+00:02:52.400 --> 00:02:55.138
+the words. The inner for loop is
+bouncing through the words and then
+
+00:02:55.138 --> 00:02:55.340
+we're
+
+00:02:55.340 --> 00:02:55.760
+gonna go
+
+00:02:55.760 --> 00:02:59.590
+to the next line and then we make
+ourselves, and this is a dictionary
+
+00:02:59.590 --> 00:03:00.680
+and we print that
+
+00:03:00.680 --> 00:03:05.350
+dictionary out. Now this is, this
+in effect, other than, you know,
+
+00:03:05.350 --> 00:03:07.360
+importing this, opening
+
+00:03:07.360 --> 00:03:10.800
+it differently and doing the decode,
+this is exactly how we would
+
+00:03:10.800 --> 00:03:11.840
+process a file. And
+
+00:03:11.840 --> 00:03:16.241
+so by using urllib, you really
+sort of reduce the complexity of
+
+00:03:16.241 --> 00:03:16.940
+retrieving
+
+00:03:16.940 --> 00:03:17.960
+and reading network
+
+00:03:17.960 --> 00:03:22.330
+resources to the same complexity
+of reading and dealing with a file
+
+00:03:22.330 --> 00:03:23.760
+locally on your hard
+
+00:03:23.760 --> 00:03:29.560
+drive, which is kind of pretty. So
+one of the things then we can do is
+
+00:03:29.560 --> 00:03:30.760
+read web pages.
+
+00:03:30.760 --> 00:03:35.790
+That was a text file, but you can
+get HTML. And so here's how you read
+
+00:03:35.790 --> 00:03:36.920
+a web page. And
+
+00:03:36.920 --> 00:03:42.720
+it's the same kind of code. We open
+a URL. This one happens to have
+
+00:03:42.720 --> 00:03:43.920
+HTML in it and we
+
+00:03:43.920 --> 00:03:47.870
+read through it and out comes the
+HTML. Remember that the headers are
+
+00:03:47.870 --> 00:03:48.920
+there, but they've been
+
+00:03:48.920 --> 00:03:52.900
+eaten by URL open for us. And now
+we could write a browser that would
+
+00:03:52.900 --> 00:03:53.600
+parse these less
+
+00:03:53.600 --> 00:04:00.320
+than's and greater than's and make
+links, etc., etc., etc. So if you
+
+00:04:00.320 --> 00:04:00.600
+can come up with
+
+00:04:01.720 --> 00:04:06.850
+ways to find these links, you could
+actually write a bit of code that
+
+00:04:06.850 --> 00:04:08.160
+would then have a
+
+00:04:08.160 --> 00:04:10.980
+loop that would go up and open a
+new one, pull out the links, open a
+
+00:04:10.980 --> 00:04:11.840
+new one, pull out
+
+00:04:11.840 --> 00:04:14.750
+the links, open a new one. And so
+you could. You could make a thing
+
+00:04:14.750 --> 00:04:15.680
+that would retrieve
+
+00:04:15.680 --> 00:04:19.990
+a program that would retrieve a page,
+find the links in the page, and
+
+00:04:19.990 --> 00:04:21.360
+then retrieve those
+
+00:04:21.360 --> 00:04:25.780
+links. And we'll actually do that
+before the end of the class. And so
+
+00:04:25.780 --> 00:04:26.520
+Python is a very
+
+00:04:26.520 --> 00:04:30.870
+popular language at Google and I
+wonder if I'm gonna, I think it's a
+
+00:04:30.870 --> 00:04:32.000
+pretty safe bet
+
+00:04:32.000 --> 00:04:35.970
+that the first crawler that they
+wrote to crawl the web, to build the
+
+00:04:35.970 --> 00:04:37.440
+index, was Python.
+
+00:04:37.440 --> 00:04:43.150
+Because literally, that's all it
+takes to read web pages and pull those
+
+00:04:43.150 --> 00:04:43.800
+web pages into
+
+00:04:43.800 --> 00:04:47.290
+your web crawler database. So, I
+don't know, are those the first four
+
+00:04:47.290 --> 00:04:48.400
+lines ever written
+
+00:04:48.400 --> 00:04:53.520
+at Google? Who knows? So the next
+thing that we'll talk about is how
+
+00:04:53.520 --> 00:04:55.400
+you handle that HTML.
+
+00:04:55.760 --> 00:05:00.450
+HTML is kind of yucky and nasty and
+so it's not as simple as regular
+
+00:05:00.450 --> 00:05:01.200
+expressions. Regular
+
+00:05:01.200 --> 00:05:05.330
+expressions might help, string
+parsing and split might help, but it's
+
+00:05:05.330 --> 00:05:06.440
+just too crazy.
+
+00:05:06.440 --> 00:05:11.539
+So we'll talk a little bit about
+how to use a library to make HTML
+
+00:05:11.539 --> 00:05:12.080
+parsing
+
+00:05:12.080 --> 00:05:13.440
+a lot easier.
+
+00:05:25.760 --> 00:05:28.840
+(gentle piano music)

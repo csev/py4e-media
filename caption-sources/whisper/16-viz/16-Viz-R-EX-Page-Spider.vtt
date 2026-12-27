@@ -1,0 +1,1159 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.520
+Hello and welcome to Python for
+Everybody. We're doing a bit of code
+
+00:00:11.520 --> 00:00:12.240
+walkthrough, and
+
+00:00:12.240 --> 00:00:15.590
+if you want to, you can get to the
+sample code and download it all so
+
+00:00:15.590 --> 00:00:16.440
+that you can walk
+
+00:00:16.440 --> 00:00:20.043
+through the code yourself. What
+we're walking through today is the
+
+00:00:20.043 --> 00:00:20.480
+PageRank
+
+00:00:20.480 --> 00:00:21.760
+code. And so
+
+00:00:21.760 --> 00:00:28.010
+the PageRank code, let me get the
+picture of the PageRank code up here.
+
+00:00:28.010 --> 00:00:29.560
+Here's the picture
+
+00:00:29.560 --> 00:00:35.830
+of the PageRank code. And so the
+PageRank code has four chunks of code,
+
+00:00:35.830 --> 00:00:36.960
+five chunks
+
+00:00:36.960 --> 00:00:39.962
+of code that are gonna run. The
+first one we're gonna look at is the
+
+00:00:39.962 --> 00:00:40.360
+Spitering
+
+00:00:40.360 --> 00:00:40.920
+code,
+
+00:00:40.920 --> 00:00:45.110
+and then we'll do a separate look
+at these other guys later. So the
+
+00:00:45.110 --> 00:00:45.640
+first one we'll look
+
+00:00:45.640 --> 00:00:48.790
+at is Spitering. And again, it's sort
+of the same pattern of, we've got
+
+00:00:48.790 --> 00:00:49.920
+some stuff on the
+
+00:00:49.920 --> 00:00:54.190
+web, in this case, web pages. We're
+gonna have a database that sort of
+
+00:00:54.190 --> 00:00:55.120
+just captures
+
+00:00:55.120 --> 00:00:58.680
+the stuff. It's not really trying
+to be particularly intelligent, but
+
+00:00:58.680 --> 00:00:59.960
+it is going to parse these
+
+00:00:59.960 --> 00:01:05.220
+with Beautiful Soup and add things
+to the database, okay? And so then
+
+00:01:05.220 --> 00:01:05.920
+we'll talk about
+
+00:01:05.920 --> 00:01:09.900
+how we run the PageRank algorithm and
+then how we visualize the PageRank
+
+00:01:09.900 --> 00:01:10.360
+algorithm in
+
+00:01:10.360 --> 00:01:15.500
+a bit. Now, the first thing to
+notice is that I've got to put, I put
+
+00:01:15.500 --> 00:01:16.720
+the Beautiful Soup
+
+00:01:16.720 --> 00:01:21.690
+code in right here, okay? So this is,
+you can get this from the BS4.zip
+
+00:01:21.690 --> 00:01:22.320
+file. There
+
+00:01:22.320 --> 00:01:25.750
+might not be a readme, no, but
+there's a readme somewhere. But you've
+
+00:01:25.750 --> 00:01:26.640
+got to use Beautiful
+
+00:01:26.640 --> 00:01:30.220
+Soup, you've got to put this BS4.zip,
+or you have to install Beautiful
+
+00:01:30.220 --> 00:01:31.120
+Soup for your stuff.
+
+00:01:31.120 --> 00:01:36.370
+So I provide this BS4.zip as a quick
+and dirty way if you can't install
+
+00:01:36.370 --> 00:01:38.120
+something for all
+
+00:01:38.120 --> 00:01:43.620
+of the Python users on your system.
+So that's what it's supposed to
+
+00:01:43.620 --> 00:01:44.240
+look like. You're supposed
+
+00:01:44.240 --> 00:01:47.380
+to have it unzipped right here in
+these files, and I don't know what
+
+00:01:47.380 --> 00:01:48.760
+dammit.py means. That
+
+00:01:48.760 --> 00:01:53.180
+came from Beautiful Soup. If you look,
+it's in their source code, so I'm
+
+00:01:53.180 --> 00:01:54.280
+not swearing.
+
+00:01:54.280 --> 00:01:57.970
+It's Beautiful Soup, people are
+swearing. I'm sorry, I apologize. Okay,
+
+00:01:57.970 --> 00:01:58.760
+so the code we're
+
+00:01:58.760 --> 00:02:03.620
+going to play with the most is, and
+this first one is called spider.py.
+
+00:02:03.620 --> 00:02:05.200
+And, you know, we're
+
+00:02:05.200 --> 00:02:08.850
+going to do databases, we're going
+to read URLs, and we're going to
+
+00:02:08.850 --> 00:02:10.080
+parse them with Beautiful
+
+00:02:10.080 --> 00:02:16.152
+Soup, okay? And so what we're going
+to do is we're going to make a file.
+
+00:02:16.152 --> 00:02:17.080
+Again, this
+
+00:02:17.360 --> 00:02:22.640
+will make spider.sqlite, and here we
+are in PageRank, and else minus l.
+
+00:02:22.640 --> 00:02:24.240
+Spider.sqlite
+
+00:02:24.240 --> 00:02:27.250
+is not there, so it's going to create
+the database. We do create table
+
+00:02:27.250 --> 00:02:28.040
+if not exists.
+
+00:02:28.040 --> 00:02:30.750
+We're going to have an integer
+primary key, because we're going to do
+
+00:02:30.750 --> 00:02:31.720
+foreign keys here.
+
+00:02:31.720 --> 00:02:36.600
+We're going to have a URL, and the
+URL which is unique, the HTML which
+
+00:02:36.600 --> 00:02:38.160
+is unique, whether
+
+00:02:38.160 --> 00:02:41.310
+we got an error. And then for the
+second half, when we start doing
+
+00:02:41.310 --> 00:02:41.740
+PageRank,
+
+00:02:41.740 --> 00:02:42.360
+we're going
+
+00:02:42.360 --> 00:02:45.420
+to have old rank and new rank,
+because the way PageRank works is it
+
+00:02:45.420 --> 00:02:46.440
+takes the old rank,
+
+00:02:46.440 --> 00:02:49.150
+computes the new rank, and then
+replaces the new rank with the old rank,
+
+00:02:49.150 --> 00:02:49.680
+and then does
+
+00:02:49.680 --> 00:02:54.520
+it over and over again. And then
+we're going to have a many-to-many
+
+00:02:54.520 --> 00:02:56.160
+table, which points
+
+00:02:56.160 --> 00:03:00.960
+really back. So I call this from ID
+and to ID. We did this with some of
+
+00:03:00.960 --> 00:03:02.560
+the Twitter stuff.
+
+00:03:02.560 --> 00:03:05.440
+And then this webs is just in case
+I have more than one web, but that
+
+00:03:05.440 --> 00:03:06.280
+really doesn't
+
+00:03:06.280 --> 00:03:12.196
+make much difference. Okay, so what
+we're going to do is we're going to
+
+00:03:12.196 --> 00:03:13.280
+select ID URL
+
+00:03:15.200 --> 00:03:19.930
+from pages where HTML is null. This
+is our indicator that a page has
+
+00:03:19.930 --> 00:03:21.640
+not yet been retrieved.
+
+00:03:21.640 --> 00:03:25.790
+And error is null, ordered by random.
+So this is our way, this long bit
+
+00:03:25.790 --> 00:03:26.960
+of stuff. And not
+
+00:03:26.960 --> 00:03:30.940
+all this SQL is completely standard,
+but this order by random is really
+
+00:03:30.940 --> 00:03:32.280
+quite nice in SQLite.
+
+00:03:32.280 --> 00:03:38.000
+Limit once is just randomly pick a
+record in this database where this
+
+00:03:38.000 --> 00:03:39.280
+true is true,
+
+00:03:39.900 --> 00:03:44.350
+and then pick it randomly. And then
+we're going to fetch a row, and if
+
+00:03:44.350 --> 00:03:46.900
+that row is none,
+
+00:03:46.900 --> 00:03:52.430
+we're going to ask for a new web,
+a starting URL, and this is going to
+
+00:03:52.430 --> 00:03:53.960
+fire things up,
+
+00:03:53.960 --> 00:03:57.940
+and we're going to insert this
+new URL. Otherwise we're going to
+
+00:03:57.940 --> 00:03:59.480
+restart. We have a row to start
+
+00:03:59.480 --> 00:04:04.280
+with. And otherwise we're going to
+sort of prime this by inserting the
+
+00:04:04.280 --> 00:04:06.480
+URL we start with,
+
+00:04:06.640 --> 00:04:09.820
+insert into it. If you enter it, it
+just goes to drchuck.com, which is
+
+00:04:09.820 --> 00:04:11.840
+a fine place to start.
+
+00:04:11.840 --> 00:04:17.420
+And then what we do is we, what this
+does is it's page rank is it uses
+
+00:04:17.420 --> 00:04:18.840
+this webs table
+
+00:04:18.840 --> 00:04:24.750
+to limit the links. It only does
+links to the sites that you tell it to
+
+00:04:24.750 --> 00:04:25.880
+do links. And
+
+00:04:25.880 --> 00:04:29.070
+probably the best for your page
+rank is to stick with one site.
+
+00:04:29.070 --> 00:04:30.360
+Otherwise you will just
+
+00:04:30.360 --> 00:04:35.520
+never find the same site again if you
+let this wander the web aimlessly.
+
+00:04:35.520 --> 00:04:36.360
+And so I generally
+
+00:04:36.360 --> 00:04:42.430
+run with one web, which this should
+be probably called websites. And I
+
+00:04:42.430 --> 00:04:43.360
+pull in all the data,
+
+00:04:43.360 --> 00:04:47.590
+and I read this in, and I just make
+myself a list of the URL, the legit
+
+00:04:47.590 --> 00:04:48.640
+URLs, and you'll
+
+00:04:48.640 --> 00:04:52.620
+see how we use that. And the webs
+is how many, what are the legit
+
+00:04:52.620 --> 00:04:54.240
+places we're going to go.
+
+00:04:54.240 --> 00:05:00.100
+Because we're going to go through
+a loop, ask for how many pages, and
+
+00:05:00.100 --> 00:05:01.240
+we're going to
+
+00:05:01.360 --> 00:05:05.930
+look for a null page. Again, we're
+using that random, order by random
+
+00:05:05.930 --> 00:05:07.040
+limit one. And then
+
+00:05:07.040 --> 00:05:13.670
+we're going to have a, we're going
+to grab one. We're going to get the
+
+00:05:13.670 --> 00:05:14.040
+from ID, which
+
+00:05:14.040 --> 00:05:20.280
+is the page we're linking from. And
+then the URL. Otherwise there's no
+
+00:05:20.280 --> 00:05:21.640
+one retrieved. And
+
+00:05:21.640 --> 00:05:27.490
+so the from ID is when we start
+adding links to our page links, we got
+
+00:05:27.490 --> 00:05:28.920
+to know the page
+
+00:05:28.920 --> 00:05:32.470
+we started with. And that's the
+primary key. We'll see how that primary
+
+00:05:32.470 --> 00:05:33.640
+key is set in a
+
+00:05:33.640 --> 00:05:38.130
+second. So otherwise we have none.
+And we're going to print this from
+
+00:05:38.130 --> 00:05:39.800
+ID, the from ID and
+
+00:05:39.800 --> 00:05:44.860
+the URL that we're working with.
+Just to make sure we're going to wipe
+
+00:05:44.860 --> 00:05:46.800
+out all of the links,
+
+00:05:46.800 --> 00:05:49.440
+because it's un-retrieved, we're
+going to wipe out from the links. The
+
+00:05:49.440 --> 00:05:50.000
+links is the
+
+00:05:50.000 --> 00:05:53.980
+connection table that connects from
+pages back to pages. And so we're
+
+00:05:53.980 --> 00:05:54.720
+going to wipe
+
+00:05:54.720 --> 00:06:00.960
+out. So we're going to go grab this
+URL. We're going to read it. We're
+
+00:06:00.960 --> 00:06:01.720
+not decoding it, because
+
+00:06:01.720 --> 00:06:07.971
+we're using Beautiful Soup, which
+compensates for the UTF-8. And so we
+
+00:06:07.971 --> 00:06:09.400
+can ask. This is
+
+00:06:09.400 --> 00:06:16.930
+the HTML error code. And we checked
+200 is a good error. And if we get
+
+00:06:16.930 --> 00:06:18.880
+a bad error, we're
+
+00:06:18.880 --> 00:06:22.300
+going to say this error on page.
+We're going to set that error. We're
+
+00:06:22.300 --> 00:06:23.520
+going to update pages.
+
+00:06:23.520 --> 00:06:28.920
+That way we don't retrieve it ever
+again. We basically check to see if
+
+00:06:28.920 --> 00:06:30.520
+the content type
+
+00:06:30.520 --> 00:06:35.640
+is text HTML. Remember in HTTP you
+get the content type. We only want
+
+00:06:35.640 --> 00:06:36.840
+to retrieve. We
+
+00:06:36.840 --> 00:06:41.400
+only want to look for the links on
+HTML pages. And so we wipe that guy
+
+00:06:41.400 --> 00:06:42.720
+out if we get a JPEG
+
+00:06:42.720 --> 00:06:47.800
+or something like that. We're not
+going to retrieve JPEG. And then we
+
+00:06:47.800 --> 00:06:48.640
+commit and continue.
+
+00:06:48.640 --> 00:06:51.310
+So these are kind of like, oh, those
+are pages we didn't want to mess
+
+00:06:51.310 --> 00:06:52.600
+with. And then we print
+
+00:06:52.600 --> 00:06:57.850
+out how many characters we got and
+parse it. We do this whole thing in
+
+00:06:57.850 --> 00:06:58.760
+a try accept block,
+
+00:06:58.760 --> 00:07:02.740
+because a lot of things can go
+wrong here. It's a bit of a long try
+
+00:07:02.740 --> 00:07:03.760
+accept block. Keyboard
+
+00:07:03.760 --> 00:07:08.670
+interrupt, that's what happens if
+I hit Control C at my keyboard or
+
+00:07:08.670 --> 00:07:10.560
+Control Z on Windows.
+
+00:07:10.560 --> 00:07:14.080
+Some other exception probably means
+Beautiful Soup blew up or something
+
+00:07:14.080 --> 00:07:15.000
+else blew up. And
+
+00:07:15.000 --> 00:07:20.470
+so we indicate with the error equals
+negative one for that URL, so we
+
+00:07:20.470 --> 00:07:22.000
+don't retrieve it
+
+00:07:22.600 --> 00:07:28.630
+again. At this point, at line 103,
+we have got the HTML for that URL.
+
+00:07:28.630 --> 00:07:29.600
+And so we're going
+
+00:07:29.600 --> 00:07:34.420
+to insert it in. And we're going
+to set the page rank to one. So the
+
+00:07:34.420 --> 00:07:35.280
+way page rank works
+
+00:07:35.280 --> 00:07:40.151
+is it gives all the pages some
+normal value and then it alters that.
+
+00:07:40.151 --> 00:07:40.510
+We'll
+
+00:07:40.510 --> 00:07:41.360
+see that in
+
+00:07:41.360 --> 00:07:46.890
+a bit. So it sets it in with one.
+We're going to insert, insert or
+
+00:07:46.890 --> 00:07:48.360
+ignore. That's just in
+
+00:07:49.400 --> 00:07:53.480
+case this pages is already, the pages
+is not there, but, and then we're
+
+00:07:53.480 --> 00:07:54.320
+going to do an
+
+00:07:54.320 --> 00:07:57.910
+update. And that's kind of doing
+the same thing twice, just sort of
+
+00:07:57.910 --> 00:07:59.040
+doubly making sure
+
+00:07:59.040 --> 00:08:03.020
+if it's already there, this or ignore
+will cause this to do nothing and
+
+00:08:03.020 --> 00:08:03.880
+the update will
+
+00:08:03.880 --> 00:08:07.860
+cause us to retain it. And then we
+commit it so that if we do selects
+
+00:08:07.860 --> 00:08:08.840
+later, we get
+
+00:08:08.840 --> 00:08:14.440
+that information. Now this code is
+similar. Remember, we use Beautiful
+
+00:08:14.440 --> 00:08:15.080
+Soup to pull out
+
+00:08:15.080 --> 00:08:18.994
+all the anchor tags. We have a for
+loop. We pull out the href. And
+
+00:08:18.994 --> 00:08:19.350
+you'll
+
+00:08:19.350 --> 00:08:20.300
+see this code's
+
+00:08:20.300 --> 00:08:24.030
+a little, little more complex than
+some of the earlier stuff because it
+
+00:08:24.030 --> 00:08:24.920
+has to deal with
+
+00:08:24.920 --> 00:08:29.620
+the real nastiness or imperfection
+of the web. And so we're going to
+
+00:08:29.620 --> 00:08:30.720
+use URL parse,
+
+00:08:30.720 --> 00:08:36.110
+which is actually part of the URL
+lib code. And that's going to break
+
+00:08:36.110 --> 00:08:37.720
+the URL into pieces.
+
+00:08:38.200 --> 00:08:43.561
+Come back. We use URL parse. We have
+the scheme, which is HTTP or HTTPS.
+
+00:08:43.561 --> 00:08:45.200
+If it's a, this solves
+
+00:08:45.200 --> 00:08:50.390
+relative references. This is solves
+relative references by taking the
+
+00:08:50.390 --> 00:08:51.800
+current URL and hooking
+
+00:08:51.800 --> 00:08:56.770
+it up. URL join knows about slashes
+and all those other things. We
+
+00:08:56.770 --> 00:08:57.640
+check to see if there's
+
+00:08:57.640 --> 00:09:01.400
+an anchor, the pound sign at the end
+of a URL, and we throw everything
+
+00:09:01.400 --> 00:09:02.360
+past including
+
+00:09:02.360 --> 00:09:07.620
+the anchor away. If we have a JPEG
+or a PNG or a GIF, we're going to
+
+00:09:07.620 --> 00:09:09.360
+skip it. We don't
+
+00:09:09.360 --> 00:09:14.090
+want to bother with that. We're
+looking through links now. We're
+
+00:09:14.090 --> 00:09:15.840
+looking at all the links.
+
+00:09:15.840 --> 00:09:19.820
+And if we have a slash at the end,
+we're going to chop off the slash by
+
+00:09:19.820 --> 00:09:21.040
+saying minus one.
+
+00:09:21.040 --> 00:09:25.530
+And so this is just kind of nasty
+choppage and throwing away the URLs
+
+00:09:25.530 --> 00:09:26.740
+that we're going
+
+00:09:26.740 --> 00:09:29.560
+through a page and we have a bunch
+that we don't like or we have to
+
+00:09:29.560 --> 00:09:30.320
+clean them up or
+
+00:09:30.320 --> 00:09:35.570
+whatever. And now, and we've made
+them absolute by doing this. It's an
+
+00:09:35.570 --> 00:09:36.960
+absolute URL. This
+
+00:09:36.960 --> 00:09:40.380
+is just, you write this slowly but
+surely when your code blows up and
+
+00:09:40.380 --> 00:09:41.320
+you start it over
+
+00:09:41.320 --> 00:09:45.690
+and start it over and start it over.
+Checked, then what we do is we
+
+00:09:45.690 --> 00:09:46.560
+check to see through
+
+00:09:46.560 --> 00:09:49.600
+all the webs. Remember those were
+the URLs that we're willing to stay
+
+00:09:49.600 --> 00:09:50.400
+with and usually
+
+00:09:50.400 --> 00:09:55.470
+it's just one. If this would link
+off the sites of the sites we're
+
+00:09:55.470 --> 00:09:56.840
+interested in, we're
+
+00:09:56.840 --> 00:10:00.820
+going to skip it. We are not interested
+in links that leave the site.
+
+00:10:00.820 --> 00:10:01.600
+So this is like
+
+00:10:01.600 --> 00:10:06.540
+link that left the site, skip it.
+But now we finally here at page, line
+
+00:10:06.540 --> 00:10:07.840
+132, we are
+
+00:10:07.840 --> 00:10:14.830
+ready to put this into pages, URL and
+the HTML and it's all good, right?
+
+00:10:14.830 --> 00:10:14.840
+And that one's
+
+00:10:14.840 --> 00:10:22.670
+going to be null right there because
+we haven't retrieved the HTML.
+
+00:10:22.670 --> 00:10:25.680
+This is null because this
+
+00:10:25.680 --> 00:10:28.900
+is a page we're going to retrieve.
+We're giving the page rank of one
+
+00:10:28.900 --> 00:10:30.000
+and we're giving it no
+
+00:10:30.000 --> 00:10:36.320
+HTML and that way it will be retrieved
+and then we commit that, okay?
+
+00:10:36.320 --> 00:10:36.880
+And then we want
+
+00:10:36.880 --> 00:10:41.630
+to get the ID so we could have done
+this with one way or another but
+
+00:10:41.630 --> 00:10:41.980
+we're
+
+00:10:41.980 --> 00:10:42.800
+going to do a
+
+00:10:42.800 --> 00:10:48.370
+select to say hey, what was the ID
+that either was already there or was
+
+00:10:48.370 --> 00:10:49.800
+just created and
+
+00:10:50.080 --> 00:10:54.880
+then we grab that with a fetch one
+and say retrieve to ID and now we're
+
+00:10:54.880 --> 00:10:55.840
+going to put
+
+00:10:55.840 --> 00:11:00.880
+a link in, insert or ignore into
+links from ID to ID which is the
+
+00:11:00.880 --> 00:11:02.840
+primary key of the page
+
+00:11:02.840 --> 00:11:06.700
+that we're going through and looking
+for links. To ID is the link that
+
+00:11:06.700 --> 00:11:08.080
+we just created and
+
+00:11:08.080 --> 00:11:14.320
+away we run. So it's going to go and
+go and go and go. Let's go look at
+
+00:11:14.320 --> 00:11:15.080
+the create. Create
+
+00:11:15.120 --> 00:11:20.913
+statement up here. From ID and to ID
+right there. Okay. So let's run it.
+
+00:11:20.913 --> 00:11:22.120
+Python 3 spider
+
+00:11:39.000 --> 00:11:45.240
+python. So it's fresh and so it wants
+a URL with which to start and I'll
+
+00:11:45.240 --> 00:11:46.000
+just start with
+
+00:11:46.000 --> 00:11:53.300
+my favorite website www.drchuck.com.
+Now this basically, this first one
+
+00:11:53.300 --> 00:11:53.720
+you put in, it's
+
+00:11:53.720 --> 00:11:59.260
+going to stay on this website for a
+while, okay? So I'll hit enter and
+
+00:11:59.260 --> 00:12:00.560
+let's just grab
+
+00:12:00.560 --> 00:12:06.330
+like, let's grab one page just for
+yucks. Okay, so it grabbed that and
+
+00:12:06.330 --> 00:12:07.560
+it printed out
+
+00:12:08.680 --> 00:12:14.264
+that it got 85, 45 characters and it
+printed out that it got six links.
+
+00:12:14.264 --> 00:12:15.680
+So if I go to this
+
+00:12:15.680 --> 00:12:28.750
+and open database and I go to code
+three and I go to page rank and I
+
+00:12:28.750 --> 00:12:32.380
+look at this, oh,
+
+00:12:39.160 --> 00:12:41.940
+let me get out so it closes. So
+notice this SQLite journal. That means
+
+00:12:41.940 --> 00:12:44.880
+it's not done closing
+
+00:12:44.880 --> 00:12:48.860
+so I'm going to get out of this by
+pressing enter and so you'll notice
+
+00:12:48.860 --> 00:12:50.280
+now that that journal
+
+00:12:50.280 --> 00:12:55.430
+file went away. Otherwise we would
+not be getting the final data. There
+
+00:12:55.430 --> 00:12:56.680
+we go. Okay.
+
+00:12:56.680 --> 00:13:02.080
+So webs, let's take a look at the
+data. Webs has just one URL. That's
+
+00:13:02.080 --> 00:13:03.680
+the URLs that we're
+
+00:13:03.960 --> 00:13:07.790
+allowing ourselves to look at. You
+can put more than one in here if you
+
+00:13:07.790 --> 00:13:08.600
+want but most
+
+00:13:08.600 --> 00:13:14.120
+people will just leave this at one.
+Pages, so we got this first one and
+
+00:13:14.120 --> 00:13:15.360
+we retrieved
+
+00:13:15.360 --> 00:13:20.660
+this and this is the HTML of it and
+we found six other URLs in there
+
+00:13:20.660 --> 00:13:22.360
+that are www.drchuck.com
+
+00:13:22.360 --> 00:13:27.800
+URLs, right? There was lots of other
+URLs in there but there were only
+
+00:13:27.800 --> 00:13:29.200
+five other ones
+
+00:13:29.200 --> 00:13:32.920
+that we found, okay? And so, and
+what we'll find is if we go to links,
+
+00:13:32.920 --> 00:13:33.840
+we'll see that
+
+00:13:33.840 --> 00:13:36.790
+page one links to two, links to
+three, links to four, links to five,
+
+00:13:36.790 --> 00:13:37.680
+links to six because
+
+00:13:37.680 --> 00:13:42.750
+the links is just a many to many
+table. So page one points to page two,
+
+00:13:42.750 --> 00:13:43.880
+page one points
+
+00:13:43.880 --> 00:13:48.100
+to page two, page one to three, page
+one to five, okay? So that's what
+
+00:13:48.100 --> 00:13:49.760
+happens when we
+
+00:13:49.760 --> 00:13:56.760
+have the first page.
+So let's retrieve one more page.
+
+00:13:56.760 --> 00:14:01.872
+Now, we could have started a
+new crawl but it's gonna stay on
+
+00:14:01.872 --> 00:14:03.130
+www.drchuck.com
+
+00:14:03.130 --> 00:14:03.340
+and I'll
+
+00:14:03.340 --> 00:14:07.680
+just ask for one more page and so
+now it went and grabbed. It randomly
+
+00:14:07.680 --> 00:14:08.480
+picked among these
+
+00:14:08.480 --> 00:14:13.870
+null guys and I'm gonna hit enter
+to close it and then I'll refresh
+
+00:14:13.870 --> 00:14:15.320
+this and oh, so it
+
+00:14:15.320 --> 00:14:19.880
+looks like we retrieved OBI sample
+and we didn't get any new links and
+
+00:14:19.880 --> 00:14:20.720
+so the links
+
+00:14:20.720 --> 00:14:26.010
+page, no, we didn't get any new links
+so that page, whatever that was,
+
+00:14:26.010 --> 00:14:27.340
+OBI sample had no
+
+00:14:27.340 --> 00:14:36.490
+external links so let's do another
+one. Oh, one more page. So that one
+
+00:14:36.490 --> 00:14:40.340
+had 15 links so
+
+00:14:40.340 --> 00:14:45.620
+let's take a look now. So now we
+have 15 pages. It picked this one to
+
+00:14:45.620 --> 00:14:47.760
+do, right? And now it
+
+00:14:47.760 --> 00:14:52.130
+added 15 more pages and then if
+you look at links you will see that
+
+00:14:52.130 --> 00:14:53.360
+page four which is
+
+00:14:53.360 --> 00:14:57.120
+one it just retrieved links back to
+page one so now we're seeing this
+
+00:14:57.120 --> 00:14:58.080
+is where the page
+
+00:14:58.080 --> 00:15:04.390
+rank is gonna be cool. Four links
+to one, four links to whatever, away
+
+00:15:04.390 --> 00:15:06.200
+we go, right?
+
+00:15:06.200 --> 00:15:09.040
+One goes to four, four goes to one.
+I should have probably put a
+
+00:15:09.040 --> 00:15:10.200
+uniqueness constraint
+
+00:15:10.200 --> 00:15:16.840
+on that. It's not supposed to, that
+duplicated that. Okay, so let's run
+
+00:15:16.840 --> 00:15:18.720
+this a bunch of times
+
+00:15:18.720 --> 00:15:29.070
+now so let's run, let's just run it
+100 times for 100 pages. It'll take
+
+00:15:29.070 --> 00:15:30.760
+a minute. So you'll
+
+00:15:30.760 --> 00:15:35.240
+see it's like freaking out on certain
+pages and not parsing them, you
+
+00:15:35.240 --> 00:15:36.520
+know, it's fun and
+
+00:15:36.520 --> 00:15:43.010
+it's way into my blog. It's finding
+like 27 links, this table is
+
+00:15:43.010 --> 00:15:44.920
+growing wildly at this
+
+00:15:44.920 --> 00:15:50.120
+point. It's gonna take us a while
+before we get to 100, it's kind of
+
+00:15:50.120 --> 00:15:51.320
+slow. Now the interesting
+
+00:15:51.320 --> 00:15:57.970
+thing is I can hit control C at any
+point in time, right? And so that
+
+00:15:57.970 --> 00:15:59.620
+blew up but it's
+
+00:15:59.620 --> 00:16:02.760
+okay because the data is still there
+and so if we go back to pages for
+
+00:16:02.760 --> 00:16:03.600
+example and we
+
+00:16:03.600 --> 00:16:08.160
+refresh our data, we see we got a
+ton of stuff and this will restart
+
+00:16:08.160 --> 00:16:09.660
+and all the things,
+
+00:16:09.660 --> 00:16:12.960
+so if we search this, I sorted that
+by HTML, you see that there's lots
+
+00:16:12.960 --> 00:16:13.880
+of files that we've
+
+00:16:13.880 --> 00:16:18.320
+got and it's never gonna retrieve
+those again because those have HTML.
+
+00:16:18.320 --> 00:16:19.040
+So then I can run
+
+00:16:19.040 --> 00:16:24.090
+this thing again and start it up.
+And when I say control C, your
+
+00:16:24.090 --> 00:16:25.200
+computer might go down,
+
+00:16:25.200 --> 00:16:28.740
+your network might go down, there's
+all kinds of, all kinds of things
+
+00:16:28.740 --> 00:16:29.720
+that might happen
+
+00:16:29.720 --> 00:16:32.180
+and you just pick up where it leaves
+off, it just picks up where it
+
+00:16:32.180 --> 00:16:33.080
+leaves off and that's
+
+00:16:33.080 --> 00:16:42.273
+what's nice about this, okay? So
+that's pretty much how this works.
+
+00:16:42.273 --> 00:16:42.960
+We've
+
+00:16:42.960 --> 00:16:44.240
+got this part running,
+
+00:16:44.240 --> 00:16:47.580
+we're seeing it flow into Spidered
+SQLite, we're seeing that we can
+
+00:16:47.580 --> 00:16:48.800
+start this and replace
+
+00:16:48.800 --> 00:16:53.440
+this and so what I'll do is I will
+come back in the next video and show
+
+00:16:53.440 --> 00:16:54.720
+you how all these
+
+00:16:54.720 --> 00:17:00.970
+things work together and then how
+we actually do the page rank. So
+
+00:17:00.970 --> 00:17:02.720
+thanks again for listening
+
+00:17:02.720 --> 00:17:03.760
+and see you in the next video.

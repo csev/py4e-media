@@ -1,0 +1,918 @@
+1
+00:00:00,000 --> 00:00:02,760
+So now we're going to take
+a look at how we deal with
+
+2
+00:00:02,760 --> 00:00:04,680
+more than one table,
+multiple tables.
+
+3
+00:00:04,680 --> 00:00:08,040
+'Cause the real power of SQL
+and the power of database
+
+4
+00:00:08,040 --> 00:00:11,000
+performance has to do with when you
+start connecting tables together.
+
+5
+00:00:11,000 --> 00:00:12,760
+If you go back to that
+original mathematics,
+
+6
+00:00:12,760 --> 00:00:16,300
+it models data at the intersections
+between the row and the columns.
+
+7
+00:00:16,300 --> 00:00:19,180
+And these intersections
+are the magical bits.
+
+8
+00:00:19,180 --> 00:00:24,040
+And so, breaking an application
+to use multiple tables
+
+9
+00:00:24,040 --> 00:00:25,080
+is an art form.
+
+10
+00:00:25,080 --> 00:00:26,760
+It takes a while.
+
+11
+00:00:26,760 --> 00:00:29,640
+There are some simple basic
+things that you can learn
+
+12
+00:00:29,640 --> 00:00:30,960
+and we'll teach you here.
+
+13
+00:00:30,960 --> 00:00:33,240
+And so it's not too hard
+to learn the basics,
+
+14
+00:00:33,240 --> 00:00:37,920
+but then it's much more complex
+to be super skilled at it.
+
+15
+00:00:37,920 --> 00:00:40,800
+And in general,
+advanced databases, in my mind,
+
+16
+00:00:40,800 --> 00:00:43,880
+it's hard to teach
+advanced databases
+
+17
+00:00:43,880 --> 00:00:47,720
+because they're always
+so contextually grounded.
+
+18
+00:00:47,720 --> 00:00:51,600
+You know, something
+like Twitter or Google,
+
+19
+00:00:51,600 --> 00:00:53,720
+the databases are so specialized.
+
+20
+00:00:53,720 --> 00:00:56,480
+By the time you make,
+everyone can do small to medium
+
+21
+00:00:56,480 --> 00:00:58,640
+sized databases using
+the basic techniques,
+
+22
+00:00:58,640 --> 00:01:01,840
+but at some point, once you
+escape medium sized databases,
+
+23
+00:01:01,840 --> 00:01:03,640
+you end up in these
+sort of narrow things
+
+24
+00:01:03,640 --> 00:01:06,120
+and optimize each
+database very separately.
+
+25
+00:01:06,120 --> 00:01:08,200
+And so I just tell people, you know,
+
+26
+00:01:08,200 --> 00:01:10,360
+learn the basics really,
+really well,
+
+27
+00:01:10,360 --> 00:01:13,400
+write programs and
+then go do real work.
+
+28
+00:01:13,400 --> 00:01:18,320
+But database design is
+the act of figuring out
+
+29
+00:01:18,320 --> 00:01:23,260
+the data that your application
+is gonna wanna store
+
+30
+00:01:23,260 --> 00:01:25,300
+and spreading that
+across multiple tables.
+
+31
+00:01:25,300 --> 00:01:26,520
+But we don't just do it randomly.
+
+32
+00:01:26,520 --> 00:01:28,680
+We do it very much cleverly.
+
+33
+00:01:28,680 --> 00:01:31,720
+And if you look at a data model,
+this is what it looks like.
+
+34
+00:01:31,720 --> 00:01:34,360
+And what we're showing
+here in this data model
+
+35
+00:01:34,360 --> 00:01:38,440
+is we are showing five tables,
+
+36
+00:01:38,440 --> 00:01:41,240
+and this is a kind of a
+calendar kind of a system,
+
+37
+00:01:41,240 --> 00:01:44,440
+and we're seeing the columns
+that are in each of the tables,
+
+38
+00:01:44,440 --> 00:01:47,680
+and then we're seeing the
+relationships between the tables.
+
+39
+00:01:47,680 --> 00:01:49,160
+And even in these relationships,
+
+40
+00:01:49,160 --> 00:01:51,000
+there's kind of a
+little bit of code.
+
+41
+00:01:51,000 --> 00:01:52,960
+And when you have an arrow
+that looks like that,
+
+42
+00:01:52,960 --> 00:01:54,320
+there's many of those to one,
+
+43
+00:01:54,320 --> 00:01:58,760
+and this is a many to one relationship.
+Many to one relationship.
+
+44
+00:01:58,760 --> 00:02:00,640
+We'll talk all about that stuff.
+
+45
+00:02:00,640 --> 00:02:02,280
+But if you go into an organization
+
+46
+00:02:02,280 --> 00:02:05,480
+and you have a really large
+and complex data application,
+
+47
+00:02:05,480 --> 00:02:07,040
+they might have something
+printed out on the wall
+
+48
+00:02:07,040 --> 00:02:08,380
+that looks about like this,
+
+49
+00:02:08,380 --> 00:02:11,320
+which shows the database
+tables and connections,
+
+50
+00:02:11,320 --> 00:02:12,320
+et cetera, et cetera.
+
+51
+00:02:12,320 --> 00:02:14,400
+And they might say, oh,
+your job is to go down
+
+52
+00:02:14,400 --> 00:02:16,480
+and then this little corner,
+add one column,
+
+53
+00:02:16,480 --> 00:02:18,320
+field there, and then do this,
+
+54
+00:02:18,320 --> 00:02:19,840
+and then connect it with
+this thing over there,
+
+55
+00:02:19,840 --> 00:02:22,300
+and then make a screen
+that shows all these things
+
+56
+00:02:22,300 --> 00:02:24,080
+that pulls from this
+table, this table,
+
+57
+00:02:24,080 --> 00:02:25,480
+this table, and that table,
+
+58
+00:02:25,480 --> 00:02:27,960
+and that's your job
+if you're a programmer
+
+59
+00:02:27,960 --> 00:02:30,860
+on a large software
+development project.
+
+60
+00:02:30,860 --> 00:02:33,420
+These database models
+become sort of like
+
+61
+00:02:33,420 --> 00:02:35,560
+the core backbone of the knowledge
+
+62
+00:02:35,560 --> 00:02:40,120
+that applications are
+managing and using.
+
+63
+00:02:40,120 --> 00:02:43,120
+So the idea is is that
+you take your application,
+
+64
+00:02:43,120 --> 00:02:44,180
+we're gonna start really simple,
+
+65
+00:02:44,180 --> 00:02:45,560
+we're gonna take your application,
+
+66
+00:02:45,560 --> 00:02:47,160
+and you have to draw a picture.
+
+67
+00:02:47,160 --> 00:02:48,720
+And the basic rule,
+
+68
+00:02:48,720 --> 00:02:52,200
+and literally you could
+spend course upon course
+
+69
+00:02:52,200 --> 00:02:54,560
+learning about
+database normalization.
+
+70
+00:02:54,560 --> 00:02:57,260
+But I'm gonna distill
+it into one basic rule,
+
+71
+00:02:57,260 --> 00:03:01,520
+and that is never put the
+same string data in twice.
+
+72
+00:03:01,520 --> 00:03:04,400
+So my name, Charles Severance,
+
+73
+00:03:04,400 --> 00:03:06,180
+if I build a database well,
+
+74
+00:03:06,180 --> 00:03:07,440
+you should go into that database,
+
+75
+00:03:07,440 --> 00:03:09,600
+and you'd say, okay,
+the words Charles Severance,
+
+76
+00:03:09,600 --> 00:03:12,720
+which is the name of a person,
+me, in that database,
+
+77
+00:03:12,720 --> 00:03:14,280
+only shows up once.
+
+78
+00:03:14,280 --> 00:03:17,300
+And what we do instead is
+we connect things together
+
+79
+00:03:17,300 --> 00:03:20,100
+and model my name as a
+connection to the record
+
+80
+00:03:20,100 --> 00:03:21,860
+that has my actual name in it,
+
+81
+00:03:21,860 --> 00:03:24,000
+rather than putting my name
+all these other places.
+
+82
+00:03:24,000 --> 00:03:27,000
+And so the idea is to
+pull duplicate data out
+
+83
+00:03:27,000 --> 00:03:28,520
+and make only one copy of it.
+
+84
+00:03:28,520 --> 00:03:32,280
+So there is the users,
+and in there is the user's name,
+
+85
+00:03:32,280 --> 00:03:34,840
+and the user name
+shows up only here,
+
+86
+00:03:34,840 --> 00:03:38,280
+and everything else points
+to the particular user entry.
+
+87
+00:03:38,280 --> 00:03:40,360
+So that's the idea.
+
+88
+00:03:40,360 --> 00:03:43,940
+And so here is our
+first application.
+
+89
+00:03:43,940 --> 00:03:46,460
+We are working as a startup.
+
+90
+00:03:46,460 --> 00:03:48,080
+We just quit all of our jobs,
+
+91
+00:03:48,080 --> 00:03:51,560
+and we are going to build a
+music management application.
+
+92
+00:03:51,560 --> 00:03:52,720
+I mean, what a great idea,
+
+93
+00:03:52,720 --> 00:03:54,920
+don't you think that'll
+be quite successful?
+
+94
+00:03:54,920 --> 00:03:57,540
+And so we have mocked up
+and we have figured out
+
+95
+00:03:57,540 --> 00:04:00,040
+that this is what our music
+management application,
+
+96
+00:04:00,040 --> 00:04:03,280
+we want to track people's tracks,
+
+97
+00:04:03,280 --> 00:04:05,320
+know something about
+what artists and albums
+
+98
+00:04:05,320 --> 00:04:07,320
+and genre they are,
+and we want to have ratings,
+
+99
+00:04:07,320 --> 00:04:08,680
+and how many times
+we've played them,
+
+100
+00:04:08,680 --> 00:04:10,080
+and how long they are.
+
+101
+00:04:10,080 --> 00:04:12,980
+That's the data that our
+application needs to represent.
+
+102
+00:04:12,980 --> 00:04:15,800
+And we've done testing
+on this and wireframes,
+
+103
+00:04:15,800 --> 00:04:18,420
+and everyone loves this,
+a great user interface.
+
+104
+00:04:18,420 --> 00:04:20,900
+And so this is how it's got to look.
+
+105
+00:04:20,900 --> 00:04:23,640
+But we're going to have
+billions and billions of tracks
+
+106
+00:04:23,640 --> 00:04:24,960
+in these things,
+and so we want to come up
+
+107
+00:04:24,960 --> 00:04:27,960
+with an efficient
+database to handle this.
+
+108
+00:04:27,960 --> 00:04:29,600
+And so we're going to
+take a look at this
+
+109
+00:04:29,600 --> 00:04:31,120
+and look at each of the columns,
+
+110
+00:04:31,120 --> 00:04:32,860
+and we're going to ask ourselves,
+
+111
+00:04:32,860 --> 00:04:37,520
+is this column part of one
+of our existing objects,
+
+112
+00:04:37,520 --> 00:04:41,520
+our existing tables,
+or has this object
+
+113
+00:04:41,520 --> 00:04:43,200
+have to create a new table?
+
+114
+00:04:43,200 --> 00:04:45,500
+And then once we find
+those different objects,
+
+115
+00:04:45,500 --> 00:04:48,360
+we connect the tables together
+and model the connections.
+
+116
+00:04:48,360 --> 00:04:51,360
+Now, a little trick to kind
+of make it a little easier
+
+117
+00:04:51,360 --> 00:04:54,080
+on ourselves is we can
+look in these columns
+
+118
+00:04:54,080 --> 00:04:56,600
+and look in the columns that
+have duplicate information
+
+119
+00:04:56,600 --> 00:04:58,560
+vertically that's
+string information.
+
+120
+00:04:58,560 --> 00:05:01,500
+So a rating is just a number
+like zero through five.
+
+121
+00:05:01,500 --> 00:05:04,040
+So we don't worry too much
+about integers and numbers
+
+122
+00:05:04,040 --> 00:05:06,120
+and that kind of stuff or whatever,
+
+123
+00:05:06,120 --> 00:05:07,360
+but we do look for strings.
+
+124
+00:05:07,360 --> 00:05:08,800
+And the problem here is we got like,
+
+125
+00:05:08,800 --> 00:05:11,080
+these strings occur many times,
+
+126
+00:05:11,080 --> 00:05:12,520
+and so these are the problems.
+
+127
+00:05:12,520 --> 00:05:14,800
+And so we have to put these things
+
+128
+00:05:14,800 --> 00:05:17,200
+where there is
+replication of string data
+
+129
+00:05:17,200 --> 00:05:18,780
+kind of in the vertical dimension.
+
+130
+00:05:18,780 --> 00:05:22,160
+We have to put those
+in different tables.
+
+131
+00:05:22,160 --> 00:05:23,880
+And so we'll start out.
+
+132
+00:05:23,880 --> 00:05:26,280
+Now, the first question that
+you have to ask yourself
+
+133
+00:05:26,280 --> 00:05:27,440
+when you're going
+to draw this picture
+
+134
+00:05:27,440 --> 00:05:29,300
+of how this data is
+in multiple tables
+
+135
+00:05:29,300 --> 00:05:30,680
+and connect it together,
+
+136
+00:05:30,680 --> 00:05:33,820
+is what is the first one that
+you're going to write down?
+
+137
+00:05:33,820 --> 00:05:35,360
+And this is an interesting debate,
+
+138
+00:05:35,360 --> 00:05:36,880
+and often people are sitting
+in a conference room,
+
+139
+00:05:36,880 --> 00:05:39,720
+people who have experience kind of know what to do.
+
+140
+00:05:39,720 --> 00:05:42,600
+Usually if it's a multi-user system,
+
+141
+00:05:42,600 --> 00:05:44,640
+like a learning management system,
+
+142
+00:05:44,640 --> 00:05:46,760
+the users might be
+the central concept,
+
+143
+00:05:46,760 --> 00:05:49,280
+perhaps the courses might
+be the central concept.
+
+144
+00:05:49,280 --> 00:05:50,700
+This is a single-user system,
+
+145
+00:05:50,700 --> 00:05:52,080
+and so you can think,
+
+146
+00:05:52,080 --> 00:05:54,720
+well, what is really
+this application about?
+
+147
+00:05:54,720 --> 00:05:57,360
+It's not about people,
+it's one person.
+
+148
+00:05:57,360 --> 00:05:59,960
+But it is about tracks.
+
+149
+00:05:59,960 --> 00:06:04,900
+And so we can say, okay,
+here we'll take the track
+
+150
+00:06:04,900 --> 00:06:08,160
+is probably the sort of
+most foundational notion
+
+151
+00:06:08,160 --> 00:06:09,720
+of this application.
+
+152
+00:06:09,720 --> 00:06:11,320
+And then we can take and say,
+
+153
+00:06:11,320 --> 00:06:13,920
+okay, now that we've
+decided that tracks
+
+154
+00:06:13,920 --> 00:06:15,760
+are the foundational notion,
+
+155
+00:06:15,760 --> 00:06:19,960
+which of these columns are
+simply an attribute of the track,
+
+156
+00:06:19,960 --> 00:06:23,840
+not really the cheating
+way and the easy way.
+
+157
+00:06:23,840 --> 00:06:26,340
+And this particular one
+is like these numbers,
+
+158
+00:06:26,340 --> 00:06:29,080
+all these numbers,
+like this number and these numbers,
+
+159
+00:06:29,080 --> 00:06:31,280
+not that one. (laughs)
+
+160
+00:06:31,280 --> 00:06:33,660
+They just go along with track,
+and so we'll put that in.
+
+161
+00:06:33,660 --> 00:06:36,460
+We got the track title,
+rating, length, and count,
+
+162
+00:06:36,460 --> 00:06:38,060
+and we put that in.
+
+163
+00:06:38,060 --> 00:06:42,560
+And then the question is we've
+got the remaining things,
+
+164
+00:06:42,560 --> 00:06:44,720
+we've got the artist,
+we've got the album,
+
+165
+00:06:44,720 --> 00:06:46,200
+and we've got the genre.
+
+166
+00:06:46,200 --> 00:06:48,940
+And so we can say,
+okay, well, we can't,
+
+167
+00:06:48,940 --> 00:06:50,680
+we've got some vertical duplication,
+
+168
+00:06:50,680 --> 00:06:53,440
+so we're gonna say,
+okay, this track probably
+
+169
+00:06:53,440 --> 00:06:56,560
+belongs to an album,
+so let's pull out the album
+
+170
+00:06:56,560 --> 00:06:58,060
+into its own table.
+
+171
+00:06:58,060 --> 00:07:00,560
+Oops.
+
+172
+00:07:00,560 --> 00:07:05,080
+Pull the album out
+into its own table.
+
+173
+00:07:05,080 --> 00:07:06,160
+And so,
+
+174
+00:07:15,440 --> 00:07:18,520
+pull the album out
+into its own table.
+
+175
+00:07:18,520 --> 00:07:20,920
+And so that pulls that out,
+and then you say, okay,
+
+176
+00:07:20,920 --> 00:07:22,960
+what would be the next thing
+that we're gonna pull out?
+
+177
+00:07:22,960 --> 00:07:25,800
+So we pulled out the track,
+we've got this taken care of,
+
+178
+00:07:25,800 --> 00:07:29,000
+this taken care of, that taken,
+now we've got the album.
+
+179
+00:07:29,000 --> 00:07:31,640
+Well, albums belong to artists,
+so let's take out
+
+180
+00:07:31,640 --> 00:07:35,800
+the artist, and then we'll
+pick where the genre belongs,
+
+181
+00:07:35,800 --> 00:07:38,600
+and we'll just say that the
+genre belongs to the track.
+
+182
+00:07:38,600 --> 00:07:41,040
+And so, because there might
+be albums with more than
+
+183
+00:07:41,040 --> 00:07:43,840
+one different genre,
+so it either belongs to the album,
+
+184
+00:07:43,840 --> 00:07:45,940
+or to a different genre,
+so each album is not necessarily
+
+185
+00:07:45,940 --> 00:07:47,680
+a rock album,
+it could have a rock track,
+
+186
+00:07:47,680 --> 00:07:50,320
+and a country track, et cetera,
+et cetera, et cetera.
+
+187
+00:07:50,320 --> 00:07:53,120
+And so now what we've got is
+we've got four tables, right?
+
+188
+00:07:53,120 --> 00:07:54,960
+We've got a track table,
+we've got an album table,
+
+189
+00:07:54,960 --> 00:07:56,520
+an artist table, and a genre table.
+
+190
+00:07:56,520 --> 00:07:58,880
+And if we sort of double check,
+all of the columns
+
+191
+00:07:58,880 --> 00:08:02,120
+that had vertical
+duplication in them now have
+
+192
+00:08:02,120 --> 00:08:04,840
+their own little table.
+
+193
+00:08:04,840 --> 00:08:07,960
+So we can eliminate,
+the next thing we'll do is to show
+
+194
+00:08:07,960 --> 00:08:12,120
+how we're going to eliminate
+this vertical data replication
+
+195
+00:08:14,640 --> 00:08:16,840
+by showing how you represent
+these relationships
+
+196
+00:08:16,840 --> 00:08:20,920
+that we just created
+inside of the database.
+
+197
+00:08:20,920 --> 00:08:24,820
+(heavy metal music)

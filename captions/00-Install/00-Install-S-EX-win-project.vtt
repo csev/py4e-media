@@ -1,331 +1,421 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:10.000
- Hello, and welcome to my video that shows how to get started and install Python on Microsoft Windows, okay?
+00:00:00.000 --> 00:00:07.060
+Hello and welcome to my video that
+shows how to get started and install
 
-00:00:10.000 --> 00:00:17.000
- So it's not too hard, we're going to both install Python 3 and we're going to install Text Editor.
+00:00:07.060 --> 00:00:10.000
+Python on Microsoft Windows.
 
-00:00:17.000 --> 00:00:23.000
- And so I'm just going to go into Google and I'm going to install Python 3.
+00:00:10.000 --> 00:00:15.350
+So it's not too hard. We're going
+to both install Python 3 and we're
 
-00:00:23.000 --> 00:00:32.000
- And my top link is downloading Python, and there is my link for downloading Python 3.5.2.
+00:00:15.350 --> 00:00:17.000
+going to install Text Editor.
 
-00:00:32.000 --> 00:00:35.000
- This version of my class uses Python 3.
+00:00:17.000 --> 00:00:22.610
+And so I'm just going to go into
+Google and I'm going to install Python
 
-00:00:35.000 --> 00:00:41.000
- I have an earlier class that you may have seen that uses Python 2, but in this class we're going to do this.
+00:00:22.610 --> 00:00:30.830
+3. And my top link is downloading
+Python. And there is my link for
 
-00:00:41.000 --> 00:00:44.000
- Now it might take you a while to download this, I've actually already downloaded it.
+00:00:30.830 --> 00:00:32.000
+downloading Python 3.5.2.
 
-00:00:44.000 --> 00:00:48.000
- Now the other thing we need is a programmer text editor.
+00:00:32.000 --> 00:00:37.000
+This version of my class uses Python
+3. I have an earlier class that
 
-00:00:48.000 --> 00:00:57.000
- And you can really use any programmer text editor, we've used Notepad Plus in the past, we've used J-Edit in the past.
+00:00:37.000 --> 00:00:39.000
+you may have seen
+that uses Python 2.
 
-00:00:57.000 --> 00:01:06.000
-I like Atom, Atom.io, A-T-O-M dot I-O, mostly because it works the same on Windows and Mac and Linux.
+00:00:39.000 --> 00:00:42.220
+But in this class we're going to do
+this. Now it might take you a while
 
-00:01:06.000 --> 00:01:16.000
- But you can really use any text editor that you like, just don't use Word or TextEdit that comes with the operating system.
+00:00:42.220 --> 00:00:45.000
+to download this.
+I've actually already downloaded it.
 
-00:01:16.000 --> 00:01:24.000
- You need a programming editor that doesn't mess with weird characters or weird lines or strange formats.
+00:00:45.000 --> 00:00:49.620
+Now the other thing we need is a
+programmer text editor. And you can
 
-00:01:24.000 --> 00:01:27.000
- You must have a real programmer editor.
+00:00:49.620 --> 00:00:52.000
+really use any
+programmer text editor.
 
-00:01:27.000 --> 00:01:31.000
- So I've already downloaded this as well.
+00:00:52.000 --> 00:00:57.160
+We've used Notepad Plus in the past.
+We've used jEdit in the past. I
 
-00:01:31.000 --> 00:01:37.000
- And so I won't waste the time waiting to download it, but let's go ahead and do the installation.
+00:00:57.160 --> 00:00:59.000
+like Atom.
 
-00:01:37.000 --> 00:01:50.000
- So these things ended up in my downloads file, so I'm going to downloads.
+00:00:59.000 --> 00:01:05.930
+Atom.io. T-O-M dot I-O. Mostly because
+it works the same on Windows and
 
-00:01:50.000 --> 00:01:55.000
- And I'll start installing Python 3.5.2.
+00:01:05.930 --> 00:01:07.000
+Mac and Linux.
 
-00:01:55.000 --> 00:01:58.000
- Now it's going to ask me some things.
+00:01:07.000 --> 00:01:12.480
+But you can really use any text
+editor that you like. Just don't use
 
-00:01:58.000 --> 00:02:03.000
- Add Python 3.5 to the path, that's a good idea, install the launcher for all users.
+00:01:12.480 --> 00:01:16.000
+Word or Text Editor that comes
+with the operating system.
 
-00:02:03.000 --> 00:02:06.000
- I'm going to add that, maybe you will, maybe you won't do that.
+00:01:16.000 --> 00:01:21.170
+You need a programming editor that
+doesn't mess with weird characters
 
-00:02:06.000 --> 00:02:14.000
- It's going to tell me where it's going to install it.
+00:01:21.170 --> 00:01:24.000
+or weird lines or strange formats.
 
-00:02:14.000 --> 00:02:16.000
- Install now.
+00:01:24.000 --> 00:01:29.980
+You must have a real programmer editor.
+So I've already downloaded this
 
-00:02:16.000 --> 00:02:21.000
- Of course, it's going to ask me for permission to do these things.
+00:01:29.980 --> 00:01:31.000
+as well.
 
-00:02:21.000 --> 00:02:28.000
- And now it's running through the installation.
+00:01:31.000 --> 00:01:35.500
+And so I won't waste the time
+waiting to download it. But let's go
 
-00:02:28.000 --> 00:02:30.000
- OK, so there we go.
+00:01:35.500 --> 00:01:37.000
+ahead and do the installation.
 
-00:02:30.000 --> 00:02:34.000
- You could maybe click on this online tutorial and documentation.
+00:01:37.000 --> 00:01:48.630
+So these things ended up in my
+downloads file. So I'm going to
 
-00:02:34.000 --> 00:02:38.000
- But we're just going to close this.
+00:01:48.630 --> 00:01:50.000
+downloads.
 
-00:02:38.000 --> 00:02:42.000
- And I'm going to start and run the Windows command line.
+00:01:50.000 --> 00:01:57.110
+And I'll start installing Python
+3.5.2. Now it's going to ask me some
 
-00:02:42.000 --> 00:02:51.000
- Now you may have all kinds of fancy ways to run Python, but I like running the command line.
+00:01:57.110 --> 00:02:00.000
+things. Add Python 3.5 to the path.
 
-00:02:51.000 --> 00:02:54.000
- C-O-M-M-A-N-D.
+00:02:00.000 --> 00:02:03.980
+That's a good idea. Install the
+launcher for all users. I'm going to
 
-00:02:54.000 --> 00:03:03.000
- I like running the command line because after a while it's important to know what folder things are being run in.
+00:02:03.980 --> 00:02:06.000
+add that. Maybe you will.
+Maybe you won't do that.
 
-00:03:03.000 --> 00:03:05.000
- And so here's this command line.
+00:02:06.000 --> 00:02:16.000
+It's going to tell me where it's
+going to install it. Install now.
 
-00:03:05.000 --> 00:03:08.000
- And I should be able to type Python here.
+00:02:16.000 --> 00:02:21.500
+Of course, it's going to ask me for
+permission to do these things. And
 
-00:03:08.000 --> 00:03:11.000
- And so now I'm in Python 3.2.
+00:02:21.500 --> 00:02:28.000
+now it's running through
+the installation.
 
-00:03:11.000 --> 00:03:18.000
- And the chevron prompt here is the Python interpreter where it's asking for Python commands.
+00:02:28.000 --> 00:02:34.260
+OK. So there we go. You could maybe
+click on this online tutorial and
 
-00:03:18.000 --> 00:03:23.000
- And I can say print.
+00:02:34.260 --> 00:02:38.000
+documentation.
+But we're just going to close this.
 
-00:03:23.000 --> 00:03:25.000
- Hello world.
+00:02:38.000 --> 00:02:42.960
+And I'm going to start and run the
+Windows command line. Now you may
 
-00:03:25.000 --> 00:03:29.000
- Of course, this is what we tend to print all the time.
+00:02:42.960 --> 00:02:47.000
+have all kinds of fancy
+ways to run Python.
 
-00:03:29.000 --> 00:03:39.000
- If I can make a mistake, I can say...
+00:02:47.000 --> 00:02:56.100
+But I like running the command line.
+I like running the command line
 
-00:03:39.000 --> 00:03:41.000
- And it'll complain to me.
+00:02:56.100 --> 00:03:01.370
+because after a while it's important
+to know what folder things are
 
-00:03:41.000 --> 00:03:44.000
- Now to get out of this, I can either type Ctrl+Z or quit.
+00:03:01.370 --> 00:03:03.000
+being run in.
 
-00:03:44.000 --> 00:03:46.000
- In this case, I'm going to type Ctrl+Z.
+00:03:03.000 --> 00:03:07.370
+And so here's this command line.
+And I should be able to type Python
 
-00:03:46.000 --> 00:03:48.000
- And I'm back to the prompt.
+00:03:07.370 --> 00:03:11.000
+here. And so now I'm in Python 3.2.
 
-00:03:48.000 --> 00:03:50.000
- A couple of things.
+00:03:11.000 --> 00:03:16.190
+And the chevron prompt here is the
+Python interpreter where it's asking
 
-00:03:50.000 --> 00:03:53.000
- I can do a dir to see what folders and files I have.
+00:03:16.190 --> 00:03:18.000
+for Python commands.
 
-00:03:53.000 --> 00:03:55.000
- And that is like my desktop.
+00:03:18.000 --> 00:03:27.390
+And I can say print hello world.
+Of course, this is what we tend to
 
-00:03:55.000 --> 00:04:00.000
- And then the CD command tells me where I'm at in the folder.
+00:03:27.390 --> 00:03:29.000
+print all the time.
 
-00:04:00.000 --> 00:04:04.000
- That means I'm in the user's directory, Dr. Chuck.
+00:03:29.000 --> 00:03:41.950
+I can make a mistake. I can say.
+Right. And it'll complain to me. Now
 
-00:04:04.000 --> 00:04:07.000
- So I have now installed Python.
+00:03:41.950 --> 00:03:44.000
+to get out of this,
+I can either type control Z or quit.
 
-00:04:07.000 --> 00:04:10.000
- I ran the Python interpreter to verify it.
+00:03:44.000 --> 00:03:48.160
+In this case, I'm going to type
+control Z and I'm back to the prompt. A
 
-00:04:10.000 --> 00:04:12.000
- I said print hello world.
+00:03:48.160 --> 00:03:50.000
+couple of things.
 
-00:04:12.000 --> 00:04:16.000
-And so now what I'm going to do is I'm going to actually install Atom.
+00:03:50.000 --> 00:03:54.560
+I can do a dir to see what folders
+and files I have. And that is like
 
-00:04:16.000 --> 00:04:18.000
- I already had this downloaded.
+00:03:54.560 --> 00:03:56.000
+my desktop.
 
-00:04:18.000 --> 00:04:37.000
-Let's go ahead and install Atom on my computer.
+00:03:56.000 --> 00:04:01.010
+And the CD command tells me where
+I'm at in the folder. That means I'm
 
-00:04:37.000 --> 00:04:38.000
- Okay.
+00:04:01.010 --> 00:04:03.000
+in the user's directory.
 
-00:04:38.000 --> 00:04:42.000
-So Atom is now installed and is kind of telling us what to do.
+00:04:03.000 --> 00:04:08.690
+Dr. Chuck. OK. So I have now
+installed Python. I ran the Python
 
-00:04:42.000 --> 00:04:45.000
- I'm going to actually just close all these windows.
+00:04:08.690 --> 00:04:10.000
+interpreter to verify it.
 
-00:04:45.000 --> 00:04:46.000
- Close this window.
+00:04:10.000 --> 00:04:14.580
+I said print hello world. OK. And
+so now what I'm going to do is I'm
 
-00:04:46.000 --> 00:04:47.000
- Close everything.
+00:04:14.580 --> 00:04:17.000
+going to actually install Atom.
 
-00:04:47.000 --> 00:04:49.000
- And I'm going to create a file.
+00:04:17.000 --> 00:04:33.500
+I have this downloaded, so let's
+go ahead and install Atom on my
 
-00:04:49.000 --> 00:04:53.000
- I'm going to say print in this case.
+00:04:33.500 --> 00:04:37.000
+computer.
 
-00:04:53.000 --> 00:04:58.000
- Let's see if I can make this bigger.
+00:04:37.000 --> 00:04:42.000
+OK. So Atom is now installed and
+is kind of telling us what to do.
+
+00:04:42.000 --> 00:04:46.060
+So I'm going to actually just
+close all these windows, close this
+
+00:04:46.060 --> 00:04:50.000
+window, close everything,
+and I'm going to create a file.
+
+00:04:50.000 --> 00:04:58.000
+I'm going to say print in this case.
+Let's see if I can make this
 
 00:04:58.000 --> 00:05:00.000
- I can make it bigger.
+bigger. I can make it bigger.
 
-00:05:00.000 --> 00:05:05.000
- So I'm going to type print hello from a file.
+00:05:00.000 --> 00:05:10.700
+So I'm going to type print hello from
+a file. OK. And I'm going to save
 
-00:05:05.000 --> 00:05:07.000
- Okay.
+00:05:10.700 --> 00:05:14.000
+this. I'm going to say file.
 
-00:05:07.000 --> 00:05:09.000
- And I'm going to save this.
+00:05:14.000 --> 00:05:23.000
+Save as. And what I'm going to do
+is I'm going to go to my desktop.
 
-00:05:09.000 --> 00:05:15.000
- I'm going to say file, save as.
+00:05:23.000 --> 00:05:29.520
+And I'm going to make a folder on
+the desktop. I'm going to call this
 
-00:05:15.000 --> 00:05:23.000
- And what I'm going to do is I'm going to go to my desktop.
+00:05:29.520 --> 00:05:32.000
+folder PY4E.
 
-00:05:23.000 --> 00:05:27.000
- And I'm going to make a folder on the desktop.
+00:05:32.000 --> 00:05:37.440
+So I now have a folder on the desktop.
+Move this here. I'll move this
 
-00:05:27.000 --> 00:05:31.000
- I'm going to call this folder py4e.
+00:05:37.440 --> 00:05:38.000
+here. Oops.
 
-00:05:31.000 --> 00:05:34.000
- So I now have a folder on the desktop.
+00:05:38.000 --> 00:05:47.230
+And I'm going to go into PY4E and
+then I'm going to name this file
 
-00:05:34.000 --> 00:05:35.000
- Move this here.
+00:05:47.230 --> 00:05:49.000
+first.py.
 
-00:05:35.000 --> 00:05:38.000
- I'll move this here.
+00:05:49.000 --> 00:05:55.730
+And you'll notice that when I save
+this, when I save this, it syntax
 
-00:05:38.000 --> 00:05:41.000
- And I'm going to go into py4e.
+00:05:55.730 --> 00:05:57.000
+highlighted it.
 
-00:05:41.000 --> 00:05:49.000
- And then I'm going to name this file first.py.
-
-00:05:49.000 --> 00:05:57.000
- And you'll notice that when I save this, when I save this, it syntax highlighted it.
-
-00:05:57.000 --> 00:05:59.000
- That's one of the nice things about a programmer editor.
-
-00:05:59.000 --> 00:06:00.000
- Okay.
+00:05:57.000 --> 00:06:00.000
+That's one of the nice things
+about a programmer editor. OK.
 
 00:06:00.000 --> 00:06:03.000
- And so it says, oh, it's got a suffix of .py.
+And so it says, oh,
+it's got a suffix of .py.
 
-00:06:03.000 --> 00:06:08.000
- So therefore it knows that it's supposed to look pretty with Python and make this one color,
+00:06:03.000 --> 00:06:07.160
+So therefore it knows that it's
+supposed to look pretty with Python and
 
-00:06:08.000 --> 00:06:09.000
- make this another color.
+00:06:07.160 --> 00:06:09.000
+make this one color,
+make this another color.
 
 00:06:09.000 --> 00:06:14.000
- The other thing that you'll notice is that I now have a folder called py4e.
+The other thing that you'll notice
+is I now have a folder called PY4E.
 
 00:06:14.000 --> 00:06:19.000
- And if I am in this command line, let me just start that up again.
+And if I'm in this command line,
+let me just start that up again.
 
 00:06:19.000 --> 00:06:24.000
- I'll show you how to start the command line again.
+I'll show you how to start
+the command line again.
 
 00:06:24.000 --> 00:06:27.000
- Command.
+Command.
 
-00:06:27.000 --> 00:06:30.000
- Now, if I do a dir, I see the folders that I'm in.
+00:06:27.000 --> 00:06:30.600
+Now, if I do a dir, I see the
+folders that I'm in and one of the
 
-00:06:30.000 --> 00:06:34.000
- And one of the folders that you can see here is the desktop folder.
+00:06:30.600 --> 00:06:34.000
+folders that you can see
+here is the desktop folder.
 
-00:06:34.000 --> 00:06:42.000
- So I'm going to say, cd desktop, and then I'm going to type the dir command to see what folders are in the desktop.
+00:06:34.000 --> 00:06:38.000
+So I'm going to say CD Desktop.
 
-00:06:42.000 --> 00:06:46.000
- These folders are the same as these folders.
+00:06:38.000 --> 00:06:41.270
+And then I'm type the dir command
+to see what folders are in the
 
-00:06:46.000 --> 00:06:48.000
- These things are kind of virtual folders.
+00:06:41.270 --> 00:06:46.000
+desktop. These folders are
+the same as these folders.
 
-00:06:48.000 --> 00:06:51.000
- py4e is py4e.
+00:06:46.000 --> 00:06:51.000
+These things are kind of
+virtual folders. PY4E is PY4E.
 
 00:06:51.000 --> 00:06:57.000
- Now I can type cd, which stands for change directory, py4e.
+Now I can type CD, which stands
+for Change Directory PY4E.
 
-00:06:57.000 --> 00:06:58.000
- And I can do a dir.
+00:06:57.000 --> 00:07:00.000
+And I can do a dir
+and I see first.py.
 
-00:06:58.000 --> 00:07:00.000
- And now you see first.py.
+00:07:00.000 --> 00:07:04.000
+And that's the same as if
+I'm diving into this folder.
 
-00:07:00.000 --> 00:07:05.000
- And that's the same as if I'm diving into this folder.
+00:07:04.000 --> 00:07:06.000
+Here's this file first.py.
 
-00:07:05.000 --> 00:07:07.000
- Here's this file, first.py.
+00:07:06.000 --> 00:07:11.000
+Windows hides the suffix, which is
+somewhat annoying and frustrating.
 
-00:07:07.000 --> 00:07:12.000
- Windows hides the suffix, which is somewhat annoying and frustrating.
+00:07:11.000 --> 00:07:14.000
+But that suffix is there.
 
-00:07:12.000 --> 00:07:16.000
- But that suffix is there, that file is there.
+00:07:14.000 --> 00:07:16.000
+That file is there.
 
-00:07:16.000 --> 00:07:23.000
- And so for me, one of the things you've got to figure out in Windows is how to make sure that you are in the same folder,
+00:07:16.000 --> 00:07:19.400
+And so for me, one of the things
+you've got to figure out in Windows is
 
-00:07:23.000 --> 00:07:30.000
- users, Dr. Chuck, desktop, py4e, and that's this name in this file, and here as well.
+00:07:19.400 --> 00:07:23.000
+how to make sure that you
+are in the same folder.
+
+00:07:23.000 --> 00:07:26.000
+Users, Dr. Chuck, Desktop, PY4E.
+
+00:07:26.000 --> 00:07:28.000
+And that's the same in this file.
+
+00:07:28.000 --> 00:07:30.000
+And here as well.
 
 00:07:30.000 --> 00:07:32.000
- And now I'm going to run this program.
+And now I'm going
+to run this program.
 
 00:07:32.000 --> 00:07:38.000
- I'm going to type python first.py.
+I'm going to type python first.py.
 
 00:07:38.000 --> 00:07:42.000
- And you see that it ran the Python code.
+And you see that it
+ran the Python code.
 
 00:07:42.000 --> 00:07:48.000
- Another way you can do this is you can type first.py.
+Another way you can do this
+is you can type first.py.
 
-00:07:48.000 --> 00:07:51.000
- And that's because this file association has happened in Windows.
+00:07:48.000 --> 00:07:52.000
+And that's because this file
+association has happened in Windows.
 
-00:07:51.000 --> 00:07:54.000
- This doesn't work in Macintosh, this only works in Windows.
+00:07:52.000 --> 00:07:55.000
+This doesn't work in Macintosh.
+This only works in Windows.
 
-00:07:54.000 --> 00:08:01.000
- That all files with .py are expected to be Python, and it knows the Python interpreter where to run it.
+00:07:55.000 --> 00:07:59.860
+That all files with .py are expected
+to be Python and it knows the
 
-00:08:01.000 --> 00:08:07.000
- Okay, and so I've got Python 3.0 installed, and that gets me started.
+00:07:59.860 --> 00:08:02.000
+Python interpreter where to run it.
 
-00:08:07.000 --> 00:08:13.000
- And so I hope that this little introduction about getting things started
+00:08:02.000 --> 00:08:08.000
+And so I've got Python 3.0
+installed and that gets me started.
 
-00:08:13.000 --> 00:08:17.000
- and writing your first Python program has been helpful to you.
+00:08:08.000 --> 00:08:13.240
+And so I hope that this little
+introduction about getting things
+
+00:08:13.240 --> 00:08:17.000
+started and writing your first Python
+program has been helpful to you.

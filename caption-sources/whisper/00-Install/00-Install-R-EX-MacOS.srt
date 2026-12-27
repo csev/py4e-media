@@ -1,0 +1,846 @@
+1
+00:00:00,000 --> 00:00:05,140
+Hello and welcome to a code walkthrough
+for Python for Everybody. We
+
+2
+00:00:05,140 --> 00:00:05,400
+are working
+
+3
+00:00:05,400 --> 00:00:10,550
+through the very first lesson about
+installing Python. Now you don't
+
+4
+00:00:10,550 --> 00:00:11,080
+have to
+
+5
+00:00:11,080 --> 00:00:14,000
+install Python to begin the course,
+but eventually you probably want to
+
+6
+00:00:14,000 --> 00:00:17,660
+have Python installed on your
+computer so that you can do the more
+
+7
+00:00:17,660 --> 00:00:18,520
+complicated
+
+8
+00:00:18,520 --> 00:00:22,790
+assignments later in the course. And
+so we're going to set up, in this
+
+9
+00:00:22,790 --> 00:00:23,400
+case, we're
+
+10
+00:00:23,400 --> 00:00:30,980
+gonna be setting up a Python
+environment on the Macintosh, okay? So,
+
+11
+00:00:30,980 --> 00:00:31,280
+but the
+
+12
+00:00:31,280 --> 00:00:35,870
+interesting thing is is that Python
+is pre-installed in most modern
+
+13
+00:00:35,870 --> 00:00:36,880
+versions of
+
+14
+00:00:36,880 --> 00:00:40,950
+the Macintosh. So I'm going to run
+the terminal. So I just hit the open
+
+15
+00:00:40,950 --> 00:00:41,720
+tool and
+
+16
+00:00:41,720 --> 00:00:46,720
+I'm gonna start the terminal program.
+Now I always keep the terminal
+
+17
+00:00:46,720 --> 00:00:47,720
+program in my
+
+18
+00:00:47,720 --> 00:00:51,550
+dock because I use it so much. I'll
+make it a little bigger here. And
+
+19
+00:00:51,550 --> 00:00:52,920
+so the first
+
+20
+00:00:52,920 --> 00:00:58,368
+thing to do is to figure out which
+Python versions of Python 3 you have.
+
+21
+00:00:58,368 --> 00:00:58,520
+So
+
+22
+00:00:58,520 --> 00:01:06,110
+the quickest way to do this is type
+Python 3, oops, and then press the
+
+23
+00:01:06,110 --> 00:01:06,360
+tab
+
+24
+00:01:06,360 --> 00:01:10,940
+key. And the fact that it's spaced
+over means that there is a Python 3
+
+25
+00:01:10,940 --> 00:01:18,830
+application on our system. And so,
+you know, print hello world. This is
+
+26
+00:01:18,830 --> 00:01:19,960
+the, this
+
+27
+00:01:19,960 --> 00:01:27,710
+is the Chevron, the Chevron prompt
+is, says we're in the Python
+
+28
+00:01:27,710 --> 00:01:28,920
+interpreter. To
+
+29
+00:01:28,920 --> 00:01:34,480
+get out of that, you type quit. Okay,
+so we're out of that. Now we can
+
+30
+00:01:34,480 --> 00:01:35,000
+ask the
+
+31
+00:01:35,000 --> 00:01:40,840
+version of Python. This is, I mean,
+this is Python 3.9 and it came on
+
+32
+00:01:40,840 --> 00:01:43,720
+my Mac OS
+
+33
+00:01:43,720 --> 00:01:48,180
+26.1, I think, is what I'm running
+on here. But you may want to run a
+
+34
+00:01:48,180 --> 00:01:48,440
+more
+
+35
+00:01:48,440 --> 00:01:54,740
+recent version of Python. So I'm
+gonna go to the Python website and I'm
+
+36
+00:01:54,740 --> 00:01:54,880
+gonna
+
+37
+00:01:54,880 --> 00:02:01,840
+download Python 3.14. So 3.9 is
+what's on my computer. And 3.14, you
+
+38
+00:02:01,840 --> 00:02:02,440
+can, you
+
+39
+00:02:02,440 --> 00:02:06,270
+could use this course, anything
+actually more modern than 3.8, I
+
+40
+00:02:06,270 --> 00:02:07,160
+believe. So I'm
+
+41
+00:02:07,160 --> 00:02:12,440
+gonna install this. It's gonna install
+on my computer. So it's telling
+
+42
+00:02:12,440 --> 00:02:13,880
+me open
+
+43
+00:02:13,880 --> 00:02:18,360
+SSL and certificate. It's going to
+tell me there's a thing I'm supposed
+
+44
+00:02:18,360 --> 00:02:18,840
+to click.
+
+45
+00:02:18,840 --> 00:02:26,430
+It's a little funky. I'll show you
+when we get there. By the way, you're
+
+46
+00:02:26,430 --> 00:02:26,600
+gonna
+
+47
+00:02:26,600 --> 00:02:30,430
+meet Guido in this class. If you
+keep going, you'll see videos of him
+
+48
+00:02:30,430 --> 00:02:30,640
+and there
+
+49
+00:02:30,640 --> 00:02:34,470
+are several videos with Guido. So
+let's go ahead and install it. I'm
+
+50
+00:02:34,470 --> 00:02:34,960
+gonna type
+
+51
+00:02:34,960 --> 00:02:42,200
+my password off screen. And so now
+the installation starts. And it
+
+52
+00:02:42,200 --> 00:02:42,640
+doesn't take
+
+53
+00:02:42,640 --> 00:02:46,660
+too long to get this thing installed.
+I mean, the Python org installer
+
+54
+00:02:46,660 --> 00:02:47,080
+is pretty
+
+55
+00:02:47,080 --> 00:02:55,600
+nice. You can keep multiple versions.
+Now, idle is an editor that is
+
+56
+00:02:55,600 --> 00:02:57,160
+built in. I
+
+57
+00:02:57,160 --> 00:02:59,800
+don't know. I don't like it as
+much as it could. I'll show you a
+
+58
+00:02:59,800 --> 00:03:00,600
+different way. I'd
+
+59
+00:03:00,600 --> 00:03:05,060
+rather use a real program editor.
+It told us to run this install
+
+60
+00:03:05,060 --> 00:03:05,720
+certificates
+
+61
+00:03:05,720 --> 00:03:10,360
+commands. And this is gonna run a
+script to set a few things up so that
+
+62
+00:03:10,360 --> 00:03:10,960
+security
+
+63
+00:03:10,960 --> 00:03:17,260
+works well. And so it did that.
+That was all it did. It added some
+
+64
+00:03:17,260 --> 00:03:18,080
+certificates so
+
+65
+00:03:18,080 --> 00:03:23,440
+that when you talked in Python to
+SSL sites. So we did our certificates
+
+66
+00:03:23,440 --> 00:03:24,720
+and we
+
+67
+00:03:24,720 --> 00:03:27,690
+are going to close. And so we're
+gonna move the installer. That's not
+
+68
+00:03:27,690 --> 00:03:27,980
+Python
+
+69
+00:03:27,980 --> 00:03:32,870
+itself. It's the thing we downloaded
+to install Python. So at this
+
+70
+00:03:32,870 --> 00:03:35,320
+point, there's
+
+71
+00:03:35,320 --> 00:03:39,780
+this thing called the path. And
+this new Python may or may not be
+
+72
+00:03:39,780 --> 00:03:40,280
+showing up in
+
+73
+00:03:40,280 --> 00:03:45,180
+the path. So I am going to quit the
+terminal and I'm going to start a
+
+74
+00:03:45,180 --> 00:03:45,560
+new
+
+75
+00:03:45,560 --> 00:03:50,020
+terminal. So I start a new port and
+that just re-checks to see what the
+
+76
+00:03:50,020 --> 00:03:50,520
+anything
+
+77
+00:03:50,520 --> 00:03:53,800
+we've installed recently. Make sure
+it's in the path. And if you recall,
+
+78
+00:03:53,800 --> 00:03:54,120
+before I
+
+79
+00:03:54,120 --> 00:04:00,280
+did this Python, I typed Python 3
+and then the tab key. Now you see
+
+80
+00:04:00,280 --> 00:04:00,800
+that there's a
+
+81
+00:04:00,800 --> 00:04:04,780
+couple of versions. You see the
+original Python 3, which if we ran that,
+
+82
+00:04:04,780 --> 00:04:05,700
+Python 3
+
+83
+00:04:05,700 --> 00:04:12,720
+minus minus version, you would see
+that Python is 3.14. And so you can
+
+84
+00:04:12,720 --> 00:04:23,480
+always add the version. If you
+have multiple ones, you can type
+
+85
+00:04:23,480 --> 00:04:29,360
+Python 3.14 minus minus version.
+It'll be the same thing because we
+
+86
+00:04:29,360 --> 00:04:34,260
+only have one version and it's Python
+3.14. So we have a good version of
+
+87
+00:04:34,260 --> 00:04:37,935
+Python now and away we go. So the
+next thing we're going to want to do
+
+88
+00:04:37,935 --> 00:04:38,040
+is
+
+89
+00:04:38,040 --> 00:04:46,250
+install a programmer editor. And
+if you go in, go to this web page
+
+90
+00:04:46,250 --> 00:04:49,360
+www.pi.4e.com/editors.php
+
+91
+00:04:49,360 --> 00:04:53,680
+I can't update this video every few
+weeks. Programming text editors,
+
+92
+00:04:53,680 --> 00:04:54,120
+free
+
+93
+00:04:54,120 --> 00:04:57,430
+open-source programming text editors,
+are difficult. We've gone through
+
+94
+00:04:57,430 --> 00:04:57,960
+a whole
+
+95
+00:04:57,960 --> 00:05:01,360
+bunch of them. I should probably
+add something to this page showing
+
+96
+00:05:01,360 --> 00:05:01,840
+over the
+
+97
+00:05:01,840 --> 00:05:05,680
+years all the different editors
+that we have used. I redo this video
+
+98
+00:05:05,680 --> 00:05:10,380
+every time there's a new editor. And
+Brackets was the previous editor,
+
+99
+00:05:10,380 --> 00:05:13,560
+but Brackets has been turned into
+Phoenix Code. So here's a couple
+
+100
+00:05:13,560 --> 00:05:14,160
+different
+
+101
+00:05:14,160 --> 00:05:19,480
+choices you have. You can use Phoenix
+Code, which is the follow-on to
+
+102
+00:05:19,480 --> 00:05:19,880
+Brackets,
+
+103
+00:05:19,880 --> 00:05:22,940
+and you can download and install
+it and it's free and open-source. I
+
+104
+00:05:22,940 --> 00:05:24,400
+find it a
+
+105
+00:05:24,400 --> 00:05:28,440
+little complex. But then the next
+one I'm going to recommend to you is
+
+106
+00:05:28,440 --> 00:05:33,620
+Visual Studio. This is free, not,
+I guess it is open-source, but it is
+
+107
+00:05:33,620 --> 00:05:34,080
+extremely
+
+108
+00:05:34,080 --> 00:05:37,620
+complex, but it's awesome in the fact
+that it has AI that you can build
+
+109
+00:05:37,620 --> 00:05:41,080
+in. So sooner or later professional
+programmers are going to be running
+
+110
+00:05:41,080 --> 00:05:42,200
+something like
+
+111
+00:05:42,200 --> 00:05:46,880
+Visual Studio Code with AI or whatever.
+But the one I'm going to show
+
+112
+00:05:46,880 --> 00:05:47,480
+you now is
+
+113
+00:05:47,480 --> 00:05:51,720
+one that is very much free and a
+hundred percent open-source and simple.
+
+114
+00:05:51,720 --> 00:05:51,900
+And it
+
+115
+00:05:51,900 --> 00:05:56,080
+actually builds a copy of Python into
+it that makes things really easy.
+
+116
+00:05:56,080 --> 00:05:59,980
+And so this is really great to get
+you started. Eventually you can use
+
+117
+00:05:59,980 --> 00:06:00,880
+anything. I just,
+
+118
+00:06:00,880 --> 00:06:04,960
+if you have nothing, I think Thonny
+is the right thing to do. So we're
+
+119
+00:06:04,960 --> 00:06:10,570
+gonna download it. Download this.
+It's not very big and now I'm going to
+
+120
+00:06:10,570 --> 00:06:12,560
+install it.
+
+121
+00:06:12,560 --> 00:06:24,290
+Continue, continue, continue. Install
+for all users. Okay, I am going
+
+122
+00:06:24,290 --> 00:06:26,120
+to enter the
+
+123
+00:06:26,120 --> 00:06:34,160
+password offline. I mean off the
+screen. Okay, so we're now done. Now
+
+124
+00:06:34,160 --> 00:06:35,560
+if you move
+
+125
+00:06:35,560 --> 00:06:39,870
+the installer to the trash. So I'm
+gonna, I think I'm done with this
+
+126
+00:06:39,870 --> 00:06:40,920
+for now. I'll
+
+127
+00:06:40,920 --> 00:06:45,380
+make it a little smaller. We'll go
+back to Python for everybody. So the
+
+128
+00:06:45,380 --> 00:06:45,600
+way the
+
+129
+00:06:45,600 --> 00:06:49,440
+place this got installed and the
+place a lot of things gets installed
+
+130
+00:06:49,440 --> 00:06:50,320
+is in your
+
+131
+00:06:50,320 --> 00:06:56,880
+Macintosh hard drive under, and it's
+under Thonny. But I like to go and
+
+132
+00:06:56,880 --> 00:06:57,080
+just
+
+133
+00:06:57,080 --> 00:07:04,560
+hit the find button and type
+t-h-o-n-n-y and it finds it. I hope it's
+
+134
+00:07:04,560 --> 00:07:04,840
+the right
+
+135
+00:07:04,840 --> 00:07:08,640
+one. Oh, Thonny in Applications.
+I've been fiddling with it. This is
+
+136
+00:07:08,640 --> 00:07:09,080
+the one I want.
+
+137
+00:07:09,080 --> 00:07:12,910
+You'll only see one of them. Then
+what I do is I go down here and I
+
+138
+00:07:12,910 --> 00:07:13,320
+click on this
+
+139
+00:07:13,320 --> 00:07:17,880
+and I option control click and say
+options keep in dock. So then Thonny
+
+140
+00:07:17,880 --> 00:07:22,540
+is down here even when I run it. First
+thing Thonny does is ask you what
+
+141
+00:07:22,540 --> 00:07:22,920
+language you
+
+142
+00:07:22,920 --> 00:07:27,700
+want. So we'll tell it English. Then
+Thonny goes through and checks to
+
+143
+00:07:27,700 --> 00:07:28,320
+see what
+
+144
+00:07:28,320 --> 00:07:33,600
+things it needs to get permission.
+So I don't know if it's going to ask
+
+145
+00:07:33,600 --> 00:07:33,920
+me this
+
+146
+00:07:33,920 --> 00:07:38,640
+time because it did not, but it'll
+ask you some permissions. So it's a
+
+147
+00:07:38,640 --> 00:07:38,800
+little
+
+148
+00:07:38,800 --> 00:07:47,520
+text editor and I'm going to put,
+it's got Python syntax. And then I
+
+149
+00:07:47,520 --> 00:07:48,000
+can save
+
+150
+00:07:48,000 --> 00:07:53,320
+this and I'm going to save it to
+my desktop and then I'll make a new
+
+151
+00:07:53,320 --> 00:07:54,040
+folder
+
+152
+00:07:54,040 --> 00:07:59,933
+called py4e. Now you'll notice that
+this this desktop is the same as
+
+153
+00:07:59,933 --> 00:08:00,280
+this
+
+154
+00:08:00,280 --> 00:08:08,080
+desktop. And now I'm in py4e and
+I'm going to save this as first.py.
+
+155
+00:08:08,080 --> 00:08:11,660
+That's the program I'm going to name
+it. So if I go into this py folder
+
+156
+00:08:11,660 --> 00:08:12,000
+you'll see
+
+157
+00:08:12,000 --> 00:08:15,830
+that I got this, I want to show this
+as a list, you'll see I got this
+
+158
+00:08:15,830 --> 00:08:16,720
+first.py.
+
+159
+00:08:16,720 --> 00:08:24,685
+Okay now Thonny has a built-in
+programmer, a Python runner and it's
+
+160
+00:08:24,685 --> 00:08:25,280
+3.10.
+
+161
+00:08:25,280 --> 00:08:28,520
+Maybe you'll get a later version of
+Thonny and have a later version of
+
+162
+00:08:28,520 --> 00:08:34,160
+Python in it. So I'm going to run
+it. Oh now it wants me to say yes to
+
+163
+00:08:34,160 --> 00:08:38,240
+this, allow ask us to desktop, because
+I'm trying to run it and it ran
+
+164
+00:08:38,240 --> 00:08:44,200
+hello world. Now eventually you could
+use any text editor and they may
+
+165
+00:08:44,200 --> 00:08:48,780
+or not have these runny things, but
+I like to show you how programmers
+
+166
+00:08:48,780 --> 00:08:49,240
+really do it.
+
+167
+00:08:49,240 --> 00:08:57,920
+We get into, so this is this is my
+desktop, oops, and I'm again seeing
+
+168
+00:08:57,920 --> 00:08:58,040
+the
+
+169
+00:08:58,040 --> 00:09:02,920
+same desktop and there's a folder
+here named py4e.cd stands for change
+
+170
+00:09:02,920 --> 00:09:08,240
+directory to py4e. I can say which
+directory am I in, it's a print
+
+171
+00:09:08,240 --> 00:09:08,560
+working
+
+172
+00:09:08,560 --> 00:09:12,965
+directory which is my home folder
+plus desktop plus py4e and then
+
+173
+00:09:12,965 --> 00:09:13,440
+there's
+
+174
+00:09:13,440 --> 00:09:18,520
+first.py. Now if you remember we
+did Python 3 is in your path so you
+
+175
+00:09:18,520 --> 00:09:18,840
+can type
+
+176
+00:09:18,840 --> 00:09:29,400
+Python 3 and then you give it the
+file name first.py and it runs. Okay
+
+177
+00:09:29,400 --> 00:09:30,160
+and so
+
+178
+00:09:30,160 --> 00:09:35,200
+that is editing and running your
+first Python programmer using Thonny
+
+179
+00:09:35,200 --> 00:09:36,600
+and the
+
+180
+00:09:36,600 --> 00:09:41,680
+terminal. So I hope this has been
+useful to you as a walkthrough in
+
+181
+00:09:41,680 --> 00:09:42,400
+Python for
+
+182
+00:09:42,400 --> 00:09:46,380
+everybody. I welcome you to the class
+and I encourage you to keep going,
+
+183
+00:09:46,380 --> 00:09:46,560
+work
+
+184
+00:09:46,560 --> 00:09:50,100
+towards becoming a master programmer.
+This is the first step, there's a
+
+185
+00:09:50,100 --> 00:09:56,560
+lot of work, but I hope that we can
+make it fun for you. Okay, cheers.
+
+186
+00:10:00,160 --> 00:10:09,200
+[Music]

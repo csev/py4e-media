@@ -1,0 +1,1094 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.240
+Hello, and welcome to yet another
+code walkthrough for Python for
+
+00:00:12.240 --> 00:00:13.760
+Everybody. In this walkthrough,
+
+00:00:13.760 --> 00:00:18.240
+we're going to play with geocoding,
+which is really taking a text
+
+00:00:18.240 --> 00:00:19.840
+version of an address
+
+00:00:19.840 --> 00:00:25.370
+and turning it into a well-known,
+to a location. And we see this all
+
+00:00:25.370 --> 00:00:27.640
+the time on map applications.
+
+00:00:27.640 --> 00:00:32.670
+This map application that I'm using
+is called OpenStreetMap. It's an
+
+00:00:32.670 --> 00:00:34.320
+open source, openly
+
+00:00:34.320 --> 00:00:39.430
+maintained. It's a wonderful
+organization that gives us an alternative
+
+00:00:39.430 --> 00:00:40.720
+to the commercial
+
+00:00:40.720 --> 00:00:46.030
+map companies, like Google Map, who
+play games with all of us. So I'm a
+
+00:00:46.030 --> 00:00:47.800
+big fan of open source,
+
+00:00:47.800 --> 00:00:55.820
+big fan of open data resources. And
+so I'm going to search for a place,
+
+00:00:55.820 --> 00:00:56.960
+one of my favorite
+
+00:00:56.960 --> 00:01:00.740
+restaurants in the whole world.
+And so I'm using a text address. I'm
+
+00:01:00.740 --> 00:01:02.000
+like, where is this
+
+00:01:02.000 --> 00:01:07.450
+thing? And so it found it to me,
+and it found all this data. We see
+
+00:01:07.450 --> 00:01:10.080
+things like the GPS
+
+00:01:10.080 --> 00:01:14.030
+coordinates, or the coordinates of
+latitude, longitude coordinates here.
+
+00:01:14.030 --> 00:01:14.920
+And there is one
+
+00:01:14.920 --> 00:01:21.120
+of my favorite restaurants in the
+world. And so the act of going from a
+
+00:01:21.120 --> 00:01:23.080
+text address to
+
+00:01:23.080 --> 00:01:28.850
+a location is called geocoding. It's
+a super common kind of thing. So
+
+00:01:28.850 --> 00:01:29.320
+we've got a bit of
+
+00:01:29.320 --> 00:01:37.260
+sample code here. And I am going to
+edit this code. You can get it from
+
+00:01:37.260 --> 00:01:39.880
+www.py4e.com/code3,
+
+00:01:39.880 --> 00:01:44.210
+opengeo.py, and save it to some
+location so you can edit and play with
+
+00:01:44.210 --> 00:01:45.480
+this bit of code.
+
+00:01:45.480 --> 00:01:48.980
+So I've got it right here. I'm
+actually editing the master copy. It's
+
+00:01:48.980 --> 00:01:50.160
+in GitHub, so I will
+
+00:01:50.160 --> 00:01:58.113
+be able to fix it. So don't worry
+about that. So let's do a bit of
+
+00:01:58.113 --> 00:01:59.560
+walkthrough.
+
+00:01:59.560 --> 00:02:00.320
+The API
+
+00:02:00.320 --> 00:02:05.180
+that we're going to be doing is a thing called Geoapify. And it's a
+
+00:02:05.180 --> 00:02:07.120
+company. And they take
+
+00:02:07.120 --> 00:02:11.266
+that OpenStreetMap data and they
+make it available to us in this
+
+00:02:11.266 --> 00:02:11.850
+geocoding
+
+00:02:11.850 --> 00:02:13.340
+API, for example.
+
+00:02:13.340 --> 00:02:16.690
+This is the thing that we're going
+to be doing. And so you can see that
+
+00:02:16.690 --> 00:02:18.320
+the idea of geocoding
+
+00:02:18.320 --> 00:02:23.580
+is you take a text, like I've said,
+a text address. There's all kinds
+
+00:02:23.580 --> 00:02:24.360
+of stuff. You can
+
+00:02:24.360 --> 00:02:30.790
+play with it. They give these free
+playgrounds. And so if you look at
+
+00:02:30.790 --> 00:02:32.720
+this, this is not exactly
+
+00:02:32.720 --> 00:02:36.960
+free. There is a free level of it,
+right? And so you still have to go
+
+00:02:36.960 --> 00:02:38.080
+get an API key.
+
+00:02:38.080 --> 00:02:41.680
+And if you start using it more and
+more, you've got to pay money. And
+
+00:02:41.680 --> 00:02:42.960
+it gets pretty high.
+
+00:02:42.960 --> 00:02:51.820
+So this is 250,000 whatever, 600
+bucks a month. So that's where the
+
+00:02:51.820 --> 00:02:53.120
+real API is. But if you
+
+00:02:53.120 --> 00:02:56.560
+take a look at the code, we're
+not going to hit that API. Because
+
+00:02:56.560 --> 00:02:57.820
+otherwise, you'd have
+
+00:02:57.820 --> 00:03:01.760
+to sign up for account. Although
+it'd be good exercise. You could
+
+00:03:01.760 --> 00:03:03.440
+definitely use their official
+
+00:03:03.440 --> 00:03:09.810
+API endpoint if you signed up for an
+account. But I have given you what
+
+00:03:09.810 --> 00:03:10.840
+I call a heavily
+
+00:03:10.840 --> 00:03:17.885
+rate-limited proxy of that. And it
+means that I've got a copy of it.
+
+00:03:17.885 --> 00:03:18.300
+I've
+
+00:03:18.300 --> 00:03:19.360
+got a database
+
+00:03:19.360 --> 00:03:23.300
+where I cache the most commonly used
+things. And I use Cloudflare. And
+
+00:03:23.300 --> 00:03:24.160
+we talked about
+
+00:03:24.160 --> 00:03:28.620
+that in the lecture. And it's also
+super heavily rate-limited, which
+
+00:03:28.620 --> 00:03:29.880
+means it slows you down
+
+00:03:29.880 --> 00:03:35.900
+to a crawl if you overuse it. The
+rate limit is designed to allow you
+
+00:03:35.900 --> 00:03:37.520
+to get what you need
+
+00:03:37.520 --> 00:03:44.550
+done for this class, but not more.
+So the prefix for this is
+
+00:03:44.550 --> 00:03:48.300
+HTTP-Py-Free-Data-Dr-Chuck.net/?
+
+00:03:48.300 --> 00:03:54.360
+And then afterwards, you put a Q
+equals query parameter. And so I've got
+
+00:03:54.360 --> 00:03:55.680
+this. And you see
+
+00:03:55.680 --> 00:04:01.880
+the Q equals. This is just URLs and
+HTTP. The plus in that is the space.
+
+00:04:01.880 --> 00:04:02.480
+This is called
+
+00:04:02.480 --> 00:04:08.860
+URL encoding. And the percent 2C is
+URL encoded comma. Because you can't
+
+00:04:08.860 --> 00:04:10.200
+just put a comma
+
+00:04:10.200 --> 00:04:13.610
+there. You actually have to take
+the comma and encode it. But if we
+
+00:04:13.610 --> 00:04:15.160
+click on this click,
+
+00:04:15.160 --> 00:04:22.770
+you will get some JSON. And just
+like we talked about in the lecture.
+
+00:04:22.770 --> 00:04:23.800
+And so in there is all
+
+00:04:23.800 --> 00:04:29.210
+kinds of stuff. It's a feature
+collection, which means it's an array
+
+00:04:29.210 --> 00:04:30.340
+named features.
+
+00:04:30.340 --> 00:04:32.680
+And then you've got the country.
+You've got the latitude and longitude,
+
+00:04:32.680 --> 00:04:33.280
+which we're going
+
+00:04:33.280 --> 00:04:39.020
+to go after. And then we're going to
+look at this formatted address. So
+
+00:04:39.020 --> 00:04:40.360
+you can test
+
+00:04:40.360 --> 00:04:46.570
+this in the browser without a key.
+And so we're going to retrieve this.
+
+00:04:46.570 --> 00:04:47.480
+Now there's
+
+00:04:47.480 --> 00:04:52.450
+this little bit of stuff that we've
+got to do. Just don't worry too
+
+00:04:52.450 --> 00:04:53.720
+much about this.
+
+00:04:53.720 --> 00:05:03.020
+And that is this URL open wants to
+check sometimes the certificates of
+
+00:05:03.020 --> 00:05:05.200
+the HTTPS. And we want
+
+00:05:05.200 --> 00:05:09.140
+to tell it that we're going to take
+data even though the certificate
+
+00:05:09.140 --> 00:05:10.360
+may not be well known
+
+00:05:10.360 --> 00:05:15.490
+by Python. And that's because Python,
+last I checked, doesn't ship with
+
+00:05:15.490 --> 00:05:16.200
+a ton of well
+
+00:05:16.200 --> 00:05:23.600
+known certificates. It's a long story.
+So just here's some code for you.
+
+00:05:23.600 --> 00:05:24.160
+This is basically
+
+00:05:24.160 --> 00:05:28.100
+saying we're not going to verify the
+certificate. Now if we look at the
+
+00:05:28.100 --> 00:05:28.960
+certificate of this,
+
+00:05:28.960 --> 00:05:34.400
+you can actually see that this is a
+secure content verified. And it's a
+
+00:05:34.400 --> 00:05:37.340
+Cloudflare certificate.
+
+00:05:37.340 --> 00:05:41.480
+And here's some more information about
+it, blah, blah, blah, blah, blah,
+
+00:05:41.480 --> 00:05:43.480
+blah. And so
+
+00:05:43.480 --> 00:05:48.330
+what we're saying is we're telling
+Python not to look too closely at
+
+00:05:48.330 --> 00:05:49.840
+this stuff because
+
+00:05:49.840 --> 00:05:53.930
+we're just reading it. You probably
+would want to solve this if you
+
+00:05:53.930 --> 00:05:55.100
+were doing production.
+
+00:05:55.100 --> 00:05:57.560
+But for us, this is just
+the quick way we do it.
+
+00:05:57.560 --> 00:06:01.700
+OK, so I make a big while loop.
+And I ask for a location. If I just
+
+00:06:01.700 --> 00:06:03.000
+press Enter, it's
+
+00:06:03.000 --> 00:06:08.000
+going to break. And I strip it. And
+then I create a dictionary in order
+
+00:06:08.000 --> 00:06:09.400
+to do this Q=
+
+00:06:09.400 --> 00:06:14.530
+thing, this little Q= thing. Now I
+could sort of change the space to a
+
+00:06:14.530 --> 00:06:15.840
+plus. I could change
+
+00:06:15.840 --> 00:06:19.818
+the comma to a percent to c.
+Or I could call a library called
+
+00:06:19.818 --> 00:06:21.840
+urllib.parse.urlencode,
+
+00:06:21.840 --> 00:06:26.620
+which takes a key value pair in a
+dictionary, so Q=address. And that
+
+00:06:26.620 --> 00:06:27.560
+does all the fancy
+
+00:06:27.560 --> 00:06:31.930
+stuff. So I print it. And then I use urllib.request.urlopen with that URL,
+
+00:06:31.930 --> 00:06:35.200
+context=ctx, ignore any certificate
+
+00:06:35.200 --> 00:06:41.410
+items, and then read the data from
+the URL. Now, if we look at the raw
+
+00:06:41.410 --> 00:06:42.640
+data-- let me retrieve
+
+00:06:42.640 --> 00:06:46.660
+this again. If you look at the raw
+data, this is actually what it looks
+
+00:06:46.660 --> 00:06:48.820
+like. OK, it's very
+
+00:06:48.820 --> 00:06:52.880
+compact and dense, doesn't have a
+lot of spaces. Pretty printing, as we
+
+00:06:52.880 --> 00:06:54.080
+well know. It says,
+
+00:06:54.080 --> 00:06:57.740
+oh, let's throw some spaces in so
+at least we can figure out what's
+
+00:06:57.740 --> 00:06:58.520
+going on.
+
+00:06:58.520 --> 00:07:01.470
+And then there's this JSON viewer,
+which is not really what's coming
+
+00:07:01.470 --> 00:07:02.800
+back. But you can
+
+00:07:02.800 --> 00:07:09.320
+show and hide things in this JSON
+viewer. That's OK, I guess. But I
+
+00:07:09.320 --> 00:07:13.960
+like to see the raw data.
+
+00:07:13.960 --> 00:07:16.830
+I do like it pretty printed. So in
+this particular browser, which I'm
+
+00:07:16.830 --> 00:07:18.560
+using as Firefox, when
+
+00:07:18.560 --> 00:07:23.800
+it sees JSON, it gives you some
+options as to what is supposed to work.
+
+00:07:23.800 --> 00:07:29.560
+Now, this decode, we've talked about
+this before. The data on the web
+
+00:07:29.560 --> 00:07:31.120
+that we just got,
+
+00:07:31.120 --> 00:07:36.680
+this data, is in UTF-8. And that's
+because there could be all kinds of
+
+00:07:36.680 --> 00:07:37.560
+characters in
+
+00:07:37.560 --> 00:07:41.330
+here that are not simple ASCII
+characters. So the web pretty much uses
+
+00:07:41.330 --> 00:07:42.360
+UTF-8. So when
+
+00:07:42.360 --> 00:07:49.377
+we get a read, that is UTF-8. We've
+read data from the internet, and
+
+00:07:49.377 --> 00:07:49.790
+it's
+
+00:07:49.790 --> 00:07:51.400
+a UTF-8 data.
+
+00:07:51.400 --> 00:07:57.260
+Decode says, OK, look at it. Make
+sure it's UTF-8. And then give it
+
+00:07:57.260 --> 00:07:58.040
+back to me in the
+
+00:07:58.040 --> 00:08:04.060
+form of a Python string, data, which
+is Unicode. And so Unicode is not
+
+00:08:04.060 --> 00:08:05.780
+the same as UTF-8.
+
+00:08:05.780 --> 00:08:09.760
+Unicode is how we manipulate
+things inside Python. So by making
+
+00:08:09.760 --> 00:08:11.440
+everything Python, everything
+
+00:08:11.440 --> 00:08:15.700
+Unicode in Python, it all works
+inside Python. You can encode it and
+
+00:08:15.700 --> 00:08:16.920
+decode it when you move
+
+00:08:16.920 --> 00:08:22.760
+it out and back in. So then we say
+how many characters we got. And then
+
+00:08:22.760 --> 00:08:24.000
+we parse it. So
+
+00:08:24.000 --> 00:08:28.970
+JSON loads is a parse and might fail. And then we look for sort of a
+
+00:08:28.970 --> 00:08:30.240
+sanity check to
+
+00:08:30.240 --> 00:08:35.660
+make sure if the features thing is
+in there. So that's looking for this
+
+00:08:35.660 --> 00:08:37.040
+thing, just checking
+
+00:08:37.040 --> 00:08:44.080
+if it exists. And if you look at
+features, features is an array. And so
+
+00:08:44.080 --> 00:08:45.040
+for sanity, we
+
+00:08:45.040 --> 00:08:50.498
+also say, hey, we only got one back.
+Now, in this Ann Arbor example,
+
+00:08:50.498 --> 00:08:50.820
+it's
+
+00:08:50.820 --> 00:08:51.840
+going to work.
+
+00:08:51.840 --> 00:08:58.490
+But if you put something in, this
+sanity checking may or may not sort
+
+00:08:58.490 --> 00:09:01.120
+of work. So what I'm going
+
+00:09:01.120 --> 00:09:09.130
+to do is let's just run it. I'll
+just run it without uncommenting
+
+00:09:09.130 --> 00:09:10.120
+anything. So let's
+
+00:09:10.120 --> 00:09:20.010
+come back here. And I'm going to say Python opengeo.py. And I'm going
+
+00:09:20.010 --> 00:09:22.720
+to type Ann Arbor,
+
+00:09:22.720 --> 00:09:35.360
+Michigan. So it's retrieving it. Oh,
+I mistyped it. So you see the rate
+
+00:09:35.360 --> 00:09:38.280
+limiting in action.
+
+00:09:38.280 --> 00:09:40.960
+So it figured out that I typoed.
+And it went and found Ann Arbor,
+
+00:09:40.960 --> 00:09:42.080
+Michigan. It found the
+
+00:09:42.080 --> 00:09:45.830
+real place. And that's part of what
+you do. This geocoding is kind of a
+
+00:09:45.830 --> 00:09:46.880
+search engine.
+
+00:09:46.880 --> 00:09:50.820
+I made a mistake. Now, you'll notice
+it's a lot quicker if I type it
+
+00:09:50.820 --> 00:09:53.480
+right because it
+
+00:09:53.480 --> 00:09:57.520
+already has it. And so it rate
+limits things. See how fast that was?
+
+00:09:57.520 --> 00:09:59.200
+The proxy is working.
+
+00:09:59.200 --> 00:10:02.160
+So in that first one, when I typed
+it wrong, the proxy was actively
+
+00:10:02.160 --> 00:10:03.200
+slowing you down. And
+
+00:10:03.200 --> 00:10:07.100
+I'm like, my code's broken. But it
+was actively slowing me down because
+
+00:10:07.100 --> 00:10:07.980
+it was mad at me because
+
+00:10:07.980 --> 00:10:13.120
+I was asking for too many things.
+But then it doesn't rate limit you on
+
+00:10:13.120 --> 00:10:13.840
+things that it
+
+00:10:13.840 --> 00:10:18.240
+already has, which are cheap for it
+because it's all very well-proxy.
+
+00:10:18.240 --> 00:10:19.520
+But we retrieved
+
+00:10:19.520 --> 00:10:23.780
+the data. We got 1319 characters. We
+figured out parse the latitude and
+
+00:10:23.780 --> 00:10:24.920
+the longitude. See,
+
+00:10:24.920 --> 00:10:32.000
+we print that out. And then we got
+the location. And so now let's-- I
+
+00:10:32.000 --> 00:10:35.840
+can't think of a better
+
+00:10:35.840 --> 00:10:40.790
+way to describe it. We're just going
+to delete a bunch of working code.
+
+00:10:40.790 --> 00:10:41.280
+I'm going to delete
+
+00:10:41.280 --> 00:10:50.540
+this. I'm going to delete this. And
+I'm going to say lat equals 42, lon
+
+00:10:50.540 --> 00:10:54.320
+equals 42, and location
+
+00:10:54.320 --> 00:11:02.880
+equals jerk pit. So now what I did
+is I had all that code that looked
+
+00:11:02.880 --> 00:11:04.080
+really cool is gone
+
+00:11:04.080 --> 00:11:14.000
+now. So if I run it again, I can say
+Ann Arbor, Michigan. Oops. Oh, see,
+
+00:11:14.000 --> 00:11:15.760
+you got a download
+
+00:11:15.760 --> 00:11:20.200
+error. It was like, I don't know
+what that is. So it was unhappy. But
+
+00:11:20.200 --> 00:11:20.640
+you'll notice this
+
+00:11:20.640 --> 00:11:24.390
+download error code checked because
+I was typing in cursors and keys
+
+00:11:24.390 --> 00:11:25.480
+and weird things.
+
+00:11:25.480 --> 00:11:32.330
+And it was not happy. So let's do it
+again. I wonder what would trigger
+
+00:11:32.330 --> 00:11:33.320
+that in this.
+
+00:11:33.320 --> 00:11:37.050
+So now you see we're running, but
+we are not looking at the latitude
+
+00:11:37.050 --> 00:11:38.360
+and the longitude.
+
+00:11:38.360 --> 00:11:41.580
+So let me show you how I build this
+code. So the first thing I'm going
+
+00:11:41.580 --> 00:11:41.880
+to do is I'm
+
+00:11:41.880 --> 00:11:53.780
+just going to print this stuff.
+And so we're going to see it. And so
+
+00:11:53.780 --> 00:11:55.100
+now this is that same
+
+00:11:55.100 --> 00:12:00.360
+data that we saw in the browser,
+right? And so what I want out of this
+
+00:12:00.360 --> 00:12:01.600
+data-- and it takes
+
+00:12:01.600 --> 00:12:07.840
+a while to figure it out-- is I want
+this lat and this lon value, OK?
+
+00:12:07.840 --> 00:12:09.000
+And I can kind
+
+00:12:09.000 --> 00:12:12.940
+of guess what this is, but I'll
+show you how I work through it. So I
+
+00:12:12.940 --> 00:12:13.640
+look at this, and
+
+00:12:13.640 --> 00:12:18.230
+I say, OK, the outer thing that I
+want is features. So this is an outer
+
+00:12:18.230 --> 00:12:19.680
+dictionary,
+
+00:12:19.680 --> 00:12:27.690
+basically, features. And so that's
+in this variable JS. That's a
+
+00:12:27.690 --> 00:12:28.600
+dictionary variable.
+
+00:12:28.600 --> 00:12:45.710
+So if I say print JS sub features.
+So what I'm doing is I'm going to
+
+00:12:45.710 --> 00:12:47.160
+comment this part
+
+00:12:47.160 --> 00:12:56.050
+out. And we're going to indent that.
+I've got to put a close curly
+
+00:12:56.050 --> 00:13:00.120
+brace there, comma indent, equals 4.
+So what I'm going to do is I'm
+
+00:13:00.120 --> 00:13:00.640
+going to work out in.
+
+00:13:00.640 --> 00:13:04.600
+So originally I was dumping JS. Now
+I'm going to dump JS sub features.
+
+00:13:04.600 --> 00:13:11.420
+And so I'm going to save that.
+And I'm going to-- I've got to keep
+
+00:13:11.420 --> 00:13:12.600
+running it.
+
+00:13:12.600 --> 00:13:19.020
+Oh, yeah, because I didn't type
+it correct. I've got an extra
+
+00:13:19.020 --> 00:13:23.990
+parentheses. And I put a semicolon
+in because I've written too much in
+
+00:13:23.990 --> 00:13:25.080
+JavaScript in my life,
+
+00:13:25.080 --> 00:13:44.640
+and I can't help it. Oh, I've got to
+add the JSON dump pass. Here we go.
+
+00:13:44.640 --> 00:13:50.000
+I should have just copied
+that previous line.
+
+00:13:50.000 --> 00:13:59.660
+So now I've got to dig in one level,
+and I just got to pre-print it. So
+
+00:13:59.660 --> 00:14:06.240
+that's JSON dump pass
+with an indent of 4.
+
+00:14:06.240 --> 00:14:14.250
+OK, so now what you see. It seems
+subtle, but I went in, and now the
+
+00:14:14.250 --> 00:14:21.270
+only thing I'm seeing is the array.
+OK, so in this array, there's the
+
+00:14:21.270 --> 00:14:22.320
+zero-width object,
+
+00:14:22.320 --> 00:14:25.650
+or the zero-width dictionary in this
+array. So now what I'm going to do
+
+00:14:25.650 --> 00:14:28.000
+is I'm going to make a tiny change
+here because the thing that came
+
+00:14:28.000 --> 00:14:29.440
+back from JS sub features
+
+00:14:29.440 --> 00:14:33.600
+is an array. And I'm going to grab
+the first item in that array. So
+
+00:14:33.600 --> 00:14:36.030
+what you're going to notice next time
+is we're going to-- this is going
+
+00:14:36.030 --> 00:14:36.220
+to be
+
+00:14:36.220 --> 00:14:47.840
+the outer bit because we went into
+this array sub zero. OK, so you see
+
+00:14:47.840 --> 00:14:54.720
+the outer thing is now a dictionary.
+And it is of type feature.
+
+00:14:54.720 --> 00:14:59.660
+I mean, one of the keys is type, and
+one of the keys is properties. Now,
+
+00:14:59.660 --> 00:15:03.960
+we want the stuff inside properties.
+So what we're printing here--
+
+00:15:06.220 --> 00:15:13.360
+that we want to go in to the key
+within that dictionary. So we have a
+
+00:15:13.360 --> 00:15:17.960
+dictionary, but we have an array sub
+zero, which returns a dictionary.
+
+00:15:17.960 --> 00:15:22.850
+And now we're going to get the sub
+properties. And this seemed kind of
+
+00:15:22.850 --> 00:15:32.480
+slow, but it is going to finish.
+OK, so now what we have is we have a
+
+00:15:32.480 --> 00:15:33.160
+dictionary.
+
+00:15:33.160 --> 00:15:37.900
+That long string now is a dictionary.
+Let me move this over. That long
+
+00:15:37.900 --> 00:15:42.830
+string is a dictionary. And within
+that dictionary, there is a lon and
+
+00:15:42.830 --> 00:15:43.560
+a lat.
+
+00:15:43.560 --> 00:15:51.570
+So now, just for testing, I'm going
+to say look up in that dictionary a
+
+00:15:51.570 --> 00:16:00.720
+lon. So I'm going
+to run it again now.
+
+00:16:00.720 --> 00:16:07.100
+So now we see that the actual thing
+we retrieved using this whole thing
+
+00:16:07.100 --> 00:16:10.820
+was the number that
+is the longitude.
+
+00:16:10.820 --> 00:16:15.600
+And so now what I'm going to do, I've
+gotten this far. And now what I'm
+
+00:16:15.600 --> 00:16:21.600
+going to do is instead of the
+longitude being 42, that's what the lon
+
+00:16:21.600 --> 00:16:23.920
+is going to look up, right?
+
+00:16:23.920 --> 00:16:32.480
+And we can pretty much say that the
+lat is going to be the lat. So we're
+
+00:16:32.480 --> 00:16:41.080
+going to now, I think,
+be able to look up lon and lat.
+
+00:16:41.080 --> 00:16:51.300
+So now the lat and lon are correct.
+Oh, now I kind of forgot. So I'm
+
+00:16:51.300 --> 00:17:01.930
+going to take this off the print
+statement, the debug print, and run it
+
+00:17:01.930 --> 00:17:03.520
+again.
+
+00:17:03.520 --> 00:17:06.980
+OK, so we found the lat and the lon.
+Now I went up now, so I'm not
+
+00:17:06.980 --> 00:17:11.240
+printing long and lat. Oh, OK,
+that's easy. It's just formatted.
+
+00:17:11.240 --> 00:17:17.630
+The key inside the properties is
+formatted. So now what I can do is I
+
+00:17:17.630 --> 00:17:26.800
+can find the location by grabbing
+this and just look up formatted.
+
+00:17:26.800 --> 00:17:36.890
+So I'll just comment this a little
+bit out temporarily. And oops, I
+
+00:17:36.890 --> 00:17:42.280
+just hit Control C
+and Arbor, Michigan.
+
+00:17:42.280 --> 00:17:46.060
+So now I'm getting the formatted
+address. I'm getting the latitude and
+
+00:17:46.060 --> 00:17:47.920
+I'm getting the longitude.
+
+00:17:47.920 --> 00:17:51.820
+And so when we started, I had code
+that pretty much looked like this.
+
+00:17:51.820 --> 00:17:53.760
+It was a little bit different order.
+
+00:17:53.760 --> 00:18:00.360
+And you saw me sort of successively
+dig hierarchically into this.
+
+00:18:00.360 --> 00:18:04.290
+Now, if you know, it's like, OK,
+here we go. It's an outer dictionary,
+
+00:18:04.290 --> 00:18:09.000
+sub features, it's an array, sub
+zero, features sub zero, and then sub
+
+00:18:09.000 --> 00:18:10.840
+properties, sub lat.
+
+00:18:10.840 --> 00:18:17.080
+Now, you might just figure that out
+and immediately derive this long
+
+00:18:17.080 --> 00:18:18.000
+thing.
+
+00:18:18.000 --> 00:18:23.200
+I'll just say that every time I try
+to do that, I miss it up one tiny
+
+00:18:23.200 --> 00:18:27.120
+little mistake. And let's just say,
+let's just say you missed on this.
+
+00:18:27.120 --> 00:18:31.880
+I'll just make a mistake here. So
+you just said, oh, I got that first
+
+00:18:31.880 --> 00:18:35.800
+entry in features and I'm
+just going to go into lat.
+
+00:18:35.800 --> 00:18:43.810
+So that that means that you're going
+to go straight into lat and you're
+
+00:18:43.810 --> 00:18:47.000
+going to see what happens then.
+
+00:18:47.000 --> 00:18:50.710
+Boom. So what it's saying is there
+is no key lat, and that's because
+
+00:18:50.710 --> 00:18:54.320
+you're in JS feature
+sub zero, sub lat.
+
+00:18:54.320 --> 00:18:57.480
+And again, it's easy because I made
+the mistake. I knew it. So the zero,
+
+00:18:57.480 --> 00:18:59.520
+this is the sub zero.
+
+00:18:59.520 --> 00:19:02.520
+And I thought that lat was
+in this object, but it's not.
+
+00:19:02.520 --> 00:19:06.600
+You have to go into one more
+dictionary deep in the properties
+
+00:19:06.600 --> 00:19:07.680
+dictionary.
+
+00:19:07.680 --> 00:19:12.470
+Then you can go to lat. And that's
+why this one works, because I kind
+
+00:19:12.470 --> 00:19:14.720
+of dive into the properties.
+
+00:19:14.720 --> 00:19:22.730
+Now I think I can get that back.
+Save me some time. And now it should
+
+00:19:22.730 --> 00:19:25.800
+work again.
+
+00:19:25.800 --> 00:19:32.510
+OK, so we're working. So I hope you
+found this interesting. Geocoding
+
+00:19:32.510 --> 00:19:34.200
+is just fun.
+
+00:19:34.200 --> 00:19:38.230
+Later in the course, we will
+make a map and do kind of a batch
+
+00:19:38.230 --> 00:19:38.880
+geocoding,
+
+00:19:38.880 --> 00:19:41.840
+use a database, et cetera,
+and then make a map.
+
+00:19:41.840 --> 00:19:45.320
+And that's kind of cool. And you can
+place yourself on the map or or a
+
+00:19:45.320 --> 00:19:46.760
+place, you know, on the map.
+
+00:19:46.760 --> 00:19:48.560
+So I hope you enjoyed this. Cheers.

@@ -1,0 +1,890 @@
+1
+00:00:00,000 --> 00:00:02,960
+Hello and welcome back
+to Hardware Architecture.
+
+2
+00:00:02,960 --> 00:00:06,280
+Now you might ask, you know,
+why do I tell you about hardware
+
+3
+00:00:06,280 --> 00:00:07,200
+architecture?
+
+4
+00:00:07,200 --> 00:00:11,790
+You're not, probably you're not
+going to build any hardware, although
+
+5
+00:00:11,790 --> 00:00:14,910
+it's fun stuff to do and if you're
+going to become a computer scientist,
+
+6
+00:00:14,910 --> 00:00:17,200
+which most of you won't want to be,
+
+7
+00:00:17,200 --> 00:00:20,710
+it's a great thing to study and
+it's a, those who build our hardware
+
+8
+00:00:20,710 --> 00:00:24,560
+are amazingly talented individuals
+and it's a really rewarding job.
+
+9
+00:00:24,560 --> 00:00:29,520
+The reason I like talking to you
+about hardware is because I want to be
+
+10
+00:00:29,520 --> 00:00:33,370
+able to use words at some point
+and say, oh, secondary storage or
+
+11
+00:00:33,370 --> 00:00:39,400
+central processing unit or random
+access memory or peripherals, you
+
+12
+00:00:39,400 --> 00:00:42,100
+know, input devices and I want to be
+able to say those words and I want
+
+13
+00:00:42,100 --> 00:00:43,440
+you to be able to understand them.
+
+14
+00:00:43,440 --> 00:00:46,580
+And so I got, I'll start with a
+little piece of hardware called the
+
+15
+00:00:46,580 --> 00:00:50,130
+Raspberry Pi and the Raspberry
+Pi is a cute little single board
+
+16
+00:00:50,130 --> 00:00:50,960
+computer.
+
+17
+00:00:50,960 --> 00:00:56,040
+As we go forward these things are
+smaller and smaller and smaller and
+
+18
+00:00:56,040 --> 00:00:59,950
+the interesting thing is that the
+architecture of these stays the same
+
+19
+00:00:59,950 --> 00:01:02,160
+but the number of components drops.
+
+20
+00:01:02,160 --> 00:01:07,310
+So I'm going to start and give you
+a block diagram of sort of a generic
+
+21
+00:01:07,310 --> 00:01:10,960
+computer and tell you
+the major parts of it.
+
+22
+00:01:10,960 --> 00:01:15,740
+Now, I'm going to show you some
+really old hardware, some really new
+
+23
+00:01:15,740 --> 00:01:20,530
+hardware, and then some hardware
+that is of medium age and the medium
+
+24
+00:01:20,530 --> 00:01:24,160
+age hardware is probably
+the easiest one to see.
+
+25
+00:01:24,160 --> 00:01:30,660
+The architecture is the same, okay,
+and so the basic block diagram is
+
+26
+00:01:30,660 --> 00:01:35,610
+that the brains, if there are brains
+in computers, which there really
+
+27
+00:01:35,610 --> 00:01:38,320
+aren't, the software is the closest
+thing computers have to brains,
+
+28
+00:01:38,320 --> 00:01:42,630
+but in hardware the closest brain
+a computer has is this, called a
+
+29
+00:01:42,630 --> 00:01:43,610
+microprocessing
+
+30
+00:01:43,610 --> 00:01:49,240
+unit or a central processor unit and
+this is designed, you know, three
+
+31
+00:01:49,240 --> 00:01:54,810
+billion times a second to ask the
+question, what do you want me to do
+
+32
+00:01:54,810 --> 00:01:55,120
+next?
+
+33
+00:01:55,120 --> 00:01:59,680
+And these little pins on the back
+are our instructions, like 32 or 64
+
+34
+00:01:59,680 --> 00:02:03,930
+of these pins, three billion times
+a second we send an instruction into
+
+35
+00:02:03,930 --> 00:02:05,040
+these things.
+
+36
+00:02:05,040 --> 00:02:09,540
+Now, we can't sit there and
+talk to it, we can't, and so the
+
+37
+00:02:09,540 --> 00:02:14,830
+instructions we store in what's
+called the main memory and this memory
+
+38
+00:02:14,830 --> 00:02:19,650
+is really fast and the memory sort
+of feeds this and so every time the
+
+39
+00:02:19,650 --> 00:02:23,650
+CPU needs a new instruction it asks
+the memory where that instruction
+
+40
+00:02:23,650 --> 00:02:23,920
+is.
+
+41
+00:02:23,920 --> 00:02:28,000
+And so the memory feeds the instruction
+CPU, the CPU does it, says give
+
+42
+00:02:28,000 --> 00:02:32,190
+me another instruction, CPU does it,
+gives me another instruction, and
+
+43
+00:02:32,190 --> 00:02:34,880
+that is the basic
+essence of programming.
+
+44
+00:02:34,880 --> 00:02:38,510
+This asks what's next and this is
+where your program is stored or a
+
+45
+00:02:38,510 --> 00:02:42,700
+program you purchased or came with
+your hardware, where that's all
+
+46
+00:02:42,700 --> 00:02:48,170
+stored and those are your places
+and so you end up inside, your
+
+47
+00:02:48,170 --> 00:02:50,960
+programs end up inside this memory.
+
+48
+00:02:50,960 --> 00:02:55,920
+So then there's a, I mean, and so
+in software you tend to program the
+
+49
+00:02:55,920 --> 00:03:00,510
+CPU and if you had bought a desktop
+computer a number of years back it
+
+50
+00:03:00,510 --> 00:03:05,070
+would have this thing called the
+motherboard and the motherboard is
+
+51
+00:03:05,070 --> 00:03:08,960
+called this because it kind of connects
+all the components together and
+
+52
+00:03:08,960 --> 00:03:12,500
+so if you buy memory by itself it
+does nothing but it has a place to
+
+53
+00:03:12,500 --> 00:03:16,410
+plug into the motherboard and if
+you buy a microprocessor it has a
+
+54
+00:03:16,410 --> 00:03:18,720
+place to plug into the motherboard.
+
+55
+00:03:18,720 --> 00:03:24,130
+And if you buy a hard drive, this
+is a really old hard drive, it has a
+
+56
+00:03:24,130 --> 00:03:29,380
+place to plug in on the motherboard
+and so the motherboard sort of
+
+57
+00:03:29,380 --> 00:03:32,480
+connects everything together.
+
+58
+00:03:32,480 --> 00:03:38,500
+The hard drive is secondary storage,
+now the way, how secondary storage
+
+59
+00:03:38,500 --> 00:03:44,210
+is different than the main memory
+which, there it is, I gotta un-pile
+
+60
+00:03:44,210 --> 00:03:49,810
+this stuff, so this main memory is
+really fast but as soon as you turn
+
+61
+00:03:49,810 --> 00:03:55,120
+the power off of this memory it sort
+of vanishes and so to store files
+
+62
+00:03:55,120 --> 00:04:00,080
+like word processing files or text
+files or whatever you gotta store it
+
+63
+00:04:00,080 --> 00:04:02,400
+on something that lasts
+a little bit longer.
+
+64
+00:04:02,400 --> 00:04:06,830
+And so that's the purpose of the
+secondary storage, it's permanent,
+
+65
+00:04:06,830 --> 00:04:11,210
+when the power's off it stores it.
+Now this one here is in such bad
+
+66
+00:04:11,210 --> 00:04:15,690
+shape that it isn't probably storing
+anything but it's got these little
+
+67
+00:04:15,690 --> 00:04:19,760
+heads and it spins around and goes
+in and out and we'll have a video
+
+68
+00:04:19,760 --> 00:04:23,270
+later that shows you one of these
+things that's not quite in as bad a
+
+69
+00:04:23,270 --> 00:04:23,760
+shape.
+
+70
+00:04:23,760 --> 00:04:28,020
+If you look, this has four different
+platters that are all spinning
+
+71
+00:04:28,020 --> 00:04:32,570
+around and so this is just using
+magnetic material and electronics that
+
+72
+00:04:32,570 --> 00:04:37,050
+sort of magnetize and de-magnetize
+this stuff and if you look at a disc,
+
+73
+00:04:37,050 --> 00:04:41,090
+they're often rated, physical discs
+are rated in revolutions per minute
+
+74
+00:04:41,090 --> 00:04:44,250
+and that's how many times this thing
+spins around and if you got an old
+
+75
+00:04:44,250 --> 00:04:48,280
+desktop and you hear it spin up,
+this is the thing that's spinning and
+
+76
+00:04:48,280 --> 00:04:51,990
+it's the place that your operating
+system lives, your files live, your
+
+77
+00:04:51,990 --> 00:04:53,200
+applications live.
+
+78
+00:04:53,200 --> 00:04:58,020
+While they're stored and while
+the computer's turned off and then
+
+79
+00:04:58,020 --> 00:04:58,540
+they're
+
+80
+00:04:58,540 --> 00:05:05,070
+loaded into this while they're running
+and then this CPU takes the data
+
+81
+00:05:05,070 --> 00:05:14,350
+from the main memory and your program
+runs at three billion operations
+
+82
+00:05:14,350 --> 00:05:16,320
+per second.
+
+83
+00:05:16,320 --> 00:05:21,730
+So, let's talk a little bit about
+something that this is probably from
+
+84
+00:05:21,730 --> 00:05:28,860
+the 1960s or 70s. This actually has,
+if you're an electrical person, it
+
+85
+00:05:28,860 --> 00:05:34,890
+has capacitors, those little silver
+things are capacitors, these little
+
+86
+00:05:34,890 --> 00:05:38,980
+colored things are resistors and
+that's more capacitors and then there's
+
+87
+00:05:38,980 --> 00:05:41,120
+wires and wires move everything.
+
+88
+00:05:41,120 --> 00:05:45,330
+And so, when you say like this has
+millions of transistors, oh wait,
+
+89
+00:05:45,330 --> 00:05:50,030
+that isn't a capacitor, that's a
+transistor, that's a transistor. When
+
+90
+00:05:50,030 --> 00:05:53,780
+you say that this here has etched
+and if you look closely at this, go
+
+91
+00:05:53,780 --> 00:05:57,830
+look at a picture of a microprocessor
+online, you will see that it has
+
+92
+00:05:57,830 --> 00:05:59,040
+millions of these.
+
+93
+00:05:59,040 --> 00:06:06,510
+And so, the difference between
+1960 and today is this circuitry of
+
+94
+00:06:06,510 --> 00:06:13,730
+capacitors, resistors and transistors
+has been micro-ized and put onto
+
+95
+00:06:13,730 --> 00:06:18,640
+this. It's using a photographic
+process and they're tinier and tinier
+
+96
+00:06:18,640 --> 00:06:20,480
+and putting more and more on.
+
+97
+00:06:20,480 --> 00:06:25,540
+And if you think going from millions
+of these to one of these is crazy,
+
+98
+00:06:25,540 --> 00:06:30,630
+the thing that's happening now and
+the reason we have whole computers
+
+99
+00:06:30,630 --> 00:06:36,030
+inside our pocket is that everything,
+all of this, this whole thing,
+
+100
+00:06:36,030 --> 00:06:41,360
+CPU, memory, everything, all of it
+connected and the storage is being
+
+101
+00:06:41,360 --> 00:06:42,720
+made smaller and smaller.
+
+102
+00:06:42,720 --> 00:06:46,440
+And so, this little single board
+computer called the Raspberry Pi has
+
+103
+00:06:46,440 --> 00:06:50,190
+one thing in it and it has the main
+memory and it has the CPU, it has
+
+104
+00:06:50,190 --> 00:06:53,760
+connections for things like
+peripherals like keyboards and stuff.
+
+105
+00:06:53,760 --> 00:06:58,450
+Now, it doesn't yet have secondary
+storage on it, the secondary storage
+
+106
+00:06:58,450 --> 00:07:02,570
+gets plugged in right here via USB
+and then if you take it one step
+
+107
+00:07:02,570 --> 00:07:06,880
+farther to my phone, it's got the
+secondary storage built right in.
+
+108
+00:07:06,880 --> 00:07:12,830
+And so, this picture goes from the
+size of cabinets in the old days all
+
+109
+00:07:12,830 --> 00:07:15,520
+the way down to really tiny.
+
+110
+00:07:15,520 --> 00:07:20,520
+But, at the end of the day, inside
+it is a highly sophisticated piece
+
+111
+00:07:20,520 --> 00:07:25,440
+of circuitry that asks for instructions
+one at a time and main memory
+
+112
+00:07:25,440 --> 00:07:28,960
+that holds the instructions
+and feeds them.
+
+113
+00:07:28,960 --> 00:07:33,040
+Central processor does the thinking,
+let's take a look here, central
+
+114
+00:07:33,040 --> 00:07:36,470
+processor does the thinking, it
+runs the program, it's asking what's
+
+115
+00:07:36,470 --> 00:07:39,360
+next, it's not really smart,
+but it's really fast.
+
+116
+00:07:39,360 --> 00:07:43,960
+And so, we compensate for the lack
+of intelligence of this thing by us
+
+117
+00:07:43,960 --> 00:07:47,440
+writing really good software
+that runs really fast.
+
+118
+00:07:47,440 --> 00:07:51,890
+And so, voice recognition on things
+like phones is possible because
+
+119
+00:07:51,890 --> 00:07:56,350
+computers have so much storage and
+they run so fast and the algorithms
+
+120
+00:07:56,350 --> 00:08:00,240
+that do voice recognition
+are finally starting to work.
+
+121
+00:08:00,240 --> 00:08:04,730
+Input devices like keyboards and
+mice and pens and whatever, they come
+
+122
+00:08:04,730 --> 00:08:09,440
+in, output devices are like the
+screens that we see, the main memory is
+
+123
+00:08:09,440 --> 00:08:13,140
+the fast part of the computer that
+stores all the programs and the
+
+124
+00:08:13,140 --> 00:08:16,000
+secondary memory is
+the permanent storage.
+
+125
+00:08:16,000 --> 00:08:22,975
+Increasingly, secondary memory,
+do I have any USB sticks in here? I
+
+126
+00:08:22,975 --> 00:08:23,600
+don't.
+
+127
+00:08:23,600 --> 00:08:31,550
+Well, increasingly secondary memory
+is flash RAM or static RAM with no
+
+128
+00:08:31,550 --> 00:08:33,040
+moving parts.
+
+129
+00:08:33,040 --> 00:08:37,630
+And so, in a few years you'll not
+even be able to see secondary memory
+
+130
+00:08:37,630 --> 00:08:42,240
+with moving parts. But, that's okay,
+it's still secondary memory, it's
+
+131
+00:08:42,240 --> 00:08:43,600
+still memory that lasts.
+
+132
+00:08:43,600 --> 00:08:48,590
+And so, you and where your place
+is in here is you live in the main
+
+133
+00:08:48,590 --> 00:08:51,680
+memory, this is you, you are here.
+
+134
+00:08:51,680 --> 00:08:56,180
+And so, in a sense, when the CPU
+asks the question what next, it is
+
+135
+00:08:56,180 --> 00:09:00,720
+your job to answer that and you
+answer that by writing Python code.
+
+136
+00:09:00,720 --> 00:09:04,080
+And so, your Python code, you'll
+write a file in Python code, blah,
+
+137
+00:09:04,080 --> 00:09:07,560
+blah, blah, blah, blah, blah, and
+then that Python code sort of gets
+
+138
+00:09:07,560 --> 00:09:10,670
+loaded into main memory, there's
+a magic translation process that
+
+139
+00:09:10,670 --> 00:09:11,120
+happens.
+
+140
+00:09:11,120 --> 00:09:15,240
+And then your code is actually
+answering this question three billion
+
+141
+00:09:15,240 --> 00:09:19,030
+times a second. Three billion times
+a second, you're sitting there, but
+
+142
+00:09:19,030 --> 00:09:19,760
+this is you.
+
+143
+00:09:19,760 --> 00:09:24,310
+You're really out here, but you then
+write a file and the file's loaded
+
+144
+00:09:24,310 --> 00:09:28,620
+in and then the file runs and that's
+how things are at and that's your
+
+145
+00:09:28,620 --> 00:09:30,320
+place in the world.
+
+146
+00:09:30,320 --> 00:09:35,390
+Now, what's actually running is not
+Python code. There is, as I said, a
+
+147
+00:09:35,390 --> 00:09:40,240
+translation process. You write a
+Python file and then Python itself
+
+148
+00:09:40,240 --> 00:09:45,600
+translates this into the actual
+language known by the microprocessor,
+
+149
+00:09:45,600 --> 00:09:48,690
+which is a series of zeros and ones
+called machine language. Someday I
+
+150
+00:09:48,690 --> 00:09:52,460
+would love to teach you a class on
+machine language, but for now we're
+
+151
+00:09:52,460 --> 00:09:55,200
+going to teach you Python and we're
+going to use Python as a crutch.
+
+152
+00:09:55,200 --> 00:09:58,250
+We don't have to talk machine
+language, but you could, if you really
+
+153
+00:09:58,250 --> 00:10:01,770
+wanted to, you could know how to
+write machine language, but I assure
+
+154
+00:10:01,770 --> 00:10:06,000
+you, Python is far easier to
+learn than machine language.
+
+155
+00:10:06,000 --> 00:10:09,450
+So Python acts as a translator,
+translates what you're doing into
+
+156
+00:10:09,450 --> 00:10:13,450
+machine language, and then the machine
+language is what's sent back and
+
+157
+00:10:13,450 --> 00:10:16,800
+forth, but still, even though it's
+translated to machine language, it's
+
+158
+00:10:16,800 --> 00:10:17,360
+you.
+
+159
+00:10:17,360 --> 00:10:21,690
+It is you answering those questions
+and that's what a program is, is
+
+160
+00:10:21,690 --> 00:10:26,170
+you pre-storing your response to
+the what next question over and over
+
+161
+00:10:26,170 --> 00:10:26,880
+again.
+
+162
+00:10:26,880 --> 00:10:30,960
+So here's a couple of videos that
+you can look at on YouTube about a
+
+163
+00:10:30,960 --> 00:10:34,640
+CPU. These CPUs, and it looks very
+much like this CPU that I've got
+
+164
+00:10:34,640 --> 00:10:40,800
+with me, these CPUs run
+extremely high heat.
+
+165
+00:10:40,800 --> 00:10:44,130
+When you put this thing or your
+computer on your lap and it starts to
+
+166
+00:10:44,130 --> 00:10:48,310
+heat up, that means it's thinking
+really, really hard. And so this is a
+
+167
+00:10:48,310 --> 00:10:52,320
+small little old video from a long
+time ago that shows what happens
+
+168
+00:10:52,320 --> 00:10:56,990
+when you take out the cooling
+capability of microprocessors and just
+
+169
+00:10:56,990 --> 00:10:58,560
+how hot they can be.
+
+170
+00:10:58,560 --> 00:11:02,970
+And the other video that I have is
+a hard disk, something like this
+
+171
+00:11:02,970 --> 00:11:07,780
+hard disk that I have, except that
+it works and they turn the power on.
+
+172
+00:11:07,780 --> 00:11:11,850
+Some of them last for a few seconds,
+some of them last for a few
+
+173
+00:11:11,850 --> 00:11:12,880
+minutes.
+
+174
+00:11:12,880 --> 00:11:20,670
+It's never...I must be allergic
+to this hard drive. Or maybe it's
+
+175
+00:11:20,670 --> 00:11:27,570
+because there's dust in this hard
+drive and I keep spinning it and I
+
+176
+00:11:27,570 --> 00:11:31,710
+sneeze. But basically, some of them
+last for a few seconds, some of
+
+177
+00:11:31,710 --> 00:11:33,200
+them last for a few minutes.
+
+178
+00:11:33,200 --> 00:11:37,090
+It's not a good idea to open them
+up, but I'm glad somebody opened it
+
+179
+00:11:37,090 --> 00:11:40,910
+up and then did what they did and
+then recorded it so we can all enjoy
+
+180
+00:11:40,910 --> 00:11:43,920
+what it is that they're
+capable of doing, okay?
+
+181
+00:11:43,920 --> 00:11:48,880
+So that's a quick introduction to
+hardware, mostly so that I can use
+
+182
+00:11:48,880 --> 00:11:53,930
+those words going forward. Now what
+we're going to talk about next is
+
+183
+00:11:53,930 --> 00:11:59,220
+communicating in the language Python,
+that is writing code and putting
+
+184
+00:11:59,220 --> 00:12:03,440
+it into the computer so
+that that can execute, okay?
+
+185
+00:12:13,920 --> 00:12:16,500
+(gentle music)

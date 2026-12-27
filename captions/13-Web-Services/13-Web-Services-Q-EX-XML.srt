@@ -1,467 +1,431 @@
 1
-00:00:00,000 --> 00:00:02,500
- (piano music)
+00:00:00,000 --> 00:00:11,280
+Hello and welcome to Python for
+Everybody. I'm Charles Severance. I'm
 
 2
-00:00:02,500 --> 00:00:10,280
- - Hello, and welcome to Python for Everybody.
+00:00:11,280 --> 00:00:12,240
+the author of the textbook.
 
 3
-00:00:10,280 --> 00:00:12,300
- I'm Charles Severance, I'm the author of the textbook,
+00:00:12,240 --> 00:00:15,560
+And we're going to do a little bit
+of code. If you want to get your
 
 4
-00:00:12,300 --> 00:00:14,460
- and we're going to do a little bit of code.
+00:00:15,560 --> 00:00:16,480
+hands on the code,
 
 5
-00:00:14,460 --> 00:00:16,540
- If you want to get your hands on the code,
+00:00:16,480 --> 00:00:24,610
+go to the Materials website,
+materials.php, actually materials.php, and
 
 6
-00:00:16,540 --> 00:00:21,540
- go to the materials website, materials.php,
+00:00:24,610 --> 00:00:25,600
+download the sample code.
 
 7
-00:00:21,540 --> 00:00:25,820
- actually materials.php, and download the sample code.
+00:00:26,720 --> 00:00:31,120
+The code that we're going to work on
+today is the XML code. And we need
 
 8
-00:00:25,820 --> 00:00:28,800
- The code that we're going to work on today
+00:00:31,120 --> 00:00:32,960
+to be able to talk XML
 
 9
-00:00:28,800 --> 00:00:33,800
- is the XML code, and we need to be able to talk XML
+00:00:32,960 --> 00:00:36,940
+to work with web services. And so
+here's one of the examples from the
 
 10
-00:00:33,800 --> 00:00:35,060
- to work with web services,
+00:00:36,940 --> 00:00:38,400
+book. It's xml1.py.
 
 11
-00:00:35,060 --> 00:00:36,900
- and so here's one of the examples from the book,
+00:00:38,400 --> 00:00:44,320
+And so later, we'll be pulling XML
+and JSON from the web. But for now,
 
 12
-00:00:36,900 --> 00:00:38,780
- it's XML1.py.
+00:00:44,320 --> 00:00:45,120
+we're just going to put it
 
 13
-00:00:38,780 --> 00:00:43,900
- And so later we'll be pulling XML and JSON from the web,
+00:00:45,120 --> 00:00:50,850
+in a triple-quoted string, so data.
+And we're going to use a built-in
 
 14
-00:00:43,900 --> 00:00:45,240
- but for now we're just going to put it
+00:00:50,850 --> 00:00:53,120
+XML parser in Python called
 
 15
-00:00:45,240 --> 00:00:48,860
- in a triple-quoted string, so data,
+00:00:53,120 --> 00:00:58,310
+element-tree. And when we say
+import xml.etree.element-tree as et,
 
 16
-00:00:48,860 --> 00:00:51,900
- and we're going to use a built-in XML parser
+00:00:58,310 --> 00:01:00,400
+this as et gives us basically
 
 17
-00:00:51,900 --> 00:00:54,280
- in Python called Element Tree,
+00:01:00,400 --> 00:01:05,620
+a shortcut handle for it. And so
+the idea, this is a string. It has
 
 18
-00:00:54,280 --> 00:00:57,740
-and when we say import xml.etree.ElementTree, Element Tree,
+00:01:05,620 --> 00:01:06,880
+less sons and greater
 
 19
-00:00:57,740 --> 00:00:59,780
-as ET, this as ET gives us
+00:01:06,880 --> 00:01:09,970
+than. It looks like structured
+information. And it is. But really, at
 
 20
-00:00:59,780 --> 00:01:03,940
- basically a shortcut handle for it.
+00:01:09,970 --> 00:01:11,840
+this point, it's only a string.
 
 21
-00:01:03,940 --> 00:01:05,900
- And so the idea, this is a string,
+00:01:11,840 --> 00:01:15,950
+Now we have to call this et.from
+string to read this and give us back a
 
 22
-00:01:05,900 --> 00:01:07,220
-it has less than and greater than,
+00:01:15,950 --> 00:01:17,120
+tree object.
 
 23
-00:01:07,220 --> 00:01:09,780
- it looks like structured information, and it is,
+00:01:17,120 --> 00:01:20,380
+And what it does is this might blow
+up. This code might blow up right
 
 24
-00:01:09,780 --> 00:01:12,100
- but really at this point it's only a string.
+00:01:20,380 --> 00:01:21,520
+here if there was a
 
 25
-00:01:12,100 --> 00:01:14,180
-Now we have to call this ET from string
+00:01:21,520 --> 00:01:25,642
+mistake in it. And matter of fact,
+I can probably put a mistake in.
 
 26
-00:01:14,180 --> 00:01:17,340
- to read this and give us back a tree object.
+00:01:25,642 --> 00:01:27,200
+Let's see if I can delete this
 
 27
-00:01:17,340 --> 00:01:19,020
- And what it does is this might blow up,
+00:01:27,200 --> 00:01:30,880
+and save it and run this code.
+And we'll see that it will blow up.
 
 28
-00:01:19,020 --> 00:01:20,900
- this code might blow up right here
+00:01:30,880 --> 00:01:45,040
+Right. And so it blew up here in
+line 8. Element-tree blew up. I mean,
 
 29
-00:01:20,900 --> 00:01:23,020
- if there was a mistake in it, okay?
+00:01:45,040 --> 00:01:45,680
+it blew up
 
 30
-00:01:23,020 --> 00:01:25,900
- And matter of fact, I can probably put a mistake in,
+00:01:46,240 --> 00:01:50,980
+in line 12 of the code, which is
+right here. This failed because the
 
 31
-00:01:25,900 --> 00:01:27,900
- let's see if I can delete this
+00:01:50,980 --> 00:01:53,040
+line 8 of the XML
 
 32
-00:01:27,900 --> 00:01:29,500
- and save it and run this code,
+00:01:53,040 --> 00:01:57,420
+string was wrong. So let's put
+that back in. So now it's properly
 
 33
-00:01:29,500 --> 00:01:32,340
- and we'll see that it will blow up.
+00:01:57,420 --> 00:01:58,400
+formed XML.
 
 34
-00:01:32,340 --> 00:01:39,180
- Right?
+00:01:58,400 --> 00:02:02,170
+So this tree we get back, I name it
+tree just because I always name it
 
 35
-00:01:39,180 --> 00:01:41,540
- And so it blew up here in line eight,
+00:02:02,170 --> 00:02:03,360
+tree, but you could name
 
 36
-00:01:41,540 --> 00:01:43,300
- Element Tree blew up,
+00:02:03,360 --> 00:02:09,100
+it x. So the key is tree.find goes
+and looks for a tag name find. And
 
 37
-00:01:43,300 --> 00:01:47,900
- I mean it blew up in line 12 of the code,
+00:02:09,100 --> 00:02:10,640
+tree has no longer got less
 
 38
-00:01:47,900 --> 00:01:49,180
- which is right here.
+00:02:10,640 --> 00:02:14,620
+than's and greater than's in it.
+It has went and turned these into
 
 39
-00:01:49,180 --> 00:01:51,700
- This failed because the line eight
+00:02:14,620 --> 00:02:16,320
+objects within objects within
 
 40
-00:01:51,700 --> 00:01:54,140
- of the XML string was wrong.
+00:02:16,320 --> 00:02:22,970
+objects. So tree.find name says I
+would like to find the tag name. And
 
 41
-00:01:54,140 --> 00:01:56,260
- So let's put that back in.
+00:02:22,970 --> 00:02:23,920
+that's what this bit is
 
 42
-00:01:56,260 --> 00:01:58,540
- So now it's properly formed XML.
+00:02:23,920 --> 00:02:28,680
+right here. And then .text is
+going within that and grabbing that
 
 43
-00:01:58,540 --> 00:02:01,060
- So this tree we get back, I name it tree
+00:02:28,680 --> 00:02:31,920
+text, okay? And if we say
 
 44
-00:02:01,060 --> 00:02:02,900
- just because I always name it tree,
+00:02:31,920 --> 00:02:36,830
+tree.find.email, then that's going
+to give us this. And then that's
 
 45
-00:02:02,900 --> 00:02:04,620
- but you could name it X.
+00:02:36,830 --> 00:02:38,880
+that object. And then .get
 
 46
-00:02:04,620 --> 00:02:08,900
- So the key is tree.find goes and looks for a tag name find,
+00:02:39,600 --> 00:02:44,080
+asks for the contents of the hide
+attribute, which is the string yes,
 
 47
-00:02:08,900 --> 00:02:12,340
-and tree has no longer got less than and greater than in it,
+00:02:44,080 --> 00:02:46,800
+okay? And so if we run this,
 
 48
-00:02:12,340 --> 00:02:15,460
- it is went and turned these into objects
+00:02:46,800 --> 00:02:54,930
+now that it's fixed, python3 xml1.py,
+it will pull in and get the name
 
 49
-00:02:15,460 --> 00:02:17,220
- within objects within objects.
+00:02:54,930 --> 00:02:57,120
+and the attribute. So it pulled
 
 50
-00:02:17,220 --> 00:02:23,020
-So tree.find.name says I would like to find the tag name,
+00:02:57,120 --> 00:03:00,390
+the chuck out. And so you get this
+object and then you kind of dive
 
 51
-00:02:23,020 --> 00:02:25,300
- and that's what this bit is right here,
+00:03:00,390 --> 00:03:02,000
+into that object. And so that's
 
 52
-00:02:25,300 --> 00:02:28,460
-and then .text is going within that
+00:03:02,800 --> 00:03:08,290
+xml1.py. If you've got a tag, you
+can either get the text out of the
 
 53
-00:02:28,460 --> 00:02:30,860
- and grabbing that text, okay?
+00:03:08,290 --> 00:03:09,840
+tag or you can get an
 
 54
-00:02:30,860 --> 00:02:33,740
-And if we say tree.find.email,
+00:03:09,840 --> 00:03:14,120
+attribute out of the tag. So now
+let's take a look at xml2.py. Again,
 
 55
-00:02:33,740 --> 00:02:36,220
- then that's going to give us this,
+00:03:14,120 --> 00:03:15,520
+we import element tree
 
 56
-00:02:36,220 --> 00:02:38,020
- and then that's that object,
+00:03:15,520 --> 00:03:20,640
+and we have a tag. And XML's always
+got to have a single outer tag. But
 
 57
-00:02:38,020 --> 00:02:42,860
- and then .get asks for the contents of the hide attribute,
+00:03:20,640 --> 00:03:22,160
+this time we're going to
 
 58
-00:02:42,860 --> 00:02:45,620
- which is the string yes, okay?
+00:03:22,160 --> 00:03:28,020
+have in effect a list. Now let's line
+this up a little better. There we
 
 59
-00:02:45,620 --> 00:02:47,780
- And so if we run this,
+00:03:28,020 --> 00:03:30,320
+go. That looks a little
 
 60
-00:02:47,780 --> 00:02:51,420
-now that it's fixed, python3 XML1.py,
+00:03:30,320 --> 00:03:35,220
+prettier. And so users, the fact that
+it's users doesn't mean anything,
 
 61
-00:02:51,420 --> 00:02:56,180
- it will pull in and get the name and the attribute,
+00:03:35,220 --> 00:03:37,280
+but we often come up with
 
 62
-00:02:56,180 --> 00:02:58,220
- so it pulled the chuck out,
+00:03:37,280 --> 00:03:42,860
+semantically meaningful names for
+these things. Users is going to have
 
 63
-00:02:58,220 --> 00:02:59,540
- and so you get this object,
+00:03:42,860 --> 00:03:44,400
+as a children a list of
 
 64
-00:02:59,540 --> 00:03:01,580
- and then you kind of dive into that object,
+00:03:44,400 --> 00:03:50,410
+user tags. So the children under
+user, user under user. And then this
 
 65
-00:03:01,580 --> 00:03:04,980
- and so that's XML1.py.
+00:03:50,410 --> 00:03:52,880
+has each of these as a tag.
 
 66
-00:03:04,980 --> 00:03:07,860
- If you've got a tag, you can either get the text
+00:03:52,880 --> 00:03:58,220
+So we want to parse this. And this
+is a common thing we want to do. And
 
 67
-00:03:07,860 --> 00:03:11,560
- out of the tag, or you can get an attribute out of the tag.
+00:03:58,220 --> 00:04:00,240
+so again, the first thing
 
 68
-00:03:11,560 --> 00:03:14,020
- So now let's take a look at XML2.py.
+00:04:00,240 --> 00:04:03,600
+we do is we read the string to just
+take this. It's a triple-quoted
 
 69
-00:03:14,020 --> 00:03:17,380
- Again, we import element tree, and we have a tag,
+00:04:03,600 --> 00:04:05,120
+string going from here to here.
 
 70
-00:03:17,380 --> 00:03:20,200
- and XML's always got to have a single outer tag,
+00:04:05,120 --> 00:04:09,360
+And then we're going to instead of
+doing find, which gives us one tag,
 
 71
-00:03:21,340 --> 00:03:23,920
- but this time we're going to have, in effect, a list.
+00:04:09,360 --> 00:04:10,720
+we're going to do find
 
 72
-00:03:23,920 --> 00:03:27,340
- Now let's line this up a little better.
+00:04:10,720 --> 00:04:16,980
+all the users tag, the user tag
+that is a child of users. And we get
 
 73
-00:03:27,340 --> 00:03:32,060
- There we go, that looks a little prettier.
+00:04:16,980 --> 00:04:19,760
+back a Python list of the tags,
 
 74
-00:03:32,060 --> 00:03:35,500
- And so users, the fact that it's users doesn't mean anything,
+00:04:19,760 --> 00:04:24,290
+not of the text, but of the tag.
+So there's a one tag and there is
 
 75
-00:03:35,500 --> 00:03:38,780
- but we often come up with semantically meaningful names
+00:04:24,290 --> 00:04:26,400
+another tag. And so we can do len
 
 76
-00:03:38,780 --> 00:03:39,700
- for these things.
+00:04:26,400 --> 00:04:31,120
+of that so we can see that we got two.
+And then we can write a for loop.
 
 77
-00:03:39,700 --> 00:03:45,860
- Users is going to have, as a children, a list of user tags.
+00:04:31,120 --> 00:04:32,320
+And this item is going
 
 78
-00:03:45,860 --> 00:03:50,440
- Okay, so the children under user, user under user,
+00:04:32,320 --> 00:04:36,470
+to iterate through the tags that are
+the user tags that are children of
 
 79
-00:03:50,440 --> 00:03:53,020
- and then this has each of these as a tag.
+00:04:36,470 --> 00:04:38,080
+users. So the first
 
 80
-00:03:53,020 --> 00:03:54,760
- So we want to parse this,
+00:04:38,080 --> 00:04:42,060
+time item is going to be this tag,
+a tag remember. And then the second
 
 81
-00:03:54,760 --> 00:03:56,960
- and this is a common thing we want to do.
+00:04:42,060 --> 00:04:43,680
+time it's going to be this tag.
 
 82
-00:03:56,960 --> 00:04:00,640
- You know, and so, again, the first thing we do
+00:04:43,680 --> 00:04:50,460
+And so we can do things like find and
+get just like we did with an XML1.
 
 83
-00:04:00,640 --> 00:04:02,960
- is we read the string to just take this.
+00:04:50,460 --> 00:04:52,240
+So running this is not
 
 84
-00:04:02,960 --> 00:04:05,880
- It's a triple-quoted string going from here to here.
+00:04:52,240 --> 00:04:59,120
+too exciting, Python3 xml2.py. You
+see that there are two users that
 
 85
-00:04:05,880 --> 00:04:07,900
- And then we're going to, instead of doing find,
+00:04:59,120 --> 00:05:01,600
+comes from this print right
 
 86
-00:04:07,900 --> 00:04:10,180
- which gives us one tag, we're going to do
+00:05:01,600 --> 00:05:06,320
+here. There are two users in there.
+And the first one, if we go into
 
 87
-00:04:10,180 --> 00:04:13,900
- find all the user's tag, the user tag
+00:05:06,320 --> 00:05:08,320
+name and we go find the text
 
 88
-00:04:13,900 --> 00:04:16,200
- that is a child of users.
+00:05:08,320 --> 00:05:13,220
+within the name tag, within user,
+then we get Chuck and then we get the
 
 89
-00:04:16,200 --> 00:04:19,820
- And we get back a Python list of the tags,
+00:05:13,220 --> 00:05:15,920
+ID, which is 001. So we find
 
 90
-00:04:19,820 --> 00:04:22,180
- not of the text, but of the tag.
+00:05:15,920 --> 00:05:20,550
+the ID within that item and then we
+get the text. And then we look and
 
 91
-00:04:22,180 --> 00:04:25,700
- So there's a one tag, and there is another tag.
+00:05:20,550 --> 00:05:22,240
+we grab the X attribute
 
 92
-00:04:25,700 --> 00:04:29,060
- And so we can do len of that, so we can see that we got two.
+00:05:22,240 --> 00:05:30,890
+off of that. And so we see Chuck.
+Chuck001 and two. And then in the
 
 93
-00:04:29,060 --> 00:04:30,900
- And then we can write a for loop,
+00:05:30,890 --> 00:05:33,120
+next tag, the for loop continues
 
 94
-00:04:30,900 --> 00:04:34,020
- and this item is going to iterate through the tags
+00:05:33,120 --> 00:05:38,720
+and we print that out. And so that's
+just a basic run through of the
 
 95
-00:04:34,020 --> 00:04:37,280
- that are the user tags that are children of users.
+00:05:38,720 --> 00:05:44,080
+XML from the chapter in the
 
 96
-00:04:37,280 --> 00:04:41,580
- So the first time item is going to be this tag, a tag, remember,
-
-97
-00:04:41,580 --> 00:04:43,860
- and then the second time it's going to be this tag.
-
-98
-00:04:43,860 --> 00:04:47,240
- And so we can do things like find and get,
-
-99
-00:04:47,240 --> 00:04:50,660
- just like we did with the, in XML1.
-
-100
-00:04:50,660 --> 00:04:53,080
- So running this is not too exciting,
-
-101
-00:04:53,080 --> 00:04:56,080
- Python 3, XML2.py.
-
-102
-00:04:56,080 --> 00:04:59,420
- You see that there are two users
-
-103
-00:04:59,420 --> 00:05:01,980
- that comes from this print right here.
-
-104
-00:05:01,980 --> 00:05:03,700
- There are two users in there.
-
-105
-00:05:03,700 --> 00:05:06,740
- And the first one, if we go into name,
-
-106
-00:05:06,740 --> 00:05:11,740
- and we go find the text within the name tag within user,
-
-107
-00:05:11,740 --> 00:05:15,420
- then we get Chuck, and then we get the ID, which is 001,
-
-108
-00:05:15,420 --> 00:05:17,940
- so we find the ID within that item,
-
-109
-00:05:17,940 --> 00:05:20,260
- and then we get the text, and then we look
-
-110
-00:05:20,260 --> 00:05:24,100
- and we grab the x attribute off of that.
-
-111
-00:05:24,100 --> 00:05:25,900
- And so we see Chuck,
-
-112
-00:05:25,900 --> 00:05:31,700
- Chuck 001 and two, and then in the next tag,
-
-113
-00:05:31,700 --> 00:05:35,520
- the for loop continues, and we print that out, okay?
-
-114
-00:05:35,520 --> 00:05:40,520
- And so that's just a basic run through of the XML
-
-115
-00:05:41,020 --> 00:05:45,500
- from the chapter in the Python book, okay?
-
-116
-00:05:45,500 --> 00:05:46,340
- Thanks.
-
-117
-00:05:46,340 --> 00:05:50,520
- (gentle music)
+00:05:44,080 --> 00:05:47,360
+Python book. Okay. Thanks.

@@ -1,0 +1,316 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.600
+Hello everybody and welcome to
+some worked sample code. If you are
+
+00:00:12.600 --> 00:00:17.000
+interested in the source code, you
+go to materials and download this
+
+00:00:17.000 --> 00:00:22.350
+sample code.zip. I have this
+downloaded. It'll be in a folder called
+
+00:00:22.350 --> 00:00:26.170
+Code3 on my computer. This is where
+I'm at. I'm in the Code3 folder and
+
+00:00:26.170 --> 00:00:29.000
+this has a ton of bits of code here.
+
+00:00:29.000 --> 00:00:34.320
+If I do an ls you'll see I've got
+all these files here. We'll just
+
+00:00:34.320 --> 00:00:39.250
+leave those there. This is the one
+I want to work through right now.
+
+00:00:39.250 --> 00:00:39.540
+It's
+
+00:00:39.540 --> 00:00:46.000
+the socket1.py code. Basically what
+we're doing here is we're simulating
+
+00:00:46.000 --> 00:00:48.000
+what is going to happen
+in a web browser.
+
+00:00:48.000 --> 00:00:53.420
+The cool thing about the HTTP protocol
+is that we can do this by hand.
+
+00:00:53.420 --> 00:00:58.840
+I'm actually going to hack this HTTP
+protocol. This is going to go to
+
+00:00:58.840 --> 00:01:03.000
+data.pr4e.org and
+retrieve a document.
+
+00:01:03.000 --> 00:01:12.090
+I'm going to do telnet. You can do
+this on a Mac and Linux. If you put
+
+00:01:12.090 --> 00:01:18.610
+telnet on a Windows box you can do
+it here. Data.pr4e.org. I want to
+
+00:01:18.610 --> 00:01:21.680
+talk to port 80. The port 80 is a
+different port. It's a non-standard
+
+00:01:21.680 --> 00:01:26.000
+port. What we're doing here
+is talking to the HTTP port.
+
+00:01:26.000 --> 00:01:31.680
+I'm going to be able to hand send
+commands to the web server and
+
+00:01:31.680 --> 00:01:38.856
+retrieve a document. I've
+already copied this string, this
+
+00:01:38.856 --> 00:01:40.960
+getHttpRomeo.txt.
+
+00:01:40.960 --> 00:01:46.280
+I'm copying that into my buffer
+because if I wait too long this won't
+
+00:01:46.280 --> 00:01:47.000
+work.
+
+00:01:47.000 --> 00:01:51.370
+Here I go. Now I'm going to type
+that and I have to hit enter twice.
+
+00:01:51.370 --> 00:01:55.930
+That literally was the HTTP protocol.
+What I typed there was the HTTP
+
+00:01:55.930 --> 00:02:01.000
+protocol. The web server responds
+with some metadata about the document,
+
+00:02:01.000 --> 00:02:05.000
+how much data there is,
+the kind of data is there.
+
+00:02:05.000 --> 00:02:12.820
+A blank line separates the header
+information from the body of the
+
+00:02:12.820 --> 00:02:19.960
+document. If I was to go to this in
+a browser right there you would see
+
+00:02:19.960 --> 00:02:20.000
+...
+
+00:02:20.000 --> 00:02:27.010
+And if I turned on developer console
+and I went to the network, let's
+
+00:02:27.010 --> 00:02:33.980
+make this a little bit bigger,
+you would see that it retrieves this
+
+00:02:33.980 --> 00:02:39.570
+file Romeo.txt and it gets back
+that it shows us the headers and it
+
+00:02:39.570 --> 00:02:41.000
+shows us the response.
+
+00:02:41.000 --> 00:02:47.660
+This is all the same way of doing
+the same thing and that is how to do
+
+00:02:47.660 --> 00:02:51.540
+the HTTP protocol. Now we're going
+to do this in Python. Here's the
+
+00:02:51.540 --> 00:02:55.130
+code we're going to write. We're
+going to import the socket library and
+
+00:02:55.130 --> 00:02:56.000
+we're going to make a socket.
+
+00:02:56.000 --> 00:03:00.020
+Now this doesn't actually make a
+connection. Think of a socket as a
+
+00:03:00.020 --> 00:03:04.310
+file handle that doesn't have any
+data associated with it yet. And then
+
+00:03:04.310 --> 00:03:08.310
+what we're going to do is we're
+going to reach out and connect that
+
+00:03:08.310 --> 00:03:11.980
+socket to a destination across the
+internet with the domain name of
+
+00:03:11.980 --> 00:03:13.000
+data.pr4e.org.
+
+00:03:13.000 --> 00:03:17.080
+And the second parameter in this
+tuple, this is a function call with a
+
+00:03:17.080 --> 00:03:21.870
+single tuple as a parameter. And so
+tuple sub zero is data.pr4e.org and
+
+00:03:21.870 --> 00:03:26.000
+tuple sub one is the 80 which
+says I want to talk to port 80.
+
+00:03:26.000 --> 00:03:30.970
+That could fail. It will make the
+connection and if the port 80 is
+
+00:03:30.970 --> 00:03:35.890
+there, away it goes. And then we're
+going to actually send the HTTP
+
+00:03:35.890 --> 00:03:40.870
+command. So get, this is the HTTP
+rules, followed by an end of line,
+
+00:03:40.870 --> 00:03:43.000
+followed by a blank line.
+
+00:03:43.000 --> 00:03:45.930
+So you saw me do this. This was
+what I typed here and then I had to
+
+00:03:45.930 --> 00:03:49.790
+type a blank line. Now if you want
+to go read the RFCs for how to do
+
+00:03:49.790 --> 00:03:52.000
+this, you can figure this out.
+
+00:03:52.000 --> 00:03:56.790
+The only other thing that's kind of
+weird here is we have to add this
+
+00:03:56.790 --> 00:04:01.720
+dot encode. And that's because there
+are strings inside of Python that
+
+00:04:01.720 --> 00:04:07.000
+are in Unicode and we have to send
+them out as what's called UTF-8.
+
+00:04:07.000 --> 00:04:12.070
+And encode converts from Unicode
+internally to UTF-8. So this command
+
+00:04:12.070 --> 00:04:16.640
+is a set of UTF-8 bytes that we're
+then going to send. It still has
+
+00:04:16.640 --> 00:04:20.000
+that same set of characters in it
+and now we're going to send it.
+
+00:04:20.000 --> 00:04:24.780
+After we've made the connection,
+we're going to send these two things
+
+00:04:24.780 --> 00:04:29.000
+and then we're going to wait. And
+my SOC is like a file handle at that
+
+00:04:29.000 --> 00:04:32.000
+point because it's been
+opened and we've sent data.
+
+00:04:32.000 --> 00:04:35.980
+The HTTP protocol told us what we
+had to send and the fact that we did
+
+00:04:35.980 --> 00:04:39.900
+have to send it. So now I have just
+a simple while loop and I'm going
+
+00:04:39.900 --> 00:04:45.700
+to ask up to 512 characters and
+receive up to 512 characters and get
+
+00:04:45.700 --> 00:04:47.000
+that back.
+
+00:04:47.000 --> 00:04:52.000
+And if, I will know that this is the
+end of file if I got no data back.
+
+00:04:52.000 --> 00:04:55.160
+So if the length of the data, the
+byte array that I got back is less
+
+00:04:55.160 --> 00:04:57.000
+than one, then I'm going to quit.
+
+00:04:57.000 --> 00:04:59.950
+Otherwise I'm going to print the data
+and I'm going to use this decode,
+
+00:04:59.950 --> 00:05:03.860
+which is kind of the opposite of this
+encode. What I'm getting is UTF-8
+
+00:05:03.860 --> 00:05:08.170
+encoded data, most likely, and
+decode basically converts it to the
+
+00:05:08.170 --> 00:05:12.000
+internal format called
+Unicode that runs inside.
+
+00:05:12.000 --> 00:05:14.840
+So this is going to run a bunch
+of times, pulling in the blocks
+
+00:05:14.840 --> 00:05:18.770
+basically, 512 up to 512 characters
+at a time, printing it out, and
+
+00:05:18.770 --> 00:05:22.000
+then when it's all said and done
+we will close that connection.
+
+00:05:22.000 --> 00:05:32.050
+And so it's not too exciting. Python
+3 socket 1.py. And you'll see that
+
+00:05:32.050 --> 00:05:35.000
+it's just going to, Python is now
+going to do what I did by hand.
+
+00:05:35.000 --> 00:05:39.340
+And of course the interesting thing
+is these are all in strings, right?
+
+00:05:39.340 --> 00:05:43.000
+And so this way we could write
+code that does stuff with this.
+
+00:05:43.000 --> 00:05:47.440
+But all we're really trying to do
+in this particular situation is show
+
+00:05:47.440 --> 00:05:52.000
+how you open a socket, send a
+command, and then retrieve the data.
+
+00:06:05.000 --> 00:06:11.000
+[music]

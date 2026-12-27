@@ -1,0 +1,806 @@
+1
+00:00:00,000 --> 00:00:03,980
+So now we're going to talk about
+loop idioms and loop idioms are
+
+2
+00:00:03,980 --> 00:00:07,640
+patterns that have to do
+with how we construct loops.
+
+3
+00:00:07,640 --> 00:00:12,800
+We have the mechanics of fours and
+wiles, but ultimately we want to get
+
+4
+00:00:12,800 --> 00:00:13,840
+something done.
+
+5
+00:00:13,840 --> 00:00:16,140
+We want to solve a
+problem with a loop.
+
+6
+00:00:16,140 --> 00:00:20,230
+And often what we have to do is if
+we have a set of things, whether it's
+
+7
+00:00:20,230 --> 00:00:22,900
+lines or strings or
+characters or numbers,
+
+8
+00:00:22,900 --> 00:00:25,800
+we're looking for something like the
+largest or the smallest or we want
+
+9
+00:00:25,800 --> 00:00:28,160
+to add them up or
+something like that.
+
+10
+00:00:28,160 --> 00:00:33,070
+And so we can't just say add them
+up, we have to say go through each
+
+11
+00:00:33,070 --> 00:00:37,100
+one and do something to each one
+and somehow achieve adding them up.
+
+12
+00:00:37,100 --> 00:00:39,830
+And the pattern that we're going to
+follow is we're going to have this
+
+13
+00:00:39,830 --> 00:00:46,510
+loop that's going to run once for
+each thing, right, in some chunk of
+
+14
+00:00:46,510 --> 00:00:46,600
+data.
+
+15
+00:00:46,600 --> 00:00:49,280
+And then we're going to set something
+at the beginning and then we're
+
+16
+00:00:49,280 --> 00:00:52,150
+going to do something to each one
+and at the end we're going to kind of
+
+17
+00:00:52,150 --> 00:00:54,360
+get the payoff,
+we're going to get the result.
+
+18
+00:00:54,360 --> 00:00:58,920
+So if we're doing sort of summing
+things we're going to have a running
+
+19
+00:00:58,920 --> 00:01:03,240
+total and so this will be like t
+equals zero and then this will be t
+
+20
+00:01:03,240 --> 00:01:06,500
+equals t plus the thing value.
+
+21
+00:01:06,500 --> 00:01:10,710
+And then, but this is not the real
+total, it's the running total during
+
+22
+00:01:10,710 --> 00:01:13,600
+the loop, but at the end
+it is the real total.
+
+23
+00:01:13,600 --> 00:01:17,660
+And so we're going to look at what
+you do before the loop starts,
+
+24
+00:01:17,660 --> 00:01:21,940
+during the loop and then what you
+get after the loop and how you can
+
+25
+00:01:21,940 --> 00:01:22,760
+use that.
+
+26
+00:01:22,760 --> 00:01:25,840
+So we're going to use this loop,
+it's just going to loop through a set
+
+27
+00:01:25,840 --> 00:01:29,000
+of six numbers over and
+over and over again, right.
+
+28
+00:01:29,000 --> 00:01:30,940
+So we're going to do something
+before the loop, we're going to do
+
+29
+00:01:30,940 --> 00:01:33,500
+something after the loop and then
+we're going to run the loop some
+
+30
+00:01:33,500 --> 00:01:34,280
+number of times.
+
+31
+00:01:34,280 --> 00:01:38,350
+And in this case, thing is our
+iteration variable because I'm using
+
+32
+00:01:38,350 --> 00:01:39,080
+un-pneumonic
+
+33
+00:01:39,080 --> 00:01:40,120
+variables now.
+
+34
+00:01:40,120 --> 00:01:45,080
+So it's going to run nine,
+41, 12, three, 74 and 15.
+
+35
+00:01:45,080 --> 00:01:46,960
+So it's going to run and
+print these things out.
+
+36
+00:01:46,960 --> 00:01:49,560
+So it runs this loop six
+times and away we go.
+
+37
+00:01:49,560 --> 00:01:52,320
+Now this loop does nothing
+except print stuff out.
+
+38
+00:01:52,320 --> 00:01:56,410
+Of course I like to do that first,
+is always print things out to make
+
+39
+00:01:56,410 --> 00:02:00,280
+sure that sort of my
+brain is functioning.
+
+40
+00:02:00,280 --> 00:02:06,980
+So, to kind of understand how these
+loops work, I'm going to ask you to
+
+41
+00:02:06,980 --> 00:02:08,360
+function as a program.
+
+42
+00:02:08,360 --> 00:02:12,340
+And I'm going to show you some numbers
+in succession and I want you to
+
+43
+00:02:12,340 --> 00:02:15,640
+mentally figure out what
+the largest number is.
+
+44
+00:02:15,640 --> 00:02:18,990
+But more importantly, think about
+how your brain is solving this
+
+45
+00:02:18,990 --> 00:02:20,880
+problem of what is
+the largest number.
+
+46
+00:02:20,880 --> 00:02:23,380
+Given that I'm only going to show
+them to you one at a time for a
+
+47
+00:02:23,380 --> 00:02:25,360
+little while and your
+brain has to do something.
+
+48
+00:02:25,360 --> 00:02:28,760
+And imagine I was going to show you
+thousands of numbers, I'm not, but
+
+49
+00:02:28,760 --> 00:02:29,880
+imagine I was.
+
+50
+00:02:29,880 --> 00:02:34,030
+How would you organize yourself in
+a way so that for like an hour and a
+
+51
+00:02:34,030 --> 00:02:36,360
+half you could sit here
+as I showed you numbers
+
+52
+00:02:36,360 --> 00:02:40,710
+and you keep track of the largest
+number that you've seen of all the
+
+53
+00:02:40,710 --> 00:02:42,920
+numbers? Okay, so here we go.
+
+54
+00:02:42,920 --> 00:02:47,920
+Here's your first number.
+
+55
+00:02:47,920 --> 00:02:50,920
+Second number.
+
+56
+00:02:50,920 --> 00:02:53,920
+Third number.
+
+57
+00:02:53,920 --> 00:02:55,920
+Fourth number.
+
+58
+00:02:55,920 --> 00:02:57,920
+Fifth number.
+
+59
+00:02:57,920 --> 00:03:00,920
+Sixth and last number.
+
+60
+00:03:00,920 --> 00:03:03,920
+What was the largest number?
+
+61
+00:03:03,920 --> 00:03:06,920
+Hmm?
+
+62
+00:03:06,920 --> 00:03:07,920
+What was it?
+
+63
+00:03:07,920 --> 00:03:10,920
+Well, it wasn't too hard.
+
+64
+00:03:10,920 --> 00:03:12,920
+It was 74.
+
+65
+00:03:12,920 --> 00:03:14,920
+But that's not the question.
+
+66
+00:03:14,920 --> 00:03:19,920
+How did your brain arrive at 74?
+
+67
+00:03:19,920 --> 00:03:20,920
+So here's all the numbers.
+
+68
+00:03:20,920 --> 00:03:25,710
+If I was showing you all the numbers
+and asked you what's the largest
+
+69
+00:03:25,710 --> 00:03:28,920
+number, your eyes would
+have sort of gone.
+
+70
+00:03:28,920 --> 00:03:30,920
+And then you got to 74.
+
+71
+00:03:30,920 --> 00:03:33,920
+And you wouldn't do it
+in any particular order.
+
+72
+00:03:33,920 --> 00:03:38,000
+Your eyes would just like see the
+74 and it would just throw smaller
+
+73
+00:03:38,000 --> 00:03:40,920
+numbers away. And it would move
+really quickly to what the answer is.
+
+74
+00:03:40,920 --> 00:03:45,330
+Even if there was several hundred
+numbers on the screen, your mind
+
+75
+00:03:45,330 --> 00:03:46,920
+would sort of move fluidly
+
+76
+00:03:46,920 --> 00:03:49,920
+wherever it felt like moving
+and then arrive at it.
+
+77
+00:03:49,920 --> 00:03:53,920
+And probably what it would do is it
+would do something like, you know,
+
+78
+00:03:53,920 --> 00:03:54,920
+kind of move like this,
+
+79
+00:03:54,920 --> 00:03:58,410
+find this and then sort of check to
+make sure that it's okay and then
+
+80
+00:03:58,410 --> 00:04:01,920
+say like, "Okay,
+I got 74. I'm done."
+
+81
+00:04:01,920 --> 00:04:02,920
+That's not how computers do it.
+
+82
+00:04:02,920 --> 00:04:04,920
+That is not how computers do it.
+
+83
+00:04:04,920 --> 00:04:06,920
+They do not move fluidly.
+
+84
+00:04:06,920 --> 00:04:09,920
+But they are highly dedicated.
+
+85
+00:04:09,920 --> 00:04:14,920
+They are going to do something.
+
+86
+00:04:14,920 --> 00:04:16,920
+74.
+
+87
+00:04:16,920 --> 00:04:18,920
+But how would you construct
+a loop to achieve this?
+
+88
+00:04:18,920 --> 00:04:20,920
+So let's take a look.
+
+89
+00:04:20,920 --> 00:04:23,920
+You could create a variable
+called largestsofar.
+
+90
+00:04:23,920 --> 00:04:27,380
+And this is the largest variable,
+the value that you've seen in the
+
+91
+00:04:27,380 --> 00:04:29,920
+list so far. Now I haven't
+shown you any numbers yet.
+
+92
+00:04:29,920 --> 00:04:31,920
+So we'll just set this to
+negative one to get us started.
+
+93
+00:04:31,920 --> 00:04:34,920
+So now we see three.
+
+94
+00:04:34,920 --> 00:04:36,920
+And we're like, "Oh,
+that's better than negative one."
+
+95
+00:04:36,920 --> 00:04:39,520
+It's our first number, so it's
+probably the largest we've seen so far,
+
+96
+00:04:39,520 --> 00:04:40,920
+right? Great.
+
+97
+00:04:40,920 --> 00:04:41,920
+41.
+
+98
+00:04:41,920 --> 00:04:44,920
+Oh, that's bigger than the largest
+we've seen so far, so we'll keep it.
+
+99
+00:04:44,920 --> 00:04:47,920
+12 is not bigger than 41,
+so we're not going to keep it.
+
+100
+00:04:47,920 --> 00:04:49,920
+Notice this keeping thing.
+
+101
+00:04:49,920 --> 00:04:52,920
+Nine is not bigger than 41,
+so there's no point to keeping it.
+
+102
+00:04:52,920 --> 00:04:55,920
+74 is bigger than 41,
+so we'll keep it.
+
+103
+00:04:55,920 --> 00:04:56,920
+Is this the largest number?
+
+104
+00:04:56,920 --> 00:04:57,920
+We don't know.
+
+105
+00:04:57,920 --> 00:04:58,920
+We don't know until we're done.
+
+106
+00:04:58,920 --> 00:05:00,920
+15, not better than 74.
+
+107
+00:05:00,920 --> 00:05:02,920
+So now we're all done.
+
+108
+00:05:02,920 --> 00:05:05,920
+And hooray, hooray, hooray.
+
+109
+00:05:05,920 --> 00:05:07,920
+We have the largest number.
+
+110
+00:05:07,920 --> 00:05:12,760
+And we had this variable that we kept
+the largest number that we'd seen
+
+111
+00:05:12,760 --> 00:05:13,920
+up to this point.
+
+112
+00:05:13,920 --> 00:05:18,230
+And then when we know that we're done
+at the end, then that becomes the
+
+113
+00:05:18,230 --> 00:05:18,920
+largest.
+
+114
+00:05:18,920 --> 00:05:22,920
+So if you look at all the numbers,
+keeping track of the largest so far,
+
+115
+00:05:22,920 --> 00:05:26,290
+at the end of all the numbers, the
+largest so far and the largest are
+
+116
+00:05:26,290 --> 00:05:27,920
+the same thing.
+
+117
+00:05:27,920 --> 00:05:32,360
+And so that's how you get this idea
+of something you're doing during
+
+118
+00:05:32,360 --> 00:05:33,920
+the loop is not really the answer,
+
+119
+00:05:33,920 --> 00:05:37,920
+but by the time the loop is done,
+you will have the answer.
+
+120
+00:05:37,920 --> 00:05:39,920
+And so here's a bit of
+code that does this.
+
+121
+00:05:39,920 --> 00:05:42,920
+Use it with our numbers, right?
+
+122
+00:05:42,920 --> 00:05:44,920
+So let's take a look.
+
+123
+00:05:44,920 --> 00:05:47,920
+So I have this variable called largest
+so far, I set it to negative one.
+
+124
+00:05:47,920 --> 00:05:51,120
+Before the loop, remember there's a
+loop before and a loop after and a
+
+125
+00:05:51,120 --> 00:05:52,920
+loop in the middle.
+Before it's negative one.
+
+126
+00:05:52,920 --> 00:05:56,920
+So now the num,
+remember underscores are okay.
+
+127
+00:05:56,920 --> 00:05:58,920
+That's my iteration variable.
+
+128
+00:05:58,920 --> 00:06:02,900
+If nine is greater than largest so
+far, well largest so far is negative
+
+129
+00:06:02,900 --> 00:06:04,920
+one, so that's true,
+so this code's gonna run.
+
+130
+00:06:04,920 --> 00:06:06,920
+So we're gonna remember
+the new number.
+
+131
+00:06:06,920 --> 00:06:07,920
+So this is nine.
+
+132
+00:06:07,920 --> 00:06:10,920
+And so nine ends up
+in largest so far.
+
+133
+00:06:10,920 --> 00:06:11,920
+And then print it out.
+
+134
+00:06:11,920 --> 00:06:15,920
+So largest so far is nine
+after we saw the number nine.
+
+135
+00:06:15,920 --> 00:06:18,920
+Then we do it again.
+
+136
+00:06:18,920 --> 00:06:20,920
+So now 41 comes in.
+
+137
+00:06:20,920 --> 00:06:23,920
+And is 41 greater than nine?
+
+138
+00:06:23,920 --> 00:06:24,920
+The answer is yes it is.
+
+139
+00:06:24,920 --> 00:06:29,920
+So we're gonna run this code,
+copy 41 into largest so far,
+
+140
+00:06:29,920 --> 00:06:35,940
+and then print it out, and largest
+so far is 41 after we saw the number
+
+141
+00:06:35,940 --> 00:06:38,920
+41. Now we're gonna run
+the loop again with 12.
+
+142
+00:06:38,920 --> 00:06:41,920
+Okay, and you get the idea, I hope.
+
+143
+00:06:41,920 --> 00:06:44,920
+Is 12 greater than 41, which is
+the largest we've seen so far?
+
+144
+00:06:44,920 --> 00:06:46,920
+And the answer is no it is not.
+
+145
+00:06:46,920 --> 00:06:47,920
+So we skip.
+
+146
+00:06:47,920 --> 00:06:51,920
+So the largest so far stays
+41 even though we saw 12.
+
+147
+00:06:51,920 --> 00:06:55,430
+Meaning we're sort of like ratcheting
+up, but we never ratchet back
+
+148
+00:06:55,430 --> 00:07:01,920
+down. So we run it again with
+three and 41, and we skip this.
+
+149
+00:07:01,920 --> 00:07:06,920
+And then the largest so far is
+41 even though we just saw three.
+
+150
+00:07:06,920 --> 00:07:08,920
+And now we see 74.
+
+151
+00:07:08,920 --> 00:07:10,920
+Is 74 greater than 41?
+
+152
+00:07:10,920 --> 00:07:12,920
+See, we never are looking
+at all the numbers.
+
+153
+00:07:12,920 --> 00:07:15,920
+We're only looking at the window on
+the numbers of the current number
+
+154
+00:07:15,920 --> 00:07:17,920
+that we're looking at.
+
+155
+00:07:17,920 --> 00:07:20,920
+So is 74 greater than 41?
+
+156
+00:07:20,920 --> 00:07:21,920
+The answer is yes.
+
+157
+00:07:21,920 --> 00:07:24,920
+So we run this code,
+and then we capture the 74.
+
+158
+00:07:24,920 --> 00:07:29,920
+So we've seen, we just saw 74,
+and it is the largest so far.
+
+159
+00:07:29,920 --> 00:07:34,920
+And then we run it again with 15,
+but 74 is our largest so far.
+
+160
+00:07:34,920 --> 00:07:35,920
+And so it skips.
+
+161
+00:07:35,920 --> 00:07:39,920
+So 74 remains largest
+so far after 15.
+
+162
+00:07:39,920 --> 00:07:42,920
+And now we're finished because
+we just ran the last thing.
+
+163
+00:07:42,920 --> 00:07:45,920
+The for loop takes care of everything
+and jumps to this print statement
+
+164
+00:07:45,920 --> 00:07:47,920
+and says afterwards,
+
+165
+00:07:47,920 --> 00:07:48,920
+largest so far is 74.
+
+166
+00:07:48,920 --> 00:07:52,920
+But at this point,
+it's also the largest.
+
+167
+00:07:52,920 --> 00:07:58,920
+Right, so largest so far became
+largest when our loop finished.
+
+168
+00:07:58,920 --> 00:08:04,080
+So that sort of gives you this notion
+of how we construct something at
+
+169
+00:08:04,080 --> 00:08:04,920
+the beginning,
+
+170
+00:08:04,920 --> 00:08:08,920
+some kind of thing that we're going
+to do over and over and over again,
+
+171
+00:08:08,920 --> 00:08:10,920
+and then something at the end.
+
+172
+00:08:10,920 --> 00:08:14,900
+And we put some print statements
+in just so we can watch it and see
+
+173
+00:08:14,900 --> 00:08:16,920
+what's going on.
+
+174
+00:08:16,920 --> 00:08:19,920
+So coming up next, we're going to
+talk about some more loop patterns,
+
+175
+00:08:19,920 --> 00:08:20,920
+some counting,
+
+176
+00:08:20,920 --> 00:08:24,920
+totaling, averaging,
+and finding the smallest number.

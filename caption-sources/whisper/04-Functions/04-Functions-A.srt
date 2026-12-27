@@ -1,0 +1,1069 @@
+1
+00:00:00,000 --> 00:00:03,600
+Hello and welcome to
+chapter four, Functions.
+
+2
+00:00:03,600 --> 00:00:06,240
+This is the fourth of
+our basic patterns.
+
+3
+00:00:06,240 --> 00:00:07,580
+We'll get to iterations next.
+
+4
+00:00:07,580 --> 00:00:09,620
+Functions is the store and reuse.
+
+5
+00:00:09,620 --> 00:00:12,280
+One of the things in
+programming is that
+
+6
+00:00:12,280 --> 00:00:14,200
+we never like to repeat ourselves.
+
+7
+00:00:14,200 --> 00:00:16,720
+We don't like to, if we have
+four or five lines of code
+
+8
+00:00:16,720 --> 00:00:18,620
+and we're gonna do
+the same thing later,
+
+9
+00:00:18,620 --> 00:00:21,600
+we don't like to put the
+same four lines of code in,
+
+10
+00:00:21,600 --> 00:00:26,260
+even if, it has to
+do with reliability.
+
+11
+00:00:26,260 --> 00:00:28,440
+If you find something wrong
+with those four lines of code
+
+12
+00:00:28,440 --> 00:00:33,280
+and you've got them 12 different
+places in your program,
+
+13
+00:00:33,280 --> 00:00:35,120
+then you gotta find all
+12 places and fix 'em.
+
+14
+00:00:35,120 --> 00:00:36,580
+So we're like,
+collect those to one place
+
+15
+00:00:36,580 --> 00:00:38,560
+and then call them and reuse them.
+
+16
+00:00:38,560 --> 00:00:41,440
+And that's the idea
+of store and reuse.
+
+17
+00:00:41,440 --> 00:00:46,000
+So this is how functions
+work inside of Python.
+
+18
+00:00:46,000 --> 00:00:48,940
+The first thing we notice is
+there is a new keyword, def,
+
+19
+00:00:48,940 --> 00:00:51,360
+that stands for define function.
+
+20
+00:00:51,360 --> 00:00:53,840
+And the def is like an if statement,
+
+21
+00:00:53,840 --> 00:00:57,800
+or we'll see fors and whiles,
+that they end in a colon,
+
+22
+00:00:57,800 --> 00:00:59,360
+and then they have
+an indented block,
+
+23
+00:00:59,360 --> 00:01:01,160
+and then the indented
+block deindents,
+
+24
+00:01:01,160 --> 00:01:03,360
+and that's the end of the function.
+
+25
+00:01:03,360 --> 00:01:07,360
+And so these two statements
+make up this function.
+
+26
+00:01:07,360 --> 00:01:11,560
+The key thing that you have
+to understand and get used to
+
+27
+00:01:11,560 --> 00:01:15,460
+is this def part is actually
+not running any code whatsoever.
+
+28
+00:01:15,460 --> 00:01:17,200
+It's actually remembering the code.
+
+29
+00:01:17,200 --> 00:01:19,080
+And that's what I
+call the store phase.
+
+30
+00:01:19,080 --> 00:01:24,080
+The def creates a bit of code
+and records it like a macro,
+
+31
+00:01:24,080 --> 00:01:26,820
+although it's much more
+complex than a macro.
+
+32
+00:01:26,820 --> 00:01:29,440
+And it names it whatever you chose.
+You gave it a name.
+
+33
+00:01:29,440 --> 00:01:31,160
+We named this one thing.
+
+34
+00:01:31,160 --> 00:01:35,520
+And so it, as a side
+effect of Python reading
+
+35
+00:01:35,520 --> 00:01:39,320
+or parsing these three lines,
+it doesn't do anything,
+
+36
+00:01:39,320 --> 00:01:40,680
+but it remembers.
+
+37
+00:01:40,680 --> 00:01:44,200
+These two lines are what
+you would like to run
+
+38
+00:01:44,200 --> 00:01:46,140
+when you invoke thing.
+
+39
+00:01:46,140 --> 00:01:48,160
+So this is the
+definition of a function,
+
+40
+00:01:48,160 --> 00:01:50,560
+and this is the invoking
+of the function.
+
+41
+00:01:50,560 --> 00:01:54,440
+But, so this doesn't do anything.
+
+42
+00:01:54,440 --> 00:01:57,240
+So there's no output here
+from that stuff right there.
+
+43
+00:01:57,240 --> 00:01:59,640
+But then what happens
+is you invoke it.
+
+44
+00:01:59,640 --> 00:02:02,160
+And this thing looks
+like it's part of Python,
+
+45
+00:02:02,160 --> 00:02:04,200
+but you have an
+effective extended Python
+
+46
+00:02:04,200 --> 00:02:06,000
+with your def statement.
+
+47
+00:02:06,000 --> 00:02:09,840
+And so when it sees thing,
+it goes up and runs your code.
+
+48
+00:02:09,840 --> 00:02:12,040
+And so out comes hello fun.
+
+49
+00:02:12,040 --> 00:02:16,360
+And then it comes back
+and goes to the next line.
+
+50
+00:02:16,360 --> 00:02:18,720
+Does print, so print comes out.
+
+51
+00:02:18,720 --> 00:02:20,840
+And then it goes back and like,
+oh, this is the reuse part,
+
+52
+00:02:20,840 --> 00:02:23,520
+but we get to reuse it. We define
+it once and we use it twice.
+
+53
+00:02:23,520 --> 00:02:26,120
+Then it runs this code again
+and then goes to the next line
+
+54
+00:02:26,120 --> 00:02:29,280
+and it's all done.
+So this little bit came out twice.
+
+55
+00:02:29,280 --> 00:02:30,640
+And of course, this is really simple
+
+56
+00:02:30,640 --> 00:02:32,720
+so that I can fit it on a page.
+
+57
+00:02:32,720 --> 00:02:35,640
+But you get the idea that
+I don't wanna repeat.
+
+58
+00:02:35,640 --> 00:02:39,000
+This might be, you know,
+15 to 100 lines of code,
+
+59
+00:02:39,000 --> 00:02:41,280
+and I don't wanna type
+those over and over again.
+
+60
+00:02:41,280 --> 00:02:46,280
+So I say, hey,
+store these in a name that I choose,
+
+61
+00:02:46,280 --> 00:02:49,320
+and then when I invoke them,
+bring them back
+
+62
+00:02:49,320 --> 00:02:51,900
+and then run them again, okay?
+
+63
+00:02:51,900 --> 00:02:54,320
+So that's the basic idea.
+
+64
+00:02:54,320 --> 00:02:56,840
+We actually have already been
+using functions from the beginning.
+
+65
+00:02:56,840 --> 00:02:58,520
+The print is a function, right?
+
+66
+00:02:58,520 --> 00:02:59,720
+Print is a function.
+
+67
+00:02:59,720 --> 00:03:03,800
+Every time we see print,
+P-R-I-N-T parenthesis,
+
+68
+00:03:03,800 --> 00:03:05,400
+and then we have some stuff in here,
+
+69
+00:03:05,400 --> 00:03:07,160
+we're calling the print function.
+
+70
+00:03:07,160 --> 00:03:10,640
+This is the syntax with
+two little parentheses,
+
+71
+00:03:10,640 --> 00:03:12,380
+is the syntax for functions.
+
+72
+00:03:12,380 --> 00:03:16,800
+And so input's a function,
+type is a function,
+
+73
+00:03:16,800 --> 00:03:19,200
+float's a function,
+int's a function.
+
+74
+00:03:19,200 --> 00:03:21,500
+All these things are
+built-in functions
+
+75
+00:03:21,500 --> 00:03:26,500
+that come with Python at
+the moment that we started.
+
+76
+00:03:26,500 --> 00:03:29,240
+I mean, we installed Python
+and these came along.
+
+77
+00:03:29,240 --> 00:03:33,480
+And then there's other functions
+that we define and use,
+
+78
+00:03:33,480 --> 00:03:35,320
+and that's what the def is for.
+
+79
+00:03:35,320 --> 00:03:39,280
+And in effect,
+we can create new reserved words
+
+80
+00:03:39,280 --> 00:03:42,160
+of our own making that
+extend the Python language
+
+81
+00:03:42,160 --> 00:03:44,480
+after we define the function.
+
+82
+00:03:44,480 --> 00:03:47,640
+So it's just this
+bit of reusable code
+
+83
+00:03:47,640 --> 00:03:48,820
+that takes some arguments.
+
+84
+00:03:48,820 --> 00:03:51,000
+We haven't seen any with arguments.
+There's a little parenthesis,
+
+85
+00:03:51,000 --> 00:03:52,680
+and we'll see how
+that works in a bit.
+
+86
+00:03:52,680 --> 00:03:56,280
+We define using the def keyword,
+and then we invoke it.
+
+87
+00:03:56,280 --> 00:03:57,560
+There's the defining phase,
+
+88
+00:03:57,560 --> 00:03:58,640
+which actually doesn't run the code.
+
+89
+00:03:58,640 --> 00:03:59,640
+It just remembers the code.
+
+90
+00:03:59,640 --> 00:04:01,480
+And then there's the invoking phase.
+
+91
+00:04:01,480 --> 00:04:04,660
+You define it once and then
+invoke it one or more times.
+
+92
+00:04:04,660 --> 00:04:07,200
+Calling the function or
+invoking the function,
+
+93
+00:04:07,200 --> 00:04:09,800
+we think of those two
+things as the same thing,
+
+94
+00:04:09,800 --> 00:04:12,920
+call, invoke,
+or just the terms we use.
+
+95
+00:04:12,920 --> 00:04:14,760
+Most people just say
+call the function,
+
+96
+00:04:14,760 --> 00:04:17,340
+but invoking it is a
+perhaps more descriptive way
+
+97
+00:04:17,340 --> 00:04:18,580
+to think about it.
+
+98
+00:04:18,580 --> 00:04:21,360
+So here's an example of a function.
+
+99
+00:04:21,360 --> 00:04:22,500
+It is built into Python.
+
+100
+00:04:22,500 --> 00:04:24,120
+It's called the max function.
+
+101
+00:04:24,120 --> 00:04:27,280
+And we can pass some parameters
+into the max function.
+
+102
+00:04:27,280 --> 00:04:29,480
+So we pass the hello world string.
+
+103
+00:04:29,480 --> 00:04:32,600
+Now, like much of Python, max knows
+
+104
+00:04:32,600 --> 00:04:34,520
+what kind of thing is
+being passed into it,
+
+105
+00:04:34,520 --> 00:04:37,880
+and it knows that it's looking
+for the largest character,
+
+106
+00:04:37,880 --> 00:04:42,720
+the lexicographically
+largest character.
+
+107
+00:04:42,720 --> 00:04:45,040
+And in this case,
+it scans this little,
+
+108
+00:04:45,040 --> 00:04:46,440
+that's inside the max code.
+
+109
+00:04:46,440 --> 00:04:48,760
+It scans through and finds
+the largest character.
+
+110
+00:04:48,760 --> 00:04:51,380
+So apparently,
+lowercase letters are higher
+
+111
+00:04:51,380 --> 00:04:54,400
+than uppercase letters
+because in English,
+
+112
+00:04:54,400 --> 00:04:55,700
+we get back a W.
+
+113
+00:04:55,700 --> 00:04:58,540
+And so this is what's
+called the return value.
+
+114
+00:04:58,540 --> 00:05:00,880
+So this is an assignment statement.
+
+115
+00:05:00,880 --> 00:05:02,820
+Let me clear this and start over.
+
+116
+00:05:02,820 --> 00:05:04,520
+So this is an assignment statement,
+
+117
+00:05:04,520 --> 00:05:07,040
+so it has to evaluate
+this right-hand side.
+
+118
+00:05:07,040 --> 00:05:10,320
+And a function call is nothing
+more than like X plus one.
+
+119
+00:05:10,320 --> 00:05:12,040
+It's something to evaluate.
+
+120
+00:05:12,040 --> 00:05:14,960
+It runs the function code,
+passes in this argument,
+
+121
+00:05:14,960 --> 00:05:17,880
+and then this residual value,
+this is called return value,
+
+122
+00:05:17,880 --> 00:05:19,680
+we'll look at this in more detail,
+
+123
+00:05:19,680 --> 00:05:23,820
+becomes the result of this
+little bit in the expression,
+
+124
+00:05:23,820 --> 00:05:25,020
+and there's nothing else.
+
+125
+00:05:25,020 --> 00:05:27,720
+We could have W plus
+one or something.
+
+126
+00:05:27,720 --> 00:05:31,240
+And then the W is
+what's stored into big.
+
+127
+00:05:31,240 --> 00:05:33,760
+So we print big,
+and big is a variable
+
+128
+00:05:33,760 --> 00:05:36,520
+that has the letter W inside of it.
+
+129
+00:05:36,520 --> 00:05:38,560
+And then we ask,
+what is the smallest?
+
+130
+00:05:38,560 --> 00:05:41,440
+And that finds the blank,
+and so we get a blank to see this.
+
+131
+00:05:41,440 --> 00:05:43,560
+There's a min function
+and a max function.
+
+132
+00:05:43,560 --> 00:05:45,640
+Both of these are built-in.
+
+133
+00:05:45,640 --> 00:05:52,000
+These are built-in functions,
+they're always there for us.
+
+134
+00:05:52,000 --> 00:05:57,160
+Okay, so here is another
+example of the max function,
+
+135
+00:05:57,160 --> 00:06:00,040
+and so we can think
+of this as invoking
+
+136
+00:06:00,040 --> 00:06:01,220
+or calling this function
+
+137
+00:06:01,220 --> 00:06:04,600
+as this right-hand side
+is being evaluated.
+
+138
+00:06:04,600 --> 00:06:06,360
+We are passing this variable in,
+
+139
+00:06:06,360 --> 00:06:07,980
+and there's some code in here,
+
+140
+00:06:07,980 --> 00:06:10,320
+and it's gonna do some stuff,
+yada, yada, yada,
+
+141
+00:06:10,320 --> 00:06:14,240
+and then it's gonna give
+us back a bit of stuff,
+
+142
+00:06:14,240 --> 00:06:16,120
+and that's its return value,
+
+143
+00:06:16,120 --> 00:06:19,400
+and then that goes up
+into the big, right?
+
+144
+00:06:19,400 --> 00:06:21,260
+And so that's how this works.
+
+145
+00:06:21,260 --> 00:06:24,000
+And so this is actually built-in.
+
+146
+00:06:24,000 --> 00:06:28,280
+Built-in or burnt-in,
+I guess, I can't draw.
+
+147
+00:06:28,280 --> 00:06:32,240
+And so you can think of this
+as some time, a long time ago,
+
+148
+00:06:32,240 --> 00:06:34,640
+when Python was being first formed,
+
+149
+00:06:34,640 --> 00:06:37,760
+somebody wrote some code,
+and it's got some stuff in it,
+
+150
+00:06:37,760 --> 00:06:39,800
+it's got a little loop
+that reads through all the,
+
+151
+00:06:39,800 --> 00:06:40,860
+it reads through all the letters,
+
+152
+00:06:40,860 --> 00:06:43,120
+it has to figure out if
+it's a string or a list,
+
+153
+00:06:43,120 --> 00:06:44,480
+et cetera, et cetera, et cetera.
+
+154
+00:06:44,480 --> 00:06:45,980
+But this is store,
+
+155
+00:06:45,980 --> 00:06:50,480
+except you didn't do the storing
+'cause it's already built-in,
+
+156
+00:06:50,480 --> 00:06:53,220
+and then this is the reuse,
+store and reuse.
+
+157
+00:06:53,220 --> 00:06:54,940
+So we build these
+things into Python,
+
+158
+00:06:54,940 --> 00:06:56,600
+they're already pre-built,
+
+159
+00:06:56,600 --> 00:06:59,120
+as if before the first
+line of your code executes,
+
+160
+00:06:59,120 --> 00:07:02,920
+way up here,
+someone put all this code in for you
+
+161
+00:07:02,920 --> 00:07:07,700
+into Python and created a
+thing called max, for you.
+
+162
+00:07:07,700 --> 00:07:10,480
+Now we've been using this already,
+built-in functions,
+
+163
+00:07:10,480 --> 00:07:13,680
+we've got type conversions,
+we've got like the float
+
+164
+00:07:13,680 --> 00:07:16,340
+that takes a integer and returns
+
+165
+00:07:16,340 --> 00:07:19,060
+a floating point version of that,
+
+166
+00:07:19,060 --> 00:07:21,600
+and again, this is kind
+of like an expression.
+
+167
+00:07:21,600 --> 00:07:24,040
+So it's like,
+I wanna divide this by 100,
+
+168
+00:07:24,040 --> 00:07:26,740
+but before I do that,
+I've gotta convert it to a float.
+
+169
+00:07:26,740 --> 00:07:29,840
+So it has to sort of
+do these function calls
+
+170
+00:07:29,840 --> 00:07:33,260
+as it's evaluating
+the expression, okay?
+
+171
+00:07:33,260 --> 00:07:37,680
+Sometimes, like here, we just have,
+
+172
+00:07:37,680 --> 00:07:40,480
+we just have a,
+prints out the return value,
+
+173
+00:07:40,480 --> 00:07:42,440
+that's what this is,
+this is the return value.
+
+174
+00:07:42,440 --> 00:07:44,840
+If you just type a
+function in a parameter,
+
+175
+00:07:44,840 --> 00:07:47,240
+it can be a constant or
+it can be a variable,
+
+176
+00:07:47,240 --> 00:07:50,340
+and as we'll see in a second, we'll
+give you many of these if you like.
+
+177
+00:07:50,340 --> 00:07:54,080
+So you can either just run it
+or take the result of this,
+
+178
+00:07:54,080 --> 00:07:57,040
+this passes an integer in,
+converts it to a float,
+
+179
+00:07:57,040 --> 00:07:59,720
+and then puts the float into that.
+
+180
+00:07:59,720 --> 00:08:01,640
+Type tells us what
+kind of thing that is,
+
+181
+00:08:01,640 --> 00:08:04,120
+and you can use this
+inside of an expression,
+
+182
+00:08:04,120 --> 00:08:05,720
+and so it's like,
+what am I gonna do first?
+
+183
+00:08:05,720 --> 00:08:07,760
+Oh, I've gotta do
+two times this thing.
+
+184
+00:08:07,760 --> 00:08:10,960
+Oh, wait a sec,
+pause just briefly for a moment
+
+185
+00:08:10,960 --> 00:08:15,520
+to call out to some float code,
+pass a three into it,
+
+186
+00:08:15,520 --> 00:08:18,960
+and then something comes back,
+the return value,
+
+187
+00:08:18,960 --> 00:08:22,400
+the residual value comes back,
+and then that participates,
+
+188
+00:08:22,400 --> 00:08:24,560
+in this case, it's gonna be 3.0,
+
+189
+00:08:24,560 --> 00:08:28,400
+participates in this
+two times 3.0, okay?
+
+190
+00:08:28,400 --> 00:08:31,640
+And so two times 3.0 ends up
+being 6.0, et cetera, et cetera,
+
+191
+00:08:31,640 --> 00:08:33,880
+but you can see as it,
+it's like, oh, wait a sec,
+
+192
+00:08:33,880 --> 00:08:35,840
+I've gotta figure out what this is,
+call the function,
+
+193
+00:08:35,840 --> 00:08:38,680
+get the return value,
+and then continue processing
+
+194
+00:08:38,680 --> 00:08:40,020
+this expression.
+
+195
+00:08:40,020 --> 00:08:43,980
+We've also done this
+with string conversions,
+
+196
+00:08:43,980 --> 00:08:46,700
+partly because, just as an example,
+
+197
+00:08:46,700 --> 00:08:48,360
+the input always returns a string,
+
+198
+00:08:48,360 --> 00:08:50,760
+the input function returns a string,
+
+199
+00:08:50,760 --> 00:08:53,040
+and so, you know,
+here's this string,
+
+200
+00:08:53,040 --> 00:08:56,840
+could be coming from input,
+but we'll just take one, two, three.
+
+201
+00:08:56,840 --> 00:09:00,000
+We know that that's a string,
+it's not the number 123,
+
+202
+00:09:00,000 --> 00:09:03,140
+and if we try to add one to it,
+we get a trace back,
+
+203
+00:09:03,140 --> 00:09:08,140
+and it concatenates string
+and integer, trace back,
+
+204
+00:09:08,140 --> 00:09:09,980
+but we can't convert that
+string to an integer,
+
+205
+00:09:09,980 --> 00:09:12,900
+and so int can take, like,
+a floating point number
+
+206
+00:09:12,900 --> 00:09:15,820
+or an integer,
+or even a string, and it says,
+
+207
+00:09:15,820 --> 00:09:17,100
+oh, I know what I'm supposed
+to do with a string,
+
+208
+00:09:17,100 --> 00:09:20,080
+I'm supposed to look at this,
+interpret these as numbers,
+
+209
+00:09:20,080 --> 00:09:22,900
+and, you know,
+multiply by 10 and figure out
+
+210
+00:09:22,900 --> 00:09:24,680
+what the hundreds place is,
+and all that stuff,
+
+211
+00:09:24,680 --> 00:09:26,140
+there's a little bit of work
+to that, and it does it,
+
+212
+00:09:26,140 --> 00:09:27,960
+but then it gives
+us back an integer,
+
+213
+00:09:27,960 --> 00:09:29,180
+and we say, oh, what is that?
+
+214
+00:09:29,180 --> 00:09:33,020
+That's now the 123,
+but it isn't of type int,
+
+215
+00:09:33,020 --> 00:09:36,140
+and now we can add
+one to it and get 124,
+
+216
+00:09:36,140 --> 00:09:38,740
+and as before from this
+example that we're kind of
+
+217
+00:09:38,740 --> 00:09:41,020
+reusing from a previous chapter,
+
+218
+00:09:41,020 --> 00:09:46,020
+you don't want to try to convert,
+oops, sad face, sad face,
+
+219
+00:09:46,020 --> 00:09:49,740
+sad face, you don't want
+to try to convert something
+
+220
+00:09:49,740 --> 00:09:51,260
+that doesn't have digits using int,
+
+221
+00:09:51,260 --> 00:09:53,540
+because it'll say,
+I don't know what to do,
+
+222
+00:09:53,540 --> 00:09:56,340
+and then your program quits, right?
+
+223
+00:09:56,340 --> 00:09:59,220
+You don't want your program to stop,
+trace backs,
+
+224
+00:09:59,220 --> 00:10:02,100
+and you can, of course,
+deal with that with try and accept,
+
+225
+00:10:02,100 --> 00:10:03,780
+that's like a previous lecture.
+
+226
+00:10:03,780 --> 00:10:06,860
+Okay, so up next we're
+going to talk about
+
+227
+00:10:06,860 --> 00:10:08,460
+building our own functions,
+
+228
+00:10:08,460 --> 00:10:10,340
+not just using the predefined ones.
+
+229
+00:10:10,340 --> 00:10:14,740
+(gentle music)

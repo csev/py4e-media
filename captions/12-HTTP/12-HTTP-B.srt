@@ -1,555 +1,828 @@
 1
-00:00:00,000 --> 00:00:04,440
- So now we have a socket, we are going to talk about what we're going to do with it, right?
+00:00:00,000 --> 00:00:03,540
+So now that we have a socket, we
+are going to talk about what we're
 
 2
-00:00:04,440 --> 00:00:08,900
- So the socket basically functions at this level. Your application is saying make me a socket,
+00:00:03,540 --> 00:00:04,400
+going to do with it, right?
 
 3
-00:00:08,900 --> 00:00:12,540
- which is sort of this endpoint, and then the connect actually connects to an
+00:00:04,400 --> 00:00:07,570
+So the socket basically functions
+at this level. Your application is
 
 4
-00:00:12,540 --> 00:00:16,600
- application on the far side. And there's a port involved, so that might be port 80.
+00:00:07,570 --> 00:00:09,080
+saying make me a socket,
 
 5
-00:00:16,600 --> 00:00:25,280
- And this is the far host, and that could be www.py4e.org, or data.py4e.org, okay?
+00:00:09,080 --> 00:00:12,320
+which is sort of this endpoint, and
+then the connect actually connects
 
 6
-00:00:25,280 --> 00:00:32,740
- And so the socket is solving this, and the question then is, what are we going to send,
+00:00:12,320 --> 00:00:13,860
+to an application on the far side.
 
 7
-00:00:32,740 --> 00:00:36,640
- and what are we going to expect to get back? And that's what we call the application protocol.
+00:00:13,860 --> 00:00:17,780
+And there's a port involved, so that
+might be port 80. And this is the
 
 8
-00:00:36,640 --> 00:00:39,960
- So we know that these two have made a phone call, and it's no different than
+00:00:17,780 --> 00:00:19,280
+far host, and that could be
 
 9
-00:00:39,960 --> 00:00:43,920
- making the phone call and saying, you know, hello, right?
+00:00:19,280 --> 00:00:27,760
+www.py4e.org, or data.py4e.org. Okay,
+and so the socket is solving this,
 
 10
-00:00:43,920 --> 00:00:47,200
- And everyone knows that when the phone rings and you pick it up,
+00:00:27,760 --> 00:00:29,080
+and the question then
 
 11
-00:00:47,200 --> 00:00:52,320
- you're supposed to say hello. And that's part of our protocol, so who talks first, right?
+00:00:29,080 --> 00:00:33,650
+is what are we going to send, and
+what are we going to expect to get
 
 12
-00:00:52,320 --> 00:00:57,640
- So the dominant protocol that we use in this section is the HTTP protocol.
+00:00:33,650 --> 00:00:34,920
+back? And that's what we call
 
 13
-00:00:57,640 --> 00:01:02,440
- The key is hypertext transfer protocol. It's dominant, it's really easy to use,
+00:00:34,920 --> 00:00:38,130
+the application protocol. So we know
+that these two have made a phone
 
 14
-00:01:02,440 --> 00:01:05,600
- that's why I use it as an example, but realize that there are many others,
+00:00:38,130 --> 00:00:39,600
+call, and it's no different
 
 15
-00:01:05,600 --> 00:01:10,680
- like mail, and file transfer, and remote login, and all kinds of other protocols.
+00:00:39,600 --> 00:00:44,240
+than making the phone call and
+saying, you know, hello, right? And
 
 16
-00:01:10,680 --> 00:01:15,280
- Each is a different application protocol. They all use sort of sockets at their lower level,
+00:00:44,240 --> 00:00:46,200
+everyone knows that when the
 
 17
-00:01:15,280 --> 00:01:22,000
- but then on top of that, they layer the rules of the road for retrieving hypertext web pages.
+00:00:46,200 --> 00:00:49,260
+phone rings and you pick it up, you're
+supposed to say hello, and that's
 
 18
-00:01:22,000 --> 00:01:26,000
- And we have used these for all kinds of other things.
+00:00:49,260 --> 00:00:50,320
+part of our protocol.
 
 19
-00:01:26,000 --> 00:01:29,960
- So the protocol, like I said, is like, who answers the phone first, what do they say,
+00:00:50,320 --> 00:00:55,200
+So who talks first, right? So the
+dominant protocol that we use in this
 
 20
-00:01:29,960 --> 00:01:33,240
- what happens if the person doesn't answer right, can you hear me now,
+00:00:55,200 --> 00:00:57,440
+section is the HTTP protocol.
 
 21
-00:01:33,240 --> 00:01:36,240
- those kinds of things. And it's a real simple thing.
+00:00:57,440 --> 00:01:01,790
+The key is hypertext transfer protocol.
+It's dominant, it's really easy
 
 22
-00:01:36,240 --> 00:01:39,520
- And all you really need to do is so that both sides can agree,
+00:01:01,790 --> 00:01:03,080
+to use, that's why I use it
 
 23
-00:01:39,520 --> 00:01:42,800
- you have to write a thing that's like the rules in the middle and say, okay,
+00:01:03,080 --> 00:01:06,890
+as an example, but realize that
+there are many others, like mail and
 
 24
-00:01:42,800 --> 00:01:46,600
- everybody, as long as we all do this, we'll be fine.
+00:01:06,890 --> 00:01:08,680
+file transfer and remote login
 
 25
-00:01:46,600 --> 00:01:49,680
- It's as simple as picking on which side of the road the cars can drive on.
+00:01:08,680 --> 00:01:11,770
+and all kinds of other protocols.
+Each is a different application
 
 26
-00:01:49,680 --> 00:01:55,160
- It works fine, no matter which side, but if each car randomly picked,
+00:01:11,770 --> 00:01:14,040
+protocol. They all
+use sort of sockets
 
 27
-00:01:55,160 --> 00:01:59,800
- it would be really kind of a mess. So if you look at the typical URL,
+00:01:14,040 --> 00:01:17,770
+at their lower level, but then on
+top of that, they layer the rules of
 
 28
-00:01:59,800 --> 00:02:05,040
- and this is one of the things that the web innovators in 1980 really invented
+00:01:17,770 --> 00:01:20,960
+the road for retrieving hypertext
 
 29
-00:02:05,040 --> 00:02:09,000
- that was wonderful, and it seems second nature today, but in 1990,
+00:01:20,960 --> 00:01:25,940
+web pages, and we have used these
+for all kinds of other things. So the
 
 30
-00:02:09,000 --> 00:02:13,000
- it was rather revolutionary, and that these uniform resource locators
+00:01:25,940 --> 00:01:27,400
+protocol, like I said, is like
 
 31
-00:02:13,000 --> 00:02:17,240
- encrypted and included in themselves a protocol, the host to connect to,
+00:01:27,400 --> 00:01:30,340
+who answers the phone first? What
+do they say? What happens if the
 
 32
-00:02:17,240 --> 00:02:21,400
- and the document to retrieve. So this is one of the clever,
+00:01:30,340 --> 00:01:32,200
+person doesn't answer right? Can you
 
 33
-00:02:21,400 --> 00:02:26,880
- clever ideas that the web came up with, because we used to have to pick a program
+00:01:32,200 --> 00:01:35,960
+hear me now? Those kinds of things,
+and it's a real simple thing, and
 
 34
-00:02:26,880 --> 00:02:33,240
- like FTP or Telnet or whatever, SMTP, then we had to go to the right host,
+00:01:35,960 --> 00:01:37,600
+all you really need to do is so
 
 35
-00:02:33,240 --> 00:02:36,520
- and then we had to talk to that host a certain way.
+00:01:37,600 --> 00:01:41,060
+that both sides can agree, you have
+to write a thing that's like the
 
 36
-00:02:36,520 --> 00:02:43,440
- So in HTTP, it's a really simple protocol invented in 1989 and 1990 by Tim Berners-Lee
+00:01:41,060 --> 00:01:42,480
+rules in the middle and say,
 
 37
-00:02:43,440 --> 00:02:52,280
- and Robert Caillou at CERN, and they created a protocol that we have grown
+00:01:42,480 --> 00:01:46,360
+okay, everybody, as long as we all
+do this, we'll be fine. It's as
 
 38
-00:02:52,280 --> 00:02:55,720
- to know and love and use for way more than retrieving documents,
+00:01:46,360 --> 00:01:48,000
+simple as picking on which side
 
 39
-00:02:55,720 --> 00:02:59,400
- as we'll see in the upcoming chapters. So we're going to talk a little bit
+00:01:48,000 --> 00:01:51,080
+of the road the cars can drive on.
+It works fine no matter which side,
 
 40
-00:02:59,400 --> 00:03:02,280
- about what happens when you click on a page that has a link.
+00:01:51,080 --> 00:01:55,080
+but if each car randomly picked,
 
 41
-00:03:02,280 --> 00:03:06,240
- Now, there's all kind of fancy stuff that can go on, but this is the basics.
+00:01:55,080 --> 00:01:59,720
+it would be really kind of a mess.
+So if you look at the typical URL,
 
 42
-00:03:06,240 --> 00:03:10,320
- And so let's just imagine for the moment you start sitting looking at a web page,
+00:01:59,720 --> 00:02:00,960
+and this is one of the things
 
 43
-00:03:10,320 --> 00:03:14,400
- drchuck.com/page1, and inside that, there is a hyperlink.
+00:02:00,960 --> 00:02:06,150
+that the web innovators in 1980 really
+invented that was wonderful, and
 
 44
-00:03:14,400 --> 00:03:20,200
- It is a indication that says when you click on this page, go to a different page.
+00:02:06,150 --> 00:02:07,960
+it seems second nature today,
 
 45
-00:03:20,200 --> 00:03:26,240
- And in that, you see the name of the page that you're supposed to go to.
+00:02:07,960 --> 00:02:11,270
+but in 1990, it was rather
+revolutionary, and that these uniform
 
 46
-00:03:26,240 --> 00:03:30,480
- So we click on this link, and that is a browser.
+00:02:11,270 --> 00:02:13,560
+resource locators encrypted,
 
 47
-00:03:30,480 --> 00:03:37,960
- This is an application. This is a process or an app that's running on your computer.
+00:02:13,560 --> 00:02:17,020
+included in themselves a protocol,
+the host to connect to, and the
 
 48
-00:03:37,960 --> 00:03:41,240
- This is the browser, okay? And when the browser sees the click
+00:02:17,020 --> 00:02:19,080
+document to retrieve. So this
 
 49
-00:03:41,240 --> 00:03:46,360
- inside your computer, then the browser makes a connection to port 80
+00:02:19,080 --> 00:02:24,490
+is one of the clever ideas that the
+web came up with, because we used
 
 50
-00:03:46,360 --> 00:03:51,520
- on the web server, drchuck.com, and sends the request.
+00:02:24,490 --> 00:02:26,360
+to have to pick a program
 
 51
-00:03:51,520 --> 00:03:56,200
- This request that it sends is precisely specified by a standard,
+00:02:26,360 --> 00:02:32,320
+like FTP or Telnet or whatever,
+SMTP, then we had to go to the right
 
 52
-00:03:56,200 --> 00:04:01,440
- which we will see in a second. Then the web server does some magic work.
+00:02:32,320 --> 00:02:34,080
+host, and then we had to talk
 
 53
-00:04:01,440 --> 00:04:05,400
- Oops, let's go back. Then the web server does some magic work in here,
+00:02:34,080 --> 00:02:39,220
+to that host a certain way. So in
+HTTP, it's a really simple protocol
 
 54
-00:04:05,400 --> 00:04:08,080
- reads some files, runs some code, does whatever,
+00:02:39,220 --> 00:02:42,280
+invented in 1989 and 1990
 
 55
-00:04:08,080 --> 00:04:12,680
- constructs an answer to our phone call and sends it back.
+00:02:42,280 --> 00:02:49,690
+by Tim Berners-Lee and Robert
+Cailloux at CERN, and they created a
 
 56
-00:04:12,680 --> 00:04:17,760
- And it sends, in this case, back a web page in the format of HTML,
+00:02:49,690 --> 00:02:52,400
+protocol that we have grown to
 
 57
-00:04:17,760 --> 00:04:21,000
- the hypertext markup link, which is different than HTTP,
+00:02:52,400 --> 00:02:56,100
+know and love and use for way more
+than retrieving documents, as we'll
 
 58
-00:04:21,000 --> 00:04:22,960
- which is the protocol that we're exchanging.
+00:02:56,100 --> 00:02:57,880
+see in the upcoming chapters.
 
 59
-00:04:22,960 --> 00:04:25,320
- HTML is the format of the document we're getting back.
+00:02:57,880 --> 00:03:00,810
+So we're going to talk a little bit
+about what happens when you click
 
 60
-00:04:25,320 --> 00:04:29,160
- And in this has an anchor tag, href, and the end of anchor tag,
+00:03:00,810 --> 00:03:02,160
+on a page that has a link.
 
 61
-00:04:29,160 --> 00:04:33,240
- and some highlighted text. And now your browser gets this back,
+00:03:02,160 --> 00:03:04,890
+Now there's all kind of fancy stuff
+that can go on, but this is the
 
 62
-00:04:33,240 --> 00:04:36,880
- and then renders it according to the rules of HTML and CSS
+00:03:04,890 --> 00:03:07,440
+basics. And so let's just imagine
 
 63
-00:04:36,880 --> 00:04:40,640
- and JavaScript, etc., parses it, and then makes a pretty web page.
+00:03:07,440 --> 00:03:10,710
+for the moment you start
+sitting looking at a webpage,
 
 64
-00:04:40,640 --> 00:04:43,360
- And this web page happens to have a link back to the first page.
+00:03:10,710 --> 00:03:11,800
+drchuck.com/page1,
 
 65
-00:04:43,360 --> 00:04:46,880
- And if you click there, it will do this over and over and over again.
+00:03:11,800 --> 00:03:12,960
+and inside that there
 
 66
-00:04:46,880 --> 00:04:51,400
- And that is the request response cycle. And that's governed by a series
+00:03:12,960 --> 00:03:17,690
+is a hyperlink. It is a indication
+that says when you click on this
 
 67
-00:04:51,400 --> 00:04:55,360
- of Internet standards. These are standards that were built from the 60s,
+00:03:17,690 --> 00:03:19,640
+page, go to a different page,
 
 68
-00:04:55,360 --> 00:04:59,560
- 70s, 80s, and 90s and continue to this day by a group called
+00:03:19,640 --> 00:03:24,750
+and in that you see the name of the
+page that you're supposed to go to.
 
 69
-00:04:59,560 --> 00:05:04,520
- the Internet Engineering Task Force or IETF. The documents they produce
+00:03:24,750 --> 00:03:27,280
+So we click on this link,
 
 70
-00:05:04,520 --> 00:05:09,640
- are called RFCs, which stands for Request for Comments.
+00:03:27,280 --> 00:03:35,080
+and that is a browser. This is an
+application, this is a process or an
 
 71
-00:05:09,640 --> 00:05:14,440
- The RFC, the word RFC is kind of like a sort of joke, as it were.
+00:03:35,080 --> 00:03:37,400
+app that's running on
 
 72
-00:05:14,440 --> 00:05:19,920
- It's a, it's a, they're trying to be kind of funny in that,
+00:03:37,400 --> 00:03:40,780
+your computer. This is the browser,
+okay? And when the browser sees the
 
 73
-00:05:19,920 --> 00:05:23,480
- funny is not the right word. It's ironic in that they're trying to say,
+00:03:40,780 --> 00:03:42,360
+click inside your computer,
 
 74
-00:05:23,480 --> 00:05:28,000
- even so in the protocols of the Internet that we've used for several decades,
+00:03:42,360 --> 00:03:47,458
+then the browser makes a connection
+to port 80 on the web server,
 
 75
-00:05:28,000 --> 00:05:31,360
- they're always interested in improvements. And that's what the RFC stands for.
+00:03:47,458 --> 00:03:51,040
+drchuck.com, and sends the request.
 
 76
-00:05:31,360 --> 00:05:36,040
- And they're all named RFC-whatever. And if we were going to cruise around,
+00:03:51,040 --> 00:03:56,110
+This request that it sends is precisely
+specified by a standard, which
 
 77
-00:05:36,040 --> 00:05:40,720
- we could find some various RFCs. And this is RFC 2616.
+00:03:56,110 --> 00:03:58,160
+we will see in a second. Then
 
 78
-00:05:40,720 --> 00:05:44,360
- There, it might have been revised since then. But this is like a document.
+00:03:58,160 --> 00:04:03,140
+the web server does some magic work.
+Oops, let's go back. Then the web
 
 79
-00:05:44,360 --> 00:05:48,200
- And this is what they look like. Hypertext Transfer Protocol Version 1.
+00:04:03,140 --> 00:04:04,920
+server does some magic work
 
 80
-00:05:48,200 --> 00:05:50,440
- And so you're reading this document, you're going to write a browser.
+00:04:04,920 --> 00:04:09,430
+in here, reads some files, runs some
+code, does whatever, constructs an
 
 81
-00:05:50,440 --> 00:05:53,640
- And you want to talk to the application protocol that is HTTP.
+00:04:09,430 --> 00:04:10,920
+answer to our phone call,
 
 82
-00:05:53,640 --> 00:05:58,440
- This is one of many documents that helps define what HTTP is.
+00:04:10,920 --> 00:04:16,260
+and sends it back. And it sends,
+in this case, back a webpage in the
 
 83
-00:05:58,440 --> 00:06:01,560
- So if you look down and look down and say, here's what a request looks like.
+00:04:16,260 --> 00:04:18,400
+format of HTML, the Hypertext
 
 84
-00:06:01,560 --> 00:06:04,280
- This is how I'm going to get a, get a document from the server.
+00:04:18,400 --> 00:04:21,540
+Markup Link, which is different than
+HTTP, which is the protocol that
 
 85
-00:06:04,280 --> 00:06:09,080
- And you keep reading and you keep reading. And it says, you're supposed to have
+00:04:21,540 --> 00:04:23,520
+we're exchanging. HTML is the
 
 86
-00:06:09,080 --> 00:06:13,840
- the request method with a space, with the request URI, the request method,
+00:04:23,520 --> 00:04:27,080
+format of the document we're getting
+back. And in this has an anchor
 
 87
-00:06:13,840 --> 00:06:17,040
- with a space, with the URI, with a space, the HTTP version, and
+00:04:27,080 --> 00:04:28,920
+tag, href, and the end of anchor
 
 88
-00:06:17,040 --> 00:06:19,680
- the carriage return to line feed. That's what it's saying.
+00:04:28,920 --> 00:04:33,290
+tag, and some highlighted text. And
+now your browser gets this back and
 
 89
-00:06:19,680 --> 00:06:24,280
- And so it looks kind of like this, right? We say, get the document,
+00:04:33,290 --> 00:04:35,080
+then renders it according to
 
 90
-00:06:24,280 --> 00:06:26,160
- followed by a space. There got to be one space.
+00:04:35,080 --> 00:04:38,810
+the rules of HTML, and CSS, and
+JavaScript, et cetera, parses it, and
 
 91
-00:06:26,160 --> 00:06:30,600
- You do two spaces and it's going to be quite frustrating, okay?
+00:04:38,810 --> 00:04:40,280
+then makes a pretty webpage.
 
 92
-00:06:30,600 --> 00:06:36,600
- And so this is an example that you can run on a number of,
+00:04:40,280 --> 00:04:43,210
+And this webpage happens to have a
+link back to the first page. And if
 
 93
-00:06:36,600 --> 00:06:43,560
- on Linux operating systems and Macintosh operating systems with no changes.
+00:04:43,210 --> 00:04:44,880
+you click there, it will do
 
 94
-00:06:43,560 --> 00:06:46,040
- If you install Telnet on your Windows box,
+00:04:44,880 --> 00:04:48,720
+this over and over and over again.
+And that is the request response
 
 95
-00:06:46,040 --> 00:06:48,600
- you should be able to run something like this as well.
+00:04:48,720 --> 00:04:50,880
+cycle. And that's governed by a
 
 96
-00:06:48,600 --> 00:06:53,320
- So Telnet is a program that we used in the old days.
+00:04:50,880 --> 00:04:54,480
+series of internet standards. These
+are standards that were built from
 
 97
-00:06:53,320 --> 00:06:55,080
- It used to be how we logged into servers, but
+00:04:54,480 --> 00:04:56,960
+the 60s, 70s, 80s, and 90s,
 
 98
-00:06:55,080 --> 00:06:58,440
- because it doesn't encrypt your data back and forth, we don't use it anymore.
+00:04:56,960 --> 00:05:00,890
+and continue to this day, by a group
+called the Internet Engineering
 
 99
-00:06:58,440 --> 00:07:04,840
- But it basically is a program that can open a socket to a host on a port.
+00:05:00,890 --> 00:05:02,360
+Task Force, or IETF.
 
 100
-00:07:04,840 --> 00:07:07,720
- And I'm saying Telnet to this host on port 80.
+00:05:02,360 --> 00:05:06,870
+The documents they produce are
+called RFCs, which stands for Request
 
 101
-00:07:07,720 --> 00:07:09,280
- And at this point, I am connected.
+00:05:06,870 --> 00:05:10,800
+for Comments. The RFC, the word
 
 102
-00:07:09,280 --> 00:07:12,640
- And whatever I type on my keyboard is going to be sent to that server.
+00:05:10,800 --> 00:05:17,320
+RFC is kind of like a sort of joke,
+as it were. They're trying to be
 
 103
-00:07:12,640 --> 00:07:16,280
- Now if you're doing this, you probably want to cut and paste this really fast.
+00:05:17,320 --> 00:05:19,160
+kind of funny in that,
 
 104
-00:07:16,280 --> 00:07:19,860
- Because if you take too long, most web servers will be like, you're a human.
+00:05:19,160 --> 00:05:23,480
+funny is not the right word. It's
+ironic in that they're trying to say,
 
 105
-00:07:19,860 --> 00:07:20,760
- I don't want to talk to humans.
+00:05:23,480 --> 00:05:24,880
+even so in the protocols
 
 106
-00:07:20,760 --> 00:07:21,960
- I don't want to talk to programs.
+00:05:24,880 --> 00:05:28,360
+of the internet that we've used
+for several decades, they're always
 
 107
-00:07:21,960 --> 00:07:24,320
- So remember to type this fast enough.
+00:05:28,360 --> 00:05:29,840
+interested in improvements.
 
 108
-00:07:24,320 --> 00:07:27,040
- And then you have to hit Enter twice.
+00:05:29,840 --> 00:05:33,440
+And that's what the RFC stands for,
+and they're all named RFC-whatever.
 
 109
-00:07:27,040 --> 00:07:28,800
- So you have to have a blank line here.
+00:05:33,440 --> 00:05:35,560
+And if we were gonna cruise
 
 110
-00:07:28,800 --> 00:07:31,080
- Just type this exactly as it's shown.
+00:05:35,560 --> 00:05:40,750
+around, we could find some various
+RFCs. And this is RFC 2616. It might
 
 111
-00:07:31,080 --> 00:07:33,560
- And then you will get back the server.
+00:05:40,750 --> 00:05:42,400
+have been revised since then,
 
 112
-00:07:33,560 --> 00:07:36,960
- If you do it right, the server, and the server's properly configured.
+00:05:42,400 --> 00:05:45,890
+but this is like a document, and this
+is what they look like. Hypertext
 
 113
-00:07:36,960 --> 00:07:38,880
- The server will give you back some headers.
+00:05:45,890 --> 00:05:46,960
+Transfer Protocol,
 
 114
-00:07:38,880 --> 00:07:42,880
- And this is metadata about the document you're going to get.
+00:05:46,960 --> 00:05:49,470
+version one. And so you're reading
+this document, you're gonna write a
 
 115
-00:07:42,880 --> 00:07:45,840
- It has a blank line and then the actual document.
+00:05:49,470 --> 00:05:50,880
+browser, and you wanna talk
 
 116
-00:07:45,840 --> 00:07:47,640
- And then the connection is closed.
+00:05:50,880 --> 00:05:55,040
+the application protocol that is
+HTTP. This is one of many documents
 
 117
-00:07:47,640 --> 00:07:51,960
- And so, if you do this, you can set this up in a way that you can run this
+00:05:55,040 --> 00:05:57,320
+that helps define what HTTP is.
 
 118
-00:07:51,960 --> 00:07:57,480
- on your own computer and in effect hack through the back door a web server.
+00:05:57,320 --> 00:06:00,310
+So if you look down, and you look
+down and say, oh, here's what a
 
 119
-00:07:57,480 --> 00:08:00,480
- Now you can't hack the secure web servers.
+00:06:00,310 --> 00:06:02,040
+request looks like. This is how I'm
 
 120
-00:08:00,480 --> 00:08:03,000
- And mail servers used to be easy to hack.
+00:06:02,040 --> 00:06:04,980
+gonna get a document from the server.
+And you keep reading, and you
 
 121
-00:08:03,000 --> 00:08:06,400
- But they're harder to hack now because they challenge you for information.
+00:06:04,980 --> 00:06:06,680
+keep reading, and it says,
 
 122
-00:08:06,400 --> 00:08:10,520
- But part of the reason I'm so obsessed with the command line is,
+00:06:06,680 --> 00:06:11,080
+you're supposed to have the request
+method with a space, with the
 
 123
-00:08:10,520 --> 00:08:12,000
- this is how real hackers work.
+00:06:11,080 --> 00:06:13,440
+request URI, the request method,
 
 124
-00:08:12,000 --> 00:08:15,520
- And they know how to talk some of these protocols more directly.
+00:06:13,440 --> 00:06:17,120
+with a space, with the URI, with
+a space, the HTTP version, and the
 
 125
-00:08:15,520 --> 00:08:18,920
- And so we think of this beautiful sophisticated application
+00:06:17,120 --> 00:06:18,160
+carriage return and the line feed.
 
 126
-00:08:18,920 --> 00:08:20,600
- talking to some other thing.
+00:06:18,160 --> 00:06:22,050
+That's what it's saying. And so it
+looks kind of like this, right? We
 
 127
-00:08:20,600 --> 00:08:24,360
- And it's all pretty and we got wonderful clicky buttons and nice usability.
+00:06:22,050 --> 00:06:24,080
+say, get the document,
 
 128
-00:08:24,360 --> 00:08:28,480
- But the reality is, like in the matrix reloaded here,
+00:06:24,080 --> 00:06:27,432
+followed by a space. They gotta be
+one space. You do two spaces, and
 
 129
-00:08:28,480 --> 00:08:32,720
- the kinds of things that really talented hackers are doing use command lines.
+00:06:27,432 --> 00:06:28,880
+it's going to be quite
 
 130
-00:08:32,720 --> 00:08:34,760
- And they really know what's going on.
+00:06:28,880 --> 00:06:35,120
+frustrating, okay? And so this is
+an example that you can run on a
 
 131
-00:08:34,760 --> 00:08:35,520
- And that's how they do it.
+00:06:35,120 --> 00:06:40,160
+number of, on Linux operating
 
 132
-00:08:35,520 --> 00:08:39,480
- They understand what's going on better than the developers of the computers that
+00:06:40,160 --> 00:06:44,400
+systems and Macintosh operating
+systems with no changes. If you install
 
 133
-00:08:39,480 --> 00:08:41,640
- are trying to be resistant to hacking.
+00:06:44,400 --> 00:06:45,600
+Telnet on your Windows
 
 134
-00:08:41,640 --> 00:08:44,640
- So I come from a long line of using the command line.
+00:06:45,600 --> 00:06:49,570
+box, you should be able to run
+something like this as well. So Telnet
 
 135
-00:08:44,640 --> 00:08:48,400
- And that's why I encourage you to use the command line in this course.
+00:06:49,570 --> 00:06:51,760
+is a program that we used in
 
 136
-00:08:48,400 --> 00:08:52,560
- So the next thing we're going to do is we're going to go up into the application
+00:06:51,760 --> 00:06:55,100
+the old days. It used to be how we
+logged into servers, but because it
 
 137
-00:08:52,560 --> 00:08:56,600
- layer and instead of typing those commands by hand, we're going to actually
+00:06:55,100 --> 00:06:56,400
+doesn't encrypt your data
 
 138
-00:08:56,600 --> 00:09:01,240
- send them from Python and write a very simple Python web browser.
+00:06:56,400 --> 00:07:00,240
+back and forth, we don't use it
+anymore. But it basically is a program
 
 139
-00:09:01,240 --> 00:09:20,960
- [MUSIC]
+00:07:00,240 --> 00:07:01,520
+that can open a socket
+
+140
+00:07:01,520 --> 00:07:07,740
+to a host on a port. And I'm saying
+Telnet to this host on port 80. And
+
+141
+00:07:07,740 --> 00:07:08,400
+at this point,
+
+142
+00:07:08,400 --> 00:07:11,600
+I am connected. And whatever I type
+on my keyboard is gonna be sent to
+
+143
+00:07:11,600 --> 00:07:12,400
+that server.
+
+144
+00:07:12,400 --> 00:07:15,200
+Now if you're doing this, you probably
+wanna cut and paste this really
+
+145
+00:07:15,200 --> 00:07:17,200
+fast, because if you take
+
+146
+00:07:17,200 --> 00:07:19,890
+too long, most web servers will be
+like, you're a human. I don't wanna
+
+147
+00:07:19,890 --> 00:07:20,800
+talk to humans. I don't
+
+148
+00:07:20,800 --> 00:07:24,370
+talk to programs. So remember to
+type this fast enough, and then you
+
+149
+00:07:24,370 --> 00:07:27,040
+have to hit enter twice. So
+
+150
+00:07:27,040 --> 00:07:30,440
+you have to have a blank line here.
+Just type this exactly as it's
+
+151
+00:07:30,440 --> 00:07:32,720
+shown, and then you will get back
+
+152
+00:07:32,720 --> 00:07:36,040
+to a server. If you do it right, the
+server, and the server's properly
+
+153
+00:07:36,040 --> 00:07:37,360
+configured, the server will
+
+154
+00:07:37,360 --> 00:07:41,334
+give you back some headers. And
+this is metadata about the document
+
+155
+00:07:41,334 --> 00:07:43,040
+you're going to get. It has a
+
+156
+00:07:43,040 --> 00:07:47,010
+blank line, and then the actual
+document, and then the connection is
+
+157
+00:07:47,010 --> 00:07:48,800
+closed. And so if you do this,
+
+158
+00:07:48,800 --> 00:07:53,200
+you can set this up in a way that you
+can run this on your own computer,
+
+159
+00:07:53,200 --> 00:07:54,480
+and in effect hack
+
+160
+00:07:54,480 --> 00:07:59,630
+through the back door a web server.
+Now you can't hack the secure web
+
+161
+00:07:59,630 --> 00:08:01,680
+servers, and mail servers
+
+162
+00:08:01,680 --> 00:08:04,310
+used to be easy to hack, but they're
+harder to hack now because they
+
+163
+00:08:04,310 --> 00:08:05,680
+challenge you for information.
+
+164
+00:08:06,240 --> 00:08:10,750
+But part of the reason I'm so obsessed
+with the command line is this is
+
+165
+00:08:10,750 --> 00:08:11,840
+how real hackers work,
+
+166
+00:08:11,840 --> 00:08:15,960
+and they know how to talk some of
+these protocols more directly. And so
+
+167
+00:08:15,960 --> 00:08:17,200
+we think of this beautiful,
+
+168
+00:08:17,200 --> 00:08:20,620
+sophisticated application talking
+to some other thing, and it's all
+
+169
+00:08:20,620 --> 00:08:21,920
+pretty, and we got wonderful
+
+170
+00:08:21,920 --> 00:08:26,050
+clicky buttons and nice usability.
+But the reality is, like in the
+
+171
+00:08:26,050 --> 00:08:27,600
+matrix reloaded here,
+
+172
+00:08:27,600 --> 00:08:32,110
+the kinds of things that really
+talented hackers are doing use command
+
+173
+00:08:32,110 --> 00:08:34,080
+lines, and they really know
+
+174
+00:08:34,080 --> 00:08:36,670
+what's going on, and that's how
+they do it. They understand what's
+
+175
+00:08:36,670 --> 00:08:37,840
+going on better than the
+
+176
+00:08:37,840 --> 00:08:40,900
+developers of the computers that
+are trying to be resistant to the
+
+177
+00:08:40,900 --> 00:08:43,280
+hacking. So I come from a long
+
+178
+00:08:43,280 --> 00:08:46,520
+line of using the command line, and
+that's why I encourage you to use
+
+179
+00:08:46,520 --> 00:08:48,240
+the command line in this course.
+
+180
+00:08:48,240 --> 00:08:51,680
+So the next thing we're going to
+do is we're going to go up into the
+
+181
+00:08:51,680 --> 00:08:52,880
+application layer,
+
+182
+00:08:52,880 --> 00:08:56,560
+and instead of typing those commands
+by hand, we're going to actually
+
+183
+00:08:56,560 --> 00:09:01,200
+send them from Python and write
+a very simple Python web browser.
+
+184
+00:09:04,080 --> 00:09:20,080
+[MUSIC]

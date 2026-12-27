@@ -1,0 +1,804 @@
+1
+00:00:00,000 --> 00:00:06,000
+Hello everybody, and welcome to
+another code walkthrough for Python for
+
+2
+00:00:06,000 --> 00:00:07,200
+Everybody.
+
+3
+00:00:07,200 --> 00:00:10,350
+In this walkthrough we're going
+to be in Chapter 2, which is the
+
+4
+00:00:10,350 --> 00:00:11,600
+variables, expressions and
+
+5
+00:00:11,600 --> 00:00:19,400
+statements chapter, and we're going
+to do a walkthrough of Exercise 2.3.
+
+6
+00:00:19,400 --> 00:00:24,750
+And so here we are going, here's
+the problem for 2.3, write a program
+
+7
+00:00:24,750 --> 00:00:25,520
+to prompt the user
+
+8
+00:00:25,520 --> 00:00:29,980
+for hours and rate per hour
+using input to compute gross pay.
+
+9
+00:00:29,980 --> 00:00:34,920
+The hours and rate
+are in the input area.
+
+10
+00:00:34,920 --> 00:00:37,080
+Input area is the upper right.
+
+11
+00:00:37,080 --> 00:00:41,840
+Got two numbers in there,
+35 and 2.75.
+
+12
+00:00:41,840 --> 00:00:44,960
+The pay should be 96.25.
+
+13
+00:00:44,960 --> 00:00:48,510
+You should use the input function
+to read a string and then float to
+
+14
+00:00:48,510 --> 00:00:49,660
+convert the string
+
+15
+00:00:49,660 --> 00:00:51,040
+to a number.
+
+16
+00:00:51,040 --> 00:00:55,400
+And don't worry too much about
+error checking or bad user data.
+
+17
+00:00:55,400 --> 00:01:01,760
+And so we have a little sample
+code that is not much good.
+
+18
+00:01:01,760 --> 00:01:05,360
+And so the input is 35 and 2.75.
+
+19
+00:01:05,360 --> 00:01:08,640
+And so I'm going to
+use the Python shell.
+
+20
+00:01:08,640 --> 00:01:12,590
+So instead of trying to do all the
+code here in the autograder, I'm
+
+21
+00:01:12,590 --> 00:01:14,080
+going to pop the Python
+
+22
+00:01:14,080 --> 00:01:16,920
+shell in a new window.
+
+23
+00:01:16,920 --> 00:01:21,250
+And if you look in the Python shell
+on the left hand side, you see that
+
+24
+00:01:21,250 --> 00:01:22,520
+we've got Exercise
+
+25
+00:01:22,520 --> 00:01:24,760
+2.2 from the previous one.
+
+26
+00:01:24,760 --> 00:01:26,560
+And so we're going
+to create a new one.
+
+27
+00:01:26,560 --> 00:01:32,320
+And this is going
+to be Exercise 0203.
+
+28
+00:01:32,320 --> 00:01:35,673
+Now the whole thing about the zeros
+there, that's because eventually
+
+29
+00:01:35,673 --> 00:01:35,920
+we're
+
+30
+00:01:35,920 --> 00:01:38,640
+going to get up to double
+digits like 10, 11, 12.
+
+31
+00:01:38,640 --> 00:01:40,440
+And so that's kind
+of a computer thing.
+
+32
+00:01:40,440 --> 00:01:41,880
+So everything sorts nicely.
+
+33
+00:01:41,880 --> 00:01:46,520
+So it's just a two digit
+two and a two digit three.
+
+34
+00:01:46,520 --> 00:01:47,520
+OK.
+
+35
+00:01:47,520 --> 00:01:50,640
+So we have this Exercise 2.3.
+
+36
+00:01:50,640 --> 00:01:55,950
+Now if I look up on the top, I can
+close a few tabs that I don't need
+
+37
+00:01:55,950 --> 00:01:57,280
+because this is
+
+38
+00:01:57,280 --> 00:01:59,120
+a development environment.
+
+39
+00:01:59,120 --> 00:02:00,920
+These files are still there.
+
+40
+00:02:00,920 --> 00:02:02,320
+But that's what I get.
+
+41
+00:02:02,320 --> 00:02:14,320
+So whenever I write a program,
+oops, I just make a print statement.
+
+42
+00:02:14,320 --> 00:02:19,000
+So print, print, quote,
+zap, quote, and then run it.
+
+43
+00:02:19,000 --> 00:02:21,960
+So I can see, yep, it printed zap.
+
+44
+00:02:21,960 --> 00:02:23,440
+There we go.
+
+45
+00:02:23,440 --> 00:02:35,680
+And so now I want to input, I'm going
+to make a rate str, rate string.
+
+46
+00:02:35,680 --> 00:02:39,870
+Now I called that variable rate str
+to tell me as I look at it, it's a
+
+47
+00:02:39,870 --> 00:02:41,400
+mnemonic variable,
+
+48
+00:02:41,400 --> 00:02:58,640
+but it's actually a string input,
+enter, rate, and put a space in there.
+
+49
+00:02:58,640 --> 00:03:03,300
+And I'm just going to
+say print rate str.
+
+50
+00:03:03,300 --> 00:03:08,680
+So I can see the rate
+string that I'm entering.
+
+51
+00:03:08,680 --> 00:03:15,680
+So now it's asking me for a rate,
+3.1, and it prints it.
+
+52
+00:03:15,680 --> 00:03:17,880
+So let's add some to
+that print statement.
+
+53
+00:03:17,880 --> 00:03:22,080
+We're going to add print hello.
+
+54
+00:03:22,080 --> 00:03:25,230
+One thing about the comma, when
+you have two variables to the print
+
+55
+00:03:25,230 --> 00:03:27,080
+function, the comma
+gives you a space.
+
+56
+00:03:27,080 --> 00:03:28,080
+So that's kind of neat.
+
+57
+00:03:28,080 --> 00:03:31,000
+So let's run it again.
+
+58
+00:03:31,000 --> 00:03:32,000
+Type in some stuff.
+
+59
+00:03:32,000 --> 00:03:33,520
+Pretty soon you'll get
+good at typing junk.
+
+60
+00:03:33,520 --> 00:03:37,480
+Now one thing to note that
+input doesn't give you a number.
+
+61
+00:03:37,480 --> 00:03:42,680
+Even if I type a number,
+that is the number of a string.
+
+62
+00:03:42,680 --> 00:03:46,080
+It's a type of a string.
+
+63
+00:03:46,080 --> 00:03:52,040
+And so now I'm going to
+say rate equals float.
+
+64
+00:03:52,040 --> 00:03:56,240
+Call the float function
+float paren rate str.
+
+65
+00:03:56,240 --> 00:04:06,680
+So now then I'm going to
+say print hello to rate.
+
+66
+00:04:06,680 --> 00:04:12,000
+So the rate string, rate str variable
+will be a string and the rate
+
+67
+00:04:12,000 --> 00:04:13,560
+will be a float.
+
+68
+00:04:13,560 --> 00:04:16,360
+And so let's run that.
+
+69
+00:04:16,360 --> 00:04:23,080
+And if I say 42, then you see that
+the 42 is the string and then 42.0
+
+70
+00:04:23,080 --> 00:04:24,480
+is the float.
+
+71
+00:04:24,480 --> 00:04:27,240
+Now this is where we're going
+to get some conversion errors.
+
+72
+00:04:27,240 --> 00:04:33,570
+So if I say run and I say Sarah,
+the first part is going to work
+
+73
+00:04:33,570 --> 00:04:35,960
+because input's just
+
+74
+00:04:35,960 --> 00:04:39,280
+taking a string,
+not a floating point number.
+
+75
+00:04:39,280 --> 00:04:43,920
+And so it runs, but in line four,
+where it says rate equals float open
+
+76
+00:04:43,920 --> 00:04:44,920
+paren rate str
+
+77
+00:04:44,920 --> 00:04:48,120
+close paren, it's blowing up.
+
+78
+00:04:48,120 --> 00:04:50,920
+And that's because it could not
+convert string to float Sarah.
+
+79
+00:04:50,920 --> 00:04:55,480
+Now if you watch the lectures,
+you kind of have seen this.
+
+80
+00:04:55,480 --> 00:04:59,030
+But if we look at the instructions,
+the instruction says do not worry
+
+81
+00:04:59,030 --> 00:05:00,360
+about error checking or
+
+82
+00:05:00,360 --> 00:05:01,400
+bad user data.
+
+83
+00:05:01,400 --> 00:05:05,440
+We'll do that later.
+
+84
+00:05:05,440 --> 00:05:09,760
+So we're going to simplify this.
+
+85
+00:05:09,760 --> 00:05:12,880
+We're going to say we're going to
+make rate str equals input enter rate.
+
+86
+00:05:12,880 --> 00:05:18,840
+And then we're going to float that
+and then we're just going to print
+
+87
+00:05:18,840 --> 00:05:20,320
+out the rate.
+
+88
+00:05:20,320 --> 00:05:28,070
+Now the next thing we got to do is
+I'm going to copy and paste this to
+
+89
+00:05:28,070 --> 00:05:30,120
+prompt for hours.
+
+90
+00:05:30,120 --> 00:05:38,720
+Enter hours and we'll call
+that variable our str, our str.
+
+91
+00:05:38,720 --> 00:05:50,120
+And then I'm going to make
+hours equals float our str.
+
+92
+00:05:50,120 --> 00:05:58,640
+And then rate comma hours and I'm
+going to print out rate and hours.
+
+93
+00:05:58,640 --> 00:06:03,360
+So not print quote rate hours
+quote comma rate comma hours.
+
+94
+00:06:03,360 --> 00:06:06,950
+So I'm printing out, I'll get rid of
+this first print statement on line
+
+95
+00:06:06,950 --> 00:06:11,280
+four. So now I prompt for a rate
+string, I convert the rate string to a
+
+96
+00:06:11,280 --> 00:06:12,760
+floating point number,
+
+97
+00:06:12,760 --> 00:06:17,660
+I prompt for hours, convert that to
+a floating point number, and then I
+
+98
+00:06:17,660 --> 00:06:19,120
+print them both out.
+
+99
+00:06:19,120 --> 00:06:24,020
+And you'll notice that I sort of
+like am always adding code at the end
+
+100
+00:06:24,020 --> 00:06:25,640
+and then running it.
+
+101
+00:06:25,640 --> 00:06:28,000
+So let's just do
+something really simple.
+
+102
+00:06:28,000 --> 00:06:34,680
+The rate is $4.75 per
+hour and it's 10 hours.
+
+103
+00:06:34,680 --> 00:06:35,680
+There you go.
+
+104
+00:06:35,680 --> 00:06:41,160
+And so that proves a lot of stuff
+when it says rate hours 4.75, 10.0.
+
+105
+00:06:41,160 --> 00:06:44,970
+It proves a lot in that the prompting
+is, the reading is correct, the
+
+106
+00:06:44,970 --> 00:06:47,880
+conversion to floating
+point is correct.
+
+107
+00:06:47,880 --> 00:06:52,960
+And now I'm just going to compute
+pay, pay equals rate times hours
+
+108
+00:06:52,960 --> 00:06:54,520
+using an asterisk of
+
+109
+00:06:54,520 --> 00:07:04,480
+course and I'm going to
+say print pay comma pay.
+
+110
+00:07:04,480 --> 00:07:07,020
+So let's run that.
+
+111
+00:07:07,020 --> 00:07:17,120
+So now we've got $4.75 an
+hour and 10 hours 47.5 hours.
+
+112
+00:07:17,120 --> 00:07:18,120
+So it looks pretty good.
+
+113
+00:07:18,120 --> 00:07:21,720
+Let's check back now what we
+are supposed to be building.
+
+114
+00:07:21,720 --> 00:07:25,920
+It's supposed to say pay colon,
+so we got to be careful here.
+
+115
+00:07:25,920 --> 00:07:31,400
+So we want to say pay colon followed
+by a space followed by 96.5.
+
+116
+00:07:31,400 --> 00:07:34,280
+So now we have to say pay colon.
+
+117
+00:07:34,280 --> 00:07:38,960
+So print pay colon comma pay.
+
+118
+00:07:38,960 --> 00:07:41,800
+That basically gives you the space.
+
+119
+00:07:41,800 --> 00:07:44,120
+And we're not supposed
+to print rate in hours.
+
+120
+00:07:44,120 --> 00:07:45,280
+That's kind of not this point.
+
+121
+00:07:45,280 --> 00:07:46,280
+That's debug print.
+
+122
+00:07:46,280 --> 00:07:55,567
+So let's comment that out and let's
+run this and let's type in 35 and
+
+123
+00:07:55,567 --> 00:07:56,240
+2.75.
+
+124
+00:07:56,240 --> 00:08:01,000
+Oh, I got it backwards.
+
+125
+00:08:01,000 --> 00:08:10,440
+Prompt for hours and rate,
+35, 2.75, 96.25.
+
+126
+00:08:10,440 --> 00:08:12,300
+Now I got it backwards.
+
+127
+00:08:12,300 --> 00:08:16,400
+So I got to ask for the hours first,
+so I'm going to copy this.
+
+128
+00:08:16,400 --> 00:08:22,640
+I got to ask for hours
+first and then rate.
+
+129
+00:08:22,640 --> 00:08:31,960
+So the hours is 35 and
+the rate is 2.75, right?
+
+130
+00:08:31,960 --> 00:08:34,800
+Yeah, 96.25.
+
+131
+00:08:34,800 --> 00:08:43,500
+Now I got this and I can just copy
+this, whoop, copy and move it over
+
+132
+00:08:43,500 --> 00:08:44,680
+here.
+
+133
+00:08:44,680 --> 00:08:47,800
+And let's check the
+code and look at that.
+
+134
+00:08:47,800 --> 00:08:49,980
+It matched.
+
+135
+00:08:49,980 --> 00:08:53,960
+Now there's ways to
+make this not match.
+
+136
+00:08:53,960 --> 00:09:03,020
+So for example, I'll take that colon,
+I'll just call this total, and it
+
+137
+00:09:03,020 --> 00:09:07,240
+mismatches. So this is part of the
+autograder where you've got to match.
+
+138
+00:09:07,240 --> 00:09:12,120
+When you see this mismatch up here,
+you did not get a score.
+
+139
+00:09:12,120 --> 00:09:13,740
+And that's because it was close.
+
+140
+00:09:13,740 --> 00:09:17,080
+It's not like 96.25
+is the only thing.
+
+141
+00:09:17,080 --> 00:09:21,880
+A lot of times students make a
+mistake, they'll just print pay.
+
+142
+00:09:21,880 --> 00:09:24,480
+So it does have 96.25.
+
+143
+00:09:24,480 --> 00:09:28,440
+You did prompt for hours and rate
+and convert them to floats and then
+
+144
+00:09:28,440 --> 00:09:29,960
+multiply them together
+
+145
+00:09:29,960 --> 00:09:32,320
+to get pay.
+
+146
+00:09:32,320 --> 00:09:36,310
+And so there's ways to make mistakes
+and you just have to be looking at
+
+147
+00:09:36,310 --> 00:09:37,400
+the desired output
+
+148
+00:09:37,400 --> 00:09:39,080
+and say, "Where did I go wrong?"
+
+149
+00:09:39,080 --> 00:09:43,960
+And the answer is, "Oh,
+I need to put pay colon."
+
+150
+00:09:43,960 --> 00:09:51,640
+Oops, pay colon and run it
+and then I'll get my grade.
+
+151
+00:09:51,640 --> 00:09:52,640
+I hope.
+
+152
+00:09:52,640 --> 00:09:53,960
+Yes, I got a grade.
+
+153
+00:09:53,960 --> 00:09:57,970
+So you might think, "Oh, this is
+kind of silly that I put this little,
+
+154
+00:09:57,970 --> 00:10:00,040
+why don't I just accept
+
+155
+00:10:00,040 --> 00:10:04,880
+96.25 or anything or whatever?"
+
+156
+00:10:04,880 --> 00:10:09,300
+Part of programming is being precise,
+reading everything carefully,
+
+157
+00:10:09,300 --> 00:10:11,040
+reading the whole screen.
+
+158
+00:10:11,040 --> 00:10:15,950
+And so this is kind of a silly,
+very simple application that is
+
+159
+00:10:15,950 --> 00:10:18,160
+teaching you to look closely
+
+160
+00:10:18,160 --> 00:10:19,160
+at everything.
+
+161
+00:10:19,160 --> 00:10:23,880
+Everything is explicit and
+you have to be correct.
+
+162
+00:10:23,880 --> 00:10:30,980
+And yes, in this tiny little five
+line program, six line program, you
+
+163
+00:10:30,980 --> 00:10:32,680
+think, "Why am I so
+
+164
+00:10:32,680 --> 00:10:33,680
+picky?"
+
+165
+00:10:33,680 --> 00:10:38,590
+And the answer is, "I want to teach
+you observation to read the screen,
+
+166
+00:10:38,590 --> 00:10:40,240
+interpret the screen,
+
+167
+00:10:40,240 --> 00:10:44,120
+react, change your code,
+fix your code."
+
+168
+00:10:44,120 --> 00:10:48,880
+And so this bit of code right here,
+I could have done this all in the
+
+169
+00:10:48,880 --> 00:10:50,080
+auto grader and
+
+170
+00:10:50,080 --> 00:10:54,560
+many people do, but I like doing it
+in the shell because now I've got
+
+171
+00:10:54,560 --> 00:10:56,040
+all my sample solutions
+
+172
+00:10:56,040 --> 00:10:58,720
+so I could go look at Exercise 2.2.
+
+173
+00:10:58,720 --> 00:11:03,310
+And I might have even started
+with copying Exercise 2.2 to make
+
+174
+00:11:03,310 --> 00:11:04,960
+Exercise 2.3.
+
+175
+00:11:04,960 --> 00:11:12,060
+So, okay, well, that is yet another
+code walkthrough for Exercise 2.3
+
+176
+00:11:12,060 --> 00:11:14,680
+for Python for everybody.
+
+177
+00:11:14,680 --> 00:11:16,920
+Thanks for watching, cheers.

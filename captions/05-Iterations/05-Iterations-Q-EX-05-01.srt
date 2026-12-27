@@ -1,308 +1,688 @@
 1
-00:00:00,000 --> 00:00:08,460
- Hello, and welcome to another walkthrough in Python for Everybody. In this one, we're going
+00:00:00,000 --> 00:00:07,200
+Hello, and welcome to another
+walkthrough in Python for Everybody. In
 
 2
-00:00:08,460 --> 00:00:15,800
- to be working on Chapter 5, and we're going to go and see Exercise 5.1. Now, just to kind
+00:00:07,200 --> 00:00:08,280
+this one, we're
 
 3
-00:00:15,800 --> 00:00:22,580
- of give you a sense here, I am going to work Exercise 5.1, but you're assigned Exercise
+00:00:08,280 --> 00:00:13,160
+going to be working on Chapter 5,
+and we're going to go and see
 
 4
-00:00:22,580 --> 00:00:32,740
- 5.2. So let's take a look at Chapter 5 and look at the instructions. So in Exercise 1,
+00:00:13,160 --> 00:00:15,480
+Exercise 5.1. Now, just
 
 5
-00:00:32,740 --> 00:00:36,800
- I'm going to have you write a program that repeatedly reads integers until the user enters
+00:00:15,480 --> 00:00:20,600
+to kind of give you a sense here,
+I am going to work Exercise 5.1, but
 
 6
-00:00:36,800 --> 00:00:40,580
- done. Once done is entered, print out the total, count, and average of the integers.
+00:00:20,600 --> 00:00:21,880
+you're assigned
 
 7
-00:00:40,580 --> 00:00:45,260
- And if the user enters anything other than an integer, detect their mistake using try
+00:00:21,880 --> 00:00:28,930
+to Exercise 5.2. So, let's take a
+look at Chapter 5 and look at the
 
 8
-00:00:45,260 --> 00:00:50,060
- and accept and print the error message and skip to the next integers. Okay? And so here
+00:00:28,930 --> 00:00:31,400
+instructions. So,
 
 9
-00:00:50,060 --> 00:00:57,920
- we have some sample code. So I'm going to go over into the Python shell, and you'll
+00:00:31,400 --> 00:00:34,970
+in Exercise 1, I'm going to have
+you write a program that repeatedly
 
 10
-00:00:57,920 --> 00:01:02,740
- notice that everywhere I've got sort of an exercise, I give you a link to the Python
+00:00:34,970 --> 00:00:36,140
+reads integers until
 
 11
-00:01:02,740 --> 00:01:17,700
- shell. So here's our Python shell, and let's create a new file, ex_0501.py. So now we
+00:00:36,140 --> 00:00:38,830
+the user enters "done." Once done
+is entered, print out the total,
 
 12
-00:01:17,700 --> 00:01:24,460
- have a file, and what I'm going to do is I'm going to actually also create a text file
+00:00:38,830 --> 00:00:39,880
+count, and average of
 
 13
-00:01:24,460 --> 00:01:36,700
- called instructions.txt. So here we have instructions.txt, and I am going to copy, I think, we'll see
+00:00:39,880 --> 00:00:43,570
+the integers. And if the user enters
+anything other than an integer,
 
 14
-00:01:36,700 --> 00:01:44,660
- how well this copy does, this into instructions.txt. Okay, so there we go. Let me put it like
+00:00:43,570 --> 00:00:44,760
+detect their mistake
 
 15
-00:01:44,660 --> 00:01:50,160
- an enter here so we can see this. So I can go back and forth really quick to see the
+00:00:44,760 --> 00:00:47,880
+using "try" and "except" and print
+the error message and skip to the
 
 16
-00:01:50,160 --> 00:02:00,860
- instructions. Okay, so here are the instructions. And so let's take a look at, where do we start
+00:00:47,880 --> 00:00:49,760
+next integers. Okay?
 
 17
-00:02:00,860 --> 00:02:12,220
- here? How about if we write a simple while loop, while true. This is an infinite loop.
+00:00:49,760 --> 00:00:55,890
+And so, here we have some sample
+code. So, I'm going to go over into
 
 18
-00:02:12,220 --> 00:02:36,400
- Num equals int input, enter a number, colon space. And then let's print num. Okay, so
+00:00:55,890 --> 00:00:57,800
+the Python shell.
 
 19
-00:02:36,400 --> 00:02:49,700
- we put it, this is an infinite loop, let's run it. So 1, 2, 3, 4, 5, 6, 9, 9, 9. We got
+00:00:57,800 --> 00:01:01,510
+And you'll notice that everywhere
+I've got sort of an exercise, I give
 
 20
-00:02:49,700 --> 00:02:55,820
- to get out of this. Now if we put Bob in here, it's going to blow up because that int of
+00:01:01,510 --> 00:01:02,240
+you a link to
 
 21
-00:02:55,820 --> 00:03:04,420
- input number is going to blow it up. Okay, so there's a couple things you can do. Blowing
+00:01:02,240 --> 00:01:08,460
+the Python shell. So, here's our
+Python shell. And let's create a new
 
 22
-00:03:04,420 --> 00:03:09,400
- things up might be something you want to do because you built an infinite loop. Oops,
+00:01:08,460 --> 00:01:13,520
+file, ex_0501.py.
 
 23
-00:03:09,400 --> 00:03:17,300
- I didn't, let's run that one again. And there's this little stop button here which will, if
+00:01:13,520 --> 00:01:20,690
+So, now we have a file. And what
+I'm going to do is I'm going to
 
 24
-00:03:17,300 --> 00:03:26,260
- a program is a runaway, you can stop it. Okay, you can also stop it by pressing control C.
+00:01:20,690 --> 00:01:23,300
+actually also create
 
 25
-00:03:26,260 --> 00:03:35,300
- Control C, and that's a keyboard interrupt. And that works, that works in Linux and other
+00:01:23,300 --> 00:01:31,480
+a text file called instructions.txt.
+So, here we have instructions.txt.
 
 26
-00:03:35,300 --> 00:03:41,660
- shells, control C blows it up. Might be command C in Windows, but you got some ways to stop
+00:01:31,480 --> 00:01:33,000
+And I am going to
 
 27
-00:03:41,660 --> 00:03:47,180
- a running program. And if we start writing infinite loops, it's not a bad idea. Okay,
+00:01:33,000 --> 00:01:40,050
+copy, I think, we'll see how
+well this copy does, this into
 
 28
-00:03:47,180 --> 00:03:52,980
- so it turns out we got to check to see if we're done. So we're going to have to change
+00:01:40,050 --> 00:01:43,640
+instructions.txt. Okay. So,
 
 29
-00:03:52,980 --> 00:03:58,820
- this. We're going to have to prompt for the string first and not convert it to an integer
+00:01:43,640 --> 00:01:47,990
+there we go. Let me put it like an
+enter here so we can see this. So, I
 
 30
-00:03:58,820 --> 00:04:08,500
- right now. And then we're going to have to take num and take the integer of numster.
+00:01:47,990 --> 00:01:48,720
+can go back and
 
 31
-00:04:08,500 --> 00:04:14,220
- I just put str at the end of it. And this should do the same thing. But now I can say
+00:01:48,720 --> 00:01:52,790
+forth really quick to see the
+instructions. Okay. So, here are the
 
 32
-00:04:14,220 --> 00:04:29,340
- if numster equals done, break. So that's going to jump out. And let's, let's put a print
+00:01:52,790 --> 00:01:54,700
+instructions. And so,
 
 33
-00:04:29,340 --> 00:04:36,460
- down here and print all done at the end of the loop where we de-indented on line nine.
+00:01:54,700 --> 00:02:02,880
+let's take a look at... Where do we
+start here? How about if we write a
 
 34
-00:04:36,460 --> 00:05:04,940
- So let's see what this does. Oh, let's put that on a separate line. Oh, my typo was if
+00:02:02,880 --> 00:02:04,280
+simple while
 
 35
-00:05:04,940 --> 00:05:18,260
- there we go. One, two, done. Look at that. We are exiting from our program successfully.
+00:02:04,280 --> 00:02:21,850
+loop, while true, this is an infinite
+loop, num equals int input, enter
 
 36
-00:05:18,260 --> 00:05:24,580
- I was confused because I typo'd the if. And I'm like, I thought that was good Python.
+00:02:21,850 --> 00:02:25,520
+a number, colon
 
 37
-00:05:24,580 --> 00:05:32,660
- But it, if is the bad Python. Okay, so here we go. So we are converting it. Now the one
+00:02:25,520 --> 00:02:36,740
+space. And then let's print num.
+Okay. So, we put it... This is an
 
 38
-00:05:32,660 --> 00:05:38,920
- thing that's going to happen is if we type a string like Bob, it's going to blow up.
+00:02:36,740 --> 00:02:38,920
+infinite loop. Let's
 
 39
-00:05:38,920 --> 00:05:50,420
- So we're going to type one, two, Bob, kablooey. Okay. So this line six, num equals int numster,
+00:02:38,920 --> 00:02:51,020
+run it. So, 1, 2, 3, 4, 5, 6, 9, 9,
+9. We got to get out of this. Now,
 
 40
-00:05:50,420 --> 00:05:57,300
- is the dangerous line, right? That's the line. It's blowing up on line six, right? So we're
+00:02:51,020 --> 00:02:52,040
+if we put Bob
 
 41
-00:05:57,300 --> 00:06:04,620
- going to say, try, again, I always call this take out an insurance policy and then indent
+00:02:52,040 --> 00:02:56,390
+in here, it's going to blow up
+because that int of input number is
 
 42
-00:06:04,620 --> 00:06:14,260
- num equals int numster, except on line eight here, and then say print. What are we supposed
+00:02:56,390 --> 00:02:58,880
+going to blow it up.
 
 43
-00:06:14,260 --> 00:06:20,780
- to print? Let's take a look at our instructions. We're supposed to say invalid input. If it's
+00:02:58,880 --> 00:03:05,180
+Okay. So, there's a couple things
+you can do. Blowing things up might
 
 44
-00:06:20,780 --> 00:06:32,260
- bad, print invalid input. And then we're going to continue. So if this, if this num int fails,
+00:03:05,180 --> 00:03:06,000
+be something you
 
 45
-00:06:32,260 --> 00:06:39,940
- we're going to print invalid input and continue, which goes back up to the top. So now clear
+00:03:06,000 --> 00:03:12,330
+want to do because you built an
+infinite loop. Oops, I didn't... Let's
 
 46
-00:06:39,940 --> 00:06:51,380
- our page here and we can run it. And we can have one, two, bad, three, four, five. So
+00:03:12,330 --> 00:03:14,480
+run that one again.
 
 47
-00:06:51,380 --> 00:06:57,420
- we have solved the problem. We've solved the problem. If the user enters anything other
+00:03:14,480 --> 00:03:19,590
+And there's this little stop button
+here which will, if a program is a
 
 48
-00:06:57,420 --> 00:07:02,700
- than integer, detect their mistake using try and accept and print an error message and
+00:03:19,590 --> 00:03:21,320
+runaway, you can stop
 
 49
-00:07:02,700 --> 00:07:14,740
- skip to the next integer. You'll have to go and see if I remember to fix next integer.
+00:03:21,320 --> 00:03:28,630
+it. Okay. You can also stop it by
+pressing Ctrl C. Oops. Ctrl C. And
 
 50
-00:07:14,740 --> 00:07:21,660
- When you go and you look at that page, it ought to be fixed. Just saying. And if you
+00:03:28,630 --> 00:03:30,440
+that's a keyboard
 
 51
-00:07:21,660 --> 00:07:28,700
- find a thing in a book, let me know. Okay. So where are we? Let's go back to our instructions.
+00:03:30,440 --> 00:03:36,310
+interrupt. And that works. That works
+in Linux and other shells. Ctrl C
 
 52
-00:07:28,700 --> 00:07:36,740
- Okay. We are supposed to print out the total count and average. Oh, okay. So now we're
+00:03:36,310 --> 00:03:38,000
+blows it up. It might
 
 53
-00:07:36,740 --> 00:07:42,440
- going to have some loop carried variables, total count and average. Well, I assume that
+00:03:38,000 --> 00:03:42,070
+be Command C in Windows. But you
+got some ways to stop a running
 
 54
-00:07:42,440 --> 00:07:50,580
- you watched the lectures. So let's go back to exercise five. So count equals zero, total
+00:03:42,070 --> 00:03:43,360
+program. And if we
 
 55
-00:07:50,580 --> 00:07:59,580
- equals zero. We'll just name them count and total. And so we have to be careful here.
+00:03:43,360 --> 00:03:48,240
+start writing infinite loops, it's
+not a bad idea. Okay. So, it turns
 
 56
-00:07:59,580 --> 00:08:03,660
- We don't want to do count equals count plus one until after we have valid data, which
+00:03:48,240 --> 00:03:49,160
+out we got to check
 
 57
-00:08:03,660 --> 00:08:17,300
- means let's just make this a comment. We have valid data. And we can say count equals count
+00:03:49,160 --> 00:03:53,500
+to see if we're done. So, we're
+going to have to change this. We're
 
 58
-00:08:17,300 --> 00:08:23,340
- plus one. So on line 14, we're adding one to count. And then on line, the new line 15,
+00:03:53,500 --> 00:03:54,960
+going to have to prompt
 
 59
-00:08:23,340 --> 00:08:31,420
- we're going to have total equals total plus none. Now, if you don't recognize the loop
+00:03:54,960 --> 00:04:03,140
+for the string first and not convert
+it to an integer right now. And
 
 60
-00:08:31,420 --> 00:08:35,700
- carried variables like total and count, go watch the lecture. That's what the lecture
+00:04:03,140 --> 00:04:03,420
+then we're going
 
 61
-00:08:35,700 --> 00:08:44,180
- is for. So now when we're done, we have to print. Well, we calculate the average. Let's
+00:04:03,420 --> 00:04:09,780
+to have to take num and take the
+integer of numster. I just put str at
 
 62
-00:08:44,180 --> 00:08:56,080
- calculate the average. Average equals total, total over count. And then we're going to,
+00:04:09,780 --> 00:04:11,760
+the end of it.
 
 63
-00:08:56,080 --> 00:09:00,180
- what are we supposed to print? We're supposed to print, oh, we just print the three numbers.
+00:04:11,760 --> 00:04:21,780
+And this should do the same thing.
+But now I can say if numster equals
 
 64
-00:09:00,180 --> 00:09:11,020
- So it looks like total count and average. I'll go back. Ooh, look at this. We can print
+00:04:21,780 --> 00:04:26,720
+done, break. So,
 
 65
-00:09:11,020 --> 00:09:32,780
- down here. I can maximize the screen. If you are on a real keyboard, you can say command
+00:04:26,720 --> 00:04:31,600
+that's going to jump out. And let's
+put a print down here. Print. All
 
 66
-00:09:32,780 --> 00:09:39,180
- shift E or control shift E to go to the maximized editor. Look how cool that is. Or you can
+00:04:31,600 --> 00:04:32,840
+done. At the end
 
 67
-00:09:39,180 --> 00:09:48,820
- just make it small and then have to page back and forth. So let's clear this and then, oh,
+00:04:32,840 --> 00:04:41,040
+of the loop where we de-indented on
+line nine. So, let's see what this
 
 68
-00:09:48,820 --> 00:09:54,700
- it's running right now. So let's stop it. Let's clear the screen and let's run it again
+00:04:41,040 --> 00:04:44,840
+does. Oh. Let's put
 
 69
-00:09:54,700 --> 00:10:13,340
- and say one, two, bad, three, four and then done. Average, what'd I do wrong? Oh, I called
+00:04:44,840 --> 00:05:12,600
+that on a separate line. Oh. My
+typo was if. There we go. One, two,
 
 70
-00:10:13,340 --> 00:10:27,180
- it average here, called it AVE here. And well, let's just call this, I'll call it AVE here.
+00:05:12,600 --> 00:05:14,760
+done. Look at that.
 
 71
-00:10:27,180 --> 00:10:40,500
- You'll notice you don't have to save stuff. Okay, so one, two, bad, three, four, done.
+00:05:14,760 --> 00:05:19,710
+We are exiting from our program
+successfully. I was confused because I
 
 72
-00:10:40,500 --> 00:10:47,860
- There we go. And now we have finished this. And so the key thing now is I walked through
+00:05:19,710 --> 00:05:21,200
+typo'd the if. And
 
 73
-00:10:47,860 --> 00:10:56,980
- this, but you have got to do exercise 5.2, which is do the same thing, adapt this so
+00:05:21,200 --> 00:05:28,250
+I'm like, I thought that was good
+Python. But if is the bad Python.
 
 74
-00:10:56,980 --> 00:11:01,920
- that instead it prints out the maximum and minimum of the numbers instead of average.
+00:05:28,250 --> 00:05:28,880
+Okay. So, here we
 
 75
-00:11:01,920 --> 00:11:07,380
- So you can see, you can see what I'm doing there. I'm showing you sort of getting close
+00:05:28,880 --> 00:05:33,480
+go. So, we are converting it. Now,
+the one thing that's going to happen
 
 76
-00:11:07,380 --> 00:11:17,100
- and then you have to do some adaptation. Okay. So I hope you found this work useful. Cheers.
+00:05:33,480 --> 00:05:34,200
+is if we type
 
 77
-00:11:17,100 --> 00:11:17,620
- See you on the net.
+00:05:34,200 --> 00:05:42,440
+a string like bob, it's going to
+blow up. So, we're going to type one,
 
+78
+00:05:42,440 --> 00:05:45,400
+two, bob, kablooey.
+
+79
+00:05:45,400 --> 00:05:50,810
+Okay. So, this line six, num equals
+int numster is the dangerous line.
+
+80
+00:05:50,810 --> 00:05:53,560
+Right? That's the line.
+
+81
+00:05:53,560 --> 00:05:59,520
+It's blowing up on line six, right?
+So, we're going to say try. Again,
+
+82
+00:05:59,520 --> 00:06:01,040
+I always call this
+
+83
+00:06:01,040 --> 00:06:08,360
+take out an insurance policy and
+then indent num equals int numster
+
+84
+00:06:08,360 --> 00:06:10,680
+except on line eight
+
+85
+00:06:10,680 --> 00:06:15,560
+here and then say print. What are
+we supposed to print? Let's take a
+
+86
+00:06:15,560 --> 00:06:17,240
+look at our instructions.
+
+87
+00:06:17,240 --> 00:06:24,940
+We're supposed to say invalid input
+if it's bad. Print invalid input.
+
+88
+00:06:24,940 --> 00:06:26,760
+And then we're going
+
+89
+00:06:26,760 --> 00:06:33,800
+to continue. So, if this num int
+fails, we're going to print invalid
+
+90
+00:06:33,800 --> 00:06:35,120
+input and continue
+
+91
+00:06:35,120 --> 00:06:42,160
+which goes back up to the top. So,
+now, clear our page here and we can
+
+92
+00:06:42,160 --> 00:06:43,640
+run it. And we can
+
+93
+00:06:43,640 --> 00:06:53,940
+have one, two, bad, three, four,
+five. So, we have solved the problem.
+
+94
+00:06:53,940 --> 00:06:55,480
+We have solved
+
+95
+00:06:55,480 --> 00:06:58,690
+the problem if the user enters
+anything other than integer, detect
+
+96
+00:06:58,690 --> 00:06:59,940
+their mistake using try
+
+97
+00:06:59,940 --> 00:07:09,127
+and except and print an error
+message and skip to the next integer.
+
+98
+00:07:09,127 --> 00:07:10,080
+You'll have to go
+
+99
+00:07:10,080 --> 00:07:15,360
+and see if I remember to fix next
+integer. When you go and you look at
+
+100
+00:07:15,360 --> 00:07:16,560
+that page, it
+
+101
+00:07:16,560 --> 00:07:23,350
+ought to be fixed. Just saying. And
+if you find a thing in a book, let
+
+102
+00:07:23,350 --> 00:07:24,280
+me know. Okay.
+
+103
+00:07:24,280 --> 00:07:30,240
+So, where are we? Let's go back
+to our instructions. Okay. We are
+
+104
+00:07:30,240 --> 00:07:33,680
+supposed to print out the total,
+
+105
+00:07:33,680 --> 00:07:37,199
+count, and average. Oh, okay.
+So, now, we're going to have some
+
+106
+00:07:37,199 --> 00:07:39,400
+loop-carried variables.
+
+107
+00:07:39,400 --> 00:07:44,280
+Total, count, and average. Well, I
+assume that you watched the lectures.
+
+108
+00:07:44,280 --> 00:07:45,360
+So, let's go
+
+109
+00:07:45,360 --> 00:07:53,600
+back to exercise 5. So, count equals
+0. Total equals 0. We'll just name
+
+110
+00:07:53,600 --> 00:07:56,040
+them count and total.
+
+111
+00:07:56,040 --> 00:08:00,670
+And so, we have to be careful here.
+We don't want to do count equals
+
+112
+00:08:00,670 --> 00:08:02,200
+count plus 1 until
+
+113
+00:08:02,200 --> 00:08:13,080
+after we have valid data, which means,
+let's just make this a comment.
+
+114
+00:08:13,080 --> 00:08:15,400
+We have valid data.
+
+115
+00:08:15,400 --> 00:08:20,310
+And we can say count equals count
+plus 1. So, on line 14, we're adding
+
+116
+00:08:20,310 --> 00:08:21,600
+1 to count. And
+
+117
+00:08:21,600 --> 00:08:28,100
+on line, the new line 15, we're
+going to have total equals total plus
+
+118
+00:08:28,100 --> 00:08:29,920
+num. Now, if you don't
+
+119
+00:08:29,920 --> 00:08:34,390
+recognize the loop-carried variables
+like total and count, go watch the
+
+120
+00:08:34,390 --> 00:08:35,200
+lecture. That's
+
+121
+00:08:35,200 --> 00:08:40,920
+what the lecture is for. So, now,
+when we're done, we have to print.
+
+122
+00:08:40,920 --> 00:08:43,600
+Well, we calculate
+
+123
+00:08:43,600 --> 00:08:51,780
+the average. Let's calculate the
+average. Average equals total over
+
+124
+00:08:51,780 --> 00:08:54,400
+count. And then,
+
+125
+00:08:54,400 --> 00:08:57,800
+we're going to... What are we
+supposed to print? We're supposed to
+
+126
+00:08:57,800 --> 00:08:59,120
+print... Oh, we just
+
+127
+00:08:59,120 --> 00:09:03,770
+print the three numbers. So, it
+looks like total, count, and average.
+
+128
+00:09:03,770 --> 00:09:07,000
+I'll go back. Oh,
+
+129
+00:09:07,000 --> 00:09:27,550
+look at this. We can print down here.
+I can maximize the screen. If you
+
+130
+00:09:27,550 --> 00:09:28,640
+are on a real
+
+131
+00:09:28,640 --> 00:09:35,690
+keyboard, you can say command shift
+E or control shift E to go to the
+
+132
+00:09:35,690 --> 00:09:37,800
+maximized editor. Look
+
+133
+00:09:37,800 --> 00:09:43,390
+how cool that is. Or you can just
+make it small. And then, have to page
+
+134
+00:09:43,390 --> 00:09:44,720
+back and forth.
+
+135
+00:09:44,720 --> 00:09:50,310
+So, let's clear this. And then...
+Oh, it's running right now. So, let's
+
+136
+00:09:50,310 --> 00:09:51,480
+stop it. Let's
+
+137
+00:09:51,480 --> 00:10:02,390
+clear the screen. And let's run it
+again. And say one, two, bad, three,
+
+138
+00:10:02,390 --> 00:10:04,360
+four. And then
+
+139
+00:10:04,360 --> 00:10:15,270
+done. Average, what'd I do wrong?
+Oh, I called it average here. I
+
+140
+00:10:15,270 --> 00:10:17,600
+called it A-V-E here. And...
+
+141
+00:10:17,600 --> 00:10:25,100
+Well, let's just call this... I'll
+call it A-V-E here. You'll notice
+
+142
+00:10:25,100 --> 00:10:27,760
+you don't have to
+
+143
+00:10:27,760 --> 00:10:42,650
+save stuff. Okay. So, one, two,
+bad, three, four. Done. There we go.
+
+144
+00:10:42,650 --> 00:10:43,680
+And now, we have
+
+145
+00:10:43,680 --> 00:10:49,500
+to finish this. And so, the key
+thing now is, I walked through this,
+
+146
+00:10:49,500 --> 00:10:50,920
+but you have got
+
+147
+00:10:50,920 --> 00:10:57,030
+to do exercise 5.2, which is, do
+the same thing, adapt this so that
+
+148
+00:10:57,030 --> 00:10:58,680
+instead it prints
+
+149
+00:10:58,680 --> 00:11:02,930
+out the maximum and minimum of the
+numbers instead of average. So, you
+
+150
+00:11:02,930 --> 00:11:04,840
+can see what I'm
+
+151
+00:11:04,840 --> 00:11:08,900
+doing there. I'm showing you sort
+of getting close, and then you have
+
+152
+00:11:08,900 --> 00:11:10,400
+to do some adaptation.
+
+153
+00:11:10,400 --> 00:11:17,600
+Okay. So, I hope you found this work
+useful. Cheers. See you on the net.

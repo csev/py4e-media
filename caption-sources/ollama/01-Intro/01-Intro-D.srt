@@ -1,0 +1,1289 @@
+1
+00:00:00,000 --> 00:00:05,110
+So now we're going to start learning
+the actual Python language. So
+
+2
+00:00:05,110 --> 00:00:06,000
+what do we say?
+
+3
+00:00:06,000 --> 00:00:10,300
+You can think of this as almost
+like writing, almost like writing a
+
+4
+00:00:10,300 --> 00:00:11,000
+story.
+
+5
+00:00:11,000 --> 00:00:13,710
+We're going to start with a basic
+vocabulary. We're going to talk a
+
+6
+00:00:13,710 --> 00:00:17,000
+little bit about lines or sentences.
+
+7
+00:00:17,000 --> 00:00:20,490
+And then we're going to start talking
+about how to put those sentences
+
+8
+00:00:20,490 --> 00:00:24,000
+together to make a coherent
+paragraph, as it were.
+
+9
+00:00:24,000 --> 00:00:27,620
+And you just have to accept the
+fact that when I start teaching you
+
+10
+00:00:27,620 --> 00:00:32,390
+this stuff, it's not going to make
+sense for about six or seven more
+
+11
+00:00:32,390 --> 00:00:33,000
+chapters.
+
+12
+00:00:33,000 --> 00:00:38,090
+And so just sort of bear with me,
+except, I mean, I remember when I
+
+13
+00:00:38,090 --> 00:00:42,510
+first learned, it went from me
+confused, confused, confused, confused,
+
+14
+00:00:42,510 --> 00:00:43,000
+confused.
+
+15
+00:00:43,000 --> 00:00:47,130
+Holy mackerel, this is awesome.
+And so I expect many of you will go
+
+16
+00:00:47,130 --> 00:00:49,000
+through that same thing.
+
+17
+00:00:49,000 --> 00:00:53,210
+So just learn the first parts,
+accept the fact that it doesn't
+
+18
+00:00:53,210 --> 00:00:59,000
+necessarily make sense in a big
+picture, and just bear with us, okay?
+
+19
+00:00:59,000 --> 00:01:02,280
+So we'll start with vocabulary, we'll
+start to make sentences, and then
+
+20
+00:01:02,280 --> 00:01:05,000
+we'll have little short
+stories and paragraphs, okay?
+
+21
+00:01:05,000 --> 00:01:10,000
+And so this is a short story about
+how to count the words in Python.
+
+22
+00:01:10,000 --> 00:01:14,140
+It's got a couple of paragraphs,
+and we are going to look at all of
+
+23
+00:01:14,140 --> 00:01:16,000
+this stuff eventually.
+
+24
+00:01:16,000 --> 00:01:21,000
+So we start with a set of reserved
+words. And what are reserved words?
+
+25
+00:01:21,000 --> 00:01:26,020
+Well, they're words that Python
+expects when you use these words that
+
+26
+00:01:26,020 --> 00:01:30,000
+they're going to mean exactly
+what Python expects to mean.
+
+27
+00:01:30,000 --> 00:01:32,660
+And what it really means is you're
+not allowed to use them for any
+
+28
+00:01:32,660 --> 00:01:35,000
+other purpose than the
+purpose that Python wants.
+
+29
+00:01:35,000 --> 00:01:39,330
+It's sort of part of the contract.
+It's like when you have a dog and
+
+30
+00:01:39,330 --> 00:01:44,000
+you go, "What did you think
+of that television program?"
+
+31
+00:01:44,000 --> 00:01:45,700
+and the dog has no idea
+what you're saying,
+
+32
+00:01:45,700 --> 00:01:49,860
+and then you say,
+"Do you want to wait until Saturday
+
+33
+00:01:49,860 --> 00:01:52,180
+"to go to the veterinarian?"
+
+34
+00:01:52,180 --> 00:01:55,700
+And the dog still doesn't
+know what you're saying,
+
+35
+00:01:55,700 --> 00:01:58,920
+and then you go like,
+"How would you like to take a walk?"
+
+36
+00:01:58,920 --> 00:02:00,400
+And then the dog goes, "Walk!"
+
+37
+00:02:00,400 --> 00:02:02,800
+I know what that means,
+and then hits the door, right?
+
+38
+00:02:02,800 --> 00:02:05,180
+And so, the way the dog sees you is,
+
+39
+00:02:05,180 --> 00:02:07,800
+blah, blah, blah, blah, walk,
+blah, blah, blah, blah, food,
+
+40
+00:02:07,800 --> 00:02:11,200
+blah, blah, blah, blah, treat,
+blah, blah, blah, blah, walk.
+
+41
+00:02:11,200 --> 00:02:13,920
+That's kind of how Python
+looks at these reserved words.
+
+42
+00:02:13,920 --> 00:02:15,700
+When you say, "Class,"
+it goes, "Class!"
+
+43
+00:02:15,700 --> 00:02:17,220
+Oh, I know what that means.
+
+44
+00:02:17,220 --> 00:02:19,420
+Now, if I say, "Zap," it's like,
+
+45
+00:02:19,420 --> 00:02:21,800
+"Oh, Zap's something
+that you get to decide,"
+
+46
+00:02:21,800 --> 00:02:23,980
+or it's maybe a variable name.
+
+47
+00:02:23,980 --> 00:02:26,080
+So, reserved words are simply words
+
+48
+00:02:26,080 --> 00:02:29,040
+that when you use
+these words in Python,
+
+49
+00:02:29,040 --> 00:02:33,040
+and there's only a few of them,
+like and, or del,
+
+50
+00:02:33,040 --> 00:02:35,620
+or if, maybe, pass, maybe, in.
+
+51
+00:02:35,620 --> 00:02:41,440
+A lot of these,
+you won't end up using them,
+
+52
+00:02:41,440 --> 00:02:43,580
+it's just these are
+reserved for Python,
+
+53
+00:02:43,580 --> 00:02:45,700
+and part of the Python vocabulary.
+
+54
+00:02:45,700 --> 00:02:47,820
+This is Python vocabulary.
+
+55
+00:02:47,820 --> 00:02:51,940
+Now, when we move from
+words to sentences,
+
+56
+00:02:51,940 --> 00:02:54,460
+you see that Python
+is a series of lines.
+
+57
+00:02:54,460 --> 00:02:57,080
+A Python program is a
+series of statements.
+
+58
+00:02:57,080 --> 00:02:59,680
+They have an order,
+because the computer wants to know,
+
+59
+00:02:59,680 --> 00:03:01,280
+"What next, what next, what next?"
+
+60
+00:03:01,280 --> 00:03:04,620
+So, what next is,
+start at the beginning.
+
+61
+00:03:04,620 --> 00:03:06,740
+So, I already talked about
+an assignment statement
+
+62
+00:03:06,740 --> 00:03:09,040
+that basically says, "X equals two."
+
+63
+00:03:09,040 --> 00:03:10,620
+This is not a
+mathematical statement,
+
+64
+00:03:10,620 --> 00:03:14,820
+this is a directive to say,
+"Take this variable two,
+
+65
+00:03:14,820 --> 00:03:16,680
+"this value two, this constant two,
+
+66
+00:03:16,680 --> 00:03:19,300
+"and stick it in a
+location in your memory,
+
+67
+00:03:19,300 --> 00:03:22,120
+"and remember that I
+asked you to name it X."
+
+68
+00:03:22,120 --> 00:03:24,500
+X is a variable,
+something you made up.
+
+69
+00:03:24,500 --> 00:03:28,860
+You chose that, but it's
+Python's job to remember it.
+
+70
+00:03:28,860 --> 00:03:31,780
+So, this says, "Go,
+whatever that X is,"
+
+71
+00:03:31,780 --> 00:03:34,820
+there's a two in there,
+"now pull that X back out,
+
+72
+00:03:34,820 --> 00:03:36,860
+"add two to it,"
+which makes it four,
+
+73
+00:03:36,860 --> 00:03:39,320
+and stick it back in X,
+and so that makes this a four.
+
+74
+00:03:39,320 --> 00:03:42,980
+So, X is a four, and print X says,
+
+75
+00:03:42,980 --> 00:03:45,720
+"Go look up that thing that
+was in X and print it out."
+
+76
+00:03:45,720 --> 00:03:49,020
+And so, these are like,
+each line has something to it,
+
+77
+00:03:49,020 --> 00:03:51,640
+I'm using a reserved word,
+well actually that's a function,
+
+78
+00:03:51,640 --> 00:03:54,140
+but it's a reserved word, too.
+
+79
+00:03:54,140 --> 00:03:58,380
+And so, there's reserved words,
+and all these things,
+
+80
+00:03:58,380 --> 00:04:01,180
+and you combine these,
+there are operators,
+
+81
+00:04:01,180 --> 00:04:03,280
+plus is an operator,
+equals is an operator,
+
+82
+00:04:03,280 --> 00:04:06,440
+these things do things,
+and we'll learn all this stuff
+
+83
+00:04:06,440 --> 00:04:10,600
+in time, so the basic building
+blocks of lines of Python.
+
+84
+00:04:10,600 --> 00:04:15,320
+Now, as we take these lines
+of Python and build them up,
+
+85
+00:04:15,320 --> 00:04:18,880
+we end up making paragraphs,
+programming in paragraphs.
+
+86
+00:04:18,880 --> 00:04:21,880
+And so, one of the things
+that it's important is,
+
+87
+00:04:21,880 --> 00:04:24,360
+I showed you how to do
+interactive Pythons,
+
+88
+00:04:24,360 --> 00:04:26,480
+so you just type Python,
+and you type a statement,
+
+89
+00:04:26,480 --> 00:04:28,640
+and a statement, and a statement.
+
+90
+00:04:28,640 --> 00:04:30,960
+Those get really tiring after
+about three or four lines
+
+91
+00:04:30,960 --> 00:04:33,580
+of Python, because you
+start making mistakes,
+
+92
+00:04:33,580 --> 00:04:36,800
+and you have to start over. So,
+the better thing to do is to,
+
+93
+00:04:36,800 --> 00:04:40,060
+as your program gets a little
+larger, to write a script.
+
+94
+00:04:40,060 --> 00:04:42,260
+Put your Python
+instructions in a file,
+
+95
+00:04:42,260 --> 00:04:45,200
+and then tell Python
+to read from the file,
+
+96
+00:04:45,200 --> 00:04:49,460
+and then run the script as
+it's entered in that file.
+
+97
+00:04:49,460 --> 00:04:52,180
+We tend to name
+these files with .py,
+
+98
+00:04:52,180 --> 00:04:54,980
+and I've got a series of
+videos that you can watch
+
+99
+00:04:54,980 --> 00:04:57,220
+to figure out how this all works.
+
+100
+00:04:57,220 --> 00:04:59,760
+Like I said, you can type
+interactively to Python,
+
+101
+00:04:59,760 --> 00:05:02,420
+and it's a great way to
+experiment with Python,
+
+102
+00:05:02,420 --> 00:05:04,960
+just check to see if a statement
+does what you think it does,
+
+103
+00:05:04,960 --> 00:05:08,640
+but script is the way,
+after we are past one or two lines
+
+104
+00:05:08,640 --> 00:05:12,800
+of code, we write it in files,
+and then run it separately.
+
+105
+00:05:12,800 --> 00:05:16,560
+So, there are a couple
+of basic patterns,
+
+106
+00:05:16,560 --> 00:05:19,100
+and it's really important
+to understand each
+
+107
+00:05:19,100 --> 00:05:20,560
+of these patterns, and like I said,
+
+108
+00:05:20,560 --> 00:05:22,760
+we'll teach you these
+patterns separately,
+
+109
+00:05:22,760 --> 00:05:24,580
+and then we'll
+combine them together.
+
+110
+00:05:24,580 --> 00:05:26,040
+And when you combine them
+together is when you say,
+
+111
+00:05:26,040 --> 00:05:27,720
+oh, that's what a program is.
+
+112
+00:05:27,720 --> 00:05:30,660
+So, you have to suspend disbelief.
+
+113
+00:05:30,660 --> 00:05:32,280
+We have a couple of
+different patterns,
+
+114
+00:05:32,280 --> 00:05:35,200
+one is a sequence of steps,
+do this, then do this,
+
+115
+00:05:35,200 --> 00:05:38,120
+then do this, conditional
+is like skipping something,
+
+116
+00:05:38,120 --> 00:05:40,320
+repeated does it over
+and over and over again,
+
+117
+00:05:40,320 --> 00:05:42,560
+computers are really
+good at repeating stuff,
+
+118
+00:05:42,560 --> 00:05:44,700
+much better than people,
+people get tired going over
+
+119
+00:05:44,700 --> 00:05:46,520
+and over doing the same thing.
+
+120
+00:05:46,520 --> 00:05:49,480
+And then we have store and
+repeated steps as well.
+
+121
+00:05:49,480 --> 00:05:51,580
+And so, if we take a look at this,
+
+122
+00:05:51,580 --> 00:05:54,980
+and we take a look
+at a Python program,
+
+123
+00:05:54,980 --> 00:05:56,720
+this is a piece of code,
+this is a little script,
+
+124
+00:05:56,720 --> 00:05:58,560
+if you type this into a code,
+
+125
+00:05:58,560 --> 00:06:01,800
+take this code, Python code,
+into a file and ran it,
+
+126
+00:06:01,800 --> 00:06:03,820
+it starts at the beginning,
+and then it goes
+
+127
+00:06:03,820 --> 00:06:05,600
+to the next line and the
+next line and the next line,
+
+128
+00:06:05,600 --> 00:06:08,660
+and Python executes the
+scripts as you write them.
+
+129
+00:06:08,660 --> 00:06:12,940
+So it says, stick a variable,
+find a place called,
+
+130
+00:06:12,940 --> 00:06:16,720
+in your memory called x,
+stick two into that, okay,
+
+131
+00:06:16,720 --> 00:06:18,400
+then go to the next one,
+print that out,
+
+132
+00:06:18,400 --> 00:06:20,280
+so the program's producing output,
+
+133
+00:06:20,280 --> 00:06:23,240
+now go read x and add two to
+it and stick it back in x,
+
+134
+00:06:23,240 --> 00:06:25,440
+so x is four, then print that.
+
+135
+00:06:25,440 --> 00:06:27,840
+This side over here,
+this is called a flow chart,
+
+136
+00:06:27,840 --> 00:06:29,380
+I'm not gonna make draw flow charts,
+
+137
+00:06:29,380 --> 00:06:31,080
+I'm only gonna draw 'em a few times
+
+138
+00:06:31,080 --> 00:06:32,760
+in ways that I think will help you,
+
+139
+00:06:32,760 --> 00:06:34,600
+but you can think of it as Python,
+
+140
+00:06:34,600 --> 00:06:36,880
+when it finishes something,
+it goes on to the next one,
+
+141
+00:06:36,880 --> 00:06:38,960
+unless you tell it otherwise,
+finishes this,
+
+142
+00:06:38,960 --> 00:06:40,600
+goes on to the next one,
+finishes this,
+
+143
+00:06:40,600 --> 00:06:42,560
+goes on to the next one,
+finishes this,
+
+144
+00:06:42,560 --> 00:06:45,000
+and now the program is all done.
+
+145
+00:06:45,000 --> 00:06:46,640
+And so that's sequential steps,
+
+146
+00:06:46,640 --> 00:06:49,000
+you just type 'em in,
+Python runs it.
+
+147
+00:06:49,000 --> 00:06:52,400
+They're important,
+but sort of uninteresting,
+
+148
+00:06:52,400 --> 00:06:55,380
+'cause you can only get so far,
+
+149
+00:06:55,380 --> 00:06:56,920
+and you can't really
+make them intelligent,
+
+150
+00:06:56,920 --> 00:06:58,800
+'cause it's always
+gonna do the next one.
+
+151
+00:06:58,800 --> 00:07:00,280
+So the next thing we
+do is what are called
+
+152
+00:07:00,280 --> 00:07:02,520
+conditional steps,
+and this is where it
+
+153
+00:07:02,520 --> 00:07:04,620
+starts to get intelligent, I mean,
+
+154
+00:07:04,620 --> 00:07:07,040
+where you are able
+to encode your brain
+
+155
+00:07:07,040 --> 00:07:09,000
+into the computer,
+like, oh, wait a sec,
+
+156
+00:07:09,000 --> 00:07:11,320
+let's only do this step
+if something is true.
+
+157
+00:07:11,320 --> 00:07:14,800
+And the syntax that
+we tend to use here
+
+158
+00:07:14,800 --> 00:07:19,500
+is the reserve word if, if, okay?
+
+159
+00:07:19,500 --> 00:07:23,000
+And so the if is like a
+little fork in the road,
+
+160
+00:07:23,000 --> 00:07:25,060
+you can go one way,
+or you can go another way,
+
+161
+00:07:25,060 --> 00:07:26,680
+and you're asking a question.
+
+162
+00:07:26,680 --> 00:07:28,760
+So inside the if
+statement, right here,
+
+163
+00:07:28,760 --> 00:07:31,460
+there is a question,
+saying is x less than 10?
+
+164
+00:07:31,460 --> 00:07:35,240
+That revolves,
+resolves to a true or false?
+
+165
+00:07:35,240 --> 00:07:36,720
+If it's less than 10, that's true.
+
+166
+00:07:36,720 --> 00:07:38,640
+If it's greater than 10, it's false.
+
+167
+00:07:38,640 --> 00:07:43,000
+And so then what we do is,
+if it's less than 10,
+
+168
+00:07:43,000 --> 00:07:44,520
+we have this indented block of code,
+
+169
+00:07:44,520 --> 00:07:46,040
+there's also this
+colon that tells us
+
+170
+00:07:46,040 --> 00:07:47,880
+we're in the beginning of
+an indented block of code.
+
+171
+00:07:47,880 --> 00:07:49,720
+And so what it basically says is,
+
+172
+00:07:49,720 --> 00:07:52,040
+if this is true, run that code.
+
+173
+00:07:52,040 --> 00:07:53,760
+If it's false, skip that code.
+
+174
+00:07:53,760 --> 00:07:55,560
+So it can either run it or skip it,
+
+175
+00:07:55,560 --> 00:07:59,720
+depending on this question
+that's being asked.
+
+176
+00:07:59,720 --> 00:08:00,800
+Now if you look at this code,
+
+177
+00:08:00,800 --> 00:08:03,760
+it's pretty obvious what's going on.
+
+178
+00:08:03,760 --> 00:08:05,840
+It comes down, x is five.
+
+179
+00:08:05,840 --> 00:08:08,160
+If x is less than 10, that's true.
+
+180
+00:08:08,160 --> 00:08:11,040
+So it runs this code
+and prints out smaller.
+
+181
+00:08:11,040 --> 00:08:14,000
+And then it comes back here,
+it deindents.
+
+182
+00:08:14,000 --> 00:08:15,460
+The next basic sequential,
+
+183
+00:08:15,460 --> 00:08:17,560
+this ends up being kind of a block.
+
+184
+00:08:17,560 --> 00:08:20,760
+If x is greater than 20,
+this turns out to be false,
+
+185
+00:08:20,760 --> 00:08:23,040
+because x is five,
+and so it skips this.
+
+186
+00:08:23,040 --> 00:08:24,640
+So the bigger never comes out,
+
+187
+00:08:24,640 --> 00:08:27,320
+and then it continues on
+and then prints funny.
+
+188
+00:08:27,320 --> 00:08:33,000
+So it comes in, runs this,
+skips this, and then finishes. Okay?
+
+189
+00:08:33,000 --> 00:08:37,880
+So here is the last one we'll
+talk about, the repeated steps.
+
+190
+00:08:37,880 --> 00:08:41,640
+We'll get back to store
+and retrieve later,
+
+191
+00:08:41,640 --> 00:08:45,440
+but for now we're just gonna
+talk about three of the four.
+
+192
+00:08:45,440 --> 00:08:49,320
+This is another program,
+and the key is is that
+
+193
+00:08:49,320 --> 00:08:52,000
+we're gonna use this same
+choice where we're gonna go in,
+
+194
+00:08:52,000 --> 00:08:54,560
+but then we're gonna
+run for a while,
+
+195
+00:08:54,560 --> 00:08:57,240
+and then we'll have an exit
+condition where we get out.
+
+196
+00:08:57,240 --> 00:09:00,920
+So this is repeated over and
+over and over and over again,
+
+197
+00:09:00,920 --> 00:09:04,480
+and this is the essence
+of how we make computers
+
+198
+00:09:04,480 --> 00:09:06,280
+do things that are
+seemingly difficult
+
+199
+00:09:06,280 --> 00:09:09,680
+while they're more naturally
+difficult for people. Okay?
+
+200
+00:09:09,680 --> 00:09:11,880
+And so how do we encode this notion
+
+201
+00:09:11,880 --> 00:09:15,200
+that we wanna do something
+not forever, but for a while?
+
+202
+00:09:15,200 --> 00:09:17,400
+How do we encode that notion?
+
+203
+00:09:17,400 --> 00:09:19,580
+And so we do it in this way.
+
+204
+00:09:19,580 --> 00:09:22,560
+So we have our statement,
+sequentially go to this while.
+
+205
+00:09:22,560 --> 00:09:25,760
+The while is a keyword,
+and it's asking another question
+
+206
+00:09:25,760 --> 00:09:27,040
+that's a true/false question.
+
+207
+00:09:27,040 --> 00:09:28,840
+Is n greater than zero?
+
+208
+00:09:28,840 --> 00:09:32,360
+I read this as as long as n
+remains greater than zero,
+
+209
+00:09:32,360 --> 00:09:34,080
+keep doing this indented block,
+
+210
+00:09:34,080 --> 00:09:36,360
+and you have a colon at the end,
+
+211
+00:09:36,360 --> 00:09:39,040
+and then you have two lines
+of code that's indented,
+
+212
+00:09:39,040 --> 00:09:40,920
+so that tells us what the loop is,
+
+213
+00:09:40,920 --> 00:09:43,080
+and then this is now deindented.
+
+214
+00:09:43,080 --> 00:09:46,600
+And so it comes in,
+and if this is true,
+
+215
+00:09:46,600 --> 00:09:48,920
+if this is true, if this is true,
+
+216
+00:09:48,920 --> 00:09:50,480
+it runs these two lines.
+
+217
+00:09:50,480 --> 00:09:52,800
+It prints out n,
+n is five, and then it says
+
+218
+00:09:52,800 --> 00:09:55,960
+n equals n minus one,
+which makes n be four,
+
+219
+00:09:55,960 --> 00:09:57,720
+and it goes back up, and it goes up
+
+220
+00:09:57,720 --> 00:09:59,400
+and it asks this question again.
+
+221
+00:09:59,400 --> 00:10:01,200
+Is n greater than zero?
+
+222
+00:10:01,200 --> 00:10:04,000
+If it is, continue on,
+and prints four,
+
+223
+00:10:04,000 --> 00:10:05,960
+and then subtracts it,
+and it does that,
+
+224
+00:10:05,960 --> 00:10:09,760
+four, three, two,
+and prints out one,
+
+225
+00:10:09,760 --> 00:10:12,240
+then it comes up,
+and now after this,
+
+226
+00:10:12,240 --> 00:10:15,440
+n is now zero, n is now zero,
+
+227
+00:10:15,440 --> 00:10:17,640
+and n is no longer
+greater than zero,
+
+228
+00:10:17,640 --> 00:10:20,400
+so it takes sort of the exit
+ramp and goes down here.
+
+229
+00:10:20,400 --> 00:10:22,400
+It takes the exit
+ramp and goes to here,
+
+230
+00:10:22,400 --> 00:10:24,360
+and runs the next line.
+
+231
+00:10:24,360 --> 00:10:27,600
+Now, we're gonna
+cover all this again,
+
+232
+00:10:27,600 --> 00:10:30,120
+so I'm just trying to
+give you the big picture.
+
+233
+00:10:30,120 --> 00:10:32,760
+Next couple chapters, we're
+gonna hit all these things again,
+
+234
+00:10:32,760 --> 00:10:34,840
+and we're gonna hit
+them in much more detail
+
+235
+00:10:34,840 --> 00:10:37,380
+with a lot better information.
+
+236
+00:10:37,380 --> 00:10:39,640
+This is now sort of
+like combining these,
+
+237
+00:10:39,640 --> 00:10:44,640
+and again, I don't want you
+to really know this stuff.
+
+238
+00:10:44,640 --> 00:10:47,480
+Just, you will know this
+in a couple of weeks.
+
+239
+00:10:47,480 --> 00:10:49,800
+You will see this program again,
+
+240
+00:10:49,800 --> 00:10:52,760
+but this shows you how
+we combine those patterns
+
+241
+00:10:52,760 --> 00:10:56,580
+of repeated, sequential,
+and conditional together.
+
+242
+00:10:56,580 --> 00:10:59,680
+And so this is a bit
+of sequential code.
+
+243
+00:10:59,680 --> 00:11:02,240
+Comes in here, runs this,
+which happens to ask
+
+244
+00:11:02,240 --> 00:11:04,440
+for a file name,
+then it opens the file.
+
+245
+00:11:04,440 --> 00:11:06,560
+It creates a data structure
+called a dictionary.
+
+246
+00:11:06,560 --> 00:11:07,700
+This is all sequential.
+
+247
+00:11:07,700 --> 00:11:10,000
+Now, the four is
+another form of loops,
+
+248
+00:11:10,000 --> 00:11:11,880
+so this is gonna loop for a while,
+
+249
+00:11:11,880 --> 00:11:13,280
+and then this is, within a loop,
+
+250
+00:11:13,280 --> 00:11:16,000
+we can even have two indents,
+and that's another loop,
+
+251
+00:11:16,000 --> 00:11:19,000
+so these are like repeated,
+and then it goes,
+
+252
+00:11:19,000 --> 00:11:21,040
+it downs down to the
+next sequential bit,
+
+253
+00:11:21,040 --> 00:11:23,860
+then it does this,
+here's another loop, it's gonna run,
+
+254
+00:11:23,860 --> 00:11:25,720
+and then here's a conditional,
+it's gonna run,
+
+255
+00:11:25,720 --> 00:11:28,100
+and then when it's all done,
+we print out the last thing.
+
+256
+00:11:28,100 --> 00:11:31,980
+And this is, of course,
+is the program that does,
+
+257
+00:11:31,980 --> 00:11:36,840
+you know, the,
+it figures out the most common word
+
+258
+00:11:36,840 --> 00:11:38,480
+and prints that most
+common word out.
+
+259
+00:11:38,480 --> 00:11:40,700
+And so this is a Python short story.
+
+260
+00:11:40,700 --> 00:11:44,120
+It reads some data,
+it reads the name of a file,
+
+261
+00:11:44,120 --> 00:11:47,720
+it opens that file, it talks
+about how to make a histogram,
+
+262
+00:11:47,720 --> 00:11:51,380
+and then it looks through
+for the most common word.
+
+263
+00:11:51,380 --> 00:11:54,080
+So don't worry too much about this.
+
+264
+00:11:54,080 --> 00:11:56,220
+Over the next couple weeks,
+we'll fill in the pieces
+
+265
+00:11:56,220 --> 00:11:58,040
+so that you absolutely understand
+
+266
+00:11:58,040 --> 00:12:00,540
+every single line of this code.
+
+267
+00:12:00,540 --> 00:12:04,880
+So, this is a quick
+overview of chapter one.
+
+268
+00:12:04,880 --> 00:12:06,320
+Stick with us.
+
+269
+00:12:06,320 --> 00:12:08,800
+You realize,
+it will be chapter seven
+
+270
+00:12:08,800 --> 00:12:10,680
+before this makes too much sense.
+
+271
+00:12:10,680 --> 00:12:13,760
+You really have to trust
+that you are learning
+
+272
+00:12:13,760 --> 00:12:16,900
+important things,
+and that it all makes sense
+
+273
+00:12:16,900 --> 00:12:18,900
+when we bring it together,
+like in chapter seven
+
+274
+00:12:18,900 --> 00:12:20,160
+in a few weeks.
+
+275
+00:12:20,160 --> 00:12:24,660
+(light piano music)

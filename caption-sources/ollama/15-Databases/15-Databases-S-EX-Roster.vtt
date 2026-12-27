@@ -1,0 +1,797 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.920
+Hello and welcome to our code
+walkthrough on the Roster Code.
+
+00:00:11.920 --> 00:00:16.240
+So the learning objective of this
+is to do a many-to-many table.
+
+00:00:16.240 --> 00:00:19.810
+And so the idea is that we're going
+to, just like we talked about in
+
+00:00:19.810 --> 00:00:20.920
+lecture, we're going
+
+00:00:20.920 --> 00:00:23.840
+to have a set of users, we're going
+to have a set of courses, and then
+
+00:00:23.840 --> 00:00:24.560
+we're going to
+
+00:00:24.560 --> 00:00:30.170
+have a connector table or a many-to-many
+table that basically has two
+
+00:00:30.170 --> 00:00:31.640
+foreign keys.
+
+00:00:31.640 --> 00:00:37.340
+So we are going to use the integer
+not null primary key autoincrement
+
+00:00:37.340 --> 00:00:38.800
+unique as the way
+
+00:00:38.800 --> 00:00:44.330
+to get autoassignment of the primary
+keys in the user table and the
+
+00:00:44.330 --> 00:00:45.840
+course table.
+
+00:00:45.840 --> 00:00:49.040
+And then we're going to say that the
+name, which is like a logical key,
+
+00:00:49.040 --> 00:00:52.520
+and then the course title,
+we're going to mark those as unique.
+
+00:00:52.520 --> 00:00:55.240
+And we're going to take
+advantage of that in a moment.
+
+00:00:55.240 --> 00:00:57.320
+So you'll see how we
+take advantage of that.
+
+00:00:57.320 --> 00:01:02.060
+So what unique means is if you try
+to insert the same string into this
+
+00:01:02.060 --> 00:01:03.600
+column, you know,
+
+00:01:03.600 --> 00:01:07.200
+like a chuck twice, then it's going
+to fail the second time because it's
+
+00:01:07.200 --> 00:01:10.440
+going to refuse to
+create a new record.
+
+00:01:10.440 --> 00:01:12.800
+And so if we just kind of like
+take a look, we're going to get our
+
+00:01:12.800 --> 00:01:18.480
+roster data from this sample JSON,
+which is just an array of arrays.
+
+00:01:18.480 --> 00:01:22.100
+And this is the person's name, the
+class that they're in, and whether
+
+00:01:22.100 --> 00:01:23.160
+they are a teacher
+
+00:01:23.160 --> 00:01:24.960
+or a student.
+
+00:01:24.960 --> 00:01:26.400
+And so we're going to read that.
+
+00:01:26.400 --> 00:01:29.500
+So we need the JSON library
+and the SQLite library.
+
+00:01:29.500 --> 00:01:32.880
+We make a database connection,
+and we get a cursor.
+
+00:01:32.880 --> 00:01:36.560
+The cursor is kind of
+more like the file handle.
+
+00:01:36.560 --> 00:01:39.930
+You send SQL commands to the cursor,
+and then you read the cursor to
+
+00:01:39.930 --> 00:01:41.040
+get the data back.
+
+00:01:41.040 --> 00:01:44.620
+The connection can create more than
+one cursor, so you can have more
+
+00:01:44.620 --> 00:01:46.120
+than one set of commands.
+
+00:01:46.120 --> 00:01:52.160
+But the cursor is generally like the
+file handle to the database server.
+
+00:01:52.160 --> 00:01:55.190
+And we are going to execute a big
+script, and you'll notice this is a
+
+00:01:55.190 --> 00:01:59.220
+triple-quoted string that
+goes all the way down to here.
+
+00:01:59.220 --> 00:02:02.120
+And so this, some people would just
+give this to a unit text file and
+
+00:02:02.120 --> 00:02:03.120
+have you cut and paste
+
+00:02:03.120 --> 00:02:07.880
+this and then go run that in your
+SQLite browser to create them.
+
+00:02:07.880 --> 00:02:12.390
+But that's okay because what we're
+going to do is we're going to set
+
+00:02:12.390 --> 00:02:13.240
+this up.
+
+00:02:13.240 --> 00:02:18.210
+It will either reconnect to existing
+file name rosterdb.sqlite, and if
+
+00:02:18.210 --> 00:02:22.200
+I look where I'm at, I do an ls,
+we find that that file is not there.
+
+00:02:22.200 --> 00:02:24.320
+So the first time I run it,
+it's going to create it.
+
+00:02:24.320 --> 00:02:27.320
+But I want this to start fresh every
+time, so I'm going to wipe out the
+
+00:02:27.320 --> 00:02:29.360
+tables if they exist.
+
+00:02:29.360 --> 00:02:31.930
+That way you can run it over and over
+and over again in case you make a
+
+00:02:31.930 --> 00:02:32.640
+mistake here.
+
+00:02:32.640 --> 00:02:37.180
+Now I don't have a mistake, or hopefully
+I don't have a mistake on this.
+
+00:02:37.180 --> 00:02:41.380
+So we're going to drop three tables,
+and we're going to create three
+
+00:02:41.380 --> 00:02:42.120
+tables.
+
+00:02:42.120 --> 00:02:48.520
+And here we're going to create the
+table that has two foreign keys,
+
+00:02:48.520 --> 00:02:49.600
+user_id, course_id,
+
+00:02:49.600 --> 00:02:53.320
+that are sort of going
+outwards from the member table.
+
+00:02:53.320 --> 00:02:55.480
+And then we're going to model a
+little bit of the data at the role.
+
+00:02:55.480 --> 00:03:01.240
+And I guess this, and again,
+this is straight from the lecture.
+
+00:03:01.240 --> 00:03:05.540
+And the primary key is actually a
+composite primary key because we're
+
+00:03:05.540 --> 00:03:06.760
+going to look up,
+
+00:03:06.760 --> 00:03:09.770
+and it's going to force this to
+be the combination of user_id and
+
+00:03:09.770 --> 00:03:11.140
+course_id to be unique.
+
+00:03:11.140 --> 00:03:14.460
+But there can be many user_ids
+and many course_ids, but only one
+
+00:03:14.460 --> 00:03:16.720
+particular combination of a value
+
+00:03:16.720 --> 00:03:18.760
+for user_id and course_id.
+
+00:03:18.760 --> 00:03:20.720
+So that's what we're
+basically saying.
+
+00:03:20.720 --> 00:03:24.000
+You can be a member of a course,
+but you can only do that once.
+
+00:03:24.000 --> 00:03:27.660
+You can't be like a member of
+the course a bunch of times.
+
+00:03:27.660 --> 00:03:33.280
+So we're going to, oh, that should be roster_data_sample.
+
+00:03:33.280 --> 00:03:40.900
+That's okay to fix a bug, save that, roster_data_sample.
+
+00:03:40.900 --> 00:03:42.120
+And so that's just this file.
+
+00:03:42.120 --> 00:03:46.020
+And it's really just an array, and
+then each row is an array, and it's
+
+00:03:46.020 --> 00:03:49.240
+a way for us to get
+this roster data in.
+
+00:03:49.240 --> 00:03:53.640
+And so once we do loadS on JSON,
+we're parsing it, and then this is
+
+00:03:53.640 --> 00:03:55.040
+going to be an array
+
+00:03:55.040 --> 00:03:56.560
+of arrays.
+
+00:03:56.560 --> 00:04:02.820
+And so for entry in JSON data,
+so entry is going to be one of these
+
+00:04:02.820 --> 00:04:06.980
+things. So entry itself is a row.
+
+00:04:06.980 --> 00:04:12.883
+So an entry sub 0 is the name,
+and entry sub 1 is the title, name,
+
+00:04:12.883 --> 00:04:13.420
+that's
+
+00:04:13.420 --> 00:04:14.280
+the sub 0, and
+
+00:04:14.280 --> 00:04:20.240
+that's the sub 1 of the particular
+entry that we're looking at.
+
+00:04:20.240 --> 00:04:23.040
+And we're going to print it
+out just for yucks as a tuple.
+
+00:04:23.040 --> 00:04:25.240
+So we make, that's what
+the two parentheses are.
+
+00:04:25.240 --> 00:04:28.480
+This inner thing is a two tuple.
+
+00:04:28.480 --> 00:04:32.500
+And we're then going to take the
+person, and we're going to do an
+
+00:04:32.500 --> 00:04:35.040
+insert, and this is new,
+
+00:04:35.040 --> 00:04:36.280
+or ignore.
+
+00:04:36.280 --> 00:04:40.680
+So what the or ignore means is if
+this insert would cause an error,
+
+00:04:40.680 --> 00:04:42.360
+please don't blow up.
+
+00:04:42.360 --> 00:04:44.640
+Don't just ignore that
+I tried to insert it.
+
+00:04:44.640 --> 00:04:47.880
+And so this is our trick,
+and it's a beautiful trick.
+
+00:04:47.880 --> 00:04:52.000
+It's like a gorgeously
+beautiful trick here.
+
+00:04:52.000 --> 00:04:56.240
+If we insert the name Chuck twice,
+or ignore will just mean that
+
+00:04:56.240 --> 00:04:58.200
+nothing happens, meaning
+
+00:04:58.200 --> 00:05:00.140
+it's already there, okay?
+
+00:05:00.140 --> 00:05:03.130
+So if it's already there, if it's
+not there, it'll put it in, and the
+
+00:05:03.130 --> 00:05:04.280
+unique will guarantee
+
+00:05:04.280 --> 00:05:05.800
+that it only goes in once.
+
+00:05:05.800 --> 00:05:10.340
+So we just, in effect, always attempt
+to insert it, and if it's been
+
+00:05:10.340 --> 00:05:11.520
+there once, then it's
+
+00:05:11.520 --> 00:05:12.520
+all set.
+
+00:05:12.520 --> 00:05:15.800
+And so this insert or ignore
+is a super powerful mechanism.
+
+00:05:15.800 --> 00:05:18.000
+I use it all the time.
+
+00:05:18.000 --> 00:05:22.170
+And we have a placeholder in the
+form of a question mark, and then we
+
+00:05:22.170 --> 00:05:23.240
+have, so one of
+
+00:05:23.240 --> 00:05:25.480
+these days we'll have two
+things that we're asking for.
+
+00:05:25.480 --> 00:05:26.640
+As a matter of fact, here it is.
+
+00:05:26.640 --> 00:05:28.200
+There's a tuple down here.
+
+00:05:28.200 --> 00:05:31.730
+But this is kind of a tuple with one
+item in it, name, and that name is
+
+00:05:31.730 --> 00:05:32.560
+then going to
+
+00:05:32.560 --> 00:05:38.520
+substitute in for there without,
+while avoiding SQL injection.
+
+00:05:38.520 --> 00:05:39.520
+So this runs.
+
+00:05:39.520 --> 00:05:43.500
+It may or may not insert a new
+record, but if the Chuck, or whomever
+
+00:05:43.500 --> 00:05:44.520
+the name is, is
+
+00:05:44.520 --> 00:05:46.700
+not there, it will
+give us a new record.
+
+00:05:46.700 --> 00:05:49.200
+And then we are going
+to get back the ID.
+
+00:05:49.200 --> 00:05:52.640
+And so this is the logical key, and
+this is the primary key, and that
+
+00:05:52.640 --> 00:05:53.680
+primary key is gonna
+
+00:05:53.680 --> 00:05:59.560
+be auto-constructed for us,
+and so we need to know what it is.
+
+00:05:59.560 --> 00:06:03.540
+So we say select ID from user where
+name equals, and then that same
+
+00:06:03.540 --> 00:06:06.500
+name. So that's Chuck,
+and so that gives us one.
+
+00:06:06.500 --> 00:06:09.930
+And then what we do is we're gonna
+fetch one record from the cursor,
+
+00:06:09.930 --> 00:06:11.040
+cuz that's a select
+
+00:06:11.040 --> 00:06:12.600
+and it gives us back a cursor.
+
+00:06:12.600 --> 00:06:15.200
+There's only hopefully one record
+there, because it's unique.
+
+00:06:15.200 --> 00:06:18.640
+I could put a limit one in there,
+but that'd be kind of redundant,
+
+00:06:18.640 --> 00:06:19.760
+because the name is
+
+00:06:19.760 --> 00:06:21.160
+a unique key.
+
+00:06:21.160 --> 00:06:24.480
+And then the sub-zero just means if
+there were more than one thing that
+
+00:06:24.480 --> 00:06:25.480
+I was selecting,
+
+00:06:25.480 --> 00:06:28.820
+which we'll see in a bit, the
+sub-zero is just the first thing.
+
+00:06:28.820 --> 00:06:34.440
+And so this is gonna give us the
+integer, user ID, that was assigned,
+
+00:06:34.440 --> 00:06:35.240
+or if we're coming
+
+00:06:35.240 --> 00:06:39.640
+through later for Chuck, you know,
+Chuck later, Charlie later, that
+
+00:06:39.640 --> 00:06:41.080
+will be the old one.
+
+00:06:41.080 --> 00:06:43.960
+So this is inserted
+if it doesn't exist.
+
+00:06:43.960 --> 00:06:48.800
+And this is get the newly created
+ID field or the original ID field.
+
+00:06:48.800 --> 00:06:53.690
+And so part of this works by having
+both a logical key and a primary
+
+00:06:53.690 --> 00:06:54.320
+key.
+
+00:06:54.320 --> 00:06:58.078
+The primary key is auto-generated,
+but the name is a logical key and
+
+00:06:58.078 --> 00:06:58.300
+it's
+
+00:06:58.300 --> 00:07:02.160
+unique. And so that's our trick
+to get that assigned thing.
+
+00:07:02.160 --> 00:07:07.390
+Before, we just looked at it in the
+user interface of SQLite browser
+
+00:07:07.390 --> 00:07:08.640
+and wrote it down.
+
+00:07:08.640 --> 00:07:11.650
+But this is how we do it in code,
+so we need to know what that key is,
+
+00:07:11.650 --> 00:07:13.520
+whether it was new or not.
+
+00:07:13.520 --> 00:07:16.270
+And then we do the exact same
+pattern for the course, except we're
+
+00:07:16.270 --> 00:07:24.200
+inserting the course title,
+so that's no big deal.
+
+00:07:24.200 --> 00:07:27.780
+And so we're gonna get the user ID,
+course ID, and then what we're
+
+00:07:27.780 --> 00:07:30.760
+going to do is we're going
+to insert or replace.
+
+00:07:30.760 --> 00:07:35.850
+So this is, basically if they're,
+remember that this user ID, course ID
+
+00:07:35.850 --> 00:07:37.040
+combination is
+
+00:07:37.040 --> 00:07:40.780
+the primary key for
+this member table.
+
+00:07:40.780 --> 00:07:46.020
+If there is a duplicate, if this
+combination is already there, this
+
+00:07:46.020 --> 00:07:47.720
+becomes effectively
+
+00:07:47.720 --> 00:07:49.600
+an update statement.
+
+00:07:49.600 --> 00:07:51.120
+And we have these two number values.
+
+00:07:51.120 --> 00:07:54.640
+Now what's missing here
+is the role is not there.
+
+00:07:54.640 --> 00:08:00.520
+And so user ID, course ID, this is
+the SQL bit, and now we have a tuple
+
+00:08:00.520 --> 00:08:04.920
+with two items in it, and that's
+because we have two question marks.
+
+00:08:04.920 --> 00:08:05.920
+And then we commit it.
+
+00:08:05.920 --> 00:08:09.390
+And as I mentioned before, sometimes
+you wanna commit every time
+
+00:08:09.390 --> 00:08:10.080
+through.
+
+00:08:10.080 --> 00:08:14.278
+The commit is, it turns out that
+these things are less costly, but
+
+00:08:14.278 --> 00:08:14.660
+that's
+
+00:08:14.660 --> 00:08:15.260
+because it's not
+
+00:08:15.260 --> 00:08:18.620
+always writing all the way to disk,
+whereas when you enter the commit,
+
+00:08:18.620 --> 00:08:19.400
+it's going to go
+
+00:08:19.400 --> 00:08:22.810
+and write everything to disk, pause
+until it's complete, and then your
+
+00:08:22.810 --> 00:08:24.520
+program doesn't continue.
+
+00:08:24.520 --> 00:08:29.840
+So sometimes we don't run this
+every single time through, okay?
+
+00:08:29.840 --> 00:08:31.200
+So let's just go ahead and run this.
+
+00:08:31.200 --> 00:08:34.620
+The only thing we're gonna see is
+the output of the name and the title
+
+00:08:34.620 --> 00:08:35.720
+as it's running.
+
+00:08:35.720 --> 00:08:44.760
+So if I do python3 roster.py, hopefully I can hit enter.
+
+00:08:44.760 --> 00:08:49.060
+So you'll notice, by the way, that
+this SQLite now exists, right, and
+
+00:08:49.060 --> 00:08:50.480
+it has no data in it.
+
+00:08:50.480 --> 00:08:54.880
+So let me see if I can open
+this database and see it.
+
+00:08:54.880 --> 00:08:59.670
+So you see that there's no data, so
+where the code, we've run this code
+
+00:08:59.670 --> 00:09:01.640
+in effect up to this point.
+
+00:09:01.640 --> 00:09:04.930
+So we've done all the create tables
+and all that stuff, and so the
+
+00:09:04.930 --> 00:09:06.480
+create tables are there.
+
+00:09:06.480 --> 00:09:10.460
+So all this data is here, it did it,
+we haven't started putting any
+
+00:09:10.460 --> 00:09:11.600
+data into it yet, cuz
+
+00:09:11.600 --> 00:09:16.480
+if we look at browse data, we're
+not finding anything in here, okay?
+
+00:09:16.480 --> 00:09:18.400
+There's no data to browse.
+
+00:09:18.400 --> 00:09:23.170
+Now, hopefully, we won't have locked
+ourselves cuz we are sitting right
+
+00:09:23.170 --> 00:09:23.800
+here.
+
+00:09:23.800 --> 00:09:27.120
+And when I hit enter over here, then
+it's gonna go, and it's just gonna
+
+00:09:27.120 --> 00:09:27.920
+run really fast.
+
+00:09:27.920 --> 00:09:32.280
+So I'll hit enter, it'll read it,
+and so it inserted all of those
+
+00:09:32.280 --> 00:09:33.520
+things, and now it's
+
+00:09:33.520 --> 00:09:34.520
+been changed.
+
+00:09:34.520 --> 00:09:39.360
+And if I hit refresh over here, we
+will see in the user, it just sort
+
+00:09:39.360 --> 00:09:41.240
+of assigned user IDs, right?
+
+00:09:41.240 --> 00:09:43.080
+The column's auto-assigned.
+
+00:09:43.080 --> 00:09:47.160
+We will find in the course that
+those courses are all auto-assigned.
+
+00:09:47.160 --> 00:09:51.200
+That's the courses, and there's no
+duplicates because this is unique,
+
+00:09:51.200 --> 00:09:54.160
+right? And so these are
+the newly created things.
+
+00:09:54.160 --> 00:09:59.740
+But then membership is user ID,
+course ID, and so again, the primary
+
+00:09:59.740 --> 00:10:00.760
+key, as it were,
+
+00:10:00.760 --> 00:10:04.070
+the unique constraint slash primary
+key is the combination of these
+
+00:10:04.070 --> 00:10:05.080
+things, and I haven't
+
+00:10:05.080 --> 00:10:06.480
+put anything in role.
+
+00:10:06.480 --> 00:10:10.180
+And so if you scroll through these,
+you see all of the users who are
+
+00:10:10.180 --> 00:10:12.000
+members of the courses
+
+00:10:12.000 --> 00:10:15.280
+that they're part of, okay?
+
+00:10:15.280 --> 00:10:21.800
+So there you go, and I'll leave it
+up to you to come up with a join.
+
+00:10:21.800 --> 00:10:25.560
+I'll leave it up to you to figure
+out how to put the role in, but I
+
+00:10:25.560 --> 00:10:26.880
+just wanted to kind
+
+00:10:26.880 --> 00:10:31.400
+of give you a bit of a walkthrough
+of this code base, and in particular,
+
+00:10:31.400 --> 00:10:32.320
+the tricks of
+
+00:10:32.320 --> 00:10:35.860
+the uniqueness keys, the
+auto-increment keys, the logical key
+
+00:10:35.860 --> 00:10:37.420
+uniqueness, and then this
+
+00:10:37.420 --> 00:10:42.260
+kind of composite primary key, and
+then the trick of insert or ignore,
+
+00:10:42.260 --> 00:10:43.560
+and then the quick
+
+00:10:43.560 --> 00:10:48.640
+select that comes right afterwards
+to get the newly generated ID, or to
+
+00:10:48.640 --> 00:10:49.480
+get the old
+
+00:10:49.480 --> 00:10:53.880
+ID, you can insert or ignore, and
+then insert or replace, which is a
+
+00:10:53.880 --> 00:10:55.560
+combination of an insert
+
+00:10:55.560 --> 00:10:56.880
+and an update.
+
+00:10:56.880 --> 00:11:02.460
+So I hope you found this example
+useful, and can apply it, and
+
+00:11:02.460 --> 00:11:04.880
+basically create many to
+
+00:11:04.880 --> 00:11:18.880
+many tables.

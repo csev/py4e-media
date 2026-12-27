@@ -1,0 +1,194 @@
+so now we're going to move from merely matching to matching and
+extracting so
+we're going to say hey I would like to not only have you take this
+template
+this little pattern the string pattern regular expression pattern run
+it across
+the line I want you to give me all the ones that match and I want a
+list of
+those and that's what we're going to use the find all so search gives a
+true
+false find all gives a list of all the strings that match so if there's
+four of
+them you'll get four things in the list if there's nothing that matches
+you'll
+get an empty list so let's take a look at what we got going here so
+instead of
+calling search we call find all we still pass in the string that we're
+looking
+through and then we have our little template pattern and this is a new
+bit of regular expression any little bracket operation square bracket is
+one character
+that's just a character but then there in between here is a set of
+allowed
+characters so zero dash nine means eight single digit zero one two
+three four
+five six seven eight or nine but that's really one character and then
+we have so
+that's one character and then when the plus applies to that which means
+if we
+look at this whole thing this whole thing says one or more digits that's
+the
+code we write in a regular expression that says one or more digits and
+we're
+just going to use that in our regular expression by itself so we're
+going to
+look for any string that's one or more digits and pull it out and give
+it back
+to me so we look it's going to look so that's my little template stamp
+stamp
+stamp stamp oh got it stamp stamp stamp stamp stamp stamp stamp stamp
+stamp
+got it stamp stamp stamp stamp stamp got it so what we get back after
+we ask find
+all to find all of the one or more digit strings is two nine and forty
+two so it
+actually parsed it it split it it found all these things and said I
+found them
+all for you and here they are two nineteen and forty two so it's a list
+of
+three strings because that's how many you found now I might have found
+none and we've got an empty list at that point but it found some okay so
+just as
+an example you know we did this thing we get two nineteen and forty two
+but if I
+said this that basically is an uppercase vowel a e i o or u so that's
+one letter
+and that's one or more so it's saying you know something like a a would
+match
+e I would match o o would match but if you look now it's saying okay
+that's I'm
+looking for one or more minimum one or more uppercase a e i o u is a
+set of
+characters one or more uppercase letters and so it's like look do you
+find hope
+there's an uppercase but it's an M no no no no uppercase no uppercase no
+uppercase no uppercase found nothing did not find anything and so it
+gives us
+back an empty list and so it's like find all the things that match this
+and the
+answer is none matched here's your list of nothing okay and so that's
+and so you
+have to check that's how you have to check even if you got something
+because
+it's not going to return you false it returns you a list with no items
+in it
+now the way it works like I said it sort of is taking this template and
+stamping
+it across the line scampering across the characters now there might
+there's a
+behavior that might not be intuitive you at the intuitive you at the
+very
+beginning but the notion of what we call greedy matching and that is
+when it can
+match more than one possible string overlapping string it chooses the
+largest overlap of the overlapping strings and so the easiest way to
+show
+this with an example and we're saying I want something that starts with
+an F
+with one or more characters and ends with a colon so that that's there
+that's
+my little stamp that's my template so starts with an F good that's good
+one or
+more characters da da da da have a colon that's so that could be from
+colon that
+would match but look I've got another colon here and this is just
+continuing
+on with one or more characters and this so the question is do we get
+this or do
+we get this part right and the answer is with greedy matching is we get
+the larger of the two okay and so what you get back is somewhat
+counterintuitive you get the whole thing is the match from colon using
+the we
+could have got from colon but the reason it picks this is this one's
+longer so
+anytime it has a choice it picks the longer one and that's what greedy
+is meaning it probably better described as larger or tending toward the
+longest string or something like that so you can of course suppress this
+behavior like
+everything in programming regular expressions you simply add another
+character and so now it's going to say I would like to start with
+letter F as any
+character one or more times and then this question mark this is still
+one you
+know one little thing non-greedy okay and so that's just says do that
+do it
+not greedy which just means that it prefers the shorter of the strings
+and
+so now it could still match this string or this string but because it's
+been told to not be greedy it chooses this string instead and that's the
+string that
+we get and so that's the not greedy and you just had the question mark
+after the
+asterisk so it's usually an asterisk question mark or a plus question
+mark
+though that's a two thing that's zero more characters non-greedy and
+that's
+one or more characters non-greedy actually most of the time the it seems
+to me that the non-greedy would be the more reasonable default but
+that's
+not
+how it is a greedy is the default and non-greedy is optional now we can
+play
+some more with this stuff okay and so let's take a look at this little
+example
+where we have a non-blank characters backslash capital S one or more of
+those
+non-blank characters followed by an at sign and then again one or more
+non-blank characters so this is looking for strings that have an at
+sign with
+non-blank characters on both sides this is an example of where it sort
+of comes
+to this at and it goes this way and it does it in a greedy manner if
+you told
+it to not be greedy it would give you this these three characters but
+we're
+telling it to go greedy so it goes all the way to here and stops at
+this blank
+and then stops at this blank and so that's a nice little thing find the
+at signs go to the the first blank blank and pull that stuff out and so
+that with
+one little match you pulled this thing out now of course we've done
+that before
+other with other techniques so that's just another way to pull stuff
+out now
+if we we get this whole thing but what if that's not exactly what we
+wanted we
+can tell we can we can give it a matching string that's different than
+the extracting string by adding parentheses and so here's another
+example where we basically say this is our string we want to match from
+at the
+beginning followed by a space followed by ignore the parentheses for
+the minute
+one or more non-blank characters followed by an at sign fun or followed
+by one or more non-blank characters so this is also going to if there's
+no from
+it's not going to be looking for that right so it's it demands the from
+is here so it matches that and the space is demanded as well and then it
+says oh
+non-blank characters great I got an at sign great non-blank characters
+oops
+stop there and so this is what's going to match now the key is that we
+don't
+actually want that back in our extraction what we really want back in
+our extraction is this part right here so what we do is we put
+parentheses in
+parentheses don't our code their their code in the regular expression
+world
+parentheses say start your extraction and end your extraction and so
+when you
+do this with a parentheses when you when you do it you know without a
+parentheses you get you get the whole from right without a parentheses
+oh wait
+no okay that that doesn't have the from in it so but if you do that
+with the
+parentheses that you match the from but you only get the this bit to
+come out as
+well so you can add this to make the matching part more precise but
+without
+changing what you get returned and you specify what you want to get
+returned
+with the parentheses so next I want to show you just a couple of
+different ways
+to use these newfound skills
+you

@@ -1,0 +1,1344 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.640
+Hello, and welcome to
+our chapter on databases.
+
+00:00:03.640 --> 00:00:05.840
+We're gonna learn a
+lot in this chapter.
+
+00:00:05.840 --> 00:00:08.280
+Learn a whole new
+programming language, SQL,
+
+00:00:08.280 --> 00:00:09.600
+and learn how to use that.
+
+00:00:09.600 --> 00:00:12.200
+So you're gonna need a
+new piece of software
+
+00:00:12.200 --> 00:00:15.680
+to run all of the
+exercises that I'm gonna do
+
+00:00:15.680 --> 00:00:17.040
+called SQLite Browser.
+
+00:00:17.040 --> 00:00:19.200
+We're using a database
+called SQLite.
+
+00:00:19.200 --> 00:00:20.440
+Go ahead and download this.
+
+00:00:20.440 --> 00:00:22.760
+You might have to pause
+and come back if you like.
+
+00:00:22.760 --> 00:00:27.120
+Go to SQLiteBrowser.org and
+download it and install it.
+
+00:00:27.120 --> 00:00:30.280
+While you're doing that, we'll talk
+a little bit about the history.
+
+00:00:30.280 --> 00:00:34.040
+So in the old days, 1960s, 1970s,
+
+00:00:34.040 --> 00:00:37.240
+I started doing computing in 1975,
+
+00:00:37.240 --> 00:00:40.800
+we didn't have a lot of storage.
+
+00:00:40.800 --> 00:00:43.560
+I mean, this is 16
+gigabytes right here,
+
+00:00:43.560 --> 00:00:46.200
+and we didn't even have megabytes.
+
+00:00:46.200 --> 00:00:49.400
+I mean, the computer I had
+had a few megabytes of stuff.
+
+00:00:49.400 --> 00:00:52.480
+So we didn't have a
+lot of disk drives,
+
+00:00:52.480 --> 00:00:55.840
+and so permanent storage
+was often sequential.
+
+00:00:55.840 --> 00:00:58.720
+And these tapes,
+these tape drives that we had,
+
+00:00:58.720 --> 00:01:01.640
+tapes and tape drives were
+the scalable part of storage
+
+00:01:01.640 --> 00:01:03.840
+'cause you could just make more
+tapes and you could rack them up.
+
+00:01:03.840 --> 00:01:06.640
+And so that was our way
+of greatly increasing
+
+00:01:06.640 --> 00:01:07.600
+the storage of the computer.
+
+00:01:07.600 --> 00:01:10.480
+The problem they had was
+is they were sequential.
+
+00:01:10.480 --> 00:01:13.520
+You read it, it advances, read it,
+it advance, read and advance.
+
+00:01:13.520 --> 00:01:15.880
+Now, interestingly,
+we've been writing programs
+
+00:01:15.880 --> 00:01:17.920
+that do this,
+that everything we've written so far
+
+00:01:17.920 --> 00:01:19.680
+pretty much reads the whole file,
+
+00:01:19.680 --> 00:01:22.160
+reads the whole webpage,
+reads this, everything we read it.
+
+00:01:22.160 --> 00:01:24.360
+We read either a loop
+or read the whole thing.
+
+00:01:24.360 --> 00:01:26.000
+And that's 'cause we
+have plenty of memory.
+
+00:01:26.000 --> 00:01:29.000
+But we're still
+reading sequentially.
+
+00:01:29.000 --> 00:01:31.920
+And so the way you would do this
+
+00:01:31.920 --> 00:01:34.600
+when you didn't have
+enough spinning storage
+
+00:01:34.600 --> 00:01:36.920
+or online storage is
+you'd use offline storage,
+
+00:01:36.920 --> 00:01:38.960
+but the trick would be
+that you would sort it.
+
+00:01:38.960 --> 00:01:40.320
+So let's imagine that you're a bank
+
+00:01:40.320 --> 00:01:42.200
+and you have a bunch of accounts,
+
+00:01:42.200 --> 00:01:44.480
+only a few of which
+are active on any day,
+
+00:01:44.480 --> 00:01:48.280
+and you have a tape that
+has in account number order
+
+00:01:48.280 --> 00:01:52.400
+from low to high the prior balance,
+last night's balance
+
+00:01:52.400 --> 00:01:54.280
+of every one of your bank accounts,
+
+00:01:54.280 --> 00:01:56.560
+and then you do all the transactions
+
+00:01:56.560 --> 00:01:59.680
+and you record how much
+money was taken in or out
+
+00:01:59.680 --> 00:02:02.200
+for each account number, and
+then you sort those transactions.
+
+00:02:02.200 --> 00:02:03.960
+And then what you do is what we call
+
+00:02:03.960 --> 00:02:05.560
+the sequential master update.
+
+00:02:05.560 --> 00:02:07.600
+And that is you
+would write a program
+
+00:02:07.600 --> 00:02:11.000
+that would read the first
+transaction and hold onto it.
+
+00:02:11.000 --> 00:02:13.680
+Say, okay, this is count 45.
+
+00:02:13.680 --> 00:02:15.560
+Then it would read the
+first count, like one,
+
+00:02:15.560 --> 00:02:17.600
+and it would copy one,
+and then it'd read two,
+
+00:02:17.600 --> 00:02:21.120
+and read like seven, eight, 42, 43.
+
+00:02:21.120 --> 00:02:24.320
+Then it would read like 44,
+and then it would read 45,
+
+00:02:24.320 --> 00:02:28.000
+but now it would change
+that and write the new 45,
+
+00:02:28.000 --> 00:02:30.440
+and read the next thing,
+and so this might be 60.
+
+00:02:30.440 --> 00:02:33.480
+And it would read a bunch of
+stuff and copy a bunch of stuff,
+
+00:02:33.480 --> 00:02:34.760
+and then it would finally get to 60,
+
+00:02:34.760 --> 00:02:37.000
+and it would merge the add,
+the subtract,
+
+00:02:37.000 --> 00:02:39.480
+and so the old
+balance ended up here,
+
+00:02:39.480 --> 00:02:40.680
+and the new balance did here,
+
+00:02:40.680 --> 00:02:43.200
+and you had to only make
+one pass through the data,
+
+00:02:43.200 --> 00:02:45.160
+so it was super efficient.
+
+00:02:45.160 --> 00:02:47.480
+So we had all these
+mechanisms to sort.
+
+00:02:47.480 --> 00:02:49.800
+We used to do punch
+cards and have sorters
+
+00:02:49.800 --> 00:02:51.240
+and all these things,
+and then these things
+
+00:02:51.240 --> 00:02:53.200
+would run for hours.
+
+00:02:53.200 --> 00:02:57.560
+And if you watch old TV shows,
+these tapes are spinning,
+
+00:02:57.560 --> 00:02:59.320
+and these things are
+running back and forth,
+
+00:02:59.320 --> 00:03:02.360
+these are simply reading
+and writing tapes,
+
+00:03:02.360 --> 00:03:04.680
+and that's how we did a
+lot of data processing,
+
+00:03:04.680 --> 00:03:08.440
+because we could store
+far more on a tape drive
+
+00:03:08.440 --> 00:03:12.160
+than we could on a disk,
+and with racks of tape drives,
+
+00:03:12.160 --> 00:03:15.000
+we could scale the storage
+that our computers had.
+
+00:03:15.000 --> 00:03:17.480
+And so that's the way
+we did data processing,
+
+00:03:17.480 --> 00:03:20.200
+but it meant that
+the only way you knew
+
+00:03:20.200 --> 00:03:22.560
+what the old balance was
+was it was the balance
+
+00:03:22.560 --> 00:03:24.760
+as of this morning
+before your bank started,
+
+00:03:24.760 --> 00:03:26.480
+you don't know what the
+balance was for the day,
+
+00:03:26.480 --> 00:03:28.760
+and that led to things
+like you can never
+
+00:03:28.760 --> 00:03:33.720
+withdraw more than $100 a
+day or something like that,
+
+00:03:33.720 --> 00:03:35.960
+because you don't know
+what the old balance was,
+
+00:03:35.960 --> 00:03:37.960
+or you might go withdraw $100
+
+00:03:37.960 --> 00:03:39.200
+at a couple of different branches,
+
+00:03:39.200 --> 00:03:43.760
+and so they weren't able to
+look your stuff up right away.
+
+00:03:43.760 --> 00:03:47.800
+Now, it didn't take long until
+the disk drives got better
+
+00:03:47.800 --> 00:03:50.040
+and better and better,
+and you could store
+
+00:03:50.040 --> 00:03:52.800
+the entire accounts,
+all the accounts
+
+00:03:52.800 --> 00:03:55.000
+and their current
+balances on computers,
+
+00:03:55.000 --> 00:03:58.240
+and then the problem
+becomes is what happens
+
+00:03:58.240 --> 00:03:59.640
+if sort of in the
+middle of the afternoon,
+
+00:03:59.640 --> 00:04:00.760
+you want to update a balance?
+
+00:04:00.760 --> 00:04:03.080
+Well, do you want to
+read all your data
+
+00:04:03.080 --> 00:04:04.440
+and then write a brand new one,
+
+00:04:04.440 --> 00:04:07.040
+and let's say that
+takes like 10 minutes,
+
+00:04:07.040 --> 00:04:08.320
+that means for that 10 minutes,
+
+00:04:08.320 --> 00:04:11.560
+only one person can be
+updating their bank balance,
+
+00:04:11.560 --> 00:04:15.440
+and so because we could
+randomly access this data,
+
+00:04:15.440 --> 00:04:16.920
+we didn't have to read
+it all sequentially.
+
+00:04:16.920 --> 00:04:20.160
+The trick was is how do
+you spread the data out,
+
+00:04:20.160 --> 00:04:23.240
+and then how do you make it
+so you can change a balance?
+
+00:04:23.240 --> 00:04:24.840
+This is of course
+second nature today,
+
+00:04:24.840 --> 00:04:26.960
+but how do you make it so
+you change the balance here
+
+00:04:26.960 --> 00:04:29.840
+without changing the balance there,
+and you can have multiple people
+
+00:04:29.840 --> 00:04:31.680
+going simultaneously
+to these things,
+
+00:04:31.680 --> 00:04:34.480
+and make sure that you
+can't say to withdraw money
+
+00:04:34.480 --> 00:04:36.400
+at two different
+locations simultaneously,
+
+00:04:36.400 --> 00:04:39.720
+and somehow have your bank
+balance get corrupted by that.
+
+00:04:39.720 --> 00:04:41.440
+So there's a lot of
+debate on how to do that,
+
+00:04:41.440 --> 00:04:45.080
+and in early days we just
+did sequential master update,
+
+00:04:45.080 --> 00:04:47.560
+but increasingly we
+wanted to make better use
+
+00:04:47.560 --> 00:04:52.000
+of the random nature of our
+computers and our storage,
+
+00:04:52.000 --> 00:04:54.560
+and so that's what led to databases.
+
+00:04:54.560 --> 00:04:58.640
+Databases are the science
+of how you make use
+
+00:04:58.640 --> 00:05:03.640
+of rotating random access data,
+permanent data,
+
+00:05:03.640 --> 00:05:06.360
+in a way that allows
+you to read, modify,
+
+00:05:06.360 --> 00:05:07.960
+and update that simultaneously
+
+00:05:07.960 --> 00:05:09.480
+from many different locations,
+
+00:05:09.480 --> 00:05:12.240
+and yet keep the data
+completely consistent.
+
+00:05:12.240 --> 00:05:14.880
+And so this led to
+a study of a thing
+
+00:05:14.880 --> 00:05:16.080
+called relational databases,
+
+00:05:16.080 --> 00:05:17.320
+and there's relational databases
+
+00:05:17.320 --> 00:05:21.600
+are not the only
+databases that happened.
+
+00:05:21.600 --> 00:05:23.240
+We had many other
+kinds of databases,
+
+00:05:23.240 --> 00:05:24.280
+and there was a debate,
+
+00:05:24.280 --> 00:05:26.360
+and I remember in
+the '70s and the '80s
+
+00:05:26.360 --> 00:05:28.720
+there was folks that
+says, oh no, no,
+
+00:05:28.720 --> 00:05:31.160
+there you can do index sequential,
+that's the way to do it,
+
+00:05:31.160 --> 00:05:33.800
+and relational databases
+weren't popular,
+
+00:05:33.800 --> 00:05:37.600
+weren't all that popular the
+first time that I saw them.
+
+00:05:37.600 --> 00:05:40.600
+I didn't like relational databases.
+
+00:05:40.600 --> 00:05:43.480
+But relational databases
+had an inherent advantage
+
+00:05:43.480 --> 00:05:46.360
+'cause they were based on some
+really powerful mathematics.
+
+00:05:46.360 --> 00:05:48.440
+And the interesting
+thing is early on,
+
+00:05:48.440 --> 00:05:50.880
+the relational
+databases were slower,
+
+00:05:50.880 --> 00:05:53.680
+but eventually they figured
+out how to sort of bring
+
+00:05:53.680 --> 00:05:54.840
+all the cleverness to bear
+
+00:05:54.840 --> 00:05:56.520
+to make relational databases fast.
+
+00:05:56.520 --> 00:06:00.560
+And so relational databases are
+a pretty advanced technology,
+
+00:06:00.560 --> 00:06:02.440
+and there are companies like Oracle
+
+00:06:02.440 --> 00:06:03.840
+that are very, very wealthy,
+
+00:06:03.840 --> 00:06:06.560
+and their primary product
+for many, many years
+
+00:06:06.560 --> 00:06:09.240
+was nothing more than a
+clever database product,
+
+00:06:09.240 --> 00:06:10.800
+a clever piece of software
+
+00:06:10.800 --> 00:06:12.560
+that was really good at
+solving this problem,
+
+00:06:12.560 --> 00:06:16.040
+and that's how important this
+problem was to computing.
+
+00:06:16.040 --> 00:06:17.200
+If you read about databases,
+
+00:06:17.200 --> 00:06:19.320
+you're going to see two
+sets of terminology.
+
+00:06:19.320 --> 00:06:23.120
+One set of terminology comes
+from the mathematical background
+
+00:06:23.120 --> 00:06:26.400
+and has to do with
+the underlying math,
+
+00:06:26.400 --> 00:06:29.600
+things like relations,
+tuples, and attributes.
+
+00:06:29.600 --> 00:06:33.040
+That's kind of like the
+fancy math version of it,
+
+00:06:33.040 --> 00:06:36.960
+and programmers kind of think
+of them as rows and columns
+
+00:06:36.960 --> 00:06:37.960
+inside of a table.
+
+00:06:37.960 --> 00:06:40.240
+And so if you look at
+sort of fancy theory,
+
+00:06:40.240 --> 00:06:42.800
+you'll see words
+that look like this,
+
+00:06:42.800 --> 00:06:45.400
+and they're just full of
+this and the connection.
+
+00:06:45.400 --> 00:06:47.520
+Now, all this is important and true,
+
+00:06:47.520 --> 00:06:48.720
+and if you really want to get good,
+
+00:06:48.720 --> 00:06:50.760
+you sort of begin to
+understand the nature
+
+00:06:50.760 --> 00:06:53.040
+that we model data at connections
+
+00:06:53.040 --> 00:06:55.560
+rather than at sort of
+intersection points,
+
+00:06:55.560 --> 00:06:56.800
+rather than just modeling data
+
+00:06:56.800 --> 00:06:59.400
+as a flat file the way we do.
+
+00:06:59.400 --> 00:07:02.400
+But for now, we're going to,
+as programmers,
+
+00:07:02.400 --> 00:07:03.560
+think of this as just like,
+
+00:07:03.560 --> 00:07:06.240
+oh, it's like a super
+fast spreadsheet.
+
+00:07:06.240 --> 00:07:08.400
+The super fast part
+is the math for us,
+
+00:07:08.400 --> 00:07:10.400
+the rows, columns,
+and tables are spreadsheets.
+
+00:07:10.400 --> 00:07:12.920
+So think in a spreadsheet of sheets,
+
+00:07:12.920 --> 00:07:14.240
+sheet, sheet, sheet,
+
+00:07:14.240 --> 00:07:16.840
+and that's like a table,
+a named thing,
+
+00:07:16.840 --> 00:07:19.640
+like tracks or albums,
+artists or genres.
+
+00:07:19.640 --> 00:07:20.920
+And then there is rows,
+
+00:07:20.920 --> 00:07:23.480
+and each row has a
+different kind of data.
+
+00:07:23.480 --> 00:07:24.640
+And then there's columns,
+
+00:07:24.640 --> 00:07:27.080
+and we sort of specialize
+the first column
+
+00:07:27.080 --> 00:07:29.360
+in many spreadsheets
+to say what's in there.
+
+00:07:29.360 --> 00:07:32.640
+This is not really the data,
+this is like metadata.
+
+00:07:32.640 --> 00:07:34.320
+It's like the title's
+in this first column,
+
+00:07:34.320 --> 00:07:36.680
+that's not really the data,
+and the data starts here.
+
+00:07:36.680 --> 00:07:37.960
+And we have different kinds of data
+
+00:07:37.960 --> 00:07:40.520
+like strings and numbers,
+et cetera, et cetera,
+
+00:07:40.520 --> 00:07:42.800
+for each of the rows.
+
+00:07:42.800 --> 00:07:46.600
+And literally,
+you can get away with this
+
+00:07:46.600 --> 00:07:48.400
+as sort of about 80% of databases
+
+00:07:48.400 --> 00:07:50.160
+as just a really super
+cool spreadsheet.
+
+00:07:50.160 --> 00:07:54.200
+But under the covers,
+it is far more powerful than that.
+
+00:07:54.200 --> 00:07:58.560
+So one of the early
+arguments that happened
+
+00:07:58.560 --> 00:08:01.200
+was, again, what the
+programming model for this was.
+
+00:08:01.200 --> 00:08:03.880
+And a lot of folks wanted
+a programming model
+
+00:08:03.880 --> 00:08:07.160
+that reflected how the
+data was actually stored.
+
+00:08:07.160 --> 00:08:08.960
+The notion of structured
+query language
+
+00:08:08.960 --> 00:08:13.880
+came about in a way to express
+what you wanted to happen
+
+00:08:13.880 --> 00:08:17.040
+and allow that to be sort of
+a very abstract expression,
+
+00:08:17.040 --> 00:08:19.760
+select all records that
+meet this criteria,
+
+00:08:19.760 --> 00:08:22.760
+not read, read, read,
+read, read, read.
+
+00:08:22.760 --> 00:08:24.360
+And so structured query language
+
+00:08:24.360 --> 00:08:27.160
+is not a procedural language.
+
+00:08:27.160 --> 00:08:29.880
+It is a imperative language
+
+00:08:29.880 --> 00:08:31.680
+where you're simply
+saying what you want,
+
+00:08:31.680 --> 00:08:33.360
+and then somebody writes the loop,
+
+00:08:33.360 --> 00:08:34.720
+the database actually does the loop,
+
+00:08:34.720 --> 00:08:37.480
+but it's a way for you to avoid
+actually writing the loop.
+
+00:08:37.480 --> 00:08:40.360
+Now that turns out to be
+the power of databases,
+
+00:08:40.360 --> 00:08:42.240
+'cause the cleverness
+in how to write the loop
+
+00:08:42.240 --> 00:08:44.600
+is a way that you would
+probably never figure out
+
+00:08:44.600 --> 00:08:47.600
+how to be most supremely optimal
+
+00:08:47.600 --> 00:08:49.280
+when it comes to writing the loop,
+
+00:08:49.280 --> 00:08:52.400
+as you'll see toward the end
+of joining many tables together
+
+00:08:52.400 --> 00:08:53.520
+and selecting and throwing array
+
+00:08:53.520 --> 00:08:55.240
+and getting down or
+count or whatever.
+
+00:08:55.240 --> 00:08:58.440
+Someone has figured out how to
+do that really, really well.
+
+00:08:58.440 --> 00:09:00.880
+So the idea was,
+as you would express,
+
+00:09:00.880 --> 00:09:02.560
+you know, we're gonna
+create some data,
+
+00:09:02.560 --> 00:09:03.720
+we're gonna retrieve some data,
+
+00:09:03.720 --> 00:09:05.320
+we're gonna insert and delete it.
+
+00:09:05.320 --> 00:09:08.760
+Create, read, crud, C-R-U-D.
+
+00:09:08.760 --> 00:09:13.120
+Create, read, update,
+and delete crud.
+
+00:09:13.120 --> 00:09:14.480
+And so that's what this does.
+
+00:09:14.480 --> 00:09:17.120
+It's a language that
+does this very simply.
+
+00:09:17.120 --> 00:09:21.320
+Now the applications that
+we're going to use this for
+
+00:09:21.320 --> 00:09:23.440
+are more of a data
+analysis application.
+
+00:09:23.440 --> 00:09:26.440
+We've been doing data analysis
+through the whole course.
+
+00:09:26.440 --> 00:09:28.120
+And the kinds of
+things that we'll see
+
+00:09:28.120 --> 00:09:31.280
+in the remaining chapters is
+we'll take some raw data file,
+
+00:09:31.280 --> 00:09:33.320
+these might actually
+come across the network,
+
+00:09:33.320 --> 00:09:35.080
+and we'll write some Python programs
+
+00:09:35.080 --> 00:09:38.640
+to play with that data,
+parse it, clean it up,
+
+00:09:38.640 --> 00:09:40.600
+make sense of it, you know,
+
+00:09:40.600 --> 00:09:42.480
+and then write it into a database.
+
+00:09:42.480 --> 00:09:43.880
+And this might be a slow process
+
+00:09:43.880 --> 00:09:45.080
+or this might be really nasty,
+
+00:09:45.080 --> 00:09:47.480
+and this might be a way
+to have very clean data.
+
+00:09:47.480 --> 00:09:49.360
+And then we'll write
+another Python program
+
+00:09:49.360 --> 00:09:51.640
+to sort of read this,
+read through it,
+
+00:09:51.640 --> 00:09:53.520
+and it's all efficient and pretty.
+
+00:09:53.520 --> 00:09:56.600
+And then we can produce files
+and maybe we'll visualize it
+
+00:09:56.600 --> 00:09:58.920
+or do further analysis in R, Excel,
+
+00:09:58.920 --> 00:10:02.040
+or a JavaScript
+visualization framework.
+
+00:10:02.040 --> 00:10:06.160
+And so in this situation,
+you will be the person
+
+00:10:06.160 --> 00:10:09.040
+who is both sort of
+writing the programs,
+
+00:10:09.040 --> 00:10:10.440
+database administrator,
+
+00:10:10.440 --> 00:10:13.040
+and you can, using SQLite Browser,
+
+00:10:13.040 --> 00:10:15.160
+play and look at the database
+kind of in a raw way.
+
+00:10:15.160 --> 00:10:16.280
+And the first part of this,
+
+00:10:16.280 --> 00:10:18.840
+we are mostly going to
+be using SQLite Browser
+
+00:10:18.840 --> 00:10:20.360
+just to talk straight to a database.
+
+00:10:20.360 --> 00:10:22.920
+Later, we'll write Python programs
+
+00:10:22.920 --> 00:10:26.120
+that read and write data
+and visualize the data.
+
+00:10:26.120 --> 00:10:28.200
+So this is what we're
+going to do first.
+
+00:10:28.200 --> 00:10:30.640
+And then second, we're going
+to do this part right here.
+
+00:10:30.640 --> 00:10:33.520
+That's the second thing
+we're going to do.
+
+00:10:33.520 --> 00:10:36.480
+Now, another really
+common use of applications
+
+00:10:36.480 --> 00:10:38.800
+and something that if you
+continue learning more
+
+00:10:38.800 --> 00:10:41.520
+about programming is
+that you will want
+
+00:10:41.520 --> 00:10:45.720
+to write an online
+application like Amazon
+
+00:10:45.720 --> 00:10:49.560
+or a company or Twitter
+that's got a website
+
+00:10:49.560 --> 00:10:52.640
+and it stores dynamic
+data in databases.
+
+00:10:52.640 --> 00:10:55.760
+And so the picture for that
+is similar but different
+
+00:10:55.760 --> 00:10:57.280
+than the picture we're
+going to start out with.
+
+00:10:57.280 --> 00:11:00.160
+And so the way this
+usually works is that you,
+
+00:11:00.160 --> 00:11:02.280
+the end user, uses a web browser,
+
+00:11:02.280 --> 00:11:04.040
+talks to the application,
+
+00:11:04.040 --> 00:11:07.440
+and the developer writes
+the application software,
+
+00:11:07.440 --> 00:11:11.080
+and that application software
+stores its data in a database.
+
+00:11:11.080 --> 00:11:13.080
+And inside that database,
+
+00:11:13.080 --> 00:11:15.360
+we talk to the database using SQL,
+
+00:11:15.360 --> 00:11:17.960
+and all the data is actually
+stored here, and the magic happens.
+
+00:11:17.960 --> 00:11:20.080
+The data server is
+that database software
+
+00:11:20.080 --> 00:11:21.920
+that's so precious and valuable.
+
+00:11:21.920 --> 00:11:23.400
+And then there's another person,
+
+00:11:23.400 --> 00:11:25.280
+often called the
+database administrator,
+
+00:11:25.280 --> 00:11:28.160
+who has access to the
+direct access to the data.
+
+00:11:28.160 --> 00:11:30.520
+And these roles in
+medium and large project
+
+00:11:30.520 --> 00:11:33.560
+are kept separate,
+mostly because the,
+
+00:11:33.560 --> 00:11:36.280
+mostly because the,
+
+00:11:36.280 --> 00:11:42.680
+the production,
+while it's running and live,
+
+00:11:42.680 --> 00:11:44.360
+the developer leaves the data alone
+
+00:11:44.360 --> 00:11:46.760
+and works on, say,
+the next version of the software.
+
+00:11:46.760 --> 00:11:49.480
+And then the developer
+has a test version
+
+00:11:49.480 --> 00:11:53.280
+of the application that
+they run on their computer,
+
+00:11:53.280 --> 00:11:54.600
+where they're doing all that stuff.
+
+00:11:54.600 --> 00:11:57.720
+And so this database
+administrator is a role
+
+00:11:57.720 --> 00:12:01.080
+in a large project where
+we have to run production
+
+00:12:01.080 --> 00:12:03.480
+and keep production careful,
+
+00:12:03.480 --> 00:12:05.640
+keep production in good shape.
+
+00:12:05.640 --> 00:12:08.080
+So the database administrator
+has this responsibility
+
+00:12:08.080 --> 00:12:10.120
+for the production
+aspects of the data.
+
+00:12:10.120 --> 00:12:11.840
+And you may be
+working in a situation
+
+00:12:11.840 --> 00:12:13.600
+where you're not actually
+controlling the data.
+
+00:12:13.600 --> 00:12:15.640
+The database server's
+on different computers,
+
+00:12:15.640 --> 00:12:17.160
+you have a little special access
+
+00:12:17.160 --> 00:12:20.400
+and you write programs
+to sort of read the data.
+
+00:12:20.400 --> 00:12:22.640
+And so the database
+administrator is the person
+
+00:12:22.640 --> 00:12:27.560
+who is asked by the organization
+to administer that data.
+
+00:12:27.560 --> 00:12:29.160
+The data that we develop,
+
+00:12:29.160 --> 00:12:32.160
+and we'll do this in the
+second part of these lectures,
+
+00:12:32.160 --> 00:12:35.200
+conforms to a data model.
+That's the metadata.
+
+00:12:35.200 --> 00:12:36.240
+Is this an integer?
+
+00:12:36.240 --> 00:12:37.760
+Is this a string?
+
+00:12:37.760 --> 00:12:39.040
+How many columns is this?
+
+00:12:39.040 --> 00:12:41.840
+And the data model turns out
+to be very, very important.
+
+00:12:41.840 --> 00:12:44.600
+And there's a lot of science to
+building an effective data model
+
+00:12:44.600 --> 00:12:46.200
+that leads to really
+good performance.
+
+00:12:46.200 --> 00:12:48.320
+And it's a collaborative activity
+
+00:12:48.320 --> 00:12:50.680
+between the application developers
+
+00:12:50.680 --> 00:12:53.840
+and the database administrator
+to make it so it's efficient,
+
+00:12:53.840 --> 00:12:56.760
+runs in production, et cetera,
+et cetera, et cetera.
+
+00:12:56.760 --> 00:13:00.760
+There's a lot of products out
+there that you may encounter.
+
+00:13:00.760 --> 00:13:02.080
+We're gonna be using SQLite.
+
+00:13:02.080 --> 00:13:04.480
+SQLite's a little
+tiny database server
+
+00:13:04.480 --> 00:13:06.920
+and it's built into so many
+things and that's why we like it.
+
+00:13:06.920 --> 00:13:09.400
+But if you're going to work
+at a large organization,
+
+00:13:09.400 --> 00:13:10.680
+you could easily run into Oracle,
+
+00:13:10.680 --> 00:13:14.360
+which is the number
+one commercial product.
+
+00:13:14.360 --> 00:13:16.320
+Microsoft has a thing
+called SQL Server,
+
+00:13:16.320 --> 00:13:18.120
+which is a commercial product
+
+00:13:18.120 --> 00:13:21.080
+and it's also very popular
+and very effective.
+
+00:13:21.080 --> 00:13:23.360
+The more popular open source,
+
+00:13:23.360 --> 00:13:26.280
+there's things called Postgres,
+there's MySQL,
+
+00:13:26.280 --> 00:13:29.440
+and MySQL recently was
+sort of bought by Oracle
+
+00:13:29.440 --> 00:13:33.400
+and there is a copy
+of that called MariaDB
+
+00:13:33.400 --> 00:13:36.480
+that doesn't belong
+to Oracle, MariaDB.
+
+00:13:36.480 --> 00:13:40.560
+And so, most of the SQL
+that we're gonna learn
+
+00:13:40.560 --> 00:13:43.760
+is common across these databases
+
+00:13:43.760 --> 00:13:46.360
+because database systems,
+because SQL is a standard,
+
+00:13:46.360 --> 00:13:48.480
+but then there are parts that
+weren't part of the original standard
+
+00:13:48.480 --> 00:13:50.000
+where each database vendor
+
+00:13:50.000 --> 00:13:51.520
+has done things a
+little bit different.
+
+00:13:51.520 --> 00:13:54.360
+But there is a core common subset
+
+00:13:54.360 --> 00:13:56.480
+that does the basic create,
+read, update,
+
+00:13:56.480 --> 00:13:58.400
+and delete operations.
+
+00:13:58.400 --> 00:14:00.800
+So SQLite is a very popular.
+
+00:14:00.800 --> 00:14:04.120
+You probably have it in your
+cell phone 10, 12 times.
+
+00:14:04.120 --> 00:14:06.400
+Your web browser has a
+database engine in it.
+
+00:14:06.400 --> 00:14:08.680
+Your car has a few databases in it.
+
+00:14:08.680 --> 00:14:13.480
+And so, SQLite is what's called
+an embedded database system.
+
+00:14:13.480 --> 00:14:15.480
+Python comes built in with it.
+
+00:14:15.480 --> 00:14:18.920
+You just import SQLite
+3 and away you go.
+
+00:14:18.920 --> 00:14:21.040
+And so, it's a very, very popular
+
+00:14:21.040 --> 00:14:23.600
+because it's free, it's open source,
+
+00:14:23.600 --> 00:14:26.800
+and it's such a tiny
+little piece of software
+
+00:14:26.800 --> 00:14:29.160
+that you just include it
+in other pieces of software
+
+00:14:29.160 --> 00:14:31.600
+and use it to solve the
+data management problems
+
+00:14:31.600 --> 00:14:32.760
+of those pieces of software.
+
+00:14:32.760 --> 00:14:36.120
+Like your browser might use
+SQLite to store your bookmarks.
+
+00:14:36.120 --> 00:14:37.760
+Now you think, oh,
+there's only how many bookmarks
+
+00:14:37.760 --> 00:14:40.720
+can you have, but what if
+there you need it to be fast?
+
+00:14:40.720 --> 00:14:43.000
+And what if there's like people
+that have 10,000 bookmarks?
+
+00:14:43.000 --> 00:14:44.320
+There probably are.
+
+00:14:44.320 --> 00:14:46.240
+Do you still want it fast?
+Do you want to be able to search?
+
+00:14:46.240 --> 00:14:49.440
+And so, you get all that by
+using a database like SQLite.
+
+00:14:49.440 --> 00:14:52.680
+And so, again,
+we're going to encourage you
+
+00:14:52.680 --> 00:14:54.560
+to download the SQLite browser
+
+00:14:54.560 --> 00:14:57.200
+so you can follow along
+with what we're going to do
+
+00:14:57.200 --> 00:14:58.600
+coming up next.
+
+00:14:58.600 --> 00:15:00.400
+And so, here is the SQLite browser.
+
+00:15:00.400 --> 00:15:01.800
+Here's what it looks like.
+
+00:15:01.800 --> 00:15:03.720
+And it's just a desktop application.
+
+00:15:03.720 --> 00:15:05.840
+And coming up next,
+we'll start playing
+
+00:15:05.840 --> 00:15:08.640
+with this desktop application
+and see how it works.
+
+00:15:11.160 --> 00:15:14.160
+(upbeat rock music)

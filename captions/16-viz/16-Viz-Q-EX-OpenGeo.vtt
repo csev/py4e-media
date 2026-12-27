@@ -1,514 +1,1198 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:14.680
- Hello, and welcome to Python for Everybody and another code walkthrough. So in this one,
+00:00:00.000 --> 00:00:13.120
+Hello, and welcome to Python for
+Everybody and another code walkthrough.
 
-00:00:14.680 --> 00:00:21.000
- we're going to walk through a Chapter 16 diagram. Let's take a look at it. So this is a situation
+00:00:13.120 --> 00:00:14.680
+So in this one,
 
-00:00:21.000 --> 00:00:27.160
- where we're going to be talking to some OpenStreetMap data through an API, through a proxy to that
+00:00:14.680 --> 00:00:19.080
+we're going to walk through a Chapter
+16 diagram. Let's take a look at
 
-00:00:27.160 --> 00:00:32.160
- API, and we're going to write a bit of code that's going to repeatedly pull this stuff
+00:00:19.080 --> 00:00:21.000
+it. So this is a situation
 
-00:00:32.160 --> 00:00:40.480
- down. Now these APIs are notoriously slow, expensive, difficult, and sometimes even sort
+00:00:21.000 --> 00:00:25.350
+where we're going to be talking to
+some OpenStreetMap data through an
 
-00:00:40.480 --> 00:00:44.480
- of unreliable. If you hit a rate limit, it starts blowing up on you. So we want this
+00:00:25.350 --> 00:00:27.160
+API, through a proxy to that
 
-00:00:44.480 --> 00:00:51.000
- to be a restartable process. So what we're going to do is write this code called geoload.py,
+00:00:27.160 --> 00:00:31.220
+API, and we're going to write a bit
+of code that's going to repeatedly
 
-00:00:51.000 --> 00:00:56.480
- and it is going to read a file that is the list of the locations we ultimately want to
+00:00:31.220 --> 00:00:32.200
+pull this stuff
 
-00:00:56.480 --> 00:01:00.800
- have. And when you're doing your homework, you've got to edit this file. But the idea
+00:00:32.200 --> 00:00:38.800
+down. Now these APIs are notoriously
+slow, expensive, difficult, and
 
-00:01:00.800 --> 00:01:06.800
- is that this geoload is going to read all the locations we want, and then it's starting
+00:00:38.800 --> 00:00:40.520
+sometimes even sort
 
-00:01:06.800 --> 00:01:13.400
- to pull them down, and then it's going to simply insert the JSON into this geodata.sqlite
+00:00:40.520 --> 00:00:44.080
+of unreliable. If you hit a rate
+limit, it starts blowing up on you. So
 
-00:01:13.400 --> 00:01:21.760
- file. And then if this part here is a restartable process, the geoload is a restartable process.
+00:00:44.080 --> 00:00:44.520
+we want this
 
-00:01:21.760 --> 00:01:26.200
- And when we do it, we'll start it a couple of times. And it's smart enough to know the
+00:00:44.520 --> 00:00:49.160
+to be a restartable process. So
+what we're going to do is write this
 
-00:01:26.200 --> 00:01:29.540
- things it already has and not start from the beginning, over and over. That's why it's
+00:00:49.160 --> 00:00:51.000
+code called geoload.py,
 
-00:01:29.540 --> 00:01:37.680
- a restartable process. And at any given point, we can, in a sense, view and visualize the
+00:00:51.000 --> 00:00:55.160
+and it is going to read a file that
+is the list of the locations we
 
-00:01:37.680 --> 00:01:43.960
- current contents of this database with geodump.py. So that reads the database, and it produces
+00:00:55.160 --> 00:00:56.520
+ultimately want to
 
-00:01:43.960 --> 00:01:50.160
- a little file called where.js. It also writes a little debug output. And then that where.js
+00:00:56.520 --> 00:01:00.420
+have. And when you're doing your
+homework, you've got to edit this file.
 
-00:01:50.160 --> 00:01:56.400
- is read into, when you open a browser, this file where.html opens in a browser, and then
+00:01:00.420 --> 00:01:00.840
+But the idea
 
-00:01:56.400 --> 00:02:01.200
- it reads the where.js, and then it visualizes it. And that's really cool. So at some point,
+00:01:00.840 --> 00:01:05.420
+is that this geoload is going to
+read all the locations we want, and
 
-00:02:01.200 --> 00:02:06.280
- you're supposed to put your own location in where.data and then show in the visualization
+00:01:05.420 --> 00:01:06.840
+then it's starting
 
-00:02:06.280 --> 00:02:12.160
- that you were able to get your location. So without further ado, let's go take a look
+00:01:06.840 --> 00:01:11.670
+to pull them down, and then it's
+going to simply insert the JSON into
 
-00:02:12.160 --> 00:02:17.600
- at the code. So the code you're going to need to use is opengeo.zip. You download this open--
+00:01:11.670 --> 00:01:13.440
+this geodata.sqlite
 
-00:02:17.600 --> 00:02:26.180
- you download www.py4e.com/code3/opengeo.zip, and then you open that into a folder, and
+00:01:13.440 --> 00:01:19.640
+file. And then if this part here is
+a restartable process, the geoload
 
-00:02:26.180 --> 00:02:33.640
- you will have a folder called opengeo. So if I'm looking at my current folder of opengeo,
+00:01:19.640 --> 00:01:21.800
+is a restartable process.
 
-00:02:33.640 --> 00:02:40.060
- you can see that it's got a readme.txt, a geodump.py, a geoload, a where.data, where.html,
+00:01:21.800 --> 00:01:25.610
+And when we do it, we'll start it
+a couple of times. And it's smart
 
-00:02:40.060 --> 00:02:48.760
- and where.js. And so the where.html and the where.js are-- those are the visualization
+00:01:25.610 --> 00:01:26.240
+enough to know the
 
-00:02:48.760 --> 00:02:56.560
- part of it, and geoload is the spidering part of it, and geodump is the read the database.
+00:01:26.240 --> 00:01:29.320
+things it already has and not start
+from the beginning over and over.
 
-00:02:56.560 --> 00:03:04.040
- So let's go ahead and start taking a look at geoload.py. And so this is the restartable.
+00:01:29.320 --> 00:01:29.960
+That's why it's a
 
-00:03:04.040 --> 00:03:10.920
- This is the restartable spider, and if you look, it's going to be looking at a proxy
+00:01:29.960 --> 00:01:36.770
+restartable process. And at any
+given point, we can, in a sense, view
 
-00:03:10.920 --> 00:03:15.520
- of the geo API. So we have OpenStreetMap, right? There's the OpenStreetMap, and we can search
+00:01:36.770 --> 00:01:37.720
+and visualize the
 
-00:03:15.520 --> 00:03:19.800
- for things in OpenStreetMap, do this kind of geocoding by hand, and we're doing it every
+00:01:37.720 --> 00:01:42.740
+current contents of this database
+with geodump.py. So that reads the
 
-00:03:19.800 --> 00:03:26.520
- time we do a map search. A geocoding is happening. We're talking to geo API, which in effect
+00:01:42.740 --> 00:01:44.000
+database, and it produces
 
-00:03:26.520 --> 00:03:34.640
- takes the free data, but then wraps an API around it. And so this is what the API we're
+00:01:44.000 --> 00:01:48.840
+a little file called where.js. It
+also writes a little debug output.
 
-00:03:34.640 --> 00:03:39.000
- going to get. But if you're going to use it, you've got to get an account. So you've got
+00:01:48.840 --> 00:01:50.120
+And then that where.js
 
-00:03:39.000 --> 00:03:44.080
- to sign up. So what I've done to simplify things in this class is I've made a proxy
+00:01:50.120 --> 00:01:54.960
+is read into when you open a browser,
+this file where.html opens in a
 
-00:03:44.080 --> 00:03:51.840
- for it. And this proxy does not require a key, but it has really, really fierce API
+00:01:54.960 --> 00:01:56.400
+browser, and then
 
-00:03:51.840 --> 00:03:57.580
- rate limits, meaning that it slows down terribly if you use it more than what you should use
+00:01:56.400 --> 00:01:59.790
+it reads the where.js, and then it
+visualizes it. And that's really
 
-00:03:57.580 --> 00:04:04.080
- it in this class. But that slowing down also is kind of fun because you are doing a restartable
+00:01:59.790 --> 00:02:01.240
+cool. So at some point,
 
-00:04:04.080 --> 00:04:11.560
- thing. So you don't need a key to talk to this. It's just for this class. And so the
+00:02:01.240 --> 00:02:05.170
+you're supposed to put your own
+location in where.data and then show in
 
-00:04:11.560 --> 00:04:17.040
- protocol is pretty simple. You have a query parameter, which is the text location, properly
+00:02:05.170 --> 00:02:06.280
+the visualization
 
-00:04:17.040 --> 00:04:23.880
- URL encoded, spaces are encoded as pluses, and commas are percent twos. So that's the
+00:02:06.280 --> 00:02:11.270
+that you were able to get your
+location. So without further ado, let's
 
-00:04:23.880 --> 00:04:28.080
- kind of thing we've got to do. So if we take a quick look back at our code, and we looked
+00:02:11.270 --> 00:02:12.180
+go take a look
 
-00:04:28.080 --> 00:04:32.720
- at this code in a previous, we only retrieved one, now we're building a restartable process
+00:02:12.180 --> 00:02:16.560
+at the code. So the code you're
+going to need to use is opengeo.zip.
 
-00:04:32.720 --> 00:04:40.080
- using a database. So we have this prefix of it. Now, this is database. So we're going
+00:02:16.560 --> 00:02:17.720
+You download this open,
 
-00:04:40.080 --> 00:04:47.080
- to create or open an existing database. And in this case, we don't yet have a database.
+00:02:17.720 --> 00:02:25.130
+you download www.py4e.com/code3/opengeo.zip,
+and then you open that
 
-00:04:47.080 --> 00:04:52.560
- That's minus L. There is no database. You'll see the first time we start this, we're going
+00:02:25.130 --> 00:02:26.160
+into a folder, and
 
-00:04:52.560 --> 00:04:57.780
- to create this database. And we're going to create a simple table. Now, the key thing
+00:02:26.160 --> 00:02:32.480
+you will have a folder called opengeo.
+So if I'm looking at my current
 
-00:04:57.780 --> 00:05:02.680
- is that all we're going to do is we're going to take the address that we looked up as the
+00:02:32.480 --> 00:02:33.640
+folder of opengeo,
 
-00:05:02.680 --> 00:05:11.180
- key and the JSON that we get back as a value. So in this case, Ann Arbor comma Michigan
+00:02:33.640 --> 00:02:37.570
+you can see that it's got a
+readme.txt, a geodump.py, a geoload, a
 
-00:05:11.180 --> 00:05:17.480
- is the key. And this raw data, which looks prettier, that is the value. That's what we're
+00:02:37.570 --> 00:02:40.080
+where.data, where.html,
 
-00:05:17.480 --> 00:05:22.600
- going to do. Because again, this is the restartable process. You want this restartable process
+00:02:40.080 --> 00:02:47.350
+and where.js. And so the where.html
+and the where.js are, those are the
 
-00:05:22.600 --> 00:05:31.120
- to be simple and restartable. And then if we continue down in the code, we see the pattern
+00:02:47.350 --> 00:02:48.760
+visualization
 
-00:05:31.120 --> 00:05:37.560
- having to do with let's-- oh, ignore certificate problems having to do with the fact that there's
+00:02:48.760 --> 00:02:53.850
+part of it, and geoload is the
+spidering part of it, and geodump is the
 
-00:05:37.560 --> 00:05:42.800
- not a lot of good certificates that are default and excluded in Python. And so it's simpler
+00:02:53.850 --> 00:02:55.640
+read the database.
 
-00:05:42.800 --> 00:05:46.860
- for now. In production, you can figure this out a little bit better. But that just makes
+00:02:55.640 --> 00:03:02.020
+Okay? So let's go ahead and start
+taking a look at geoload.py. And so
 
-00:05:46.860 --> 00:05:55.260
- sure that our URL lib stuff works. So just kind of-- there you go. It's unfortunate.
+00:03:02.020 --> 00:03:04.040
+this is the restartable,
 
-00:05:55.260 --> 00:05:58.680
- Because when they fixed this thing about they didn't like the certificates, they had some
+00:03:04.040 --> 00:03:09.350
+this is the restartable spider,
+and if you look, it's going to be
 
-00:05:58.680 --> 00:06:03.380
- problems. They just took them all out. So we went from a lot of good certificates and
+00:03:09.350 --> 00:03:10.920
+looking at a proxy
 
-00:06:03.380 --> 00:06:08.920
- one bad one to no good certificates. And then everyone immediately went and ignored the
+00:03:10.920 --> 00:03:14.150
+of the Geo API. So we have
+OpenStreetMap, right? There's the
 
-00:06:08.920 --> 00:06:16.560
- certificates. The law of unintended consequences. So let's take a look at this file where.data.
+00:03:14.150 --> 00:03:15.280
+OpenStreetMap and we can
 
-00:06:16.560 --> 00:06:21.960
- So where.data, the idea at some point is you want to know the locations. So this is just
+00:03:15.280 --> 00:03:18.660
+search for things in OpenStreetMap,
+do this kind of geocoding by hand,
 
-00:06:21.960 --> 00:06:34.840
- the input to our-- and this is just all the places. And we can add to this jerk pit and
+00:03:18.660 --> 00:03:19.520
+and we're doing
 
-00:06:34.840 --> 00:06:44.520
- arbor Michigan. So this is the list, the to-do list, in a sense. So that's what we're going
+00:03:19.520 --> 00:03:23.450
+it every time we do a map search,
+a geocoding is happening. We're
 
-00:06:44.520 --> 00:06:48.680
- to do. And I give you a starting point. And you're supposed to, in your work, add something
+00:03:23.450 --> 00:03:25.920
+talking to Geo API, which
 
-00:06:48.680 --> 00:06:56.200
- to it. So we're going to read this where.data. And that file had, I don't remember, 275.
+00:03:25.920 --> 00:03:32.760
+in effect takes the free data but
+then wraps an API around it. And so
 
-00:06:56.200 --> 00:07:01.880
- But you might have thousands of lines. And then we're going to read the whole file. And
+00:03:32.760 --> 00:03:34.400
+this is what the
 
-00:07:01.880 --> 00:07:10.760
- if we get past 100 of retrieved locations, we're going to stop. And that's kind of to
+00:03:34.400 --> 00:03:37.560
+API we're going to get, but if
+you're going to use it, you've got to
 
-00:07:10.760 --> 00:07:14.840
- let our API settle down. You would change these numbers. And then we're going to take
+00:03:37.560 --> 00:03:38.880
+get an account, so
 
-00:07:14.840 --> 00:07:20.400
- the address from the line, which is just a text line. And then we're going to check to
+00:03:38.880 --> 00:03:41.960
+you've got to sign up. So what I've
+done to simplify things in this
 
-00:07:20.400 --> 00:07:27.680
- see if the address has already been retrieved. And we're doing an encode and a memory view
+00:03:41.960 --> 00:03:43.640
+class is I've made
 
-00:07:27.680 --> 00:07:34.160
- because of UTF-8 and because the database is kind of outside of us. There you go. And
+00:03:43.640 --> 00:03:49.350
+a proxy for it. And this proxy
+does not require a key, but it has
 
-00:07:34.160 --> 00:07:38.960
- then what we're going to do is we're going to retrieve that record. And if the address
+00:03:49.350 --> 00:03:51.880
+really, really fierce API
 
-00:07:38.960 --> 00:07:43.360
- was already in the database, at the beginning it's not because the database is empty. We're
+00:03:51.880 --> 00:03:56.600
+limit, meaning that it slows down
+terribly if you use it more than what
 
-00:07:43.360 --> 00:07:51.240
- just going to continue and go zooming through this file, ignoring, not retrieving the ones
+00:03:56.600 --> 00:03:57.600
+you should use
 
-00:07:51.240 --> 00:07:55.080
- that we haven't, that we've already retrieved that are in our thing already. But if they
+00:03:57.600 --> 00:04:02.680
+it in this class. But that slowing
+down also is kind of fun because you
 
-00:07:55.080 --> 00:08:00.840
- aren't there, then we're going to create a URL. And this is basically the pattern of
+00:04:02.680 --> 00:04:04.080
+are doing a restartable
 
-00:08:00.840 --> 00:08:05.120
- we're going to create a dictionary and we're going to say Q equals Ann Arbor, Michigan.
+00:04:04.080 --> 00:04:09.390
+thing. So you don't need a key to
+talk to this, it's just for this
 
-00:08:05.120 --> 00:08:10.800
- But that Ann Arbor, Michigan has to be properly URL encoded. And so that's what this URL lib
+00:04:09.390 --> 00:04:11.560
+class. And so the
 
-00:08:10.800 --> 00:08:18.560
- parse URL encode does. So that leaves, that ends up with a URL that looks like this. It
+00:04:11.560 --> 00:04:15.620
+protocol is pretty simple, you have
+a query parameter, which is the
 
-00:08:18.560 --> 00:08:22.360
- all gets concatenated together, but that encoding is something we don't have to write the code
+00:04:15.620 --> 00:04:17.040
+text location, properly
 
-00:08:22.360 --> 00:08:26.840
- for. Thank heaven. Because even though it's easy to explain in a simple example, it's
+00:04:17.040 --> 00:04:23.340
+URL encoded, spaces are encoded as
+pluses, and commas are percent twos.
 
-00:08:26.840 --> 00:08:32.840
- hard to do it right in all cases. So that, we'll just let the libraries do that. So now
+00:04:23.340 --> 00:04:23.840
+So that's the
 
-00:08:32.840 --> 00:08:38.380
- we have a URL. So we open that URL. This little context equal CTX is the trick we use to ignore
+00:04:23.840 --> 00:04:27.290
+kind of thing we've got to do. So
+if we take a quick look back at our
 
-00:08:38.380 --> 00:08:45.680
- the SSL errors. Then we read it. But the stuff that comes back, of course, this here, if
+00:04:27.290 --> 00:04:28.060
+code, and we looked
 
-00:08:45.680 --> 00:08:49.400
- we were to look at the headers, let's see, we could look at the headers and we'd see
+00:04:28.060 --> 00:04:31.480
+at this code in a previous, we only
+retrieved one, now we're building a
 
-00:08:49.400 --> 00:08:57.720
- that this is a UTF-8 application slash JSON. And so Python internally does not use UTF-8.
+00:04:31.480 --> 00:04:32.720
+restartable process
 
-00:08:57.720 --> 00:09:05.720
- Python internally uses Unicode. So decode says, that stuff we just read, UTF-8, decode
+00:04:32.720 --> 00:04:39.570
+using a database. So we have this
+prefix of it. Now, this is database,
 
-00:09:05.720 --> 00:09:12.400
- it into our internal format, which is Unicode, and there you go. And then I print out a debug
+00:04:39.570 --> 00:04:40.080
+so we're going
 
-00:09:12.400 --> 00:09:18.480
- statement and I increment my count so that each run only does, oh, no more than 100.
+00:04:40.080 --> 00:04:46.280
+to create or open an existing database,
+and in this case, we don't yet
 
-00:09:18.480 --> 00:09:23.880
- Then I try to parse it using JSON.loads. And then I have a couple of sanity checks to make
+00:04:46.280 --> 00:04:47.720
+have a database,
 
-00:09:23.880 --> 00:09:28.560
- sure that, like, I got real data. You know, if it's not, if I didn't even get data, I
+00:04:47.720 --> 00:04:51.990
+ls -l, there is no database. You'll
+see the first time we start this,
 
-00:09:28.560 --> 00:09:34.720
- should just complain about it and either break or continue. And then I am going to insert
+00:04:51.990 --> 00:04:52.880
+we're going to create
 
-00:09:34.720 --> 00:09:41.160
- it into the database, insert into locations, address geo data, encode the address and encode
+00:04:52.880 --> 00:04:57.370
+this database. And we're going to
+create a simple table. Now, the key
 
-00:09:41.160 --> 00:09:47.720
- the data, and that's it. I'm going to commit it. And I'm going to pause, sleep five seconds,
+00:04:57.370 --> 00:04:58.760
+thing is that all
 
-00:09:47.720 --> 00:09:52.520
- everyone and that goes round and round and round and retrieves them. And then at the
+00:04:58.760 --> 00:05:02.930
+we're going to do is we're going to
+take the address that we looked up
 
-00:09:52.520 --> 00:09:59.320
- end of the loop, it prints the number of features and sends a little message. So let's just
+00:05:02.930 --> 00:05:03.760
+as the key, and
 
-00:09:59.320 --> 00:10:03.120
- go ahead and run it. I mean, some of this code we talked about, it's very just adapted
+00:05:03.760 --> 00:05:10.210
+the JSON that we get back as a value.
+So in this case, Ann Arbor comma
 
-00:10:03.120 --> 00:10:12.400
- from a couple of chapters ago. So let's type python geoload.py. So now it's going to start
+00:05:10.210 --> 00:05:11.520
+Michigan is the
 
-00:10:12.400 --> 00:10:17.360
- reading where dot data and hitting the API. So you see, there you go. Now I'm going to
+00:05:11.520 --> 00:05:17.330
+key, and this raw data, which looks
+prettier, that is the value. That's
 
-00:10:17.360 --> 00:10:24.840
- hit control C. So it did the first 10, did the first 10 and then it hit this. And I just
+00:05:17.330 --> 00:05:17.680
+what we're going
 
-00:10:24.840 --> 00:10:35.520
- hit control C to blow it up. So if we look in our database now, let me start that. If
+00:05:17.680 --> 00:05:21.170
+to do, because again, this is the
+restartable process. You want this
 
-00:10:35.520 --> 00:10:43.440
- we look at our database and we open a database and we go into, where am I? I've got to find
+00:05:21.170 --> 00:05:22.600
+restartable process
 
-00:10:43.440 --> 00:10:52.440
- where I'm at. You will have to find where you're at. I just happened to know my folder
+00:05:22.600 --> 00:05:29.270
+to be simple and restartable. And
+then if we continue down in the code,
 
-00:10:52.440 --> 00:11:05.960
- names. I'm actually working in the, you know, the, I'm working right in my main thing. There
+00:05:29.270 --> 00:05:31.120
+we see the pattern
 
-00:11:05.960 --> 00:11:12.480
- we are. I found that file. So that file now exists. And if I take a look at the data,
+00:05:31.120 --> 00:05:36.320
+having to do with let's ignore
+certificate problems, having to do with
 
-00:11:12.480 --> 00:11:20.040
- I see I have one table, it's locations table and I see the address and then I see the data
+00:05:36.320 --> 00:05:37.360
+the fact that
 
-00:11:20.040 --> 00:11:28.400
- itself. There we go. So that's all I did. I just went through the first 10. And so they're
+00:05:37.360 --> 00:05:41.290
+there's not a lot of good certificates
+that are default included in
 
-00:11:28.400 --> 00:11:35.600
- already there. So now let's go run this thing again and just start it up. Now what it's
+00:05:41.290 --> 00:05:42.440
+Python, and so it's
 
-00:11:35.600 --> 00:11:40.520
- going to do is it's going to read all the file, the whole file aware dot data, but you'll
+00:05:42.440 --> 00:05:45.810
+simpler for now. In production,
+you can figure this out a little bit
 
-00:11:40.520 --> 00:11:45.080
- notice that it has the first 10 already done. So it just like says, got it, got it, got
+00:05:45.810 --> 00:05:46.640
+better, but that just
 
-00:11:45.080 --> 00:11:52.960
- it. Right? So it's went very rapidly through the first 10 and now let's grab the next 10
+00:05:46.640 --> 00:05:54.360
+makes sure that our urllib stuff
+works. So just kind of, there you go.
 
-00:11:52.960 --> 00:11:57.720
- and now it's grabbing the next 10. And again, let's just say your network goes down, the
+00:05:54.360 --> 00:05:55.280
+It's unfortunate,
 
-00:11:57.720 --> 00:12:04.520
- whole thing blows up. Well, let's take a look at the data. So we've got 30 now. Okay. And
+00:05:55.280 --> 00:05:57.810
+because when they fixed this
+thing about they didn't like the
 
-00:12:04.520 --> 00:12:08.640
- then you come back in the morning. This might be like 3000 instead of 30, but come back
+00:05:57.810 --> 00:05:59.080
+certificates, they had some
 
-00:12:08.640 --> 00:12:13.640
- in the morning like, Oh, it blew up. So what do you do? You start it up again. So now it
+00:05:59.080 --> 00:06:02.500
+problems, they just took them all
+out. So we went from a lot of good
 
-00:12:13.640 --> 00:12:24.720
- goes, Oh, I got all those. Here's the next 10. Here's the next 10. Okay. So now let's
+00:06:02.500 --> 00:06:03.360
+certificates and
 
-00:12:24.720 --> 00:12:36.640
- just blow this up and let's briefly comment this out so it gets done faster. So now it's
+00:06:03.360 --> 00:06:07.650
+one bad one to no good certificates,
+but. And then everyone immediately
 
-00:12:36.640 --> 00:12:42.320
- not going to sleep. It'll say pausing for a bit, but it's going to go. So now it's retrieving.
+00:06:07.650 --> 00:06:08.200
+went and ignored
 
-00:12:42.320 --> 00:12:47.360
- We'll see how many has got to go to 257. And again, this is good data. It's going through
+00:06:08.200 --> 00:06:14.400
+the certificates. The law of unintended
+consequences. So let's take a
 
-00:12:47.360 --> 00:12:55.120
- 257 of these things. I didn't make it do 25,000 or a million, but this pattern could work.
+00:06:14.400 --> 00:06:16.560
+look at this file where.data.
 
-00:12:55.120 --> 00:13:04.280
- Okay. And so, um, Oh, I wonder if, Oh, it went to a hundred. So I got to run it again
+00:06:16.560 --> 00:06:21.320
+So where.data, the idea at some point
+is you want to know the locations.
 
-00:13:04.280 --> 00:13:10.760
- because it had another limit, only a hundred. We'll get there. Just keep loading. Just keep
+00:06:21.320 --> 00:06:21.960
+So this is just
 
-00:13:10.760 --> 00:13:15.780
- loading. I want to get to my thing where I have to mine. And there was an error and you
+00:06:21.960 --> 00:06:28.430
+the input to our, and this is just
+all the places. And we can, you know,
 
-00:13:15.780 --> 00:13:22.040
- could have gone and looked at what that error was. Um, okay. I still have to get it again.
+00:06:28.430 --> 00:06:29.480
+we can add to
 
-00:13:22.040 --> 00:13:28.080
- Got to run it. I should have just changed the line. Okay. So actually hit this, hit
+00:06:29.480 --> 00:06:41.130
+this jerk pit in Arbor, Michigan.
+So this is the list, the to do list
 
-00:13:28.080 --> 00:13:35.240
- the, you can see it's slow. It hit the rate limit. And okay. So let me put that sleep
+00:06:41.130 --> 00:06:43.080
+in a sense, okay?
 
-00:13:35.240 --> 00:13:40.680
- back in. Um, interestingly, now if we run it, we've been through, well, let's go look
+00:06:43.080 --> 00:06:45.990
+So we're gonna, that's what we're
+gonna do, and I give you a starting
 
-00:13:40.680 --> 00:13:46.240
- at their database for a second. Let's reload the database and we see that there we go.
+00:06:45.990 --> 00:06:46.680
+point, and you're
 
-00:13:46.240 --> 00:13:50.900
- And the jerk pits already in there. That's the one I added. So there's 273 in here. Now
+00:06:46.680 --> 00:06:51.400
+supposed to, in your work, add
+something to it. So we're gonna read
 
-00:13:50.900 --> 00:13:56.320
- watch what happens when I run this again. It's going to zoom. It's already done because
+00:06:51.400 --> 00:06:52.880
+this where.data, and
 
-00:13:56.320 --> 00:14:01.000
- what it was doing there, let's take a look at the thing because what it was doing there
+00:06:52.880 --> 00:06:57.750
+that file had, I don't remember,
+275, but you might have thousands of
 
-00:14:01.000 --> 00:14:06.680
- is it was reading all of the things in where.data and it was checking geodata SQLite. They're
+00:06:57.750 --> 00:06:58.680
+lines. And then
 
-00:14:06.680 --> 00:14:11.920
- already there. So there was no need to go to the API. That's what I mean by a restartable
+00:06:58.680 --> 00:07:06.690
+we're gonna read the whole file.
+And if we, if we get past 100 of
 
-00:14:11.920 --> 00:14:16.160
- process. You don't need to go back to the API. And so I can run this as many times as
+00:07:06.690 --> 00:07:09.320
+retrieved locations,
 
-00:14:16.160 --> 00:14:21.880
- I want. And it's instant basically, because only 250 things read from a database, which
+00:07:09.320 --> 00:07:12.090
+we're gonna stop. And that's kind
+of to let our API settle down. You
 
-00:14:21.880 --> 00:14:30.580
- happens really fast. Okay. And so, so in a sense, the way you can think about this is
+00:07:12.090 --> 00:07:13.000
+would change these
 
-00:14:30.580 --> 00:14:36.400
- this first phase is kind of done. We restarted it a couple times. We did this, we did that.
+00:07:13.000 --> 00:07:17.050
+numbers. And then we're gonna take
+the address from the, from the line,
 
-00:14:36.400 --> 00:14:40.320
- And now we want to work on this second phase where we run geodump. And all that's going
+00:07:17.050 --> 00:07:18.160
+which is just a text
 
-00:14:40.320 --> 00:14:46.880
- to do, let's take a look at the code. And so these two look very different. So geoload
+00:07:18.160 --> 00:07:24.430
+line. And then we're going to check
+to see if the address has already
 
-00:14:46.880 --> 00:14:51.360
- worries about the fact that the API may blow up on you or it may be slow or you may run
+00:07:24.430 --> 00:07:26.000
+been retrieved.
 
-00:14:51.360 --> 00:15:01.200
- out of time. This tool, geodump.py, it opens a database and then it just reads all this
+00:07:26.000 --> 00:07:29.600
+And we're doing an encode in a memory
+view because of UTF-8 and because
 
-00:15:01.200 --> 00:15:06.680
- stuff and it starts writing this file, where.js file and a kind of funky weird thing. And
+00:07:29.600 --> 00:07:30.320
+the database
 
-00:15:06.680 --> 00:15:14.720
- it basically reads the first row, just reads the rows and then it parses the JSON and then
+00:07:30.320 --> 00:07:34.550
+is kind of outside of us. There you,
+there you go. And then what we're
 
-00:15:14.720 --> 00:15:20.040
- it checks to see if that features is there, which is the outer, outer thing in the, let's
+00:07:34.550 --> 00:07:34.920
+gonna do is we're
 
-00:15:20.040 --> 00:15:27.040
- go back and look at the, let's go look here. Raw data, pretty print features is this outer
+00:07:34.920 --> 00:07:39.240
+gonna retrieve that record. And
+if the address was already in the
 
-00:15:27.040 --> 00:15:31.240
- thing. It's a, it's an array of features, but we're just going to look at the zero
+00:07:39.240 --> 00:07:41.200
+database, at the beginning
 
-00:15:31.240 --> 00:15:39.460
- with item and then we're going to look into side properties or let's look at it this way.
+00:07:41.200 --> 00:07:45.400
+it's not, cuz the database is empty.
+We're just gonna continue and go
 
-00:15:39.460 --> 00:15:42.920
- So we're going to go into features and that's an array. So we're going to go into the sub
+00:07:45.400 --> 00:07:46.400
+zooming through
 
-00:15:42.920 --> 00:15:47.240
- zero and then we're going to go to properties and then inside properties, we're going to
+00:07:46.400 --> 00:07:51.830
+this file, ignoring, not retrieving
+the ones that we haven't, that we've
 
-00:15:47.240 --> 00:15:53.000
- grab the longitude, the latitude and whatever else it is. So you can see these little, these
+00:07:51.830 --> 00:07:53.280
+already retrieved
 
-00:15:53.000 --> 00:15:59.640
- little things where we're going into the JSON, sub features, sub zero because features is
+00:07:53.280 --> 00:07:56.590
+that are in our thing already.
+But if they aren't there, then we're
 
-00:15:59.640 --> 00:16:06.840
- an array, sub geometry, sub coordinates, the first one and the second one, the zeroth and
+00:07:56.590 --> 00:07:57.960
+going to create a
 
-00:16:06.840 --> 00:16:15.920
- the first is the longitude and latitude. Longitude and latitude, okay? So, let's go ahead and
+00:07:57.960 --> 00:08:01.170
+URL. And this is basically the
+pattern of we're gonna create a
 
-00:16:15.920 --> 00:16:20.880
- run that. We're going to print it and we're actually writing it into this where.js file
+00:08:01.170 --> 00:08:02.480
+dictionary, and we're
 
-00:16:20.880 --> 00:16:33.660
- at the same time. And this is also going to be really fast. So that was super fast, right?
+00:08:02.480 --> 00:08:06.410
+gonna say Q equals Ann Arbor,
+Michigan. But that Ann Arbor, Michigan
 
-00:16:33.660 --> 00:16:39.760
- Because it was only reading from the database and writing to where.js and then writing to,
+00:08:06.410 --> 00:08:07.440
+has to be properly
 
-00:16:39.760 --> 00:16:42.960
- and so there's something wrong with this particular one. I'm not going to worry too much about
+00:08:07.440 --> 00:08:12.970
+URL encoded. And so that's what this
+urllib parse URL encode does. So
 
-00:16:42.960 --> 00:16:52.360
- that but if I look at where.js, it's just a JavaScript variable that is all of this data
+00:08:12.970 --> 00:08:13.880
+that leaves, that
 
-00:16:52.360 --> 00:16:58.800
- with longitude, latitude and the name and that's how you put pins on a map. And if you
+00:08:13.880 --> 00:08:19.310
+ends up with a URL that looks like
+this. It all gets concatenated
 
-00:16:58.800 --> 00:17:04.400
- watch where.html, this is not an HTML class, I'm just giving you this. It does a whole
+00:08:19.310 --> 00:08:20.760
+together, but that encoding
 
-00:17:04.400 --> 00:17:16.160
- bunch of HTML to use Google, not Google, you use open geo to visualize this stuff, okay?
+00:08:20.760 --> 00:08:23.820
+is something we don't have to write
+the code for. Thank heaven, cuz
 
-00:17:16.160 --> 00:17:26.440
- So now all I'm going to do is I'm going to say open where.html and there we go. So this
+00:08:23.820 --> 00:08:24.920
+even though it's easy
 
-00:17:26.440 --> 00:17:31.840
- is the map. So these are all of the retrieved locations and if I click on one of these things,
+00:08:24.920 --> 00:08:29.640
+to explain in a simple example, it's
+hard to do it right in all cases.
 
-00:17:31.840 --> 00:17:42.660
- you kind of see this. So I can find my location somewhere on here. Okay, so I have one link
+00:08:29.640 --> 00:08:30.320
+So that, we'll
 
-00:17:42.660 --> 00:17:46.440
- in the University of Michigan is where it decided the center of the University of Michigan
+00:08:30.320 --> 00:08:34.840
+just let the libraries do that. So
+now we have a URL, so we open that
 
-00:17:46.440 --> 00:17:52.000
- is. I'm not sure I agree with that but hey, that's okay. I guess it's OpenStreetMan. But
+00:08:34.840 --> 00:08:35.760
+URL. This little
 
-00:17:52.000 --> 00:17:56.920
- the second one was the one that I put on and that is the Jamaican Jerk Pit which is only
+00:08:35.760 --> 00:08:40.500
+context equal CTX is the trick we
+use to ignore the SSL errors. Then we
 
-00:17:56.920 --> 00:18:02.000
- one of my favorite restaurants in the whole world. So there you go, the Jamaican Jerk Pit.
+00:08:40.500 --> 00:08:43.040
+read it. But the stuff
 
-00:18:02.000 --> 00:18:06.880
- So my office is currently in this building right here and I walk less than half a block
+00:08:43.040 --> 00:08:46.300
+that comes back, of course,
+this here, if we were to look at the
 
-00:18:06.880 --> 00:18:16.400
- to the Jamaican Jerk Pit. So that's basically a walk through for our restartable geocoding
+00:08:46.300 --> 00:08:48.020
+headers, let's see,
 
-00:18:16.400 --> 00:18:43.800
- process and then visualization using OpenStreetMan. And I hope you found that useful. Cheers.
+00:08:48.020 --> 00:08:51.950
+we could look at the headers and
+we'd see that this is a UTF-8
+
+00:08:51.950 --> 00:08:53.600
+application slash JSON.
+
+00:08:53.600 --> 00:09:00.032
+And so Python internally does not
+use UTF-8, Python internally uses
+
+00:09:00.032 --> 00:09:01.360
+Unicode. So decode
+
+00:09:01.360 --> 00:09:07.990
+says, that stuff we just read,
+UTF-8, decode it into our internal
+
+00:09:07.990 --> 00:09:10.120
+format, which is Unicode,
+
+00:09:10.120 --> 00:09:13.840
+and there you go. And then I print
+out a debug statement, I increment
+
+00:09:13.840 --> 00:09:14.720
+my count so that each
+
+00:09:14.720 --> 00:09:22.000
+run only does no more than 100. Then
+I try to parse it using JSON.loads.
+
+00:09:22.000 --> 00:09:22.280
+And then I have
+
+00:09:22.280 --> 00:09:27.270
+a couple of sanity checks to make
+sure that I got real data. If I didn't
+
+00:09:27.270 --> 00:09:28.520
+even get data,
+
+00:09:28.520 --> 00:09:33.060
+I should just complain about it and
+either break or continue. And then
+
+00:09:33.060 --> 00:09:34.760
+I'm going to insert
+
+00:09:34.760 --> 00:09:39.760
+it into the database, insert into
+locations, address geo data, encode
+
+00:09:39.760 --> 00:09:41.200
+the address and encode
+
+00:09:41.200 --> 00:09:45.840
+the data. And that's it. I'm going
+to commit it. And I'm going to pause,
+
+00:09:45.840 --> 00:09:47.760
+sleep five seconds,
+
+00:09:47.760 --> 00:09:52.280
+everyone and that goes round and
+round and round and retrieves them.
+
+00:09:52.280 --> 00:09:52.560
+And then at the
+
+00:09:52.560 --> 00:09:57.440
+end of the loop, it prints the
+number of features and sends a little
+
+00:09:57.440 --> 00:09:58.400
+message.
+
+00:09:58.400 --> 00:10:01.620
+So let's just go ahead and run it.
+I mean, some of this code we talked
+
+00:10:01.620 --> 00:10:02.480
+about, it's very
+
+00:10:02.480 --> 00:10:10.330
+just adapted from a couple of
+chapters ago. So let's type python
+
+00:10:10.330 --> 00:10:11.960
+geoload.py. So now it's
+
+00:10:11.960 --> 00:10:15.890
+going to start reading where.data
+and hitting the API. So you see,
+
+00:10:15.890 --> 00:10:17.200
+there you go. Now I'm
+
+00:10:17.200 --> 00:10:23.520
+going to hit Ctrl+C. So it did the
+first 10, did the first 10, and then
+
+00:10:23.520 --> 00:10:24.640
+it hit this. And
+
+00:10:24.640 --> 00:10:30.380
+I just hit Ctrl+C to blow it up. So
+if we look in our database now, let
+
+00:10:30.380 --> 00:10:34.200
+me start that.
+
+00:10:34.200 --> 00:10:41.080
+If we look at our database and we
+open a database and we go into, where
+
+00:10:41.080 --> 00:10:43.480
+am I? I've got to find
+
+00:10:43.480 --> 00:10:52.000
+where I'm at. You'll have to find
+where you're at. I just happen to
+
+00:10:52.000 --> 00:10:52.840
+know my folder names.
+
+00:10:52.840 --> 00:11:06.810
+I'm actually working right in my main
+thing. There we are. I found that
+
+00:11:06.810 --> 00:11:07.560
+file. So that file
+
+00:11:07.560 --> 00:11:13.840
+now exists. And if I take a look at
+the data, I see I have one table,
+
+00:11:13.840 --> 00:11:14.920
+it's the locations
+
+00:11:14.920 --> 00:11:25.360
+table, and I see the address, and
+then I see the data itself. There we
+
+00:11:25.360 --> 00:11:25.680
+go. So that's all
+
+00:11:25.680 --> 00:11:29.780
+I did. I just went through the first
+10. And so they're already there.
+
+00:11:29.780 --> 00:11:30.680
+So now let's go
+
+00:11:30.680 --> 00:11:36.100
+run this thing again and just start
+it up. Now what it's going to do is
+
+00:11:36.100 --> 00:11:36.880
+it's going to
+
+00:11:36.880 --> 00:11:41.100
+read all the file, the whole file of
+where.data, but you'll notice that
+
+00:11:41.100 --> 00:11:42.600
+it has the first 10
+
+00:11:42.600 --> 00:11:46.980
+already done. So it just like says,
+got it, got it, got it. Right? So
+
+00:11:46.980 --> 00:11:48.760
+it's went very rapidly
+
+00:11:48.760 --> 00:11:53.730
+through the first 10. And now let's
+grab the next 10. And now it's
+
+00:11:53.730 --> 00:11:55.320
+grabbing the next 10.
+
+00:11:55.320 --> 00:11:58.430
+And again, let's just say your network
+goes down. The whole thing blows
+
+00:11:58.430 --> 00:11:59.000
+up. Well, let's
+
+00:11:59.000 --> 00:12:05.060
+take a look at the data. So we've
+got 30 now. Okay. And then you come
+
+00:12:05.060 --> 00:12:05.880
+back in the morning,
+
+00:12:05.880 --> 00:12:09.070
+this might be like 3000 instead of
+30, but come back in the morning
+
+00:12:09.070 --> 00:12:09.920
+like, oh, it blew
+
+00:12:09.920 --> 00:12:14.500
+up. So what do you do? You start it
+up again. So now it goes, oh, I got
+
+00:12:14.500 --> 00:12:15.400
+all those. Here's
+
+00:12:15.400 --> 00:12:28.340
+the next 10. Here's the next 10.
+Okay. So now let's just blow this up.
+
+00:12:28.340 --> 00:12:32.320
+And let's briefly
+
+00:12:32.320 --> 00:12:37.360
+comment this out so it gets done
+faster. So now it's not going to sleep.
+
+00:12:37.360 --> 00:12:38.160
+It'll say pausing
+
+00:12:38.160 --> 00:12:42.650
+for a bit, but it's going to go. So
+now it's retrieving. We'll see how
+
+00:12:42.650 --> 00:12:43.080
+many has got to
+
+00:12:43.080 --> 00:12:49.280
+go to 257. And again, this is good
+data. It's going through 257 of
+
+00:12:49.280 --> 00:12:50.560
+these things. I didn't
+
+00:12:50.560 --> 00:12:56.760
+make you do 25,000 or a million, but
+this pattern could work. Okay. And
+
+00:12:56.760 --> 00:12:59.640
+so, um, uh oh,
+
+00:12:59.640 --> 00:13:04.500
+I wonder if, oh, it went to a hundred.
+So I got to run it again because
+
+00:13:04.500 --> 00:13:05.040
+it had another
+
+00:13:05.040 --> 00:13:10.790
+limit, only a hundred. Ah, we'll
+get there. Just keep loading. Just
+
+00:13:10.790 --> 00:13:11.680
+keep loading. I want
+
+00:13:11.680 --> 00:13:15.610
+to get to my thing where I have to
+mine. And there was an error and you
+
+00:13:15.610 --> 00:13:16.120
+could have gone
+
+00:13:16.120 --> 00:13:21.520
+and looked at what that error was.
+Um, okay. I still have to get it
+
+00:13:21.520 --> 00:13:23.080
+again. Got to run it.
+
+00:13:23.080 --> 00:13:27.990
+I should have just changed the line.
+Okay. So actually hit this, hit
+
+00:13:27.990 --> 00:13:29.160
+the, you can see
+
+00:13:29.160 --> 00:13:35.090
+it's slow. It hit the rate limit
+and okay. So let me put that sleep
+
+00:13:35.090 --> 00:13:38.240
+back in. Um, interestingly
+
+00:13:38.240 --> 00:13:41.600
+now if we run it, we've been through,
+well, let's go look at their
+
+00:13:41.600 --> 00:13:42.880
+database for a second.
+
+00:13:42.880 --> 00:13:46.700
+Let's reload the database and we
+see that there we go. And the jerk
+
+00:13:46.700 --> 00:13:47.320
+bits already in
+
+00:13:47.320 --> 00:13:51.390
+there. That's the one I added. So
+there's 273 in here. Now watch what
+
+00:13:51.390 --> 00:13:51.920
+happens when I
+
+00:13:51.920 --> 00:13:56.910
+run this again. It's going to zoom.
+It's already done because what it
+
+00:13:56.910 --> 00:13:58.000
+was doing there, let's
+
+00:13:58.000 --> 00:14:01.270
+take a look at the thing because
+what it was doing there is it was
+
+00:14:01.270 --> 00:14:02.720
+reading all of the things
+
+00:14:02.720 --> 00:14:07.600
+in where.data and it was checking
+geodata.sqlite. They're already there.
+
+00:14:07.600 --> 00:14:07.800
+So there was
+
+00:14:07.800 --> 00:14:13.270
+no need to go to the API. That's
+what I mean by a restartable process.
+
+00:14:13.270 --> 00:14:13.760
+You don't need to
+
+00:14:13.760 --> 00:14:17.500
+go back to the API. And so I can run
+this as many times as I want. And
+
+00:14:17.500 --> 00:14:18.160
+it's instant
+
+00:14:18.160 --> 00:14:23.270
+basically because only 250 things
+read from a database, which happens
+
+00:14:23.270 --> 00:14:25.280
+really fast. Okay.
+
+00:14:25.280 --> 00:14:30.890
+And so, so in a sense, the way you
+think about this is this first phase
+
+00:14:30.890 --> 00:14:32.520
+is kind of done.
+
+00:14:32.520 --> 00:14:36.640
+We restarted it a couple of times.
+We did this. We did that. And now we
+
+00:14:36.640 --> 00:14:36.960
+want to work
+
+00:14:36.960 --> 00:14:40.520
+on this second phase where we run
+geodump and all that's going to do,
+
+00:14:40.520 --> 00:14:41.400
+let's take a look
+
+00:14:41.400 --> 00:14:46.860
+at the code. And so these two look
+very different. So GeoLoad worries
+
+00:14:46.860 --> 00:14:48.400
+about the fact that the
+
+00:14:48.400 --> 00:14:54.260
+API may blow up on you or it may
+be slow or you may run out of time.
+
+00:14:54.260 --> 00:14:57.560
+This tool, geodump.py,
+
+00:14:57.560 --> 00:15:01.680
+it opens a database and then it just
+reads all this stuff and it starts
+
+00:15:01.680 --> 00:15:02.560
+writing this
+
+00:15:02.560 --> 00:15:08.750
+file where.js file and a kind of
+funky weird thing. And it basically
+
+00:15:08.750 --> 00:15:10.880
+reads the first row,
+
+00:15:10.880 --> 00:15:14.860
+just reads the rows and then it
+parses the JSON and then it checks to
+
+00:15:14.860 --> 00:15:16.200
+see if that features
+
+00:15:16.200 --> 00:15:21.980
+is there, which is the outer, outer
+thing. And let's go back and look
+
+00:15:21.980 --> 00:15:22.840
+at the, let's go
+
+00:15:22.840 --> 00:15:28.190
+look here. Raw data, pretty print
+features is this outer thing. It's a,
+
+00:15:28.190 --> 00:15:29.200
+it's an array
+
+00:15:29.200 --> 00:15:31.540
+of features, but we're just going
+to look at the zero with item and
+
+00:15:31.540 --> 00:15:32.260
+then we're going
+
+00:15:32.260 --> 00:15:39.720
+to look into side properties or
+let's look at it this way. So we're
+
+00:15:39.720 --> 00:15:40.280
+going to go into
+
+00:15:40.280 --> 00:15:43.970
+features and that's an array. So
+we're going to go into the sub zero
+
+00:15:43.970 --> 00:15:44.640
+and then we're going
+
+00:15:44.640 --> 00:15:47.780
+to go to properties and then inside
+properties, we're going to grab the
+
+00:15:47.780 --> 00:15:49.640
+longitude, the latitude
+
+00:15:49.640 --> 00:15:54.320
+and whatever else it is. So you can
+see these little things where we're
+
+00:15:54.320 --> 00:15:57.440
+going into the JSON,
+
+00:15:57.440 --> 00:16:03.300
+sub features, sub zero because
+features is an array, sub geometry, sub
+
+00:16:03.300 --> 00:16:04.720
+coordinates. The
+
+00:16:04.720 --> 00:16:09.100
+first one and the second one, the
+zeroth and the first is the longitude
+
+00:16:09.100 --> 00:16:10.420
+and latitude. Longitude
+
+00:16:10.420 --> 00:16:17.210
+and latitude. Okay. So let's go
+ahead and run that. We're going to
+
+00:16:17.210 --> 00:16:18.240
+print it and we're
+
+00:16:18.240 --> 00:16:25.130
+actually writing it into this where
+dot JS file at the same time. And
+
+00:16:25.130 --> 00:16:25.680
+this is also going
+
+00:16:25.680 --> 00:16:33.870
+to be really fast. So that was super
+fast, right? Because it, because
+
+00:16:33.870 --> 00:16:34.360
+it was only reading
+
+00:16:34.360 --> 00:16:38.820
+from the database and writing to
+where dot JS and then writing to, and
+
+00:16:38.820 --> 00:16:40.320
+so there's something
+
+00:16:40.320 --> 00:16:43.390
+wrong with this particular one. I'm
+not going to worry too much about
+
+00:16:43.390 --> 00:16:44.480
+that. But if I look
+
+00:16:44.480 --> 00:16:51.390
+at where dot JS, it's just a
+JavaScript variable that is all of this
+
+00:16:51.390 --> 00:16:54.680
+data with longitude, latitude
+
+00:16:54.680 --> 00:16:59.680
+and the name. And that's how you
+put pins on a map. And if you watch
+
+00:16:59.680 --> 00:17:00.920
+where dot HTML,
+
+00:17:00.920 --> 00:17:06.780
+this is not an HTML class, I'm just
+giving you this. It does a whole
+
+00:17:06.780 --> 00:17:08.240
+bunch of HTML to
+
+00:17:08.240 --> 00:17:16.250
+use Google, not Google, you use open
+geo to visualize this stuff. Okay.
+
+00:17:16.250 --> 00:17:16.680
+So now all I'm
+
+00:17:16.680 --> 00:17:26.410
+going to do is I'm going to say open
+where dot HTML and there we go. So
+
+00:17:26.410 --> 00:17:27.680
+this is the map.
+
+00:17:27.680 --> 00:17:30.880
+So these are all of the retrieved
+locations. And if I click on one of
+
+00:17:30.880 --> 00:17:31.880
+these things, you
+
+00:17:31.880 --> 00:17:39.400
+kind of see this. So I can find my
+location somewhere on here. Okay, so
+
+00:17:39.400 --> 00:17:42.660
+I have one link
+
+00:17:42.660 --> 00:17:45.240
+in the University of Michigan is
+where they had decided the center of
+
+00:17:45.240 --> 00:17:46.000
+the University of
+
+00:17:46.000 --> 00:17:50.290
+Michigan is. I'm not sure I agree
+with that, but hey, that's okay. I
+
+00:17:50.290 --> 00:17:51.240
+guess it's open street
+
+00:17:51.240 --> 00:17:54.739
+man. But the second one was the
+one that I put on and that is the
+
+00:17:54.739 --> 00:17:55.800
+Jamaican jerk pit,
+
+00:17:55.800 --> 00:18:00.000
+which is only one of my favorite
+restaurants in the whole world. So
+
+00:18:00.000 --> 00:18:00.960
+there you go, the Jamaican
+
+00:18:00.960 --> 00:18:04.890
+jerk pit. So my office is currently
+in this building right here and I
+
+00:18:04.890 --> 00:18:06.040
+walk less than half
+
+00:18:06.040 --> 00:18:14.050
+a block to the Jamaican jerk pit. So
+that's basically a walkthrough for
+
+00:18:14.050 --> 00:18:15.320
+our restartable
+
+00:18:15.320 --> 00:18:21.530
+geo coding process and then visualization
+using open street map. And I
+
+00:18:21.530 --> 00:18:44.200
+hope you found that useful. Cheers.

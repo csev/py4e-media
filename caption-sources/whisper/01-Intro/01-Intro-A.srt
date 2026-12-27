@@ -1,0 +1,922 @@
+1
+00:00:00,000 --> 00:00:03,440
+Hello everybody and welcome to chapter
+one of Python for Everybody. I'm
+
+2
+00:00:03,440 --> 00:00:07,000
+Charles Severance. I'm your instructor
+and I welcome you to this class.
+
+3
+00:00:07,000 --> 00:00:12,000
+The basic goal of this class is
+to teach everybody how to program,
+
+4
+00:00:12,000 --> 00:00:14,450
+regardless of your background. You
+don't have to be a math whiz, you
+
+5
+00:00:14,450 --> 00:00:17,000
+don't have to be a computer expert.
+
+6
+00:00:17,000 --> 00:00:21,490
+No matter how old you are or what
+your background is, we want to teach
+
+7
+00:00:21,490 --> 00:00:25,000
+you how to program. So welcome to
+the course. Welcome to chapter one.
+
+8
+00:00:25,000 --> 00:00:32,070
+So the first thing to understand
+is that the purpose to learn to
+
+9
+00:00:32,070 --> 00:00:35,000
+program is because computers
+want to do things for us.
+
+10
+00:00:35,000 --> 00:00:40,200
+They are built and created and designed
+and their hardware is set up so
+
+11
+00:00:40,200 --> 00:00:45,000
+that they basically ask us
+what do you want to do next.
+
+12
+00:00:45,000 --> 00:00:53,160
+If you grab your phone, your phone
+sort of does nothing until you tell
+
+13
+00:00:53,160 --> 00:00:55,000
+it what to do.
+
+14
+00:00:55,000 --> 00:00:59,090
+It waits for you and it's just
+waiting for you and all the hardware,
+
+15
+00:00:59,090 --> 00:01:03,000
+computer technology around you
+is generally waiting for you.
+
+16
+00:01:03,000 --> 00:01:08,220
+And we can use this for useful
+things. We could play video games, we
+
+17
+00:01:08,220 --> 00:01:13,440
+could have it help navigate for our
+cars. Someday we might even have
+
+18
+00:01:13,440 --> 00:01:15,000
+self-driving cars.
+
+19
+00:01:15,000 --> 00:01:19,990
+And it's really, in a sense, in my
+mind, silly if you spend your whole
+
+20
+00:01:19,990 --> 00:01:24,600
+life not really understanding
+this technology. And I think it's
+
+21
+00:01:24,600 --> 00:01:29,320
+important that we learn to tell these
+computers what to do rather than
+
+22
+00:01:29,320 --> 00:01:33,000
+just let them increasingly
+control our lives.
+
+23
+00:01:33,000 --> 00:01:37,760
+And so, as we'll see, computers
+aren't very smart on their own. We
+
+24
+00:01:37,760 --> 00:01:42,460
+humans are the ones that imbue them
+with knowledge and what we need to
+
+25
+00:01:42,460 --> 00:01:45,570
+learn to speak their language.
+It is much easier for us to learn to
+
+26
+00:01:45,570 --> 00:01:48,000
+speak their language than it is for
+them to learn to speak our language.
+
+27
+00:01:48,000 --> 00:01:52,760
+Although with these cell phones we're
+starting to see little bits where
+
+28
+00:01:52,760 --> 00:01:57,630
+they can begin to understand, but
+you would be amazed at the 40 or 50
+
+29
+00:01:57,630 --> 00:02:02,130
+years that it takes has taken us to
+understand how to build programs to
+
+30
+00:02:02,130 --> 00:02:04,000
+begin to understand.
+
+31
+00:02:04,000 --> 00:02:08,560
+So, I'm bringing you into something
+where you are going to learn the
+
+32
+00:02:08,560 --> 00:02:13,300
+ways of programming and the ways of
+the computer, because it's easier
+
+33
+00:02:13,300 --> 00:02:17,680
+to teach you how to program than
+it is to teach this, how to work in
+
+34
+00:02:17,680 --> 00:02:22,160
+your world, even though ultimately
+the goal is to get this to do work
+
+35
+00:02:22,160 --> 00:02:23,000
+for you.
+
+36
+00:02:23,000 --> 00:02:27,220
+So, part of what I'm trying to do
+is move you from a user perspective
+
+37
+00:02:27,220 --> 00:02:31,620
+where you just look at the computer
+as something that someone else has
+
+38
+00:02:31,620 --> 00:02:35,880
+constructed and you are the user
+of to the point where you construct
+
+39
+00:02:35,880 --> 00:02:37,000
+new things.
+
+40
+00:02:37,000 --> 00:02:39,350
+Now, the first kinds of things
+that you're going to construct are
+
+41
+00:02:39,350 --> 00:02:42,940
+actually things to solve your own
+problems. And it's very popular now
+
+42
+00:02:42,940 --> 00:02:47,260
+to work on data, and Python is an
+excellent programming language for
+
+43
+00:02:47,260 --> 00:02:50,350
+data mining and data analysis, and
+that's a lot of what we're going to
+
+44
+00:02:50,350 --> 00:02:51,000
+do in this course.
+
+45
+00:02:51,000 --> 00:02:54,670
+Although really it's a gateway to
+all kinds of things like, you know,
+
+46
+00:02:54,670 --> 00:02:58,690
+artificial intelligence or gaming
+or navigation or mobile applications
+
+47
+00:02:58,690 --> 00:03:01,000
+or entertainment,
+all kinds of things.
+
+48
+00:03:01,000 --> 00:03:04,960
+But first we have to learn to program.
+We have to move from using the
+
+49
+00:03:04,960 --> 00:03:09,780
+computer as a tool to using the tools
+within the computer that allow us
+
+50
+00:03:09,780 --> 00:03:13,000
+to change how the
+computer sees the world.
+
+51
+00:03:13,000 --> 00:03:17,090
+So, there's a couple of reasons that
+you might want to be a programmer.
+
+52
+00:03:17,090 --> 00:03:20,850
+Some of you are looking to improve
+your career, to be paid to work on
+
+53
+00:03:20,850 --> 00:03:26,000
+programming. I've been a paid programmer
+most of my life and I like it.
+
+54
+00:03:26,000 --> 00:03:30,850
+It's a good job. You don't have to
+stand in the mud. You don't have to
+
+55
+00:03:30,850 --> 00:03:35,810
+lift things. You have to use your
+brain. And I'll just say that it has
+
+56
+00:03:35,810 --> 00:03:40,170
+been nice for my career to not be
+exposed to the elements but to be
+
+57
+00:03:40,170 --> 00:03:43,000
+able to work often wherever I want.
+
+58
+00:03:43,000 --> 00:03:47,560
+But that's actually our secondary
+goal. Our first goal is to get you to
+
+59
+00:03:47,560 --> 00:03:52,040
+write programs that solve problems
+that you have to solve. Maybe you
+
+60
+00:03:52,040 --> 00:03:56,250
+have a job as an accountant or a
+lawyer or something else. And maybe
+
+61
+00:03:56,250 --> 00:03:57,000
+you run across some data.
+
+62
+00:03:57,000 --> 00:04:00,880
+Maybe there's some system that logs
+your time and it's not quite giving
+
+63
+00:04:00,880 --> 00:04:04,780
+the report that you want to give.
+And so you say, could I just grab the
+
+64
+00:04:04,780 --> 00:04:08,580
+log data myself and write a program
+to do some analysis to say, what's
+
+65
+00:04:08,580 --> 00:04:13,000
+the average this versus that or the
+average of some other thing, right?
+
+66
+00:04:13,000 --> 00:04:17,430
+And so that's the basic idea that
+you'll initially use computers to
+
+67
+00:04:17,430 --> 00:04:21,790
+serve your own ends. That makes
+it a lot easier to write programs
+
+68
+00:04:21,790 --> 00:04:25,940
+because you don't have to worry
+about a million users using your
+
+69
+00:04:25,940 --> 00:04:29,000
+software. If it works for you,
+then we're happy.
+
+70
+00:04:29,000 --> 00:04:34,420
+So it takes a little more training
+to write software for other people
+
+71
+00:04:34,420 --> 00:04:39,910
+or for thousands and thousands of
+other people. And so part of what I
+
+72
+00:04:39,910 --> 00:04:44,560
+want to do is I want to change your
+perspective. You know, you look at
+
+73
+00:04:44,560 --> 00:04:47,170
+this from the outside and you see
+it from the outside and you click on
+
+74
+00:04:47,170 --> 00:04:48,000
+things.
+
+75
+00:04:48,000 --> 00:04:52,400
+I want to turn this around and I
+want you to be the person inside this
+
+76
+00:04:52,400 --> 00:04:57,060
+looking out at the world. And as
+a programmer, we are making things
+
+77
+00:04:57,060 --> 00:05:02,310
+inside these computers for the world.
+And so we want to pull you into
+
+78
+00:05:02,310 --> 00:05:08,000
+being part of this. We want you
+inside this or thinking inside this.
+
+79
+00:05:08,000 --> 00:05:13,440
+And what you learn is that if you're
+inside this computer and you are
+
+80
+00:05:13,440 --> 00:05:19,100
+taking your instructions to build
+programs to be used by the human,
+
+81
+00:05:19,100 --> 00:05:22,470
+oops, almost dropped that, the
+human outside the computer, you have
+
+82
+00:05:22,470 --> 00:05:25,000
+things that you need
+to take advantage of.
+
+83
+00:05:25,000 --> 00:05:28,570
+There's things like the central
+processing unit, the memory of this
+
+84
+00:05:28,570 --> 00:05:32,070
+system, the network connection
+of this system, the disk drive or
+
+85
+00:05:32,070 --> 00:05:35,750
+permanent storage on this system.
+And as a programmer, you are kind of
+
+86
+00:05:35,750 --> 00:05:39,990
+mediating between all those internal
+resources that this has that are
+
+87
+00:05:39,990 --> 00:05:44,500
+not very smart but highly powerful
+and mediating with what that user
+
+88
+00:05:44,500 --> 00:05:45,000
+wants.
+
+89
+00:05:45,000 --> 00:05:49,990
+Right, and so we take the end user
+and we programmers, we serve the end
+
+90
+00:05:49,990 --> 00:05:54,290
+user but the computer serves us
+so together between us and all the
+
+91
+00:05:54,290 --> 00:05:59,730
+computer's resources, we can serve
+the needs of the end user. And we do
+
+92
+00:05:59,730 --> 00:06:04,000
+this by writing code
+or programming, okay?
+
+93
+00:06:04,000 --> 00:06:08,280
+And what is that? Well, programming
+is a sequence of instructions where
+
+94
+00:06:08,280 --> 00:06:12,160
+we are giving instructions to the
+resources inside the computer in a
+
+95
+00:06:12,160 --> 00:06:15,000
+way to accomplish the
+goals of the end user.
+
+96
+00:06:15,000 --> 00:06:20,070
+And remember, sometimes we are our
+own end user. It's not just, it's
+
+97
+00:06:20,070 --> 00:06:24,860
+not just, you know, you're not
+always doing a startup, you're not
+
+98
+00:06:24,860 --> 00:06:29,680
+always writing a mobile gaming
+system. Sometimes you're writing
+
+99
+00:06:29,680 --> 00:06:33,000
+something for yourself
+but that's okay.
+
+100
+00:06:33,000 --> 00:06:37,220
+And so sometimes you're writing
+something to solve a problem, you're
+
+101
+00:06:37,220 --> 00:06:41,200
+like crafting, you're doing something
+that you could do by hand or
+
+102
+00:06:41,200 --> 00:06:45,980
+manually and you're making some
+clever little 25 or 100 line program
+
+103
+00:06:45,980 --> 00:06:48,000
+and you're putting that in.
+
+104
+00:06:48,000 --> 00:06:52,770
+Other times, like when I work on
+the open source learning management
+
+105
+00:06:52,770 --> 00:06:57,410
+system, Sakai, it is my creativity.
+I've got an idea and I want to
+
+106
+00:06:57,410 --> 00:07:01,850
+share it with a million users and
+so I write my code for an external
+
+107
+00:07:01,850 --> 00:07:03,000
+audience.
+
+108
+00:07:03,000 --> 00:07:06,850
+And so code is that sequence of
+instructions that the computer itself
+
+109
+00:07:06,850 --> 00:07:10,360
+doesn't know how to hand a roster
+out but I can write code that will
+
+110
+00:07:10,360 --> 00:07:14,180
+hand a roster out by looking at the
+data that's inside this computer,
+
+111
+00:07:14,180 --> 00:07:16,000
+inside this application.
+
+112
+00:07:16,000 --> 00:07:20,400
+And so if you think about programs,
+we have programs for computers and
+
+113
+00:07:20,400 --> 00:07:25,260
+programs for humans. And a number
+of years ago, now I'm, sooner or
+
+114
+00:07:25,260 --> 00:07:29,407
+later this will be me showing my
+age, this is an example of the
+
+115
+00:07:29,407 --> 00:07:30,000
+Macarena.
+
+116
+00:07:30,000 --> 00:07:33,000
+And the Macarena is a song that
+effectively is a sequence of
+
+117
+00:07:33,000 --> 00:07:36,560
+instructions. You put your left hand
+out, you put your right hand out,
+
+118
+00:07:36,560 --> 00:07:39,510
+you put it on the shoulder, you
+wiggle wiggle wiggle and you spin
+
+119
+00:07:39,510 --> 00:07:41,000
+around and you do things.
+
+120
+00:07:41,000 --> 00:07:46,720
+And this, this is a program for
+people and so I want you to take a
+
+121
+00:07:46,720 --> 00:07:52,660
+quick look at this and see if you
+can find anything wrong with this
+
+122
+00:07:52,660 --> 00:07:55,000
+particular program.
+
+123
+00:07:55,000 --> 00:08:03,000
+So look really closely.
+
+124
+00:08:03,000 --> 00:08:07,000
+So I'll show you.
+
+125
+00:08:07,000 --> 00:08:12,380
+It's got some typographical errors
+in it and we as humans are really
+
+126
+00:08:12,380 --> 00:08:16,860
+good at reading or hearing
+typographical errors and correcting them
+
+127
+00:08:16,860 --> 00:08:19,000
+automatically and instantly.
+
+128
+00:08:19,000 --> 00:08:25,000
+And, but computers are not.
+Computers are extremely literal.
+
+129
+00:08:25,000 --> 00:08:31,660
+If it saw this ham instead of hand,
+it would think what's a ham? And
+
+130
+00:08:31,660 --> 00:08:35,649
+why am I going to hit someone in the
+back of the head with a ham? And why
+
+131
+00:08:35,649 --> 00:08:38,000
+would I take my left
+hand and hit somebody?
+
+132
+00:08:38,000 --> 00:08:41,850
+That's, you know, these are all bad
+things. But the computer is going
+
+133
+00:08:41,850 --> 00:08:46,710
+to take us very literally. And so
+we have to be really precise and the
+
+134
+00:08:46,710 --> 00:08:51,930
+computer just doesn't know the
+difference between what we mean and what
+
+135
+00:08:51,930 --> 00:08:53,000
+we say.
+
+136
+00:08:53,000 --> 00:08:57,820
+So we have to be very precise. And
+this is one of the great frustrations
+
+137
+00:08:57,820 --> 00:09:02,000
+that people have when they
+first start using computers.
+
+138
+00:09:02,000 --> 00:09:05,490
+And so we have to get this right.
+We have to get these little bits of
+
+139
+00:09:05,490 --> 00:09:07,000
+text exactly the way they are.
+
+140
+00:09:07,000 --> 00:09:10,630
+Computers will blow up with syntax
+errors and they seem to make quite a
+
+141
+00:09:10,630 --> 00:09:13,000
+fuss when you make
+the tiniest of errors.
+
+142
+00:09:13,000 --> 00:09:17,640
+But you'll get used to that. I mean
+that's because, not because you're
+
+143
+00:09:17,640 --> 00:09:22,000
+bad or you're less than awesome.
+It just means the computers can't
+
+144
+00:09:22,000 --> 00:09:25,000
+compensate when you
+make small mistakes.
+
+145
+00:09:25,000 --> 00:09:28,670
+And so you've got to get used to the
+fact that the computer is sort of
+
+146
+00:09:28,670 --> 00:09:33,000
+intellectually not as strong as you
+and so it gets confused really easy.
+
+147
+00:09:33,000 --> 00:09:37,000
+Even though when it gets confused it
+says seemingly mean things to you.
+
+148
+00:09:37,000 --> 00:09:39,000
+So you'll get used to that.
+
+149
+00:09:39,000 --> 00:09:43,250
+Okay so the first thing I want to
+do is I want to throw up some text
+
+150
+00:09:43,250 --> 00:09:46,000
+and I want you to,
+while this text is up,
+
+151
+00:09:46,000 --> 00:09:50,760
+I want you to count the number of
+each word in this text and tell me
+
+152
+00:09:50,760 --> 00:09:54,000
+what the most common
+word is in this text.
+
+153
+00:09:54,000 --> 00:09:56,000
+Okay? So here we go.
+
+154
+00:10:09,000 --> 00:10:16,720
+Okay so I kind of made that hard on
+you on purpose by moving it around
+
+155
+00:10:16,720 --> 00:10:20,000
+and distracting you
+and confusing you.
+
+156
+00:10:20,000 --> 00:10:26,170
+But even if it's not moving at all
+it's a little bit tricky to do. You
+
+157
+00:10:26,170 --> 00:10:29,070
+probably stare at it a couple of
+times, your brain is going back and
+
+158
+00:10:29,070 --> 00:10:30,000
+forth and back and forth.
+
+159
+00:10:30,000 --> 00:10:34,800
+And so text analysis is one of the
+great things that computers are very,
+
+160
+00:10:34,800 --> 00:10:39,000
+very good at and some of the
+things that they can translate text
+
+161
+00:10:39,000 --> 00:10:41,530
+and that's because they've looked
+at a lot of information. So looking
+
+162
+00:10:41,530 --> 00:10:44,000
+at text is actually something
+computers are really good at.
+
+163
+00:10:44,000 --> 00:10:48,050
+And so if we take a look at the
+kind of programs that we're going to
+
+164
+00:10:48,050 --> 00:10:50,000
+write to do this kind of thing,
+
+165
+00:10:50,000 --> 00:10:53,850
+this is something that humans are
+not naturally good at but computers
+
+166
+00:10:53,850 --> 00:10:55,000
+are super good at.
+
+167
+00:10:55,000 --> 00:10:59,450
+Now I'm not going to have you look
+at this code. I'm not going to, this
+
+168
+00:10:59,450 --> 00:11:02,000
+code you will understand
+in a few weeks.
+
+169
+00:11:02,000 --> 00:11:07,140
+But basically this is a set of
+instructions to open a file, read that
+
+170
+00:11:07,140 --> 00:11:10,000
+file, read all the
+words in the file,
+
+171
+00:11:10,000 --> 00:11:14,220
+create a histogram of all the words
+in the file and then search through
+
+172
+00:11:14,220 --> 00:11:17,000
+that histogram to find
+the most common word
+
+173
+00:11:17,000 --> 00:11:21,000
+and tell us what the most
+common word is in the file.
+
+174
+00:11:21,000 --> 00:11:24,260
+And in this clown file the word
+"the" is the most common. It happens
+
+175
+00:11:24,260 --> 00:11:25,000
+seven times.
+
+176
+00:11:25,000 --> 00:11:28,850
+And here's another large file called
+"words.txt" and the word "to" is
+
+177
+00:11:28,850 --> 00:11:30,000
+the most common thing.
+
+178
+00:11:30,000 --> 00:11:33,520
+And our goal is to get to the point
+where you can write this on your
+
+179
+00:11:33,520 --> 00:11:34,000
+own.
+
+180
+00:11:34,000 --> 00:11:38,000
+So you can say, you know what, I've
+got a problem to solve. That is,
+
+181
+00:11:38,000 --> 00:11:40,000
+what's the most common
+word in this file?
+
+182
+00:11:40,000 --> 00:11:43,930
+I know how to start and then I know
+how to finish. I know how to do the
+
+183
+00:11:43,930 --> 00:11:45,000
+stuff in the middle.
+
+184
+00:11:45,000 --> 00:11:50,060
+And we have to learn this kind of
+weird language but when we do we can
+
+185
+00:11:50,060 --> 00:11:54,000
+count millions of words as
+easily as we count 20 words.
+
+186
+00:11:54,000 --> 00:11:58,420
+So that's the fun of all of this is
+to teach you this language so that
+
+187
+00:11:58,420 --> 00:12:02,000
+you can solve that problem so
+that you don't have to solve it.
+
+188
+00:12:02,000 --> 00:12:06,220
+Because you could solve it but it's
+not something that you're naturally
+
+189
+00:12:06,220 --> 00:12:08,000
+good at and it's hard work.
+
+190
+00:12:08,000 --> 00:12:11,500
+So up next we're going to talk
+a little bit about the hardware
+
+191
+00:12:11,500 --> 00:12:16,000
+architecture that you're going to be
+experiencing as you write programs.

@@ -1,419 +1,566 @@
 1
-00:00:00,000 --> 00:00:06,000
- Hello everybody, and welcome to another code walkthrough for Python for Everybody.
+00:00:00,000 --> 00:00:04,800
+Hello everybody and welcome to another
+code walkthrough for Python for
 
 2
-00:00:06,000 --> 00:00:10,000
- In this walkthrough, we are up to chapter 10, and it's tuples.
+00:00:04,800 --> 00:00:06,080
+Everybody. In this
 
 3
-00:00:10,000 --> 00:00:14,000
- And the tuple chapter is pretty short, because tuples and lists are very, very similar.
+00:00:06,080 --> 00:00:10,420
+walkthrough we are up to chapter
+10 and it's tuples. And the tuple
 
 4
-00:00:14,000 --> 00:00:21,000
- And that is, the difference between them is what this chapter really focuses on.
+00:00:10,420 --> 00:00:11,520
+chapter is pretty short
 
 5
-00:00:21,000 --> 00:00:26,000
- So, we're going to work on tuples, and we're going to play with sorting from a dictionary.
+00:00:11,520 --> 00:00:16,780
+because tuples and lists are very
+very similar and that is they they're
 
 6
-00:00:26,000 --> 00:00:36,000
- So, if you remember, our last walkthrough was to work through the chapter 1 and kind of chapter 9 example to read words.
+00:00:16,780 --> 00:00:18,400
+the difference between
 
 7
-00:00:36,000 --> 00:00:40,000
- Let's go back to the clown data. Well, let's make a new one.
+00:00:18,400 --> 00:00:22,630
+them is what this chapter really
+focuses on. So we're going to work on
 
 8
-00:00:40,000 --> 00:00:50,000
- Let's make chapter.py. We'll go from chapter 1 to chapter 10.
+00:00:22,630 --> 00:00:23,520
+tuples and we're
 
 9
-00:00:50,000 --> 00:00:56,000
- Let's cut and paste this stuff. Let's go to chapter 10 and get rid of that.
+00:00:23,520 --> 00:00:27,510
+going to play with sorting from a
+dictionary. So if you remember our
 
 10
-00:00:56,000 --> 00:01:06,000
- Go back to clown. And then run the code.
+00:00:27,510 --> 00:00:27,760
+last
 
 11
-00:01:06,000 --> 00:01:11,000
- Now, you'll notice something that I type the code and then I hit run.
+00:00:30,000 --> 00:00:33,990
+walkthrough was to work through
+the chapter 1 and kind of chapter 9
 
 12
-00:01:11,000 --> 00:01:17,000
- Because this is really just a web page and it's storing in the browser, it actually is autosaving.
+00:00:33,990 --> 00:00:35,600
+example to read words.
 
 13
-00:01:17,000 --> 00:01:20,000
- So, as soon as I leave, it's autosaved it.
+00:00:35,600 --> 00:00:39,940
+Let's go back to the clown data.
+Well let's make a new one. Let's make
 
 14
-00:01:20,000 --> 00:01:24,000
- It's really inexpensive and it's not living on your disk drive.
+00:00:39,940 --> 00:00:47,840
+chapter.py. We'll go from
 
 15
-00:01:24,000 --> 00:01:28,000
- So, it's not autosaving to disk, it's autosaving into your browser.
+00:00:47,840 --> 00:00:52,860
+chapter 1 to chapter 10. Let's cut
+and paste this stuff. Let's go to
 
 16
-00:01:28,000 --> 00:01:31,000
- Okay. So, you see that that was our max.
+00:00:52,860 --> 00:00:56,480
+chapter 10 and get rid of that.
 
 17
-00:01:31,000 --> 00:01:35,000
- So, what I'm going to do is I'm going to print the counts and I'm going to get rid of this stuff at the bottom.
+00:00:56,480 --> 00:01:06,170
+Go back to words. I mean the clown.
+And then run the code. Now you'll
 
 18
-00:01:35,000 --> 00:01:41,000
- Because we're going to sort this in reverse frequency order.
+00:01:06,170 --> 00:01:06,960
+notice something that
 
 19
-00:01:41,000 --> 00:01:44,000
- So, let's go back to just seeing the counts.
+00:01:06,960 --> 00:01:13,600
+I type the code and then I hit run.
+Because this is really just a web
 
 20
-00:01:44,000 --> 00:01:49,000
- This is a dictionary with a key of the seven, clown two, ran two.
+00:01:13,600 --> 00:01:15,040
+page and it's storing in the
 
 21
-00:01:49,000 --> 00:01:57,000
- Now, this dictionary is in the order of the insertion of the keys.
+00:01:15,040 --> 00:01:19,560
+browser it actually is auto saving.
+So as soon as I leave it's auto
 
 22
-00:01:57,000 --> 00:02:01,000
- So, but then I can get the key value pairs.
+00:01:19,560 --> 00:01:22,240
+saved it. It's really inexpensive
 
 23
-00:02:01,000 --> 00:02:08,000
- Well, no, first let's use sorted to sort the dictionary.
+00:01:22,240 --> 00:01:25,840
+and it's not living on your disk
+drive so it's not auto saving to disk
 
 24
-00:02:08,000 --> 00:02:11,000
- And so, let's run that.
+00:01:25,840 --> 00:01:27,200
+it's auto saving into your
 
 25
-00:02:11,000 --> 00:02:18,000
- And this is really weird because sorted takes in effect a list.
+00:01:27,200 --> 00:01:31,790
+browser. Okay so you see that that
+was our max. So what I'm going to do
 
 26
-00:02:18,000 --> 00:02:23,000
- And when you turn a dictionary into a list, it shows you the keys.
+00:01:31,790 --> 00:01:33,440
+is I'm going to print the
 
 27
-00:02:23,000 --> 00:02:31,000
- So, I can say this, print list counts.
+00:01:33,440 --> 00:01:36,017
+counts and I'm going to get rid of
+this stuff at the bottom because
 
 28
-00:02:31,000 --> 00:02:35,000
- I'll put this second actually.
+00:01:36,017 --> 00:01:38,080
+we're going to sort this
 
 29
-00:02:35,000 --> 00:02:42,000
- So, we'll print a list, then we'll print the sorted list.
+00:01:38,080 --> 00:01:44,720
+in reverse frequency order. So let's
+go back to just seeing the counts.
 
 30
-00:02:42,000 --> 00:02:54,000
- So, this is the dictionary, the clown ran two, then the list is just the keys of the dictionary.
+00:01:44,720 --> 00:01:45,600
+This is a dictionary with
 
 31
-00:02:54,000 --> 00:02:56,000
- And the sorted is just sorting it.
+00:01:45,600 --> 00:01:51,880
+the key of the seven, clown two, ran
+two. Now this dictionary is in the
 
 32
-00:02:56,000 --> 00:03:05,000
- Kind of like you say list count dot keys, because that's a method in count that shows a dictionary's keys.
+00:01:51,880 --> 00:01:55,440
+order of the insertion of the
 
 33
-00:03:05,000 --> 00:03:16,000
- Okay, and then I can also, if I want, you can see the values.
+00:01:55,440 --> 00:02:02,310
+keys. So but then I can get the key
+value pairs. Well no first let's
 
 34
-00:03:16,000 --> 00:03:18,000
- So, the values, there they are.
+00:02:02,310 --> 00:02:05,120
+use sorted to sort the dictionary.
 
 35
-00:03:18,000 --> 00:03:33,000
- And then there is this thing which we're about to use, list, I mean, count items.
+00:02:08,640 --> 00:02:16,080
+And so let's run that. And this is
+really weird because sorted takes in
 
 36
-00:03:33,000 --> 00:03:38,000
- Counts dot items, typographical there.
+00:02:16,080 --> 00:02:18,240
+effect a list and when
 
 37
-00:03:38,000 --> 00:03:47,000
- And items is basically a list that is the key value pairs in the same order in the dictionary, but not sorted.
+00:02:18,240 --> 00:02:25,750
+you turn a dictionary into a list
+it shows you the keys. So I can say
 
 38
-00:03:47,000 --> 00:03:58,000
- So, if we sort counts dot items, that will sort, but it's sorted by key order and I want to sort it by value order.
+00:02:25,750 --> 00:02:28,400
+this print list counts.
 
 39
-00:03:58,000 --> 00:04:05,000
- So, what we have to do is we have to flip these around, flip these backwards so the item has one comma fell.
+00:02:28,400 --> 00:02:32,400
+I'll put that second actually.
 
 40
-00:04:05,000 --> 00:04:07,000
- And there's a lot of ways to do this.
+00:02:34,960 --> 00:02:39,280
+So we'll print a list then
+we'll print the sorted list.
 
 41
-00:04:07,000 --> 00:04:10,000
- If you like AI, go ask it.
+00:02:39,280 --> 00:02:47,280
+So this this is the dictionary the
+clown ran two then the dictionary
 
 42
-00:04:10,000 --> 00:04:15,000
- But I'm going to go through sort of the simplest way to do it, but it's a little iffy.
+00:02:47,280 --> 00:02:49,120
+the sorted the list is just
 
 43
-00:04:15,000 --> 00:04:17,000
- It means little, not iffy.
+00:02:49,120 --> 00:02:55,790
+the keys of the dictionary and the
+sorted is just sorting it. So it's
 
 44
-00:04:17,000 --> 00:04:26,000
- It's not the fanciest way to do it, it's not the quickest way to do it, but it's probably the most obvious, simple way to do it.
+00:02:55,790 --> 00:02:57,040
+kind of like you say list
 
 45
-00:04:26,000 --> 00:04:41,000
- So, for, and then word comma count, and that's a tuple in counts items.
+00:02:57,040 --> 00:03:01,940
+count dot keys because that's
+a method in count that shows a
 
 46
-00:04:41,000 --> 00:04:45,000
- So, I'm going to get rid of a lot of this stuff.
+00:03:01,940 --> 00:03:03,040
+dictionary's keys.
 
 47
-00:04:45,000 --> 00:04:46,000
- No sorting.
+00:03:05,040 --> 00:03:08,480
+Okay and then I can also if I
+want you can see the values.
 
 48
-00:04:46,000 --> 00:04:54,000
- And then I'm going to just print word comma count.
+00:03:08,480 --> 00:03:18,570
+So the values there they are and
+then there is this thing which we're
 
 49
-00:04:54,000 --> 00:04:56,000
- So, let's run that one.
+00:03:18,570 --> 00:03:21,040
+about to use.
 
 50
-00:04:56,000 --> 00:04:57,000
- Let's go to screen.
+00:03:22,160 --> 00:03:38,860
+List I mean count items. Counts dot
+items typographical layer and items
 
 51
-00:04:57,000 --> 00:04:58,000
- Run that one.
+00:03:38,860 --> 00:03:39,920
+is basically
 
 52
-00:04:58,000 --> 00:05:01,000
- So, that is just going through this in order.
+00:03:39,920 --> 00:03:45,500
+a list that is the key value pairs
+in the same order in the dictionary
 
 53
-00:05:01,000 --> 00:05:06,000
- The items becomes a list of key value pairs of tuples.
+00:03:45,500 --> 00:03:46,720
+but not sorted.
 
 54
-00:05:06,000 --> 00:05:10,000
- So, what I'm going to do is I'm going to append make new tuples.
+00:03:46,720 --> 00:03:54,710
+So if we sort counts dot items that
+will sort but it's it's sorted by
 
 55
-00:05:10,000 --> 00:05:15,000
- So, it turns out that I can make this into a tuple.
+00:03:54,710 --> 00:03:55,840
+key order and I want to
 
 56
-00:05:15,000 --> 00:05:22,000
- WD count by putting another parenthesis.
+00:03:55,840 --> 00:03:59,880
+sort it by value order. So what we
+have to do is we have to flip these
 
 57
-00:05:22,000 --> 00:05:23,000
- Whoops, come back.
+00:03:59,880 --> 00:04:02,000
+around flip these backwards
 
 58
-00:05:23,000 --> 00:05:27,000
- So, now what I'm printing is a two tuple, which is the and seven.
+00:04:02,000 --> 00:04:07,510
+so the item has one comma fell and
+there's a lot of ways to do this. If
 
 59
-00:05:27,000 --> 00:05:31,000
- But look what happens when I switch the order.
+00:04:07,510 --> 00:04:08,640
+you like AI go ask it.
 
 60
-00:05:31,000 --> 00:05:38,000
- So, now I have a tuple, except the count is first.
+00:04:08,640 --> 00:04:13,410
+But I'm going to go through sort of
+the simplest way to do it but it's
 
 61
-00:05:38,000 --> 00:05:40,000
- Let's clear it and run it again.
+00:04:13,410 --> 00:04:14,160
+a little
 
 62
-00:05:40,000 --> 00:05:42,000
- Okay, so now you see the count.
+00:04:14,160 --> 00:04:18,680
+iffy I mean it's little not iffy
+it's it's not the fanciest way to do
 
 63
-00:05:42,000 --> 00:05:44,000
- It's in the same order.
+00:04:18,680 --> 00:04:19,840
+it it's not the quickest way
 
 64
-00:05:44,000 --> 00:05:47,000
- Okay, it's in the same order.
+00:04:19,840 --> 00:04:25,930
+to do it but it's it's a probably
+most obvious simple way to do it. So
 
 65
-00:05:47,000 --> 00:05:52,000
- Now what happens if I say, well, no.
+00:04:25,930 --> 00:04:30,480
+for and then word comma
 
 66
-00:05:52,000 --> 00:05:59,000
- So, what I'm going to do is I'm going to make a new list.
+00:04:30,480 --> 00:04:41,570
+count and that's a tuple in counts
+items. So I'm going to get rid of a
 
 67
-00:05:59,000 --> 00:06:06,000
- And then I am going to lst.append.
+00:04:41,570 --> 00:04:43,760
+lot of this stuff.
 
 68
-00:06:06,000 --> 00:06:14,000
- And then I actually have to put the tuple in there like this, an internal tuple.
+00:04:45,040 --> 00:04:47,760
+Now sorting and then
+I'm going to just print
 
 69
-00:06:14,000 --> 00:06:17,000
- So, oops, I need another parenthesis there.
+00:04:47,760 --> 00:04:56,870
+word comma count. So let's run that
+one. Let's go to screen run that
 
 70
-00:06:17,000 --> 00:06:24,000
- So, the inside of this parenthesis count comma WD, well, that is a tuple.
+00:04:56,870 --> 00:04:57,920
+one.
 
 71
-00:06:24,000 --> 00:06:38,000
- Single tuple, and we're appending that to our list, and then I'm going to print the list when it's done.
+00:04:57,920 --> 00:05:03,000
+So that is just going through this
+in order. The items becomes a list
 
 72
-00:06:38,000 --> 00:06:42,000
- Okay, we'll run it once with the print statement in.
+00:05:03,000 --> 00:05:05,440
+of key value pairs of tuples.
 
 73
-00:06:42,000 --> 00:06:44,000
- Now let's clear it.
+00:05:05,440 --> 00:05:11,020
+So what I'm going to do is I'm going
+to append make new tuples. So it
 
 74
-00:06:44,000 --> 00:06:47,000
- Let's make it big.
+00:05:11,020 --> 00:05:12,960
+turns out that I can make
 
 75
-00:06:47,000 --> 00:06:49,000
- Oh, I got a typo.
+00:05:12,960 --> 00:05:21,250
+this into a tuple WD count by putting
+another parenthesis. Oops come
 
 76
-00:06:49,000 --> 00:06:51,000
- Do I mean list?
+00:05:21,250 --> 00:05:23,680
+back. So now what I'm
 
 77
-00:06:51,000 --> 00:06:54,000
- Let's go back. What did I do here?
+00:05:23,680 --> 00:05:28,020
+printing is a two tuple which is
+the and seven but look what happens
 
 78
-00:06:54,000 --> 00:06:58,000
- Oh, no, I meant list.
+00:05:28,020 --> 00:05:29,680
+when I switch the order.
 
 79
-00:06:58,000 --> 00:07:02,000
- Okay, let's run it and take a look at this.
+00:05:29,680 --> 00:05:35,040
+So now I have a tuple
+except the count is first.
 
 80
-00:07:02,000 --> 00:07:07,000
- So, we see a situation where we have the dictionary, then we flip them.
+00:05:35,040 --> 00:05:41,870
+Let's clear it and run it again. Okay
+so now you see the count. It's in
 
 81
-00:07:07,000 --> 00:07:13,000
- And now I have something that I think will sort correctly because now I got value comma key.
+00:05:41,870 --> 00:05:42,560
+the same order
 
 82
-00:07:13,000 --> 00:07:27,000
- And so now I can, let's clear this, and I can go back and I can say sorted list parenthesis.
+00:05:43,520 --> 00:05:50,800
+okay. It's in the same order.
+Now what happens if I say well no.
 
 83
-00:07:27,000 --> 00:07:29,000
- So, that will take that list.
+00:05:50,800 --> 00:05:53,280
+So what I'm going to do is
+I'm going to make a new list
 
 84
-00:07:29,000 --> 00:07:33,000
- Well, let's print it before we sort it.
+00:05:53,280 --> 00:06:02,560
+and then I am going
+to LST dot append
 
 85
-00:07:33,000 --> 00:07:42,000
- I've got to get my indent right.
+00:06:02,560 --> 00:06:08,840
+and then I actually have to put
+the tuple in there like this an
 
 86
-00:07:42,000 --> 00:07:48,000
- Let's print the list.
+00:06:08,840 --> 00:06:10,960
+internal tuple.
 
 87
-00:07:48,000 --> 00:07:50,000
- And then print it sorted.
+00:06:13,120 --> 00:06:18,125
+So oops I need another parenthesis
+there. So the inside of this
 
 88
-00:07:50,000 --> 00:07:53,000
- That way it'll be kind of obvious what's going on.
+00:06:18,125 --> 00:06:20,080
+parenthesis count comma WD
 
 89
-00:07:53,000 --> 00:07:58,000
- Let's take this print statement out.
+00:06:20,080 --> 00:06:27,600
+well that is a tuple. Single tuple
+and we're appending that to our list
 
 90
-00:07:58,000 --> 00:08:01,000
- Let's clear the screen, run it again.
+00:06:27,600 --> 00:06:30,000
+and then I'm going to print
+the list when it's done.
 
 91
-00:08:01,000 --> 00:08:04,000
- So, now we have the dictionary, print counts.
+00:06:37,760 --> 00:06:43,680
+Okay we'll run it once with the print
+statement in and let's clear it.
 
 92
-00:08:04,000 --> 00:08:30,000
- We have the list appended tuples in reverse order, and then we have the flipped tuples in a list that are now sorted.
+00:06:43,680 --> 00:06:44,640
+Oh let's make it big.
 
 93
-00:08:30,000 --> 00:08:37,000
- So, what we've done is we've sorted in reverse order, so the 7, 3, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1.
+00:06:44,640 --> 00:06:52,700
+Oh I got a typo. Do I mean list?
+Let's go back. What did I do here? Oh
 
 94
-00:08:37,000 --> 00:08:38,000
- So, there we go.
+00:06:52,700 --> 00:06:55,360
+nope I meant list.
 
 95
-00:08:38,000 --> 00:08:41,000
- So, we have now sorted that.
+00:06:55,360 --> 00:07:03,840
+Okay let's run it and take a look
+at this. So we see a situation where
 
 96
-00:08:41,000 --> 00:08:47,000
- Now, I can put that in a variable.
+00:07:03,840 --> 00:07:04,640
+in the dictionary
 
 97
-00:08:47,000 --> 00:08:54,000
- Result equals sorted list, reverse equals true, then I can print result.
+00:07:04,640 --> 00:07:08,820
+then we loop through the we flip
+them and now I have something that I
 
 98
-00:08:54,000 --> 00:08:59,000
- And then I can print.
+00:07:08,820 --> 00:07:10,720
+think will sort correctly
 
 99
-00:08:59,000 --> 00:09:17,000
- So, if I want to then just print, say, the first 5, I can print the first 5.
+00:07:10,720 --> 00:07:16,330
+because now I got value comma key
+and so now I can let's clear this and
 
 100
-00:09:17,000 --> 00:09:19,000
- There's the first 5.
+00:07:16,330 --> 00:07:18,000
+I can go back and I can say
 
 101
-00:09:19,000 --> 00:09:29,000
- So, the key trick in this whole thing was making a new list with the value and the key flipped.
+00:07:18,000 --> 00:07:30,830
+sorted list parenthesis. So that'll
+take that list. Well let's print it
 
 102
-00:09:29,000 --> 00:09:40,000
- So, I had an original, had a new list, and I sorted it, and I sorted in reverse order, and then I get my sorted by frequencies.
+00:07:30,830 --> 00:07:32,400
+before we sort it.
 
 103
-00:09:40,000 --> 00:09:41,000
- Okay.
+00:07:33,440 --> 00:07:34,720
+I gotta get my indent right.
 
 104
-00:09:41,000 --> 00:09:47,000
- So, I hope that that helps you see some of the tuples, et cetera, et cetera, et cetera.
+00:07:34,720 --> 00:07:42,720
+Let's print the list
 
 105
-00:09:47,000 --> 00:09:51,080
- Cheers. Thanks for listening.
+00:07:42,720 --> 00:07:50,750
+and then print it sorted. That way
+it'll be kind of obvious what's
+
+106
+00:07:50,750 --> 00:07:53,840
+going on. Let's take
+this print statement out.
+
+107
+00:07:57,280 --> 00:08:02,040
+Let's clear the screen. Run it
+again. So now we have the dictionary
+
+108
+00:08:02,040 --> 00:08:04,240
+print counts. We have
+
+109
+00:08:04,240 --> 00:08:10,400
+the list appended tuples in
+reverse order and then we have
+
+110
+00:08:13,760 --> 00:08:29,920
+we have the flipped tuples in a list
+that are now sorted. So now what
+
+111
+00:08:29,920 --> 00:08:30,960
+we've done is we've
+
+112
+00:08:30,960 --> 00:08:37,840
+sorted in reverse order so the 7 3
+3 3 2 2 2 1 1 1 1 1. So there we go.
+
+113
+00:08:37,840 --> 00:08:39,920
+So we have now sorted that.
+
+114
+00:08:40,480 --> 00:08:50,170
+Now I can put that in a variable.
+Result equals sorted list reverse
+
+115
+00:08:50,170 --> 00:08:51,200
+equals true then I can print
+
+116
+00:08:51,200 --> 00:09:01,000
+result and then I can print. So if
+I want to then just print say the
+
+117
+00:09:01,000 --> 00:09:02,880
+first five
+
+118
+00:09:11,200 --> 00:09:13,840
+five. I can print the first five.
+
+119
+00:09:13,840 --> 00:09:22,080
+There's the first five. Okay so the
+key trick in this whole thing was
+
+120
+00:09:22,080 --> 00:09:24,160
+making a new list
+
+121
+00:09:24,160 --> 00:09:30,640
+with the value and the key flipped.
+So I had original had a new list
+
+122
+00:09:30,640 --> 00:09:32,560
+and I sorted it and I
+
+123
+00:09:32,560 --> 00:09:40,380
+sorted in reverse order and then I
+get my sorted by frequencies. Okay
+
+124
+00:09:40,380 --> 00:09:42,640
+so I hope that that helps you
+
+125
+00:09:42,640 --> 00:09:49,520
+see some of the tuples etc etc etc.
+Okay cheers. Thanks for listening.

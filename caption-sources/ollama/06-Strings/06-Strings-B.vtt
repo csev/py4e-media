@@ -1,0 +1,1115 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.440
+So now we're going to dig into strings
+a bit, and we've already looked
+
+00:00:03.440 --> 00:00:06.400
+at how you can pull out a single
+character in a string, and now we're
+
+00:00:06.400 --> 00:00:09.300
+going to look at what we call slicing,
+and that is pulling chunks of a
+
+00:00:09.300 --> 00:00:10.000
+string out.
+
+00:00:10.000 --> 00:00:16.250
+And again, we're going to use the
+square bracket operator, and the way
+
+00:00:16.250 --> 00:00:22.290
+I say it is sub, s sub zero through
+four, that's how I read this, s sub
+
+00:00:22.290 --> 00:00:28.020
+zero through four, so I look at
+the colon as through, I look at the
+
+00:00:28.020 --> 00:00:30.000
+brackets as sub.
+
+00:00:30.000 --> 00:00:35.240
+And so s sub zero through four says
+start at position zero, and then go
+
+00:00:35.240 --> 00:00:41.170
+up through, but not including four,
+right, so we don't include four. So
+
+00:00:41.170 --> 00:00:46.210
+that's probably the hardest part of
+this, up to but not including, up
+
+00:00:46.210 --> 00:00:48.000
+to but not including.
+
+00:00:48.000 --> 00:00:50.940
+This seems counterintuitive,
+kind of like starting at zero seems
+
+00:00:50.940 --> 00:00:54.180
+counterintuitive, but after a while,
+you'll kind of get used to it, and
+
+00:00:54.180 --> 00:00:57.370
+there'll be situations where you're
+writing code like, oh, that's why
+
+00:00:57.370 --> 00:01:01.320
+that works better, but just for now,
+remember it, up to but not
+
+00:01:01.320 --> 00:01:02.000
+including.
+
+00:01:02.000 --> 00:01:08.790
+It's just kind of a little thing.
+We'll come back to when that is
+
+00:01:08.790 --> 00:01:11.000
+useful for us.
+
+00:01:11.000 --> 00:01:15.220
+Six through seven, well that ends
+up being starting at six, up to but
+
+00:01:15.220 --> 00:01:19.000
+not including seven,
+so that's why we only get the p out.
+
+00:01:19.000 --> 00:01:23.400
+Now one thing that Python is pretty
+nice about is it's not going to
+
+00:01:23.400 --> 00:01:25.000
+give you a traceback.
+
+00:01:25.000 --> 00:01:29.060
+We might expect that six through 20,
+well there's no 20 characters, but
+
+00:01:29.060 --> 00:01:32.316
+it's like, ah, that's okay, we'll
+just let you stop at the end, and
+
+00:01:32.316 --> 00:01:32.560
+we'll
+
+00:01:32.560 --> 00:01:36.000
+start at six and go all the way
+to the end, oh, no traceback.
+
+00:01:36.000 --> 00:01:39.110
+It's almost disappointing sometimes
+when Python doesn't traceback when
+
+00:01:39.110 --> 00:01:42.060
+you think, ah, you know, if you're
+so obsessed about everything, I
+
+00:01:42.060 --> 00:01:46.330
+would have traced back in that
+situation, but hey, I guess if you're
+
+00:01:46.330 --> 00:01:50.000
+allowed, you're allowed,
+and so there we go.
+
+00:01:50.000 --> 00:01:54.900
+Now you can eliminate or omit the
+first or last. If you eliminate the
+
+00:01:54.900 --> 00:01:58.950
+first, it assumes the beginning of
+string. If you eliminate the second,
+
+00:01:58.950 --> 00:02:03.530
+it assumes the end of the string,
+and why you would do this, I don't
+
+00:02:03.530 --> 00:02:05.000
+know, but that's from
+beginning to end,
+
+00:02:05.000 --> 00:02:10.685
+so it's the whole string, so whole
+string, eight through the end is
+
+00:02:10.685 --> 00:02:11.110
+thon,
+
+00:02:11.110 --> 00:02:16.620
+and up to but not including two is
+mo, all right, so you get that, so
+
+00:02:16.620 --> 00:02:19.000
+that's pretty simple.
+
+00:02:19.000 --> 00:02:22.800
+Once you've got the rest of slicing
+and the rest of string indexing,
+
+00:02:22.800 --> 00:02:26.990
+the notion of eliminating the first
+or the last of the colon expression,
+
+00:02:26.990 --> 00:02:30.890
+the first or second of the colon
+expression, I think is actually pretty
+
+00:02:30.890 --> 00:02:33.000
+intuitive, pretty nice.
+
+00:02:33.000 --> 00:02:37.610
+We've already been concatenating
+strings together. We overload the plus
+
+00:02:37.610 --> 00:02:43.000
+operator, and there is no space added.
+Remember when you're doing print,
+
+00:02:43.000 --> 00:02:48.070
+x comma y, this comma does turn
+into a space, but that's not what's
+
+00:02:48.070 --> 00:02:49.000
+happening here.
+
+00:02:49.000 --> 00:02:52.710
+There is no automatic space being
+added, and so we see hello in there,
+
+00:02:52.710 --> 00:02:56.370
+and it just is hello there with no
+space, and so if we want, we just
+
+00:02:56.370 --> 00:03:00.180
+have to concatenate the space
+explicitly if we want to put spaces into
+
+00:03:00.180 --> 00:03:01.000
+strings.
+
+00:03:01.000 --> 00:03:04.430
+The problem is if this, you might
+think it's more convenient to add a
+
+00:03:04.430 --> 00:03:08.140
+space with concatenation, but then
+you have to think, well, what about
+
+00:03:08.140 --> 00:03:11.680
+if I want to concatenate things and
+not put the space in, then I'd need
+
+00:03:11.680 --> 00:03:17.000
+a different operator, so that's
+kind of why it works that way.
+
+00:03:17.000 --> 00:03:21.920
+We can use in differently as a
+logical operator, so we're using it as
+
+00:03:21.920 --> 00:03:26.420
+an iteration structure in for loops,
+but we can also use it as a
+
+00:03:26.420 --> 00:03:31.280
+logical operator in if statements,
+so it's kind of like the double
+
+00:03:31.280 --> 00:03:35.000
+equals or not equals or less than
+or equals or something like that.
+
+00:03:35.000 --> 00:03:40.090
+It's like those guys, and it returns
+a true or a false is n in fruit,
+
+00:03:40.090 --> 00:03:45.730
+so that's a question, and the answer
+is true. Is m in fruit? No, that's
+
+00:03:45.730 --> 00:03:48.000
+the answer to a question.
+
+00:03:48.000 --> 00:03:51.600
+Is nan in fruit? Doesn't have to be
+single character, can be more than
+
+00:03:51.600 --> 00:03:55.220
+one character, and the answer is
+true, and then you say something like
+
+00:03:55.220 --> 00:03:59.320
+if a in fruit, and so this is the
+logical value that returns a true or
+
+00:03:59.320 --> 00:04:01.000
+a false, and yes, we found it.
+
+00:04:01.000 --> 00:04:05.011
+So that becomes true in this
+particular case, so it runs the little
+
+00:04:05.011 --> 00:04:05.490
+indented
+
+00:04:05.490 --> 00:04:10.800
+bit. So n is an operator in this
+particular situation. In a for loop, n
+
+00:04:10.800 --> 00:04:14.200
+means something different,
+and we'll use in for other things as
+
+00:04:14.200 --> 00:04:20.000
+operators, as logical
+operators coming up in a bit.
+
+00:04:20.000 --> 00:04:24.410
+You can compare strings, and this
+has to do with the character set of
+
+00:04:24.410 --> 00:04:29.130
+your computer, the character set
+that Python is, but in general, it is
+
+00:04:29.130 --> 00:04:34.000
+lexicographically less than and
+lexicographically greater than.
+
+00:04:34.000 --> 00:04:40.060
+Uppercase and lowercase are a little
+weird. I think when we used the
+
+00:04:40.060 --> 00:04:46.110
+max function earlier, the way my
+computer was set up, uppercase was
+
+00:04:46.110 --> 00:04:53.000
+less than lowercase, but in general,
+uppercase is less than lowercase,
+
+00:04:53.000 --> 00:04:57.610
+but in general, it's bad to assume
+case, but there is a deterministic
+
+00:04:57.610 --> 00:04:59.000
+way to sort strings.
+
+00:04:59.000 --> 00:05:04.830
+You can have something equal to or
+less than or greater than, and all
+
+00:05:04.830 --> 00:05:10.530
+those operations work naturally.
+The less than and greater than, you
+
+00:05:10.530 --> 00:05:15.040
+have to kind of be aware of uppercase,
+lowercase, things like where
+
+00:05:15.040 --> 00:05:19.000
+punctuation sorts less than
+or greater than letters.
+
+00:05:19.000 --> 00:05:24.090
+That's kind of unpredictable and
+depends on the character set of your
+
+00:05:24.090 --> 00:05:29.330
+computer, and something you just
+play with, and figure out if you're
+
+00:05:29.330 --> 00:05:34.300
+doing sorting stuff by first name
+and last name, as long as the case is
+
+00:05:34.300 --> 00:05:36.000
+kind of the same.
+
+00:05:36.000 --> 00:05:41.180
+If you were sorting Chuck with an
+uppercase and Glen, the fact that
+
+00:05:41.180 --> 00:05:46.730
+these uppercases, they'd sort right
+and these lowercases would sort
+
+00:05:46.730 --> 00:05:52.210
+right, but if you were to subdue
+instead lowercase Chuck and uppercase
+
+00:05:52.210 --> 00:05:55.000
+Glen, then that would sort
+weird as a matter of fact.
+
+00:05:55.000 --> 00:05:59.400
+The G would come before that,
+and so case can mess this up, but in
+
+00:05:59.400 --> 00:06:04.240
+general, other than case and special
+characters and other things, it
+
+00:06:04.240 --> 00:06:08.000
+technically works. It's just
+hard to kind of predict it.
+
+00:06:08.000 --> 00:06:13.530
+A lot of what we do is use the string
+library, and so the strings are
+
+00:06:13.530 --> 00:06:19.700
+objects, and we'll talk later about
+what that really means, and objects
+
+00:06:19.700 --> 00:06:23.000
+have these things we call methods.
+
+00:06:23.000 --> 00:06:27.327
+So a string object has some built-in
+capabilities, and one of the
+
+00:06:27.327 --> 00:06:27.860
+built-in
+
+00:06:27.860 --> 00:06:32.440
+capabilities that the string object
+has is, here is a string object,
+
+00:06:32.440 --> 00:06:36.870
+and because greet is a string object,
+if we said type we'd see that it
+
+00:06:36.870 --> 00:06:42.730
+was an str, .lower says hey, dear
+string, make a lowercase version of
+
+00:06:42.730 --> 00:06:43.000
+yourself.
+
+00:06:43.000 --> 00:06:47.110
+It's like calling this function
+lower and passing greet into it, and
+
+00:06:47.110 --> 00:06:50.320
+then give that back to me. Now it
+doesn't actually change greet, it
+
+00:06:50.320 --> 00:06:52.000
+gives me a lowercase copy.
+
+00:06:52.000 --> 00:06:56.060
+So here I have hello Bob with an H
+and a B uppercase, and what I get
+
+00:06:56.060 --> 00:06:59.970
+back in zap is hello Bob all
+lowercase, and note that greet is
+
+00:06:59.970 --> 00:07:03.990
+unchanged, so hello Bob is still
+there, and you can even call these
+
+00:07:03.990 --> 00:07:05.000
+methods on constants.
+
+00:07:05.000 --> 00:07:11.220
+So this is a string object, quote,
+hi, there, quote, .lower that says
+
+00:07:11.220 --> 00:07:16.870
+call lower on this bit of string,
+and give me back a lowercase version
+
+00:07:16.870 --> 00:07:22.370
+of it, and so it prints out as the
+residual return value. This is like
+
+00:07:22.370 --> 00:07:22.958
+a function call. A method call is a
+kind of special form of a function
+
+00:07:22.958 --> 00:07:23.000
+call.
+
+00:07:23.000 --> 00:07:27.100
+It's a function call where you say
+the thing dot the function name
+
+00:07:27.100 --> 00:07:31.500
+rather than function name passed
+in as a parameter. Like len, for
+
+00:07:31.500 --> 00:07:36.270
+example, is non-object oriented, you
+know, len of x, that's non-object
+
+00:07:36.270 --> 00:07:43.000
+oriented, object oriented would
+be x dot something, parenthesis.
+
+00:07:43.000 --> 00:07:47.060
+But, so constants are objects as
+well, and taking the lower gives us
+
+00:07:47.060 --> 00:07:51.120
+back lowercase hi there, and so
+that's just one of the things that you
+
+00:07:51.120 --> 00:07:55.500
+can do in the string library. These
+are built into string variables and
+
+00:07:55.500 --> 00:08:00.110
+constants, they're just always
+there. As soon as you make a string,
+
+00:08:00.110 --> 00:08:01.000
+they're part of it.
+
+00:08:01.000 --> 00:08:06.740
+And when you do type and it says
+it's class str, we'll get to object
+
+00:08:06.740 --> 00:08:09.000
+oriented, don't worry,
+we'll get to object oriented.
+
+00:08:09.000 --> 00:08:14.360
+Okay, and so you can do things like
+use the type. If you're just, this
+
+00:08:14.360 --> 00:08:18.400
+used to say type str, but it's class
+str, kind of this is more of an,
+
+00:08:18.400 --> 00:08:23.000
+oh, the word class is an object
+oriented concept, but it is a string,
+
+00:08:23.000 --> 00:08:25.000
+and you can use the dir, and of
+course there's extra stuff up here.
+
+00:08:25.000 --> 00:08:32.370
+And this is showing all the different
+methods or capabilities, things
+
+00:08:32.370 --> 00:08:40.310
+we can do to strings. So, you know,
+x dot something, parenthesis. Well,
+
+00:08:40.310 --> 00:08:43.160
+what can we do there? This is all of
+those things that we can do to x's
+
+00:08:43.160 --> 00:08:47.660
+that are built in and come with x's,
+I mean, come with strings when we
+
+00:08:47.660 --> 00:08:49.000
+build them.
+
+00:08:49.000 --> 00:08:52.670
+And Python, of course, has great
+documentation online for all of these
+
+00:08:52.670 --> 00:08:56.100
+string methods and what they do and
+how they work and why they work the
+
+00:08:56.100 --> 00:09:00.000
+way they do. And so here's some
+of that Python documentation.
+
+00:09:00.000 --> 00:09:05.090
+We'll look at a few of these, but,
+you know, don't hesitate to say,
+
+00:09:05.090 --> 00:09:10.730
+Python string uppercase, and then
+I'm like, oh, yeah, yeah, that is
+
+00:09:10.730 --> 00:09:15.460
+upper, right? And so here's a few
+things that we can do and use, some
+
+00:09:15.460 --> 00:09:21.000
+of the ones I use a lot, and we'll
+look at each one of these things.
+
+00:09:21.000 --> 00:09:26.740
+So the find operation says, find me
+a substring within a string, right?
+
+00:09:26.740 --> 00:09:31.940
+Find me a substring within a string,
+so find me the first na, and give
+
+00:09:31.940 --> 00:09:36.000
+me back the position,
+so that gives me back two.
+
+00:09:36.000 --> 00:09:40.180
+And then I can say, go find a z in
+there. Well, there's no z, and so it
+
+00:09:40.180 --> 00:09:44.010
+returns me negative one. So that's
+what the find does. So we're going
+
+00:09:44.010 --> 00:09:49.000
+to use this kind of stuff a lot, and
+we do a lot of looking in strings.
+
+00:09:49.000 --> 00:09:53.630
+Converting things to upper or lowercase,
+there is an upper method and a
+
+00:09:53.630 --> 00:09:58.570
+lower method, so greet, greet.upper,
+and that means the uppercase nnn
+
+00:09:58.570 --> 00:10:03.200
+is hello Bob, greet.lower, that means
+that dub dub dub is the lowercase
+
+00:10:03.200 --> 00:10:06.000
+hello world, and greet is unchanged.
+
+00:10:06.000 --> 00:10:10.980
+Greet is still hello Bob with upper
+and lower, because each of these
+
+00:10:10.980 --> 00:10:16.090
+methods basically say, I'm going to
+give you back a uppercase copy or a
+
+00:10:16.090 --> 00:10:21.070
+lowercase copy of the original
+thing without changing the original
+
+00:10:21.070 --> 00:10:22.000
+thing.
+
+00:10:22.000 --> 00:10:27.090
+Search and replace is super useful,
+super duper useful, and it's pretty
+
+00:10:27.090 --> 00:10:31.820
+clean. Here we have a string, and
+we use the replace method, in this
+
+00:10:31.820 --> 00:10:37.070
+case we're passing in the old and
+the new, replace all Bobs with Janes,
+
+00:10:37.070 --> 00:10:41.000
+and so that takes this hello
+Bob and turns it to hello Jane.
+
+00:10:41.000 --> 00:10:46.400
+Again, greet is unchanged, greet
+is unchanged, and it does more than
+
+00:10:46.400 --> 00:10:51.730
+one thing, so this says go find,
+well let's clear that, this says go
+
+00:10:51.730 --> 00:10:56.570
+find all the O's and replace all
+the O's with X's, and so it goes and
+
+00:10:56.570 --> 00:11:01.000
+finds two of them,
+and then out come two X's.
+
+00:11:01.000 --> 00:11:08.470
+And so that really is a, replace is
+not just replace the first one, but
+
+00:11:08.470 --> 00:11:13.000
+replace all of them. White space,
+as we'll see, is a big deal.
+
+00:11:13.000 --> 00:11:16.050
+And white space is not just blanks,
+although the most common thing, but
+
+00:11:16.050 --> 00:11:18.950
+it's also sort of non-printing
+characters like tabs and new lines and
+
+00:11:18.950 --> 00:11:23.330
+other kinds of things, and so we
+have a number of different ways to
+
+00:11:23.330 --> 00:11:25.000
+strip white space.
+
+00:11:25.000 --> 00:11:28.010
+So here we've got some spaces at
+the beginning and spaces at the end,
+
+00:11:28.010 --> 00:11:31.000
+and we print out, we do an L strip,
+and that throws away the spaces at
+
+00:11:31.000 --> 00:11:34.650
+the beginning, that's the left, so
+that's the left strip, it all takes
+
+00:11:34.650 --> 00:11:38.000
+any, if there's nothing
+there it doesn't harm it.
+
+00:11:38.000 --> 00:11:42.100
+Our strip means throw away all the
+blanks on the far end, and then
+
+00:11:42.100 --> 00:11:46.560
+strip says go take both sides, both
+sides for strip, and so that pulls
+
+00:11:46.560 --> 00:11:49.000
+out all the spaces on both sides.
+
+00:11:49.000 --> 00:11:53.400
+This will be useful because sometimes
+when you're tearing stuff apart,
+
+00:11:53.400 --> 00:11:57.680
+you'll find yourself getting extra
+spaces, sometimes at the beginning,
+
+00:11:57.680 --> 00:12:05.030
+sometimes at the end, and it can be
+tab or new line, it's sort of white
+
+00:12:05.030 --> 00:12:10.000
+space, space that is kind
+of not visible, clear.
+
+00:12:10.000 --> 00:12:13.480
+That's what white space is, it's
+like if you were on a piece of paper,
+
+00:12:13.480 --> 00:12:16.880
+it's the white space, it's like X,
+well that's not white space but
+
+00:12:16.880 --> 00:12:19.000
+right here, oh that's white space.
+
+00:12:19.000 --> 00:12:24.850
+It's any character that doesn't cause
+printing to happen, if that makes
+
+00:12:24.850 --> 00:12:26.000
+any sense.
+
+00:12:26.000 --> 00:12:28.810
+It's any character where nothing
+would be printed, and there are
+
+00:12:28.810 --> 00:12:31.910
+characters like that, there's like
+even bell characters, but we don't
+
+00:12:31.910 --> 00:12:33.000
+use them very much.
+
+00:12:33.000 --> 00:12:37.900
+We can ask very conveniently, we
+can say, hey, does this line start
+
+00:12:37.900 --> 00:12:40.000
+with a particular string?
+
+00:12:40.000 --> 00:12:44.830
+And so, you know, line, does this,
+this is a question, gonna return a
+
+00:12:44.830 --> 00:12:46.000
+true or false.
+
+00:12:46.000 --> 00:12:49.430
+Does this line start with please?
+And the answer is true, it does start
+
+00:12:49.430 --> 00:12:54.000
+with please. Does this line start
+with a lowercase p? No, it does not.
+
+00:12:54.000 --> 00:12:59.190
+And so again, you use this in the
+context of if something, colon, some
+
+00:12:59.190 --> 00:13:02.000
+block of text, some block of code.
+
+00:13:02.000 --> 00:13:06.000
+So, we can combine these
+things to tear stuff out.
+
+00:13:06.000 --> 00:13:10.580
+And so let's assume that what we
+want to do in this case is we want to
+
+00:13:10.580 --> 00:13:12.000
+take a from line.
+
+00:13:12.000 --> 00:13:17.000
+This is from an email form,
+email format from a mailbox.
+
+00:13:17.000 --> 00:13:21.240
+And this has got the from with a
+space, and the person's email, and
+
+00:13:21.240 --> 00:13:25.940
+then at sign in the school they're
+from, and a space, and then the rest
+
+00:13:25.940 --> 00:13:28.000
+of the stuff like when
+this mail was sent.
+
+00:13:28.000 --> 00:13:31.430
+This is a real mail message from
+this guy, Steven, from the University
+
+00:13:31.430 --> 00:13:33.000
+of Cape Town in South Africa.
+
+00:13:33.000 --> 00:13:36.000
+And it's really Steven, and this
+really is the first line of a file
+
+00:13:36.000 --> 00:13:38.000
+that you'll get to know pretty
+well by the rest of this course.
+
+00:13:38.000 --> 00:13:43.200
+Hi, Steven, you, we like you, you
+are the example in my class and have
+
+00:13:43.200 --> 00:13:45.000
+been for a long time.
+
+00:13:45.000 --> 00:13:48.000
+People actually who know Steven have
+taken this class and they're like,
+
+00:13:48.000 --> 00:13:49.000
+Steven, I saw your
+picture in the class.
+
+00:13:49.000 --> 00:13:52.200
+So if you're ever in Cape Town at
+the University of Cape Town, say hi
+
+00:13:52.200 --> 00:13:54.000
+to Steven and tell him that
+you saw him in the class.
+
+00:13:54.000 --> 00:14:00.330
+But okay, that's neither here nor
+there. What I really want to do is I
+
+00:14:00.330 --> 00:14:03.000
+want to extract his school
+from this email line.
+
+00:14:03.000 --> 00:14:06.760
+Okay, so now eventually we will do
+things like the data will come from
+
+00:14:06.760 --> 00:14:09.000
+files, but this is
+still chapter six.
+
+00:14:09.000 --> 00:14:11.000
+So this is the data we're
+going to search through.
+
+00:14:11.000 --> 00:14:15.590
+And so we can say, hey, let's go
+find the at sign, search up to this
+
+00:14:15.590 --> 00:14:18.000
+position and find the at sign.
+
+00:14:18.000 --> 00:14:22.480
+So data dot find at sign and give
+me back where that's at. That's in
+
+00:14:22.480 --> 00:14:25.000
+position 21, position zero.
+
+00:14:25.000 --> 00:14:29.490
+Then what we're going to do is we're
+going to look for the next space
+
+00:14:29.490 --> 00:14:31.000
+after the at sign.
+
+00:14:31.000 --> 00:14:34.680
+So we're going to start at the at
+sign and tell find to start here and
+
+00:14:34.680 --> 00:14:37.000
+look forward until it finds a space.
+
+00:14:37.000 --> 00:14:41.400
+So data dot find, look for a space
+starting at the position of the at
+
+00:14:41.400 --> 00:14:42.000
+sign.
+
+00:14:42.000 --> 00:14:46.430
+And then that'll be in position 31.
+So 31 is what we get in the space
+
+00:14:46.430 --> 00:14:47.000
+position.
+
+00:14:47.000 --> 00:14:53.130
+So now what we have is we have in
+two variables, we have position, the
+
+00:14:53.130 --> 00:14:56.000
+position of the at sign and the
+position of the space after the at sign.
+
+00:14:56.000 --> 00:14:59.000
+Now what we really want
+is this bit right here.
+
+00:14:59.000 --> 00:15:04.000
+So we have to go one beyond the at
+sign and we don't want the space.
+
+00:15:04.000 --> 00:15:08.920
+So we say we're going to use slicing
+here, data sub at position plus
+
+00:15:08.920 --> 00:15:12.000
+one up to but not
+including the space.
+
+00:15:12.000 --> 00:15:17.880
+Oh, smiley face because we didn't
+have to say space minus one because
+
+00:15:17.880 --> 00:15:23.000
+that is up to but not including.
+
+00:15:23.000 --> 00:15:25.000
+And so we get that
+little bit right there.
+
+00:15:25.000 --> 00:15:29.400
+So we don't have to say minus one
+there because this is not actually
+
+00:15:29.400 --> 00:15:32.000
+included. The thing that's at the
+position, the space is not included.
+
+00:15:32.000 --> 00:15:36.000
+So that's already a little benefit
+for the up to but not including.
+
+00:15:36.000 --> 00:15:40.150
+And so when we print this variable
+out host, we get exactly just the
+
+00:15:40.150 --> 00:15:46.000
+school that Stephen works at and
+probably went to as a matter of fact.
+
+00:15:46.000 --> 00:15:52.000
+I don't know if you went there or
+not. So this is just kind of a note
+
+00:15:52.000 --> 00:15:55.000
+for non-Latin character sets.
+
+00:15:55.000 --> 00:15:59.510
+You know, all programming languages
+from the 60s on tended to work in
+
+00:15:59.510 --> 00:16:02.000
+what we call the
+Latin character set,
+
+00:16:02.000 --> 00:16:06.910
+which is the United States and
+England and Europe and lots of places
+
+00:16:06.910 --> 00:16:10.000
+use this ABC character set
+and the special characters.
+
+00:16:10.000 --> 00:16:15.000
+But it's really common to want
+to use different characters.
+
+00:16:15.000 --> 00:16:19.080
+And so if you're going from Python
+two to Python three and we'll talk
+
+00:16:19.080 --> 00:16:22.000
+about this a little later
+when it matters more.
+
+00:16:22.000 --> 00:16:24.000
+Luckily, we're in Python three.
+
+00:16:24.000 --> 00:16:28.990
+And so Python one of the big things
+about Python three is that all the
+
+00:16:28.990 --> 00:16:33.000
+internal strings are Unicode
+in the in Python two.
+
+00:16:33.000 --> 00:16:37.000
+There was sort of some confusion
+as you went between strings.
+
+00:16:37.000 --> 00:16:42.000
+And this is just a little bit of
+code. And so I'm putting a in here.
+
+00:16:42.000 --> 00:16:47.360
+You know, some Asian characters is
+Korean, actually, Asian characters
+
+00:16:47.360 --> 00:16:50.000
+into X. And I say what
+kind of a thing this is.
+
+00:16:50.000 --> 00:16:55.000
+And that is a string.
+And then there's this Unicode.
+
+00:16:55.000 --> 00:16:59.940
+And this comes from Python two. If
+it's a Unicode operation, it's still
+
+00:16:59.940 --> 00:17:01.000
+a string.
+
+00:17:01.000 --> 00:17:05.060
+Whereas in Python two, if you put
+a international characters into X,
+
+00:17:05.060 --> 00:17:06.000
+then it was a string.
+
+00:17:06.000 --> 00:17:09.300
+And then there was a separate kind
+of a constant called a Unicode
+
+00:17:09.300 --> 00:17:12.000
+constant, and it was
+a different type.
+
+00:17:12.000 --> 00:17:17.250
+And there was ways that you had to
+mess with these Unicode variables as
+
+00:17:17.250 --> 00:17:19.000
+you did things like
+read them from files
+
+00:17:19.000 --> 00:17:21.000
+and put them back into
+files and did other things.
+
+00:17:21.000 --> 00:17:28.770
+So it was much more difficult in
+Python two, but we're doing in Python
+
+00:17:28.770 --> 00:17:29.000
+three.
+
+00:17:29.000 --> 00:17:35.000
+And in Python three, it natively
+understands non Latin character sets,
+
+00:17:35.000 --> 00:17:39.000
+international Asian character sets,
+Spanish, French character sets.
+
+00:17:39.000 --> 00:17:41.000
+And so this is a good
+thing for Python three.
+
+00:17:41.000 --> 00:17:44.000
+And this is one of the real
+benefits of using Python three.
+
+00:17:44.000 --> 00:17:47.040
+And as we start doing stuff where
+we're exchanging data with the
+
+00:17:47.040 --> 00:17:48.000
+outside world,
+
+00:17:48.000 --> 00:17:52.000
+this will come into play, and I'll
+have to show you how to use it.
+
+00:17:52.000 --> 00:17:55.430
+There was weird things that you
+had to do. It just makes a lot more
+
+00:17:55.430 --> 00:17:57.000
+sense in Python three.
+
+00:17:57.000 --> 00:18:01.490
+So we've talked about strings.
+We learned about the string. We're
+
+00:18:01.490 --> 00:18:03.000
+converting it.
+
+00:18:03.000 --> 00:18:06.840
+We've done a whole bunch of stuff.
+And this is, again, we're not yet
+
+00:18:06.840 --> 00:18:09.000
+doing anything super useful.
+
+00:18:09.000 --> 00:18:12.560
+We're learning sort of how to slice
+and dice, even though we're sort of
+
+00:18:12.560 --> 00:18:14.000
+not making the meal yet.
+
+00:18:14.000 --> 00:18:16.870
+Up next, we're going to talk about
+files. We're going to read some data
+
+00:18:16.870 --> 00:18:18.000
+and we're going to slice and dice
+
+00:18:18.000 --> 00:18:22.060
+and use all the things in the next
+chapter that we've learned up to
+
+00:18:22.060 --> 00:18:25.000
+this point. So see you in a bit.
+
+00:18:44.000 --> 00:18:54.000
+[BLANK_AUDIO]

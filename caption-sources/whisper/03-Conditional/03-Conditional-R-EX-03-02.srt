@@ -1,0 +1,309 @@
+1
+00:00:00,000 --> 00:00:07,520
+Hello, and welcome to another code
+walkthrough for Python for Everybody.
+
+2
+00:00:07,520 --> 00:00:09,000
+In this walkthrough,
+
+3
+00:00:09,000 --> 00:00:14,790
+we are not using an autograder, we
+are simply going to do an exercise
+
+4
+00:00:14,790 --> 00:00:16,480
+from the book that's
+
+5
+00:00:16,480 --> 00:00:20,980
+not autograded. This is exercise
+two. So we just did exercise one,
+
+6
+00:00:20,980 --> 00:00:22,780
+rewrite your pay computation
+
+7
+00:00:22,780 --> 00:00:29,090
+to give the employee 1.5 times the
+hourly rate for hours worked above
+
+8
+00:00:29,090 --> 00:00:31,100
+40 hours. Two,
+
+9
+00:00:31,100 --> 00:00:35,590
+rewrite your pay program using try
+and accept so the program handles
+
+10
+00:00:35,590 --> 00:00:37,600
+non-numeric input gracefully
+
+11
+00:00:37,600 --> 00:00:43,230
+by printing a message and exiting a
+program. So the learning objective
+
+12
+00:00:43,230 --> 00:00:43,920
+of exercise two
+
+13
+00:00:43,920 --> 00:00:49,680
+is to use try and accept so if you
+make a mistake. So we're going to go
+
+14
+00:00:49,680 --> 00:00:51,160
+to the Python
+
+15
+00:00:51,160 --> 00:00:57,610
+shell, shell.py4e.com, so these are
+the programs I've written and so
+
+16
+00:00:57,610 --> 00:00:59,480
+what we're supposed to
+
+17
+00:00:59,480 --> 00:01:07,410
+do for exercise three two is rewrite
+exercise three one but deal with
+
+18
+00:01:07,410 --> 00:01:10,440
+errors on input, okay,
+
+19
+00:01:10,440 --> 00:01:16,390
+with a try and accept. So we're
+going to, let's copy this, copy three
+
+20
+00:01:16,390 --> 00:01:17,840
+one, let's make
+
+21
+00:01:17,840 --> 00:01:24,360
+another one called exercise 03 02.py.
+Now this one, we're not doing an
+
+22
+00:01:24,360 --> 00:01:24,880
+autograder, we're
+
+23
+00:01:24,880 --> 00:01:31,840
+just going to write the code. Let's
+put that in there, get rid of the
+
+24
+00:01:31,840 --> 00:01:33,500
+comments and so let's
+
+25
+00:01:33,500 --> 00:01:42,610
+run this. So if I go 10 hours at $5
+an hour, our pay is $50. Okay, now
+
+26
+00:01:42,610 --> 00:01:44,120
+the problem is if
+
+27
+00:01:44,120 --> 00:01:51,580
+I run it again and I say 10 hours
+and Bob is the pay, oops, and Bob is
+
+28
+00:01:51,580 --> 00:01:53,000
+the pay, then
+
+29
+00:01:53,000 --> 00:01:59,950
+it messes up, okay. Let's make this
+a little smaller, there we go. And
+
+30
+00:01:59,950 --> 00:02:00,520
+this is the error
+
+31
+00:02:00,520 --> 00:02:04,670
+we're going to catch. Now you might
+think that you would put an if
+
+32
+00:02:04,670 --> 00:02:06,040
+statement somehow
+
+33
+00:02:06,040 --> 00:02:10,530
+here, okay, but what we do, the
+more Pythonic way to do this, and of
+
+34
+00:02:10,530 --> 00:02:11,960
+course this is covered
+
+35
+00:02:11,960 --> 00:02:15,580
+in the lectures, so watch the lectures
+if this doesn't make any sense,
+
+36
+00:02:15,580 --> 00:02:16,320
+is to take the
+
+37
+00:02:16,320 --> 00:02:35,290
+lines of code that are dangerous,
+oops, and in a sense purchase an
+
+38
+00:02:35,290 --> 00:02:41,400
+insurance policy. So
+
+39
+00:02:41,400 --> 00:02:45,460
+what this trine accept does, it says
+I'm not, there might be an error
+
+40
+00:02:45,460 --> 00:02:46,840
+somewhere in here
+
+41
+00:02:46,840 --> 00:02:50,130
+in these two lines, in lines three
+and four. Lines three and four are
+
+42
+00:02:50,130 --> 00:02:51,520
+hours, float, input,
+
+43
+00:02:51,520 --> 00:02:57,190
+enter hours, rate, float, input,
+enter rate. And if it works, the
+
+44
+00:02:57,190 --> 00:02:59,280
+accept is skipped, right.
+
+45
+00:02:59,280 --> 00:03:03,260
+If it works, it skips the accept
+and continues down and does all the
+
+46
+00:03:03,260 --> 00:03:05,040
+work that we did before,
+
+47
+00:03:05,040 --> 00:03:14,430
+but it says print whoa, so let's go
+ahead and run this, and go 10 hours,
+
+48
+00:03:14,430 --> 00:03:15,760
+and a rate
+
+49
+00:03:15,760 --> 00:03:22,140
+of Bob. It says whoa, okay, you'll
+see that, so I gave it Bob as a rate
+
+50
+00:03:22,140 --> 00:03:23,800
+and that blew up
+
+51
+00:03:23,800 --> 00:03:28,920
+line four, okay, and, but it printed
+whoa, the problem is I've got to
+
+52
+00:03:28,920 --> 00:03:30,400
+exit the program,
+
+53
+00:03:30,400 --> 00:03:36,950
+so I don't know, I'll just put quit
+here, and run that, let's see what
+
+54
+00:03:36,950 --> 00:03:38,400
+happens, so if
+
+55
+00:03:38,400 --> 00:03:46,680
+I put in 10 hours, and I say Bob,
+it's whoa, and then it stops, okay.
+
+56
+00:03:46,680 --> 00:03:48,880
+So that is exercise
+
+57
+00:03:48,880 --> 00:03:54,590
+3.2, I'm not gonna auto grade it,
+I just wanted to show you, let me
+
+58
+00:03:54,590 --> 00:03:57,840
+move this a little bit,
+
+59
+00:03:57,840 --> 00:04:03,710
+is that you wrap the hours prompt
+and the rate prompt in a try, and
+
+60
+00:04:03,710 --> 00:04:05,920
+then they accept,
+
+61
+00:04:05,920 --> 00:04:11,050
+wait a sec, it was supposed to print
+something else out, where were we
+
+62
+00:04:11,050 --> 00:04:12,960
+here? It was error,
+
+63
+00:04:12,960 --> 00:04:17,660
+please enter numeric input, so let's
+do this, let's say error, please
+
+64
+00:04:17,660 --> 00:04:21,120
+enter numeric input,
+
+65
+00:04:21,120 --> 00:04:35,710
+so let's run that, and run the
+example, was 40, boom, error, please
+
+66
+00:04:35,710 --> 00:04:38,640
+enter numeric input,
+
+67
+00:04:38,640 --> 00:04:44,310
+so there you go, hope you found this
+useful, this was from the textbook
+
+68
+00:04:44,310 --> 00:04:47,120
+of Python for everybody,
+
+69
+00:04:47,120 --> 00:04:49,240
+exercise 3.2, cheers.

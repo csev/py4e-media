@@ -1,0 +1,214 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.990
+Hello, and welcome to another code
+walkthrough for Python for Everybody,
+
+00:00:07.990 --> 00:00:08.500
+the most popular
+
+00:00:08.500 --> 00:00:12.700
+programming course in the world.
+So today we're going to work on
+
+00:00:12.700 --> 00:00:15.200
+Exercise 2.2. So in
+
+00:00:15.200 --> 00:00:19.030
+Exercise 2.2, our goal is to write
+a program that uses the input
+
+00:00:19.030 --> 00:00:20.480
+function to prompt a user
+
+00:00:20.480 --> 00:00:23.990
+for their name and then welcomes them.
+Your program reads the name from
+
+00:00:23.990 --> 00:00:24.960
+the input area.
+
+00:00:24.960 --> 00:00:28.834
+So this is the second autograder.
+And what you see in the second
+
+00:00:28.834 --> 00:00:29.440
+autograder
+
+00:00:29.440 --> 00:00:30.040
+is there
+
+00:00:30.040 --> 00:00:35.090
+is an input area. And that means
+that when this program runs, it is
+
+00:00:35.090 --> 00:00:36.240
+going to pull data
+
+00:00:36.240 --> 00:00:42.620
+from the input area. So if this code
+doesn't work, I just run the code.
+
+00:00:42.620 --> 00:00:44.920
+It read Sarah,
+
+00:00:44.920 --> 00:00:51.070
+but it printed Howdy. So we want
+to do that. So let's take this code
+
+00:00:51.070 --> 00:00:53.160
+and let's copy it.
+
+00:00:53.160 --> 00:00:57.100
+And I want to show you, because as
+your programs get more complex, you
+
+00:00:57.100 --> 00:00:58.200
+want to use sort of
+
+00:00:58.200 --> 00:01:03.280
+the IDE to do a little more interactive
+repeated thing, repeated effort.
+
+00:01:03.280 --> 00:01:03.600
+So I'm going to call
+
+00:01:03.600 --> 00:01:12.350
+this Exercise 02.02.2. Now, if you
+have Python running on your computer,
+
+00:01:12.350 --> 00:01:13.800
+then you can do
+
+00:01:13.800 --> 00:01:18.810
+this and write this code on your
+computer. And so I'm going to take
+
+00:01:18.810 --> 00:01:20.000
+this code, get rid
+
+00:01:20.000 --> 00:01:24.913
+of that comment. So this is going
+to prompt for the name and print
+
+00:01:24.913 --> 00:01:25.360
+Howdy.
+
+00:01:25.360 --> 00:01:25.680
+The reason I
+
+00:01:25.680 --> 00:01:28.920
+like this is when I run this, you're
+going to see how it really runs in
+
+00:01:28.920 --> 00:01:29.760
+the real world
+
+00:01:29.760 --> 00:01:34.260
+where it's going to prompt for some
+input. So we see down here that it's
+
+00:01:34.260 --> 00:01:35.200
+run Python
+
+00:01:35.200 --> 00:01:43.480
+ex0202.py. And I'm going to say Sarah.
+So that's how input really works.
+
+00:01:43.480 --> 00:01:43.780
+Now it still
+
+00:01:43.780 --> 00:01:52.960
+says Howdy. And then name is the
+variable that Sarah, the word Sarah is
+
+00:01:52.960 --> 00:01:54.880
+going into.
+
+00:01:54.880 --> 00:02:02.930
+And let me put a space there so it
+looks a little better. Input, enter
+
+00:02:02.930 --> 00:02:05.840
+your name, Sarah.
+
+00:02:05.840 --> 00:02:10.260
+And it says Howdy, Sarah. Now, if
+we go back and check the specs, it's
+
+00:02:10.260 --> 00:02:11.120
+supposed to say
+
+00:02:11.120 --> 00:02:19.500
+Hello, space Sarah. And so we're
+going to change this to say Hello. And
+
+00:02:19.500 --> 00:02:20.240
+we're going
+
+00:02:20.240 --> 00:02:27.570
+to run it. Hello, Sarah. I play
+hockey with a woman named Sarah. Okay,
+
+00:02:27.570 --> 00:02:28.680
+so that looks like
+
+00:02:28.680 --> 00:02:33.460
+what it's supposed to do. And so we
+have this program stored here. So
+
+00:02:33.460 --> 00:02:35.080
+let's copy this and
+
+00:02:35.080 --> 00:02:40.210
+take it back to the autograder and
+paste it in. And then check to see
+
+00:02:40.210 --> 00:02:43.040
+if our code is correct.
+
+00:02:43.040 --> 00:02:49.750
+So you see that it read Sarah,
+it printed Hello, Sarah. The input
+
+00:02:49.750 --> 00:02:51.520
+statement ran, read
+
+00:02:51.520 --> 00:02:55.570
+the input. Hello, read the output
+and produced the output. And then it
+
+00:02:55.570 --> 00:02:57.040
+compared the two outputs
+
+00:02:57.040 --> 00:03:02.620
+and it got it. And so you got a
+grade. And so this is a very simple
+
+00:03:02.620 --> 00:03:03.560
+program, but I'm
+
+00:03:03.560 --> 00:03:08.200
+sort of showing you how you can build
+slowly but surely your solutions
+
+00:03:08.200 --> 00:03:09.600
+to your assignments
+
+00:03:09.600 --> 00:03:13.750
+in the shell and then paste them into
+the autograder. Although you can,
+
+00:03:13.750 --> 00:03:14.640
+if you want,
+
+00:03:14.640 --> 00:03:19.060
+write these simple programs in the
+autograder. So there you go. I hope
+
+00:03:19.060 --> 00:03:20.540
+this Python for everybody
+
+00:03:20.540 --> 00:03:23.880
+walkthrough was useful.
+Cheers. See you on the net.

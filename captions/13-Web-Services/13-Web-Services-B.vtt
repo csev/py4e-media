@@ -1,124 +1,367 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.520
- So one of the two ways that we markup data is XML, the other JSON. First, we'll talk about XML.
+00:00:00.000 --> 00:00:04.160
+So one of the two ways that we markup
+data is XML, the other is JSON.
 
-00:00:05.520 --> 00:00:09.840
- We'll talk about XML more for a longer time than we talk about JSON.
+00:00:04.160 --> 00:00:07.800
+First we'll talk about XML, and we'll
+talk about XML more for a longer
 
-00:00:09.840 --> 00:00:14.100
- XML stands for Extensible Markup Language.
+00:00:07.800 --> 00:00:09.700
+time than we talk about JSON.
 
-00:00:14.100 --> 00:00:20.400
- There was a number of markup languages in the '90s that were out there, ways to send data between computers,
+00:00:09.700 --> 00:00:14.040
+XML stands for Extensible
+Markup Language.
 
-00:00:20.400 --> 00:00:28.480
- and none of them was like amazingly better than the other, but in the late 1990s, as HTML came out,
+00:00:14.040 --> 00:00:17.730
+There was a number of markup languages
+in the 90s that were out there,
 
-00:00:28.480 --> 00:00:36.560
- the idea that we could use less than's and greater than's, you know, or angle brackets, some people call them.
+00:00:17.730 --> 00:00:20.300
+ways to send data between computers,
 
-00:00:36.560 --> 00:00:42.720
- Once HTML made angle brackets popular as a representation format, it was pretty natural that we would find a data
+00:00:20.300 --> 00:00:25.140
+and none of them was like amazingly
+better than the other, but in the
 
-00:00:42.720 --> 00:00:49.920
- representation format that would take a similar approach, and so inside XML we're going to talk about tags,
+00:00:25.140 --> 00:00:28.340
+late 1990s, as HTML came out,
 
-00:00:49.920 --> 00:00:55.620
- we're going to talk about attributes, we're going to talk about data, and we've already talked about serialization and deserialization.
+00:00:28.340 --> 00:00:32.450
+the idea that we could use less than's
+and greater than's, you know, or
 
-00:00:55.620 --> 00:01:01.400
- Serialization is the act of taking data inside of a computer in one programming language, setting it up for transport,
+00:00:32.450 --> 00:00:36.400
+angle brackets,
+some people call them.
 
-00:01:01.400 --> 00:01:11.440
- transporting it across, and then taking it back apart and turning it back into the data in whatever internal data it needs to be in the destination system.
+00:00:36.400 --> 00:00:40.620
+Once HTML made angle brackets popular
+as a representation format, it
 
-00:01:11.440 --> 00:01:15.720
- So here's some basic XML, so we can take a look at the various things that make up the XML.
+00:00:40.620 --> 00:00:42.740
+was pretty natural that
+we would find a data
 
-00:01:15.720 --> 00:01:22.560
- So it's very much like HTML in that we have tags, less than, greater than. The difference is we get to name the tags anything we want,
+00:00:42.740 --> 00:00:47.980
+representation format that would take
+a similar approach, and so inside
 
-00:01:22.560 --> 00:01:29.280
- rather than the A tag, or the P tag, or the H1 tag, and there's a beginning tag and an ending tag, and they're bracketed together,
+00:00:47.980 --> 00:00:49.940
+XML, we're going to talk about tags,
 
-00:01:29.280 --> 00:01:37.400
- and there's syntax errors in XML. Syntax errors in XML are more severe than syntax errors in HTML, it's supposed to be right,
+00:00:49.940 --> 00:00:52.030
+we're going to talk about attributes,
+we're going to talk about data,
 
-00:01:37.400 --> 00:01:45.440
- and if you send bad XML it's likely that the far end will not understand it. So we have a beginning tag and ending tag,
+00:00:52.030 --> 00:00:55.660
+and we've already talked about
+serialization and deserialization.
 
-00:01:45.440 --> 00:01:52.740
- and so like name and slash name are a beginning and ending pair. Then there is the actual textual content, and that is the material between it.
+00:00:55.660 --> 00:00:58.740
+Serialization is the act of taking
+data inside of a computer in one
 
-00:01:52.740 --> 00:02:00.020
- And then here's a phone and slash phone, and we have this thing called the attribute, key equals value, the key doesn't have double quotes,
+00:00:58.740 --> 00:01:01.400
+programming language,
+setting it up for transport,
 
-00:02:00.020 --> 00:02:06.320
- the value always has double quotes, and this is like href equals on an anchor tag.
+00:01:01.400 --> 00:01:05.150
+transporting it across, and then
+taking it back apart and turning it
 
-00:02:06.320 --> 00:02:13.960
- And sometimes you have what's called a self-closing tag, where you don't actually have a closing tag, you have all the data that you need in the attributes,
+00:01:05.150 --> 00:01:10.240
+back into the data in whatever
+internal data it needs to be in the
 
-00:02:13.960 --> 00:02:23.040
- and so you don't even bother putting an empty text area in in a closing tag. So that is a start tag, an end tag, attribute, and then a self-closing tag.
+00:01:10.240 --> 00:01:11.460
+destination system.
 
-00:02:23.040 --> 00:02:35.320
- Those are some basics of XML. In general, XML doesn't care too much about whitespace, it does in the text areas, so in here it matters and here it matters,
+00:01:11.460 --> 00:01:14.530
+So here's some basic XML, so we can
+take a look at the various things
 
-00:02:35.320 --> 00:02:41.060
- but things like we can indent this a little bit differently, and we tend to indent it in a way to make it look reasonable,
+00:01:14.530 --> 00:01:15.700
+that make up the XML.
 
-00:02:41.060 --> 00:02:47.920
- although once you have programs sending it back and forth, they tend to send it more compacted, just for efficiency purposes.
+00:01:15.700 --> 00:01:19.560
+So it's very much like HTML in that
+we have tags, less than greater
 
-00:02:47.920 --> 00:02:58.440
- So one of the concepts is that there is a hierarchical structure within an XML document, and there are parent nodes and child nodes,
+00:01:19.560 --> 00:01:20.140
+than.
 
-00:02:58.440 --> 00:03:09.720
- and you can think of these as simple nodes that is a tag in some data, or a complex element that has a tag that includes other tags, some child tags.
+00:01:20.140 --> 00:01:24.050
+And the difference is we get to name
+the tags anything we want, rather
 
-00:03:09.720 --> 00:03:18.960
- And there's a couple of different ways we can take a look at this. The simple and more natural way to think about this is a tree with parent-child relationships.
+00:01:24.050 --> 00:01:26.540
+than the a tag or the
+p tag or the h1 tag.
 
-00:03:18.960 --> 00:03:28.400
- So here we have this A tag on the outside, and that's the top level one. You can only have one outer tag, and you can't have another tag down here,
+00:01:26.540 --> 00:01:28.870
+And there's a beginning tag and an
+ending tag, and they're bracketed
 
-00:03:28.400 --> 00:03:37.660
- so you have to have one tag that's sort of the root tag for everything in this XML document, and it has two children, so the C tag and the B tag are two children,
+00:01:28.870 --> 00:01:31.660
+together, and there's
+syntax errors in XML.
 
-00:03:37.660 --> 00:03:50.960
- so the B tag is a child of A, and then C has a D and an E tag that are children there, and then the textual data we model as a child of each of those tags,
+00:01:31.660 --> 00:01:36.300
+Syntax errors in XML are more
+severe than syntax errors in HTML.
 
-00:03:50.960 --> 00:04:01.160
- and you'll see in a bit why it's best to do that. So that is the way to think about this as a tree, to represent that XML as a tree.
+00:01:36.300 --> 00:01:40.860
+It's supposed to be right, and if
+you send bad XML, it's likely that
 
-00:04:01.160 --> 00:04:09.800
- If we add attributes to it, and this is where you kind of see why it's nice to take the text area and make that be a child of the node, an attribute is a different.
+00:01:40.860 --> 00:01:43.400
+the far end will not understand it.
 
-00:04:09.800 --> 00:04:19.060
- So the text is a special kind of child, and you can literally have more than one attribute. You could have X equals two, you know, zap equals whatever,
+00:01:43.400 --> 00:01:46.590
+So we have a beginning tag and ending
+tag, and so like name and slash
 
-00:04:19.060 --> 00:04:27.520
- and these could have a couple of different attributes. The W attribute is a value of five, and that's the five down there, and so you could have multiple ones.
+00:01:46.590 --> 00:01:48.640
+name are a beginning
+and ending pair.
 
-00:04:27.520 --> 00:04:34.900
- You can only have one text node. Now, in the case of A, you have a whole bunch of text nodes, but these are because they're child nodes.
+00:01:48.640 --> 00:01:52.500
+Then there is the actual textual
+content, and that is the material
 
-00:04:34.900 --> 00:04:44.900
- Within one simple node, you can only have one text element. You can also think of XML as paths, and the easiest way is to sort of look down this tree version,
+00:01:52.500 --> 00:01:53.480
+between it.
 
-00:04:44.900 --> 00:04:56.460
- and look at from the path from the parent, so you go to A, then the parent, the child B, and then X, so at position AB, you find X, so AB is the path up to the root,
+00:01:53.480 --> 00:01:56.230
+And then here's a phone and slash
+phone, and we have this thing called
 
-00:04:56.460 --> 00:05:05.920
- so ACD, that's this one, is the path to Y, and ACE is the path to Z, and so you can think of these as paths.
+00:01:56.230 --> 00:01:56.940
+the attribute.
 
-00:05:05.920 --> 00:05:13.400
- Part of what we're doing is we're coming up with ways to walk through and parse trees of XML data.
+00:01:56.940 --> 00:02:00.760
+Key equals value, the key doesn't
+have double quotes, the value always
 
-00:05:13.400 --> 00:05:24.800
- So the next thing we'll talk about is how we determine if a particular XML document is legal or meets the contracts that two applications have set up.
+00:02:00.760 --> 00:02:06.500
+has double quotes. And this is
+like href= on an anchor tag.
 
-00:05:26.960 --> 00:05:42.960
- [music]
+00:02:06.500 --> 00:02:09.620
+And sometimes you have what's called
+a self-closing tag, where you don't
+
+00:02:09.620 --> 00:02:10.860
+actually have a closing tag.
+
+00:02:10.860 --> 00:02:14.360
+You have all the data that you
+need in the attributes, and so
+
+00:02:14.360 --> 00:02:18.240
+you don't even bother putting an
+empty text area in in a closing tag.
+
+00:02:18.240 --> 00:02:22.650
+So that is a start tag, an end tag,
+attribute, and then a self-closing
+
+00:02:22.650 --> 00:02:26.580
+tag. Those are some basics of XML.
+
+00:02:26.580 --> 00:02:30.720
+In general, XML doesn't care
+too much about whitespace.
+
+00:02:30.720 --> 00:02:35.580
+It does in the text areas, so in
+here it matters, and here it matters.
+
+00:02:35.580 --> 00:02:37.940
+But things like we can indent
+this a little bit differently, and
+
+00:02:37.940 --> 00:02:41.260
+we tend to indent it in a way
+to make it look reasonable.
+
+00:02:41.260 --> 00:02:43.300
+Although once you have programs
+sending it back and forth,
+
+00:02:43.300 --> 00:02:47.700
+they tend to send it more compacted
+just for efficiency purposes.
+
+00:02:49.180 --> 00:02:54.480
+So one of the concepts is that there
+is a hierarchical structure within
+
+00:02:54.480 --> 00:02:56.420
+an XML document.
+
+00:02:56.420 --> 00:02:58.700
+And there are parent
+nodes and child nodes.
+
+00:02:58.700 --> 00:03:04.090
+And you can think of these as simple
+nodes that is a tag in some data,
+
+00:03:04.090 --> 00:03:09.210
+or a complex element that has a tag
+that includes other tags, some child
+
+00:03:09.210 --> 00:03:12.340
+tags. And there's a couple of different
+ways we can take a look at this.
+
+00:03:13.700 --> 00:03:17.876
+The simpler, more natural way to
+think about this is a tree with
+
+00:03:17.876 --> 00:03:19.140
+parent-child relationships.
+
+00:03:19.140 --> 00:03:23.220
+So here we have this a tag on the
+outside, and that's the top level one.
+
+00:03:23.220 --> 00:03:27.650
+You can only have one outer tag,
+and you can't have another tag down
+
+00:03:27.650 --> 00:03:31.500
+here. So you have to have one tag
+that's sort of the root tag for
+
+00:03:31.500 --> 00:03:33.580
+everything in this XML document.
+
+00:03:33.580 --> 00:03:37.660
+And it has two children, so the c
+tag and the b tag are two children.
+
+00:03:37.660 --> 00:03:40.660
+So the b tag is a child of a, and
+
+00:03:40.660 --> 00:03:44.500
+then c has a d and an e tag
+that are children there.
+
+00:03:44.500 --> 00:03:51.540
+And then the textual data we model
+as a child of each of those tags.
+
+00:03:51.540 --> 00:03:54.260
+And you'll see in a bit
+why it's best to do that.
+
+00:03:54.260 --> 00:04:00.050
+So that is the way to think about
+this as a tree, to represent that XML
+
+00:04:00.050 --> 00:04:01.260
+as a tree.
+
+00:04:01.260 --> 00:04:04.220
+If we add attributes to it, and this
+is where you kind of see why it's
+
+00:04:04.220 --> 00:04:04.660
+nice to
+
+00:04:04.660 --> 00:04:08.830
+take the text area and make that be
+a child of the node, an attribute
+
+00:04:08.830 --> 00:04:09.860
+is a different.
+
+00:04:09.860 --> 00:04:12.740
+So the text is a special
+kind of child, and
+
+00:04:12.740 --> 00:04:14.420
+you can literally have
+more than one attribute.
+
+00:04:14.420 --> 00:04:19.100
+You could have x equals two,
+you know, zap equals whatever.
+
+00:04:19.100 --> 00:04:21.940
+And these could have a couple
+of different attributes.
+
+00:04:21.940 --> 00:04:26.300
+The w attribute is a value of five,
+and that's the five down there.
+
+00:04:26.300 --> 00:04:27.540
+And so you could have multiple ones.
+
+00:04:27.540 --> 00:04:29.660
+You can only have one text node.
+
+00:04:29.660 --> 00:04:32.660
+Now, in the case of a, you have
+a whole bunch of text nodes, but
+
+00:04:32.660 --> 00:04:35.100
+these are because
+they are child nodes.
+
+00:04:35.100 --> 00:04:39.260
+Within one simple node,
+you can only have one text element.
+
+00:04:39.260 --> 00:04:43.380
+You can also think of XML as paths,
+and the easiest way is to sort of
+
+00:04:43.380 --> 00:04:47.420
+look down this tree version and look
+at from the path from the parent.
+
+00:04:47.420 --> 00:04:50.260
+So you go to a, then the parent,
+the child b, and then x.
+
+00:04:50.260 --> 00:04:53.460
+So at position a, b, you find x.
+
+00:04:53.460 --> 00:04:56.500
+So a, b is the path up to the root.
+
+00:04:56.500 --> 00:05:03.390
+So a, c, d, that's this one, is the
+path to y, and a, c, e is the path
+
+00:05:03.390 --> 00:05:06.260
+to z. And so you can
+think of these as paths.
+
+00:05:06.260 --> 00:05:09.940
+Part of what we're doing is we're
+coming up with ways to walk through
+
+00:05:09.940 --> 00:05:13.460
+and parse trees of XML data.
+
+00:05:13.460 --> 00:05:17.300
+So the next thing we'll talk about
+is how we determine if a particular
+
+00:05:17.300 --> 00:05:18.740
+XML document
+
+00:05:18.740 --> 00:05:23.980
+is legal or meets the contracts
+that two applications have set up.
+
+00:05:23.980 --> 00:05:42.900
+[MUSIC]

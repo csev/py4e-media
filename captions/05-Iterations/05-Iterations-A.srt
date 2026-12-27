@@ -1,867 +1,996 @@
 1
 00:00:00,000 --> 00:00:03,100
- - Hello and welcome to chapter five, Loops and Iteration.
+- Hello and welcome to chapter five,
+Loops and Iteration.
 
 2
 00:00:03,100 --> 00:00:07,720
- Now we're going to work on our fourth basic pattern
+Now we're going to work on
+our fourth basic pattern
 
 3
-00:00:07,720 --> 00:00:11,260
- on sequential, conditional, store and reuse,
+00:00:07,720 --> 00:00:11,240
+of sequential, conditional,
+store and reuse,
 
 4
-00:00:11,260 --> 00:00:12,460
- and loops and iteration.
+00:00:11,240 --> 00:00:12,460
+and loops and iteration.
 
 5
 00:00:12,460 --> 00:00:15,460
- And this is the one where we teach the computer
+And this is the one where
+we teach the computer
 
 6
 00:00:15,460 --> 00:00:17,360
- how to do things a lot.
+how to do things a lot.
 
 7
 00:00:17,360 --> 00:00:19,400
- We can tell to do something a million times.
+We can tell to do
+something a million times.
 
 8
 00:00:19,400 --> 00:00:24,160
- And so that's where we get the doggedness of computers,
+And so that's where we get
+the doggedness of computers,
 
 9
 00:00:24,160 --> 00:00:26,860
- or the fact that they're so good at doing work for us
+or the fact that they're so
+good at doing work for us
 
 10
 00:00:26,860 --> 00:00:29,160
- because we can set them off to a task
+because we can set
+them off to a task
 
 11
-00:00:29,160 --> 00:00:32,360
- and they'll do it until it's done.
+00:00:29,160 --> 00:00:32,340
+and they'll do it until it's done.
 
 12
-00:00:32,360 --> 00:00:36,360
- So here's a very simple loop, a very simple loop.
+00:00:32,340 --> 00:00:36,420
+So here's a very simple loop,
+a very simple loop.
 
 13
-00:00:36,360 --> 00:00:40,360
- Let's put the coffee over here.
+00:00:36,420 --> 00:00:40,280
+Let's put the coffee over here.
 
 14
-00:00:40,360 --> 00:00:44,960
- The keyword that we're going to start using is the while loop.
+00:00:40,280 --> 00:00:44,920
+The keyword that we're going to
+start using is the while loop.
 
 15
-00:00:44,960 --> 00:00:48,060
- We're also going to use the for later on.
+00:00:44,920 --> 00:00:48,020
+We're also going to
+use the for later on.
 
 16
-00:00:48,060 --> 00:00:52,500
- And the while loop functions very much like an if statement.
+00:00:48,020 --> 00:00:52,460
+And the while loop functions
+very much like an if statement.
 
 17
-00:00:52,500 --> 00:00:55,460
- The while starts it and then this is just like an if statement.
+00:00:52,460 --> 00:00:55,440
+The while starts it and then this
+is just like an if statement.
 
 18
-00:00:55,460 --> 00:00:58,960
- It's a question that leads to a true or a false answer.
+00:00:55,440 --> 00:00:58,960
+It's a question that leads
+to a true or a false answer.
 
 19
 00:00:58,960 --> 00:01:01,160
- And then there's a colon and then there's an indented block
+And then there's a colon and
+then there's an indented block
 
 20
-00:01:01,160 --> 00:01:03,620
- and then we use the deindent to determine
+00:01:01,160 --> 00:01:03,600
+and then we use the
+deindent to determine
 
 21
-00:01:03,620 --> 00:01:06,900
- how long the loop is and so this print is deindented
+00:01:03,600 --> 00:01:06,880
+how long the loop is and
+so this print is deindented
 
 22
-00:01:06,900 --> 00:01:10,300
- so that indicates the end of the loop.
+00:01:06,880 --> 00:01:10,280
+so that indicates
+the end of the loop.
 
 23
-00:01:10,300 --> 00:01:13,900
- And so at some level, what's going to happen here
+00:01:10,280 --> 00:01:13,900
+And so at some level,
+what's going to happen here
 
 24
-00:01:13,900 --> 00:01:16,840
- is it's just going to run and if this is true,
+00:01:13,900 --> 00:01:16,820
+is it's just going to
+run and if this is true,
 
 25
-00:01:16,840 --> 00:01:18,500
- it's going to run this code.
+00:01:16,820 --> 00:01:18,480
+it's going to run this code.
 
 26
-00:01:18,500 --> 00:01:20,500
- And if it's false, it's going to skip the code.
+00:01:18,480 --> 00:01:20,480
+And if it's false,
+it's going to skip the code.
 
 27
-00:01:20,500 --> 00:01:22,360
- And that way it functions like an if.
+00:01:20,480 --> 00:01:22,320
+And that way it
+functions like an if.
 
 28
-00:01:22,360 --> 00:01:24,540
- The place that it doesn't function like an if
+00:01:22,320 --> 00:01:24,540
+The place that it doesn't
+function like an if
 
 29
-00:01:24,540 --> 00:01:26,800
- is after it's run the code once,
+00:01:24,540 --> 00:01:26,780
+is after it's run the code once,
 
 30
-00:01:26,800 --> 00:01:29,500
- it goes up and then asks the question again.
+00:01:26,780 --> 00:01:29,520
+it goes up and then
+asks the question again.
 
 31
-00:01:29,500 --> 00:01:31,660
- And so you can think of it going back up
+00:01:29,520 --> 00:01:31,680
+And so you can think
+of it going back up
 
 32
-00:01:31,660 --> 00:01:33,500
- kind of to the top of the while loop
+00:01:31,680 --> 00:01:33,480
+kind of to the top of the while loop
 
 33
-00:01:33,500 --> 00:01:36,600
- and then re-asking the question like okay,
+00:01:33,480 --> 00:01:35,680
+and then re-asking
+the question like,
 
 34
-00:01:36,600 --> 00:01:38,900
- is this going to run again?
+00:01:35,680 --> 00:01:38,920
+okay, is this going to run again?
 
 35
-00:01:38,900 --> 00:01:41,600
- And then it's going to do that some number of times
+00:01:38,920 --> 00:01:41,620
+And then it's going to do
+that some number of times
 
 36
-00:01:41,600 --> 00:01:42,900
- and then it's going to finish.
+00:01:41,620 --> 00:01:42,920
+and then it's going to finish.
 
 37
-00:01:42,900 --> 00:01:45,960
- And so that's the loop, that's the iteration.
+00:01:42,920 --> 00:01:45,960
+And so that's the loop,
+that's the iteration.
 
 38
 00:01:45,960 --> 00:01:47,800
- And we're going to make a variable.
+And we're going to make a variable,
 
 39
-00:01:47,800 --> 00:01:49,860
- We're going to construct very carefully
+00:01:47,800 --> 00:01:49,880
+we're going to
+construct very carefully
 
 40
-00:01:49,860 --> 00:01:52,760
- a variable that we call the iteration variable
+00:01:49,880 --> 00:01:52,760
+a variable that we call
+the iteration variable
 
 41
-00:01:52,760 --> 00:01:54,460
- and that's n.
+00:01:52,760 --> 00:01:56,600
+and that's n and it's a
+variable that's going to change
 
 42
-00:01:54,460 --> 00:01:56,600
- And it's a variable that's going to change
+00:01:56,600 --> 00:01:58,240
+and it's our way of running the loop
 
 43
-00:01:56,600 --> 00:01:58,300
- and it's our way of running the loop
+00:01:58,240 --> 00:02:01,240
+but not running the loop forever.
 
 44
-00:01:58,300 --> 00:02:01,260
- but not running the loop forever.
+00:02:01,240 --> 00:02:03,120
+So let's just run this.
 
 45
-00:02:01,260 --> 00:02:03,100
- So let's just run this.
+00:02:03,120 --> 00:02:05,700
+We come in and it's five,
+is n greater than zero?
 
 46
-00:02:03,100 --> 00:02:05,700
- We come in, n is five, is n greater than zero?
+00:02:05,700 --> 00:02:08,140
+Yes it is, so we're
+going to run this code.
 
 47
-00:02:05,700 --> 00:02:08,160
- Yes it is, so we're going to run this code.
+00:02:08,140 --> 00:02:10,100
+So we're going to run this code,
+we're going to print out five,
 
 48
-00:02:08,160 --> 00:02:09,100
- So we're going to run this code.
+00:02:10,100 --> 00:02:11,340
+then we're going to subtract one
 
 49
-00:02:09,100 --> 00:02:10,100
- We're going to print out five,
+00:02:11,340 --> 00:02:13,040
+and then we're going to go back up,
 
 50
-00:02:10,100 --> 00:02:11,360
- then we're going to subtract one
+00:02:13,040 --> 00:02:15,180
+go back up and ask the question.
 
 51
-00:02:11,360 --> 00:02:13,000
- and then we're going to go back up,
+00:02:15,180 --> 00:02:16,640
+Is n greater than zero?
 
 52
-00:02:13,000 --> 00:02:15,200
- go back up and ask the question.
+00:02:16,640 --> 00:02:19,380
+And the answer is,
+since it's four, the answer is yes.
 
 53
-00:02:15,200 --> 00:02:16,660
- Is n greater than zero?
+00:02:19,380 --> 00:02:20,980
+So then it runs again.
 
 54
-00:02:16,660 --> 00:02:19,400
- And the answer is since it's four, the answer is yes.
+00:02:20,980 --> 00:02:23,240
+Then it prints out four,
+subtracts it again,
 
 55
-00:02:19,400 --> 00:02:21,000
- So then it runs again.
+00:02:23,240 --> 00:02:26,280
+checks, prints three,
+subtracts it again,
 
 56
-00:02:21,000 --> 00:02:23,240
- Then it prints out four, subtracts it again,
+00:02:26,280 --> 00:02:28,480
+prints two, subtracts it again,
 
 57
-00:02:23,240 --> 00:02:26,300
- checks, prints three, subtracts it again,
+00:02:28,480 --> 00:02:30,600
+prints one, subtracts it again.
 
 58
-00:02:26,300 --> 00:02:28,400
- prints two, subtracts it again,
+00:02:30,600 --> 00:02:33,760
+Now n is zero and
+so it comes back up,
 
 59
-00:02:28,400 --> 00:02:30,600
- prints one, subtracts it again.
+00:02:33,760 --> 00:02:38,140
+comes back up, is this
+question has now become false?
 
 60
-00:02:30,600 --> 00:02:33,800
- Now n is zero and so it comes back up,
+00:02:38,140 --> 00:02:39,600
+So it's going to take the exit,
 
 61
-00:02:33,800 --> 00:02:38,100
- comes back up, is this question has now become false?
+00:02:39,600 --> 00:02:42,000
+so it's going to come down
+and run this line right here.
 
 62
-00:02:38,100 --> 00:02:39,600
- So it's going to take the exit.
+00:02:42,000 --> 00:02:44,120
+Then it prints blast off
+and we can kind of print out
 
 63
-00:02:39,600 --> 00:02:41,960
- So it's going to come down and run this line right here.
+00:02:44,120 --> 00:02:47,320
+the residual value of n just
+to sort of prove to ourselves
 
 64
-00:02:41,960 --> 00:02:44,140
- Then it prints blast off and we can kind of print out
+00:02:47,320 --> 00:02:50,880
+that it ran until n was no
+longer greater than zero
 
 65
-00:02:44,140 --> 00:02:47,300
- the residual value of n just to sort of prove to ourselves
+00:02:50,880 --> 00:02:53,200
+and then zero was the
+final value for n.
 
 66
-00:02:47,300 --> 00:02:50,840
- that it ran until n was no longer greater than zero
+00:02:53,200 --> 00:02:57,360
+We carefully constructed this n,
+n equals, oops, go back.
 
 67
-00:02:50,840 --> 00:02:53,200
- and then zero was the final value for n.
+00:02:57,360 --> 00:03:00,880
+We carefully constructed n,
+we set it to five,
 
 68
-00:02:53,200 --> 00:02:57,360
- And we carefully constructed this n, n equals oops, go back.
+00:03:00,880 --> 00:03:04,120
+then we carefully subtracted
+one each time through the loop
 
 69
-00:02:57,360 --> 00:03:00,860
- We carefully constructed n, we set it to five,
+00:03:04,120 --> 00:03:07,560
+and then we're using that to
+control when to exit the loop.
 
 70
-00:03:00,860 --> 00:03:04,160
- then we carefully subtracted one each time through the loop
+00:03:07,560 --> 00:03:09,780
+And so you could think
+of this loop as, for now,
 
 71
-00:03:04,160 --> 00:03:07,560
- and then we're using that to control when to exit the loop.
+00:03:09,780 --> 00:03:13,960
+running five times, true,
+true, true, true, true,
 
 72
-00:03:07,560 --> 00:03:09,760
- And so you could think of this loop as for now
+00:03:13,960 --> 00:03:15,640
+and then false finally.
 
 73
-00:03:09,760 --> 00:03:13,960
- running five times, true, true, true, true, true,
+00:03:15,640 --> 00:03:18,260
+So this question
+was true for a while
 
 74
-00:03:13,960 --> 00:03:15,660
- and then false finally.
+00:03:18,260 --> 00:03:20,440
+and as long as it was true,
+the loop ran
 
 75
-00:03:15,660 --> 00:03:18,260
- So this question was true for a while
+00:03:20,440 --> 00:03:22,760
+and then when it turned false,
 
 76
-00:03:18,260 --> 00:03:20,440
- and as long as it was true, the loop ran
+00:03:22,760 --> 00:03:24,180
+the loop stopped.
 
 77
-00:03:20,440 --> 00:03:22,760
- and then when it turned false,
+00:03:24,180 --> 00:03:28,480
+And so this variable that we
+construct to control the loop
 
 78
-00:03:22,760 --> 00:03:24,260
- the loop stopped.
+00:03:28,480 --> 00:03:30,980
+was called the iteration
+variable because it tells
 
 79
-00:03:24,260 --> 00:03:28,460
- And so this variable that we construct to control the loop
+00:03:30,980 --> 00:03:34,320
+how many times this loop is
+going to run over and over
 
 80
-00:03:28,460 --> 00:03:30,900
- was called the iteration variable because it tells
+00:03:34,320 --> 00:03:36,820
+or otherwise known as iterate.
 
 81
-00:03:30,900 --> 00:03:34,200
- how many times this loop is going to run over and over
+00:03:36,820 --> 00:03:40,280
+So this is a badly constructed loop
 
 82
-00:03:34,200 --> 00:03:36,700
- or otherwise known as iterate.
+00:03:40,280 --> 00:03:43,680
+with an iteration variable
+that we didn't do very well.
 
 83
-00:03:36,700 --> 00:03:40,260
- So this is a badly constructed loop
+00:03:43,680 --> 00:03:46,540
+And so if we take a look at this,
 
 84
-00:03:40,260 --> 00:03:43,600
- with an iteration variable that we didn't do very well.
+00:03:46,540 --> 00:03:49,560
+we start out with n five and
+then this is greater than zero,
 
 85
-00:03:43,600 --> 00:03:46,500
- And so if we take a look at this,
+00:03:49,560 --> 00:03:51,520
+so it's true, so it runs it,
+and then it runs it again
 
 86
-00:03:46,500 --> 00:03:49,500
- we start out with n five and then this is greater than zero
+00:03:51,520 --> 00:03:53,540
+and it's still greater than zero.
 
 87
-00:03:49,500 --> 00:03:51,460
- so it's true so it runs it and then it runs it again
+00:03:53,540 --> 00:03:55,960
+So you can pretty much see
+because we're not changing n,
 
 88
-00:03:51,460 --> 00:03:53,600
- and then it's still greater than zero.
+00:03:55,960 --> 00:03:59,040
+this is going to be true, true,
+true, true, dot dot dot dot,
 
 89
-00:03:53,600 --> 00:03:56,000
- So you can pretty much see because we're not changing n,
+00:03:59,040 --> 00:04:01,300
+forever, true forever.
 
 90
-00:03:56,000 --> 00:03:59,100
- this is going to be true, true, true, true, dot dot dot dot,
+00:04:01,300 --> 00:04:04,980
+And so this is an infinite
+loop and it's just going to run
 
 91
-00:03:59,100 --> 00:04:01,360
- forever, true forever.
+00:04:04,980 --> 00:04:06,800
+until your computer
+runs out of battery
 
 92
-00:04:01,360 --> 00:04:03,600
- And so this is an infinite loop
+00:04:06,800 --> 00:04:08,320
+or you hit the button.
 
 93
-00:04:03,600 --> 00:04:06,000
- and it's just going to run until your computer runs out
+00:04:08,320 --> 00:04:10,000
+This is the kind of
+thing where you often see
 
 94
-00:04:06,000 --> 00:04:08,400
- of battery or you hit the button.
+00:04:10,000 --> 00:04:14,220
+your computer spinning
+like a spinning beach ball
 
 95
-00:04:08,400 --> 00:04:10,060
- This is the kind of thing where you often see
+00:04:14,220 --> 00:04:17,220
+or some other indication that
+your computer's super busy.
 
 96
-00:04:10,060 --> 00:04:14,260
- your computer spinning like a spinning beach ball
+00:04:17,220 --> 00:04:19,100
+It's in some kind of a loop,
+really tight,
 
 97
-00:04:14,260 --> 00:04:17,300
- or some other indication that your computer's super busy.
+00:04:19,100 --> 00:04:21,100
+and it's running something
+and it's using up
 
 98
-00:04:17,300 --> 00:04:19,160
- It's in some kind of a loop really tight
+00:04:21,100 --> 00:04:23,840
+all of the processing
+resources of your computer.
 
 99
-00:04:19,160 --> 00:04:21,160
- and it's running something and it's using up
+00:04:23,840 --> 00:04:25,900
+That's an infinite loop.
 
 100
-00:04:21,160 --> 00:04:23,860
- all of the processing resources of your computer.
+00:04:25,900 --> 00:04:27,880
+And so the problem
+is is we did nothing
 
 101
-00:04:23,860 --> 00:04:25,900
- That's an infinite loop.
+00:04:27,880 --> 00:04:30,220
+with the iteration variable.
 
 102
-00:04:25,900 --> 00:04:27,900
- And so the problem is is we did nothing
+00:04:30,220 --> 00:04:33,560
+Now here's a different loop.
 
 103
-00:04:27,900 --> 00:04:30,320
- with the iteration variable.
+00:04:33,560 --> 00:04:36,100
+And so this one demonstrates
+a different idea.
 
 104
-00:04:30,320 --> 00:04:33,500
- Now here's a different loop.
+00:04:36,100 --> 00:04:39,020
+So in this case,
+we start out with n is zero
 
 105
-00:04:33,500 --> 00:04:36,100
- And so this one demonstrates a different idea.
+00:04:39,020 --> 00:04:41,560
+and it comes in here,
+and is n greater than zero?
 
 106
-00:04:36,100 --> 00:04:39,000
- So in this case, we start out with n is zero
+00:04:41,560 --> 00:04:43,740
+Question mark and
+the answer is false.
 
 107
-00:04:39,000 --> 00:04:41,560
- and it comes in here and is n greater than zero?
+00:04:43,740 --> 00:04:47,880
+So it skips it, it doesn't run
+these lines of code at all.
 
 108
-00:04:41,560 --> 00:04:43,720
- Question mark and the answer is false.
+00:04:47,880 --> 00:04:49,580
+And so this loop doesn't run at all
 
 109
-00:04:43,720 --> 00:04:44,800
- So it skips it.
+00:04:49,580 --> 00:04:52,180
+'cause it comes in,
+asks the question, says no,
 
 110
-00:04:44,800 --> 00:04:47,720
- It doesn't run these lines of code at all.
+00:04:52,180 --> 00:04:54,060
+and then it skips right around it.
 
 111
-00:04:47,720 --> 00:04:49,600
- And so this loop doesn't run at all
+00:04:54,060 --> 00:04:56,100
+So never run, never run.
 
 112
-00:04:49,600 --> 00:04:52,160
- because it comes in, asks the question, says no,
+00:04:56,100 --> 00:04:59,380
+And so this actually is,
+sometimes you write a while loop
 
 113
-00:04:52,160 --> 00:04:54,060
- and then it skips right around it.
+00:04:59,380 --> 00:05:02,660
+on purpose like this,
+not quite as simple as this one,
 
 114
-00:04:54,060 --> 00:04:56,060
- So never run, never run.
+00:05:02,660 --> 00:05:06,200
+but the idea is this
+emphasizes that these loops
 
 115
-00:04:56,060 --> 00:04:59,360
- And so this actually is, sometimes you write a while loop
+00:05:06,200 --> 00:05:08,460
+are what we call zero trip.
 
 116
-00:04:59,360 --> 00:05:02,660
- on purpose like this, not quite as simple as this one,
+00:05:08,460 --> 00:05:12,860
+They are not even
+guaranteed to run once.
 
 117
-00:05:02,660 --> 00:05:06,200
- but the idea is this emphasizes that these loops
+00:05:12,860 --> 00:05:14,920
+They're gonna run maybe zero times.
 
 118
-00:05:06,200 --> 00:05:08,460
- are what we call zero trip.
+00:05:14,920 --> 00:05:17,160
+And in this respect,
+it functions exactly
 
 119
-00:05:08,460 --> 00:05:12,860
- They are not even guaranteed to run once.
+00:05:17,160 --> 00:05:19,560
+like an if statement, right?
 
 120
-00:05:12,860 --> 00:05:14,900
- They're going to run maybe zero times.
+00:05:19,560 --> 00:05:20,980
+Meaning the first
+time through the loop,
 
 121
-00:05:14,900 --> 00:05:17,160
- And in this respect, it functions exactly
+00:05:20,980 --> 00:05:25,140
+if it's not true,
+it's just gonna skip right by it.
 
 122
-00:05:17,160 --> 00:05:19,560
- like an if statement, right?
+00:05:25,140 --> 00:05:29,360
+So there's a couple of ways
+of getting out of loops.
 
 123
-00:05:19,560 --> 00:05:21,000
- Meaning the first time through the loop,
+00:05:29,360 --> 00:05:31,580
+In this case,
+I'm constructing an infinite loop
 
 124
-00:05:21,000 --> 00:05:25,160
- if it's not true, it's just going to skip right by it.
+00:05:31,580 --> 00:05:35,280
+because remember the kind of
+definition of an infinite loop
 
 125
-00:05:25,160 --> 00:05:29,400
- So there's a couple of ways of getting out of loops.
+00:05:35,280 --> 00:05:38,220
+is if this is gonna stay true.
 
 126
-00:05:29,400 --> 00:05:31,620
- In this case, I'm constructing an infinite loop
+00:05:38,220 --> 00:05:41,060
+Well true is the constant true.
 
 127
-00:05:31,620 --> 00:05:35,340
- because remember the kind of definition of an infinite loop
+00:05:41,060 --> 00:05:42,880
+So this is gonna run forever.
 
 128
-00:05:35,340 --> 00:05:38,240
- is if this is going to stay true.
+00:05:42,880 --> 00:05:44,800
+And what it's gonna do
+is it's gonna prompt
 
 129
-00:05:38,240 --> 00:05:41,080
- Well true is the constant true.
+00:05:44,800 --> 00:05:49,080
+with a little arrow
+and then let us type
 
 130
-00:05:41,080 --> 00:05:42,900
- So this is going to run forever.
+00:05:49,080 --> 00:05:52,540
+and read whatever we type
+into the variable line.
 
 131
-00:05:42,900 --> 00:05:44,800
- And what it's going to do is it's going to prompt
+00:05:52,540 --> 00:05:54,740
+And then if the line is done,
+we're gonna break.
 
 132
-00:05:44,800 --> 00:05:49,080
- with a little arrow and then let us type
+00:05:54,740 --> 00:05:57,280
+Now break is an
+executable statement.
 
 133
-00:05:49,080 --> 00:05:52,520
- and read whatever we type into the variable line.
+00:05:57,280 --> 00:06:02,000
+And if you hit the break,
+it exits the innermost loop
 
 134
-00:05:52,520 --> 00:05:54,720
- And then if the line is done, we're going to break.
+00:06:02,000 --> 00:06:06,080
+out to the place beyond
+the end of the loop.
 
 135
-00:05:54,720 --> 00:05:57,220
- Now break is an executable statement.
+00:06:06,080 --> 00:06:08,660
+So when this runs the first time,
 
 136
-00:05:57,220 --> 00:06:02,000
- And if you hit the break, it exits the innermost loop
+00:06:08,660 --> 00:06:12,800
+and we say hello there,
+the line is not done,
 
 137
-00:06:02,000 --> 00:06:06,080
- out to the place beyond the end of the loop.
+00:06:12,800 --> 00:06:14,680
+so it prints it,
+so it prints out hello there
 
 138
-00:06:06,080 --> 00:06:08,660
- So when this runs the first time,
+00:06:14,680 --> 00:06:17,000
+and then goes up and
+then we type in again,
 
 139
-00:06:08,660 --> 00:06:12,760
- and we say hello there, the line is not done,
+00:06:17,000 --> 00:06:19,580
+we type finished and so it doesn't,
+it's not done,
 
 140
-00:06:12,760 --> 00:06:14,640
- so it prints it, so it prints out hello there
+00:06:19,580 --> 00:06:22,480
+so it prints it,
+so now comes that print statement.
 
 141
-00:06:14,640 --> 00:06:16,940
- and then goes up, and then we type in again,
+00:06:22,480 --> 00:06:25,680
+Then we type in done and
+now this becomes true.
 
 142
-00:06:16,940 --> 00:06:19,640
- we type finished and so it doesn't, it's not done,
+00:06:25,680 --> 00:06:28,180
+And it comes out and runs the code
 
 143
-00:06:19,640 --> 00:06:22,460
- so it prints it, so now comes that print statement.
+00:06:28,180 --> 00:06:30,220
+beyond the end of the loop.
 
 144
-00:06:22,460 --> 00:06:25,700
- Then we type in done, and now this becomes true.
+00:06:30,220 --> 00:06:32,080
+The key is is it doesn't go back.
 
 145
-00:06:25,700 --> 00:06:28,220
- And it comes out and runs the code
+00:06:32,080 --> 00:06:35,720
+It's like once you've done a break,
+that loop is done.
 
 146
-00:06:28,220 --> 00:06:30,220
- beyond the end of the loop.
+00:06:35,720 --> 00:06:39,800
+And so you look at basically
+the block that is the loop,
 
 147
-00:06:30,220 --> 00:06:32,100
- The key is is it doesn't go back.
+00:06:39,800 --> 00:06:42,200
+so here's kind of the loop block.
 
 148
-00:06:32,100 --> 00:06:35,740
- It's like once you've done a break, that loop is done.
+00:06:42,200 --> 00:06:43,940
+And then the break goes to the line
 
 149
-00:06:35,740 --> 00:06:39,820
- So you look at basically the block that is the loop,
+00:06:43,940 --> 00:06:46,520
+after the end of the loop block.
 
 150
-00:06:39,820 --> 00:06:42,220
- so here's kind of the loop block.
+00:06:47,000 --> 00:06:51,160
+And you can think of this as
+like just a hyperspace jump.
 
 151
-00:06:42,220 --> 00:06:43,960
- And then the break goes to the line
+00:06:51,160 --> 00:06:56,800
+There is nothing really,
+this could be literally
 
 152
-00:06:43,960 --> 00:06:46,540
- after the end of the loop block.
+00:06:56,800 --> 00:06:59,640
+hundreds of lines with if statements
 
 153
-00:06:46,940 --> 00:06:51,100
- And you can think of this as just a hyperspace jump.
+00:06:59,640 --> 00:07:01,740
+and you could be running
+and doing all kinds of stuff
 
 154
-00:06:51,100 --> 00:06:57,120
- There is nothing really, this could be literally
+00:07:01,740 --> 00:07:03,700
+and running and doing
+all these things.
 
 155
-00:06:57,120 --> 00:06:59,780
- hundreds of lines with if statements,
+00:07:03,700 --> 00:07:06,520
+And these things could run
+all kinds of ways, right?
 
 156
-00:06:59,780 --> 00:07:01,880
- and you could be running and doing all kinds of stuff
+00:07:06,520 --> 00:07:09,040
+The point is is as soon as
+you hit a break statement,
 
 157
-00:07:01,880 --> 00:07:03,880
- and running and doing all these things,
+00:07:09,040 --> 00:07:10,520
+however much stuff is down here,
 
 158
-00:07:03,880 --> 00:07:06,760
- and these things could run all kinds of ways, right?
+00:07:10,520 --> 00:07:12,140
+however much stuff is up here,
 
 159
-00:07:06,760 --> 00:07:09,220
- The point is is as soon as you hit a break statement,
+00:07:12,140 --> 00:07:15,800
+it exits to whatever
+the next line is
 
 160
-00:07:09,220 --> 00:07:10,680
- however much stuff is down here,
+00:07:15,800 --> 00:07:17,960
+beyond the end of the loop.
 
 161
-00:07:10,680 --> 00:07:12,260
- however much stuff is up here,
+00:07:17,960 --> 00:07:22,320
+Continue is another
+loop control statement,
 
 162
-00:07:12,260 --> 00:07:15,920
- it exits to whatever the next line is
+00:07:22,320 --> 00:07:24,600
+but it works differently than break.
 
 163
-00:07:15,920 --> 00:07:17,920
- on the end of the loop.
+00:07:24,600 --> 00:07:27,500
+So break says get out of this loop.
 
 164
-00:07:17,920 --> 00:07:22,280
- Continue is another loop control statement,
+00:07:27,500 --> 00:07:30,760
+Continue effectively
+says stop this iteration.
 
 165
-00:07:22,280 --> 00:07:24,540
- but it works differently than break.
+00:07:30,760 --> 00:07:32,460
+We're done with this iteration.
 
 166
-00:07:24,540 --> 00:07:27,480
- So break says get out of this loop.
+00:07:32,460 --> 00:07:36,220
+And so continue says go up
+back to the top of the loop.
 
 167
-00:07:27,480 --> 00:07:30,700
- Continue effectively says stop this iteration.
+00:07:36,220 --> 00:07:37,600
+Oops, yeah.
 
 168
-00:07:30,700 --> 00:07:32,380
- We're done with this iteration.
+00:07:37,600 --> 00:07:40,980
+Go up back to the top of the loop.
 
 169
-00:07:32,380 --> 00:07:36,160
- And so continue says go up back to the top of the loop.
+00:07:40,980 --> 00:07:42,800
+And so here we read a line.
 
 170
-00:07:36,160 --> 00:07:37,540
- Oops, yeah.
+00:07:42,800 --> 00:07:45,440
+If the first character
+is a pound sign,
 
 171
-00:07:37,540 --> 00:07:40,920
- Go up back to the top of the loop.
+00:07:45,440 --> 00:07:48,440
+nine sub zero, if that first
+character is pound sign,
 
 172
-00:07:40,920 --> 00:07:42,740
- And so here we read a line.
+00:07:48,440 --> 00:07:50,080
+we're gonna skip it.
 
 173
-00:07:42,740 --> 00:07:45,380
- If the first character is a pound sign,
+00:07:50,080 --> 00:07:52,360
+And this is a way for us to
+make like little comments
 
 174
-00:07:45,380 --> 00:07:48,400
- line sub zero, if that first character is pound sign,
+00:07:52,360 --> 00:07:53,860
+in our typing.
 
 175
-00:07:48,400 --> 00:07:50,040
- we're going to skip it.
+00:07:53,860 --> 00:07:55,540
+And then we print,
+if the line is done,
 
 176
-00:07:50,040 --> 00:07:52,260
- And this is a way for us to make like little comments
+00:07:55,540 --> 00:07:57,720
+we get out and
+otherwise we print it.
 
 177
-00:07:52,260 --> 00:07:53,800
- in our typing.
+00:07:57,720 --> 00:07:59,440
+And so that's why there
+is no printout here
 
 178
-00:07:53,800 --> 00:07:55,480
- And then if the line is done,
+00:07:59,440 --> 00:08:02,200
+because it comes in, runs, oops.
 
 179
-00:07:55,480 --> 00:07:57,680
- we get out and otherwise we print it.
+00:08:02,200 --> 00:08:10,240
+It comes in, this is true,
+and that goes back up.
 
 180
-00:07:57,680 --> 00:07:59,380
- And so that's why there is no printout here
+00:08:10,240 --> 00:08:13,360
+But it comes back and
+prints out the next one
 
 181
-00:07:59,380 --> 00:08:02,120
- because it comes in, runs, oops.
+00:08:13,360 --> 00:08:14,360
+and does another thing.
 
 182
-00:08:02,120 --> 00:08:10,200
- It comes in, this is true, and that goes back up,
+00:08:14,360 --> 00:08:18,500
+So the loop continues,
+whereas the break ends the loop.
 
 183
-00:08:10,200 --> 00:08:13,300
- but it comes back and prints out the next one
+00:08:18,500 --> 00:08:20,480
+And so again,
+the same kind of notion
 
 184
-00:08:13,300 --> 00:08:14,340
- and does another thing.
+00:08:20,480 --> 00:08:22,840
+that you're sort of doing
+all kinds of complexity.
 
 185
-00:08:14,340 --> 00:08:18,480
- So the loop continues, whereas the break ends the loop.
+00:08:22,840 --> 00:08:25,800
+Wherever you're at in this loop,
+you hit continue
 
 186
-00:08:18,480 --> 00:08:20,500
- And so again, the same kind of notion
+00:08:25,800 --> 00:08:28,360
+and it doesn't go any further.
 
 187
-00:08:20,500 --> 00:08:22,860
- that you're sort of doing all kinds of complexity.
+00:08:28,360 --> 00:08:30,840
+It goes back up and
+runs the question mark.
 
 188
-00:08:22,860 --> 00:08:25,780
- Wherever you're at in this loop, you hit continue
+00:08:30,840 --> 00:08:32,560
+It asks the question mark.
 
 189
-00:08:25,780 --> 00:08:28,360
- and it doesn't go any further.
+00:08:32,560 --> 00:08:35,560
+And so, I mean, ask the question
 
 190
-00:08:28,360 --> 00:08:30,840
- It goes back up and runs the question mark.
+00:08:35,560 --> 00:08:37,600
+and it might exit the loop
+in that particular case.
 
 191
-00:08:30,840 --> 00:08:32,560
- It asks the question mark.
+00:08:37,600 --> 00:08:38,960
+But this one here is a true,
 
 192
-00:08:32,560 --> 00:08:35,560
- And so, I mean, ask the question
+00:08:38,960 --> 00:08:41,240
+this is an infinite loop
+that I've constructed.
 
 193
-00:08:35,560 --> 00:08:37,580
- and it might exit the loop in that particular case.
+00:08:41,240 --> 00:08:43,560
+This is not an infinite
+loop because at some point
 
 194
-00:08:37,580 --> 00:08:38,960
- But this one here is a true,
+00:08:43,560 --> 00:08:45,020
+the break gets us out of the loop.
 
 195
-00:08:38,960 --> 00:08:41,260
- this is an infinite loop that I've constructed.
+00:08:45,020 --> 00:08:48,480
+And so it's an infinite loop
+with break to escape it.
 
 196
-00:08:41,260 --> 00:08:43,560
- This is not an infinite loop because at some point
+00:08:48,480 --> 00:08:52,640
+And that's another common
+way to construct a loop.
 
 197
-00:08:43,560 --> 00:08:45,100
- the break gets us out of the loop.
+00:08:52,640 --> 00:08:57,080
+So these loops that we've
+been drawing so far,
 
 198
-00:08:45,100 --> 00:08:48,580
- And so it's an infinite loop with break to escape it.
+00:08:57,080 --> 00:09:00,560
+the ones that use
+while as their keyword,
 
 199
-00:08:48,580 --> 00:08:52,740
- And that's another common way to construct a loop.
+00:09:00,560 --> 00:09:02,400
+are what are called
+indefinite loops.
 
 200
-00:08:52,740 --> 00:08:57,140
- So these loops that we've been drawing so far,
+00:09:02,400 --> 00:09:04,640
+And that's because they
+kind of go for a while,
 
 201
-00:08:57,140 --> 00:09:00,660
- the ones that use while as their keyword,
+00:09:04,640 --> 00:09:09,080
+till a break hits or until
+some value becomes true.
 
 202
-00:09:00,660 --> 00:09:02,480
- are what are called indefinite loops.
+00:09:09,080 --> 00:09:12,220
+I mean, until as long as
+that value remains true.
 
 203
-00:09:02,480 --> 00:09:04,680
- And that's because they kind of go for a while
+00:09:12,220 --> 00:09:16,140
+So all the ones we've done
+so far are easy to look at
 
 204
-00:09:04,680 --> 00:09:09,160
- till a break hits or until some value becomes true.
+00:09:16,140 --> 00:09:18,740
+and know that they look pretty good
 
 205
-00:09:09,160 --> 00:09:12,260
- I mean, until as long as that value remains true.
+00:09:18,740 --> 00:09:20,500
+and they're probably gonna finish.
 
 206
-00:09:12,260 --> 00:09:16,160
- So all the ones we've done so far are easy to look at
+00:09:20,500 --> 00:09:23,460
+But there are some times
+if they're long and complex
 
 207
-00:09:16,160 --> 00:09:18,760
- and know that they look pretty good
+00:09:23,460 --> 00:09:26,480
+and their exit or
+termination conditions
 
 208
-00:09:18,760 --> 00:09:20,520
- and they're probably going to finish.
+00:09:26,480 --> 00:09:28,820
+are a little more complex,
+it's not clear
 
 209
-00:09:20,520 --> 00:09:23,480
- But there are some times if they're long and complex
+00:09:28,820 --> 00:09:30,400
+that they're really gonna terminate.
 
 210
-00:09:23,480 --> 00:09:26,480
- and their exit or termination conditions
+00:09:30,400 --> 00:09:33,280
+And so we can use while
+loops for a lot of things,
 
 211
-00:09:26,480 --> 00:09:28,840
- are a little more complex, it's not clear
+00:09:33,280 --> 00:09:36,360
+but for most of our looping,
 
 212
-00:09:28,840 --> 00:09:30,420
- that they're really going to terminate.
+00:09:36,360 --> 00:09:38,320
+we're gonna use what are
+called indefinite loops.
 
 213
-00:09:30,420 --> 00:09:33,300
- And so we can use while loops for a lot of things,
+00:09:38,320 --> 00:09:41,500
+And that's what we're
+gonna talk about next.
 
 214
-00:09:33,300 --> 00:09:37,000
- but for most of our looping, we're going to use
-
-215
-00:09:37,000 --> 00:09:38,340
- what are called indefinite loops.
-
-216
-00:09:38,340 --> 00:09:41,560
- And that's what we're going to talk about next.
-
-217
-00:09:41,560 --> 00:09:44,480
- (soft piano music)
+00:09:41,500 --> 00:09:44,080
+(gentle music)

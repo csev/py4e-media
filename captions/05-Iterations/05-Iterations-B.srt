@@ -1,335 +1,611 @@
 1
-00:00:00,000 --> 00:00:05,720
- So, definite loops use the for keyword, and the idea of a definite loop is it's going
+00:00:00,000 --> 00:00:05,000
+So, definite loops use the for keyword
+and the idea of a definite loop
 
 2
-00:00:05,720 --> 00:00:07,680
- to loop through some set of things.
+00:00:05,000 --> 00:00:07,680
+is it's going to loop
+through some set of things.
 
 3
-00:00:07,680 --> 00:00:13,000
- It might be a set of lines in a file, it might be a set of characters in a string, it might
+00:00:07,680 --> 00:00:11,810
+It might be a set of lines in a file,
+it might be a set of characters
 
 4
-00:00:13,000 --> 00:00:19,180
- be a set of strings in a list of strings, but whatever it is, it's sort of going to run
+00:00:11,810 --> 00:00:13,000
+in a string, it might
 
 5
-00:00:19,180 --> 00:00:23,720
- a finite number of times, depending on the thing that it's looping through.
+00:00:13,000 --> 00:00:15,920
+be a set of strings
+in a list of strings.
 
 6
-00:00:23,720 --> 00:00:29,360
- And we like this, and it's an easier way to construct it, and we actually don't have to
+00:00:15,920 --> 00:00:20,170
+But whatever it is, it's sort of
+gonna run a finite number of times
 
 7
-00:00:29,360 --> 00:00:33,640
- deal with the iteration variable, the for loop includes a mechanism to construct the
+00:00:20,170 --> 00:00:21,400
+depending on the
 
 8
-00:00:33,640 --> 00:00:35,040
- iteration variable for us.
+00:00:21,400 --> 00:00:23,720
+thing that it's looping through.
 
 9
-00:00:35,040 --> 00:00:38,980
- So it's definite loops iterate through the members of a set.
+00:00:23,720 --> 00:00:28,470
+And we like this and it's an easier
+way to construct it and we actually
 
 10
-00:00:38,980 --> 00:00:48,160
- So here's a very simple for loop, and so you see the for keyword, and in is also a keyword,
+00:00:28,470 --> 00:00:29,360
+don't have to
 
 11
-00:00:48,160 --> 00:00:53,560
- and the iteration variable is something we put right here, this i is declared, this i
+00:00:29,360 --> 00:00:32,910
+deal with the iteration variable,
+the for loop includes a mechanism to
 
 12
-00:00:53,560 --> 00:00:58,760
- is like an assignment statement, and i is going to take on successive values, so i is
+00:00:32,910 --> 00:00:35,040
+construct the iteration
+variable for us.
 
 13
-00:00:58,760 --> 00:01:03,040
- going to be five the first time through the loop, then i is going to be four the second
+00:00:35,040 --> 00:00:38,980
+So it's definite loops iterate
+through the members of a set.
 
 14
-00:01:03,040 --> 00:01:06,840
- time through the loop, third, two, one.
+00:00:38,980 --> 00:00:43,360
+So here's a very simple for loop.
 
 15
-00:01:06,840 --> 00:01:12,500
- So i is going to be assigned five different times to five different values, and then the loop
+00:00:43,360 --> 00:00:48,160
+And so you see the for keyword
+and n is also a keyword.
 
 16
-00:01:12,500 --> 00:01:18,320
- is going to run, it's going to run once with five, once with four, once with three, once
+00:00:48,160 --> 00:00:52,180
+And the iteration variable is
+something we put right here, this i is
 
 17
-00:01:18,320 --> 00:01:23,480
- with two, and once with one, and so this block of code, we have contracted, say, execute
+00:00:52,180 --> 00:00:52,960
+declared.
 
 18
-00:01:23,480 --> 00:01:26,680
- it five times with these values of i.
+00:00:52,960 --> 00:00:56,760
+This i is like an assignment
+statement and i is going to take on
 
 19
-00:01:26,680 --> 00:01:32,440
- i is that iteration variable, i is the thing changing through each iteration of the loop,
+00:00:56,760 --> 00:00:58,240
+successive values.
 
 20
-00:01:32,440 --> 00:01:38,120
- okay, and so that's why this prints out five, four, three, two, one, and then when it's
+00:00:58,240 --> 00:01:02,080
+So i is going to be five the first
+time through the loop, then i is
 
 21
-00:01:38,120 --> 00:01:39,740
- done it finishes it.
+00:01:02,080 --> 00:01:06,880
+gonna be four the second time
+through the loop, third, two, one.
 
 22
-00:01:39,740 --> 00:01:45,920
- So this is a much more direct syntax for looping five times and setting an iteration variable,
+00:01:06,880 --> 00:01:11,380
+So i is gonna be assigned five
+different times to five different values
 
 23
-00:01:45,920 --> 00:01:53,400
- you kind of all combine it into this one thing, right, all into one thing, so it's quite nice.
+00:01:11,380 --> 00:01:12,540
+and then the loop
 
 24
-00:01:53,400 --> 00:01:57,040
- So you don't have to be going through a list of numbers, there's all kinds of things that
+00:01:12,540 --> 00:01:14,360
+is going to run.
 
 25
-00:01:57,040 --> 00:02:02,680
-we can iterate through with for, and by the way, while I'm sitting here, don't, I named
+00:01:14,360 --> 00:01:18,210
+It's gonna run once with five, once
+with four, once with three, once
 
 26
-00:02:02,680 --> 00:02:08,040
- my variable friends, because that's a list of strings, and friend, which is the iteration
+00:01:18,210 --> 00:01:19,680
+with two, and once with
 
 27
-00:02:08,040 --> 00:02:13,240
- variable, I'm using singular and plural because it helps you read it, Python doesn't understand
+00:01:19,680 --> 00:01:20,680
+one.
 
 28
-00:02:13,240 --> 00:02:17,960
- singular and plural, so just because you say friends doesn't mean Python knows it's a list.
+00:01:20,680 --> 00:01:24,700
+And so this block of code we have
+contracted, say execute it five times
 
 29
-00:02:17,960 --> 00:02:22,120
- Python does know it's a list, but it doesn't know by the name of the variable I've chosen,
+00:01:24,700 --> 00:01:25,720
+with these values
 
 30
-00:02:22,120 --> 00:02:26,600
- that's your basic mnemonic variable warning, these are cool variable names, but I don't
+00:01:25,720 --> 00:01:26,720
+of i.
 
 31
-00:02:26,600 --> 00:02:28,940
- want you to be confused by them.
+00:01:26,720 --> 00:01:30,640
+So i is that iteration variable,
+i is the thing changing through each
 
 32
-00:02:28,940 --> 00:02:32,720
- So you can loop through a variable, so we're going to take this list of three strings and
+00:01:30,640 --> 00:01:33,000
+iteration of the loop.
 
 33
-00:02:32,720 --> 00:02:36,000
- stick it in friends, and so friend is going to iterate through that.
+00:01:33,000 --> 00:01:38,010
+And so that's why this prints out
+five, four, three, two, one, and then
 
 34
-00:02:36,000 --> 00:02:39,960
- So the first time through, friend is going to be Joseph, second time through it's going to
+00:01:38,010 --> 00:01:39,640
+when it's done it finishes it.
 
 35
-00:02:39,960 --> 00:02:43,040
- be Glenn, third time through it's going to be Sal.
+00:01:39,640 --> 00:01:43,730
+And so this is a much more direct
+syntax for looping five times and
 
 36
-00:02:43,040 --> 00:02:48,680
- And so that just says run this loop, run this code, the indented code, three times, each
+00:01:43,730 --> 00:01:45,200
+setting an iteration
 
 37
-00:02:48,680 --> 00:02:58,280
- time the variable friend takes on a successive value that's in the friends array.
+00:01:45,200 --> 00:01:46,200
+variable.
 
 38
-00:02:58,280 --> 00:03:03,480
- So it says happy birthday Joseph, Glenn, Sally, and then we come out of the loop and we print
+00:01:46,200 --> 00:01:51,280
+You kind of all combine it into
+this one thing, all into one thing.
 
 39
-00:03:03,480 --> 00:03:06,040
- done.
+00:01:51,280 --> 00:01:53,440
+So it's quite nice.
 
 40
-00:03:06,040 --> 00:03:14,480
- So if we try to draw a picture of what this is really doing, the for loop is actually
+00:01:53,440 --> 00:01:56,000
+So you don't have to be going
+through a list of numbers.
 
 41
-00:03:14,480 --> 00:03:19,960
- doing a whole bunch of stuff that we would have to do with maybe separate statements
+00:01:56,000 --> 00:01:59,520
+There's all kinds of things that
+we can iterate through with for.
 
 42
-00:03:19,960 --> 00:03:22,200
- in the while loop.
+00:01:59,520 --> 00:02:03,170
+And by the way, while I'm sitting
+here, don't, I named my variable
 
 43
-00:03:22,200 --> 00:03:26,220
- First it decides how many times to run the loop, so it's answering the done question,
+00:02:03,170 --> 00:02:04,720
+friends, because that's
 
 44
-00:03:26,220 --> 00:03:32,320
- which way do we go, and it is also then moving I ahead, it's managing the iteration variable.
+00:02:04,720 --> 00:02:08,880
+a list of strings, and friend,
+which is the iteration variable.
 
 45
-00:03:32,320 --> 00:03:37,760
- If you go back to the, it's initializing it too, if you go back to the while loop, we
+00:02:08,880 --> 00:02:12,480
+I'm using singular and plural
+because it helps you read it.
 
 46
-00:03:37,760 --> 00:03:41,680
- had n equals zero, while n greater than zero, n equals n minus one.
+00:02:12,480 --> 00:02:14,260
+Python doesn't understand
+singular and plural.
 
 47
-00:03:41,680 --> 00:03:46,840
- So we had like three lines to control the loop to manage the iteration variable, but
+00:02:14,260 --> 00:02:18,000
+So just because you say friends
+doesn't mean Python knows it's a list.
 
 48
-00:03:46,840 --> 00:03:49,360
- with a for loop we don't have to do that.
+00:02:18,000 --> 00:02:20,910
+Python does know it's a list, but
+it doesn't know by the name of the
 
 49
-00:03:49,360 --> 00:03:55,920
- And so that's all taken care of, and so that basically says the for loop, by you using
+00:02:20,910 --> 00:02:22,200
+variable I've chosen.
 
 50
-00:03:55,920 --> 00:03:57,760
- a for loop, are we done?
+00:02:22,200 --> 00:02:24,880
+That's your basic
+mnemonic variable warning.
 
 51
-00:03:57,760 --> 00:03:59,200
- No, we have five things to work.
+00:02:24,880 --> 00:02:28,430
+These are cool variable names, but
+I don't want you to get confused by
 
 52
-00:03:59,200 --> 00:04:01,520
- Well set I to the first one, run it.
+00:02:28,430 --> 00:02:30,920
+them. So you can loop
+through a variable.
 
 53
-00:04:01,520 --> 00:04:05,280
- We're not done because we got one more, set it to the second one, third one, fourth one,
+00:02:30,920 --> 00:02:33,410
+So we're going to take this list
+of three strings and stick it in
 
 54
-00:04:05,280 --> 00:04:07,100
- fifth one, and now we're done.
+00:02:33,410 --> 00:02:36,000
+friends. And so friend is
+going to iterate through that.
 
 55
-00:04:07,100 --> 00:04:12,480
- And that is all handled in a single line of code, and that includes the iteration variable
+00:02:36,000 --> 00:02:38,940
+So the first time through friend
+is going to be Joseph, second time
 
 56
-00:04:12,480 --> 00:04:18,400
- and the set of things through which we are going to iterate through.
+00:02:38,940 --> 00:02:43,040
+through it's going to be Glenn, third
+time through it's going to be Sal.
 
 57
-00:04:18,400 --> 00:04:28,080
- I really like the word in, it is mathematically, I mean, it reminds me of the set theory where
+00:02:43,040 --> 00:02:47,520
+And so that just says run this loop,
+run this code, the indented code,
 
 58
-00:04:28,080 --> 00:04:34,760
- you say this is a member of this set, or the for each, math isn't important here, but if
+00:02:47,520 --> 00:02:48,680
+three times each
 
 59
-00:04:34,760 --> 00:04:40,360
- you do know math, the vertical bar means such that, right, as a member of this set, that
+00:02:48,680 --> 00:02:56,170
+time the variable friend takes on
+a successive value that's in the
 
 60
-00:04:40,360 --> 00:04:45,240
- kind of stuff, member of this set, I'll erase the math stuff so we don't over math.
+00:02:56,170 --> 00:02:58,280
+friends array.
 
 61
-00:04:45,240 --> 00:04:51,280
- But it's like for each of the values in the set five, four, three, two, one, run this
+00:02:58,280 --> 00:03:01,560
+So it says happy birthday Joseph,
+Glenn, Sally.
 
 62
-00:04:51,280 --> 00:04:55,480
- loop setting the iteration variable I to the members of that set.
+00:03:01,560 --> 00:03:06,040
+And then we come out of
+the loop and we print done.
 
 63
-00:04:55,480 --> 00:05:02,280
- So n reminds me, for those of us who are math oriented, n reminds me of a really nice concept
+00:03:06,040 --> 00:03:13,760
+So if we try to draw a picture of
+what this is really doing, the for
 
 64
-00:05:02,280 --> 00:05:07,920
- in mathematics, okay.
+00:03:13,760 --> 00:03:14,460
+loop is actually
 
 65
-00:05:07,920 --> 00:05:13,880
- Now you could think of this as sort of this looping structure where the for loop, and
+00:03:14,460 --> 00:03:18,480
+doing a whole bunch of stuff that
+we would have to do with maybe
 
 66
-00:05:13,880 --> 00:05:18,480
- this is pretty much how it actually runs inside the computer, right, where it initializes
+00:03:18,480 --> 00:03:19,960
+separate statements
 
 67
-00:05:18,480 --> 00:05:23,080
- it I, it runs this, it runs this thing five times, and then executes.
+00:03:19,960 --> 00:03:22,200
+in the while loop.
 
 68
-00:05:23,080 --> 00:05:27,680
- That's one way to think about it, but you could also think about it in a somewhat more
+00:03:22,200 --> 00:03:24,520
+First it decides how many
+times to run the loop.
 
 69
-00:05:27,680 --> 00:05:34,240
- abstract way, and think of it as all we're really doing is we have a contract with Python
+00:03:24,520 --> 00:03:27,840
+So it's answering the done question,
+which way do we go?
 
 70
-00:05:34,240 --> 00:05:39,280
- that says we're supposed to run this code five times, and I'm supposed to be five, four,
+00:03:27,840 --> 00:03:30,200
+And it is also then moving I ahead.
 
 71
-00:05:39,280 --> 00:05:41,240
- three, two, and one.
+00:03:30,200 --> 00:03:32,320
+It's managing the
+iteration variable.
 
 72
-00:05:41,240 --> 00:05:43,600
- So you could imagine this might be what's going on.
+00:03:32,320 --> 00:03:36,080
+If you go back to the,
+it's initializing it too.
 
 73
-00:05:43,600 --> 00:05:46,040
- The for loop sets I to five, runs our code.
+00:03:36,080 --> 00:03:39,450
+If you go back to the while loop,
+we had n equals zero while n greater
 
 74
-00:05:46,040 --> 00:05:48,680
- The for loop sets I to four, runs our code.
+00:03:39,450 --> 00:03:41,700
+than zero, n equals n minus one.
 
 75
-00:05:48,680 --> 00:05:50,960
- The for loop sets I to three, runs our code.
+00:03:41,700 --> 00:03:46,020
+So we had like three lines to control
+the loop to manage the iteration
 
 76
-00:05:50,960 --> 00:05:53,600
- The for loop sets I to two, runs our code.
+00:03:46,020 --> 00:03:49,360
+variable. But with a for loop,
+we don't have to do that.
 
 77
-00:05:53,600 --> 00:05:56,000
- For loop sets I to one, and runs our code.
+00:03:49,360 --> 00:03:51,600
+And so that's all taken care of.
 
 78
-00:05:56,000 --> 00:06:03,800
- All we know is our code was run five, ran five times, and by contract, each successive
+00:03:51,600 --> 00:03:56,350
+And so that basically says, you know,
+the for loop, by you using a for
 
 79
-00:06:03,800 --> 00:06:08,520
- time, we get a different value for I, and the value for I is taken from this set.
+00:03:56,350 --> 00:03:57,360
+loop, are we
 
 80
-00:06:08,520 --> 00:06:15,120
- So this is just one way to think about it to say to yourself, oh yeah, this is one way
+00:03:57,360 --> 00:03:58,360
+done?
 
 81
-00:06:15,120 --> 00:06:19,320
- to think about it as it's actually, and this is how it really works, but this is also kind
+00:03:58,360 --> 00:03:59,360
+No, we have five things to work.
 
 82
-00:06:19,320 --> 00:06:23,600
- of logically the contract that Python is making for us.
+00:03:59,360 --> 00:04:01,560
+Well, set I to the
+first one, run it.
 
 83
-00:06:23,600 --> 00:06:29,200
- So next we're going to talk about taking this notion of doing something to a lot of items,
+00:04:01,560 --> 00:04:03,080
+We're not done because
+we've got one more.
 
 84
+00:04:03,080 --> 00:04:06,383
+Set it to the second one, third one,
+fourth one, fifth one, and now
+
+85
+00:04:06,383 --> 00:04:07,120
+we're done.
+
+86
+00:04:07,120 --> 00:04:11,180
+And that is all handled in a single
+line of code and that includes the
+
+87
+00:04:11,180 --> 00:04:12,480
+iteration variable
+
+88
+00:04:12,480 --> 00:04:18,460
+and the set of things through which
+we are going to iterate through.
+
+89
+00:04:18,460 --> 00:04:21,880
+I really like the word in.
+
+90
+00:04:21,880 --> 00:04:27,880
+It is mathematically, I mean, it
+reminds me of the set theory where you
+
+91
+00:04:27,880 --> 00:04:28,920
+say this is a
+
+92
+00:04:28,920 --> 00:04:33,680
+member of this set or the for each.
+
+93
+00:04:33,680 --> 00:04:37,000
+Math isn't important here, but if
+you do know math, the vertical bar
+
+94
+00:04:37,000 --> 00:04:38,240
+means such that, right,
+
+95
+00:04:38,240 --> 00:04:42,550
+as a member of this set, that kind
+of stuff, member of the set, I'll
+
+96
+00:04:42,550 --> 00:04:43,960
+erase the math stuff
+
+97
+00:04:43,960 --> 00:04:45,480
+so we don't over math.
+
+98
+00:04:45,480 --> 00:04:50,230
+But it's like for each of the values
+in the set five, four, three, two,
+
+99
+00:04:50,230 --> 00:04:51,280
+one, run this
+
+100
+00:04:51,280 --> 00:04:55,480
+loop setting the iteration variable
+I to the members of that set.
+
+101
+00:04:55,480 --> 00:04:59,870
+So in reminds me, for those of us
+who are math oriented, in reminds me
+
+102
+00:04:59,870 --> 00:05:00,920
+of a really nice
+
+103
+00:05:00,920 --> 00:05:07,920
+concept in mathematics, okay?
+
+104
+00:05:07,920 --> 00:05:12,850
+Now you could think of this as sort
+of this looping structure where the
+
+105
+00:05:12,850 --> 00:05:13,860
+for loop, and
+
+106
+00:05:13,860 --> 00:05:17,080
+this is pretty much how it actually
+runs inside the computer, right?
+
+107
+00:05:17,080 --> 00:05:21,580
+Where it initializes it I, it runs
+this, runs this thing five times,
+
+108
+00:05:21,580 --> 00:05:23,080
+and then executes.
+
+109
+00:05:23,080 --> 00:05:26,740
+That's one way to think about it,
+but you could also think about it in
+
+110
+00:05:26,740 --> 00:05:27,680
+a somewhat more
+
+111
+00:05:27,680 --> 00:05:32,430
+abstract way, and think of it as
+all we're really doing is we have a
+
+112
+00:05:32,430 --> 00:05:34,240
+contract with Python
+
+113
+00:05:34,240 --> 00:05:38,100
+that says we're supposed to run this
+code five times, and I supposed to
+
+114
+00:05:38,100 --> 00:05:39,240
+be five, four,
+
+115
+00:05:39,240 --> 00:05:41,240
+three, two, and one.
+
+116
+00:05:41,240 --> 00:05:43,600
+So you could imagine this
+might be what's going on.
+
+117
+00:05:43,600 --> 00:05:46,040
+The for loop sets I to five,
+runs our code.
+
+118
+00:05:46,040 --> 00:05:48,680
+The for loop sets I to four,
+runs our code.
+
+119
+00:05:48,680 --> 00:05:50,960
+The for loop sets I to three,
+runs our code.
+
+120
+00:05:50,960 --> 00:05:53,600
+The for loop sets I to two,
+runs our code.
+
+121
+00:05:53,600 --> 00:05:56,000
+For loop sets I to one,
+and runs our code.
+
+122
+00:05:56,000 --> 00:06:01,670
+All we know is our code was run five,
+ran five times, and by contract
+
+123
+00:06:01,670 --> 00:06:03,320
+each successive
+
+124
+00:06:03,320 --> 00:06:07,160
+time we're getting a different
+value for I, and the value for I is
+
+125
+00:06:07,160 --> 00:06:08,440
+taken from this set,
+
+126
+00:06:08,440 --> 00:06:13,520
+and so this is just one way to think
+about it to say to yourself, oh
+
+127
+00:06:13,520 --> 00:06:15,000
+yeah, this is one
+
+128
+00:06:15,000 --> 00:06:18,230
+way to think about it as it's actually,
+and this is how it really works,
+
+129
+00:06:18,230 --> 00:06:19,080
+but this is also
+
+130
+00:06:19,080 --> 00:06:23,600
+kind of logically the contract
+that Python is making for us.
+
+131
+00:06:23,600 --> 00:06:27,480
+So up next we're gonna talk about
+taking this notion of doing something
+
+132
+00:06:27,480 --> 00:06:29,200
+to a lot of items,
+
+133
 00:06:29,200 --> 00:06:32,760
- but accomplishing something with that, and I call these loop idioms.
+but accomplishing something with
+that, and I call these loop idioms.

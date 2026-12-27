@@ -1,787 +1,966 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:02.920
- - So now we're going to write a search engine,
+So now we're going to
+write a search engine.
 
-00:00:02.920 --> 00:00:04.920
- do some of the things, we're going to do page rank
+00:00:02.920 --> 00:00:03.920
+Do some of the things.
 
-00:00:04.920 --> 00:00:07.700
- and we're going to visualize it in a web browser
+00:00:03.920 --> 00:00:05.920
+We're gonna do PageRank and
+we're gonna visualize it
 
-00:00:07.700 --> 00:00:09.060
- and show the weights.
+00:00:05.920 --> 00:00:09.020
+in a web browser and
+show the weights.
 
-00:00:09.060 --> 00:00:11.520
- We're really only going to do page rank on one page
+00:00:09.020 --> 00:00:11.480
+We're really only gonna
+do PageRank on one page
 
-00:00:11.520 --> 00:00:14.420
- because you want to have links that more than one page
+00:00:11.480 --> 00:00:14.400
+because you wanna have links
+that more than one page
 
-00:00:14.420 --> 00:00:16.780
- that points to a page so that you can figure out
+00:00:14.400 --> 00:00:16.760
+that points to a page so
+that you can figure out
 
-00:00:16.780 --> 00:00:19.080
- which pages are more or less important.
+00:00:16.760 --> 00:00:19.080
+which pages are more
+or less important.
 
 00:00:19.080 --> 00:00:20.080
- And then we visualize it.
+And then we visualize it.
 
 00:00:20.080 --> 00:00:21.320
- And we'll run the page rank algorithm
+And we'll run the PageRank algorithm
 
-00:00:21.320 --> 00:00:23.220
- and we'll separately do all this.
+00:00:21.320 --> 00:00:23.200
+and we'll separately do all this.
 
-00:00:23.220 --> 00:00:26.100
- So at this point we're going to do pretty much the web crawling,
+00:00:23.200 --> 00:00:26.080
+So at this point we're gonna do
+pretty much the web crawling,
 
-00:00:26.100 --> 00:00:27.420
- the index building, and the searching,
+00:00:26.080 --> 00:00:27.420
+the index building,
+and the searching,
 
 00:00:27.420 --> 00:00:28.460
- we're not going to really search it,
+we're not gonna really search it.
 
-00:00:28.460 --> 00:00:30.220
- we're going to visualize the index.
+00:00:28.460 --> 00:00:30.200
+We're gonna visualize the index.
 
-00:00:30.220 --> 00:00:32.540
- But you could write a simple program
+00:00:30.200 --> 00:00:32.520
+But you could write a simple program
 
-00:00:32.540 --> 00:00:34.860
- to do searches for keywords and figure out which page
+00:00:32.520 --> 00:00:34.240
+to do searches for
+keywords and figure out
 
-00:00:34.860 --> 00:00:36.620
- was the most likely page for a keyword.
+00:00:34.240 --> 00:00:36.600
+which page was the most
+likely page for a keyword.
 
-00:00:36.620 --> 00:00:39.980
- And that would be a fun additional thing to do.
+00:00:36.600 --> 00:00:39.940
+And that would be a fun
+additional thing to do.
 
-00:00:39.980 --> 00:00:43.500
- So the web crawler is this program that hits a page,
+00:00:39.940 --> 00:00:43.480
+So the web crawler is this
+program that hits a page,
 
-00:00:43.500 --> 00:00:46.620
- pulls down the HTML, parses the page, looks for links,
+00:00:43.480 --> 00:00:46.580
+pulls down the HTML,
+parses the page, looks for links,
 
-00:00:46.620 --> 00:00:48.540
- makes a queue of incoming links
+00:00:46.580 --> 00:00:48.480
+makes a queue of incoming links
 
-00:00:48.540 --> 00:00:50.300
- that are as yet un-retrieved.
+00:00:48.480 --> 00:00:50.240
+that are as yet unretrieved.
 
-00:00:50.300 --> 00:00:53.500
- And I'm going to do this in a simple SQLite database
+00:00:50.240 --> 00:00:53.480
+And I'm gonna do this in
+a simple SQLite database.
 
-00:00:53.500 --> 00:00:56.100
- and starts out with, the database basically starts
+00:00:53.480 --> 00:00:56.060
+And it starts out with,
+the database basically starts
 
-00:00:56.100 --> 00:00:57.980
- with one link as the starting point
+00:00:56.060 --> 00:00:57.940
+with one link as the starting point
 
-00:00:57.980 --> 00:00:59.180
- and then it retrieves that page.
+00:00:57.940 --> 00:00:59.160
+and then it retrieves that page.
 
-00:00:59.180 --> 00:01:01.740
- And then you see the database end up with lots
+00:00:59.160 --> 00:01:01.020
+And then you see the database end up
 
-00:01:01.740 --> 00:01:03.620
- of un-retrieved pages and then it goes back in
+00:01:01.020 --> 00:01:02.760
+with lots of unretrieved pages.
 
-00:01:03.620 --> 00:01:05.620
- and picks a random page and retrieves that one.
+00:01:02.760 --> 00:01:04.560
+And then it goes back in
+and picks a random page
 
-00:01:05.620 --> 00:01:08.380
- And then it just expands and expands.
+00:01:04.560 --> 00:01:05.600
+and retrieves that one.
 
-00:01:08.380 --> 00:01:10.620
- This code that I've built that you're going to play with
+00:01:05.600 --> 00:01:08.340
+And then it just
+expands and expands.
 
-00:01:10.620 --> 00:01:13.980
- is only stays on one website, otherwise it would go crazy.
+00:01:08.340 --> 00:01:10.580
+This code that I've built
+that you're gonna play with
 
-00:01:13.980 --> 00:01:16.340
- And of course Google doesn't use an SQLite database
+00:01:10.580 --> 00:01:12.600
+is only stays on one website.
 
-00:01:16.340 --> 00:01:19.020
- running on your hard drive, but you'll get the idea.
+00:01:12.600 --> 00:01:13.940
+Otherwise it would go crazy.
 
-00:01:19.020 --> 00:01:23.320
- You'll see this thing exponentially gain links.
+00:01:13.940 --> 00:01:16.300
+And of course Google doesn't
+use an SQLite database
 
-00:01:23.320 --> 00:01:24.660
- And you'll run it for a while,
+00:01:16.300 --> 00:01:17.600
+running on your hard drive.
 
-00:01:24.660 --> 00:01:27.420
- pull down 1,000 web pages or whatever.
+00:01:17.600 --> 00:01:18.980
+But you'll get the idea.
 
-00:01:27.420 --> 00:01:31.620
- But of course, make sure that you don't violate
+00:01:18.980 --> 00:01:23.280
+You'll see this thing
+exponentially gain links.
 
-00:01:31.620 --> 00:01:33.140
- any terms, conditions, and again,
+00:01:23.280 --> 00:01:24.600
+And you'll run it for a while,
 
-00:01:33.140 --> 00:01:36.820
- I've got some data sources that you can use.
+00:01:24.600 --> 00:01:27.400
+pull down 1,000 web
+pages or whatever.
 
-00:01:36.820 --> 00:01:38.740
- And they're not rate limited,
+00:01:27.400 --> 00:01:29.280
+But of course make sure
 
-00:01:38.740 --> 00:01:41.180
- but you can also use things like Wikipedia,
+00:01:29.280 --> 00:01:32.580
+that you don't violate
+any terms, conditions.
 
-00:01:41.180 --> 00:01:43.060
- which I think they sort of discourage you,
+00:01:32.580 --> 00:01:36.840
+And again, I've got some data
+sources that you can use.
 
-00:01:43.060 --> 00:01:45.220
- or drchuck.com, which has no rate limit,
+00:01:36.840 --> 00:01:38.720
+And they're not rate limited.
 
-00:01:45.220 --> 00:01:47.300
- or who knows what, right?
+00:01:38.720 --> 00:01:41.200
+But you can also use
+things like Wikipedia,
 
-00:01:47.300 --> 00:01:49.940
- So just be careful, don't do this on Facebook
+00:01:41.200 --> 00:01:43.080
+which I think they
+sort of discourage you.
 
-00:01:49.940 --> 00:01:52.780
- and don't do it on Google, don't get yourself in trouble.
+00:01:43.080 --> 00:01:45.240
+Or drchuck.com,
+which has no rate limit.
+
+00:01:45.240 --> 00:01:47.320
+Or who knows what, right?
+
+00:01:47.320 --> 00:01:48.740
+So just be careful.
+
+00:01:48.740 --> 00:01:51.160
+Don't do this on Facebook
+and don't do it on Google.
+
+00:01:51.160 --> 00:01:52.780
+Don't get yourself in trouble.
 
 00:01:52.780 --> 00:01:57.780
- And if you're using an internet connection
+And if you're using
+an internet connection
 
-00:01:57.780 --> 00:02:01.020
- where you're paying for bandwidth, be careful.
+00:01:57.780 --> 00:02:01.040
+where you're paying for
+bandwidth, be careful.
 
-00:02:01.020 --> 00:02:02.900
- So this is the idea of the web crawler.
+00:02:01.040 --> 00:02:02.920
+So this is the idea
+of the web crawler.
 
-00:02:02.900 --> 00:02:03.960
- And this isn't my picture,
+00:02:02.920 --> 00:02:03.960
+And this isn't my picture.
 
-00:02:03.960 --> 00:02:06.340
- this is the classic picture of a web crawler.
+00:02:03.960 --> 00:02:06.360
+This is the classic
+picture of a web crawler.
 
-00:02:06.340 --> 00:02:10.100
- Read a page, parse it, take all the URLs
+00:02:06.360 --> 00:02:10.080
+Read a page, parse it,
+take all the URLs
 
-00:02:10.100 --> 00:02:13.660
- and stick them in a queue, crap, again and again.
+00:02:10.080 --> 00:02:11.840
+and stick them in a queue.
 
-00:02:13.660 --> 00:02:16.060
- So for us, the scheduler is going to do it as long,
+00:02:11.840 --> 00:02:13.640
+Crap, again and again.
 
-00:02:16.060 --> 00:02:18.020
- you'd say, oh, do 100 pages,
+00:02:13.640 --> 00:02:16.080
+So for us, the scheduler's
+gonna do it as long as,
 
-00:02:18.020 --> 00:02:19.340
- or it runs until it blows up.
+00:02:16.080 --> 00:02:18.020
+you'd say, oh, do 100 pages.
 
-00:02:19.340 --> 00:02:21.580
- I mean, and again, these processes
+00:02:18.020 --> 00:02:19.360
+Or it runs until it blows up.
 
-00:02:21.580 --> 00:02:23.360
- that have the network in the loop,
+00:02:19.360 --> 00:02:22.920
+I mean, and again, these
+processes that have the network
 
-00:02:23.360 --> 00:02:25.840
- it's really important that they behave well
+00:02:22.920 --> 00:02:25.880
+in the loop, it's really
+important that they behave well
 
-00:02:25.840 --> 00:02:26.680
- when they blow up.
+00:02:25.880 --> 00:02:28.240
+when they blow up. And that's
+why databases are so useful.
 
-00:02:26.680 --> 00:02:28.180
- And that's why databases are so useful,
+00:02:28.240 --> 00:02:30.040
+'Cause you can be writing
+along to the database
 
-00:02:28.180 --> 00:02:29.980
- because you can be writing along to the database
+00:02:30.040 --> 00:02:35.240
+and some random thing happens and
+blows your data up and you start over.
 
-00:02:29.980 --> 00:02:34.360
- and some random thing happens and blows your data up
+00:02:35.240 --> 00:02:37.960
+So you're reading these things,
+you're storing each page,
 
-00:02:34.360 --> 00:02:35.220
- and you start over.
+00:02:37.960 --> 00:02:40.080
+building up your storage,
+et cetera, et cetera.
 
-00:02:35.220 --> 00:02:37.940
- So you're reading these things, you're storing each page,
+00:02:40.080 --> 00:02:41.840
+So you just keep on doing that.
 
-00:02:37.940 --> 00:02:40.060
- building up your storage, et cetera, et cetera.
+00:02:41.840 --> 00:02:44.900
+And with this program, you'll
+be able to retrieve some stuff,
 
-00:02:40.060 --> 00:02:41.800
- So you just keep on doing that.
+00:02:44.900 --> 00:02:46.840
+then run the page rank,
+then you can retrieve them more,
 
-00:02:41.800 --> 00:02:44.860
- And with this program, you'll be able to retrieve some stuff,
+00:02:46.840 --> 00:02:48.160
+and then you can run
+some more page rank.
 
-00:02:44.860 --> 00:02:46.820
- then run the page rank, then you can retrieve them more,
+00:02:48.160 --> 00:02:51.840
+And you can kind of see
+how Google sort of evolves
 
-00:02:46.820 --> 00:02:48.140
- and then you can run some more page rank,
+00:02:51.840 --> 00:02:53.240
+its index over time.
 
-00:02:48.140 --> 00:02:51.820
- and you can kind of see how Google sort of evolves
+00:02:53.240 --> 00:02:55.400
+Of course, we're so much simpler.
 
-00:02:51.820 --> 00:02:53.220
- its index over time.
+00:02:55.400 --> 00:02:59.200
+And like I said,
+be careful when you crawl.
 
-00:02:53.220 --> 00:02:55.380
- Of course, we're so much simpler.
+00:02:59.200 --> 00:03:03.040
+You're gonna run a crawler that
+just goes as fast as it can.
 
-00:02:55.380 --> 00:02:59.180
- And like I said, be careful when you crawl.
+00:03:03.040 --> 00:03:04.120
+But Google doesn't do that.
 
-00:02:59.180 --> 00:03:03.060
- You're going to run a crawler that just goes as fast as it can,
+00:03:04.120 --> 00:03:07.080
+It's careful not to
+overwhelm any websites.
 
-00:03:03.060 --> 00:03:04.140
- but Google doesn't do that.
+00:03:07.080 --> 00:03:09.880
+It's trying to be smart about
+the use of your bandwidth
 
-00:03:04.140 --> 00:03:07.060
- It's careful not to overwhelm any websites.
+00:03:09.880 --> 00:03:11.020
+on your website.
 
-00:03:07.060 --> 00:03:09.860
- It's trying to be smart about the use of your bandwidth
+00:03:11.020 --> 00:03:13.620
+There is a file.
 
-00:03:09.860 --> 00:03:11.020
- on your website.
+00:03:13.620 --> 00:03:16.440
+Our code won't bother
+looking at this.
 
-00:03:11.020 --> 00:03:16.420
- There is a file, our code won't bother looking at this.
+00:03:18.960 --> 00:03:20.880
+But there's a file called robots.txt
 
-00:03:18.980 --> 00:03:20.900
- But there's a file called robots.txt
+00:03:20.880 --> 00:03:23.480
+that real web crawlers
+look at and it gives a list
 
-00:03:20.900 --> 00:03:22.460
- that real web crawlers look at,
+00:03:23.480 --> 00:03:25.560
+of the things you are
+allowed to look at
 
-00:03:22.460 --> 00:03:25.620
- and it gives a list of the things you are allowed to look at
+00:03:25.560 --> 00:03:26.840
+and not allowed to look at.
 
-00:03:25.620 --> 00:03:26.860
- and not allowed to look at.
+00:03:26.840 --> 00:03:28.920
+And so if you go to Google
+and you see a search,
 
-00:03:26.860 --> 00:03:29.340
- And so if you go to Google and you see a search that says,
+00:03:28.920 --> 00:03:32.240
+it says we are not allowed
+to show you the summary text
 
-00:03:29.340 --> 00:03:33.020
- we are not allowed to show you the summary text of this page
+00:03:32.240 --> 00:03:35.160
+of this page because
+of the robots.txt.
 
-00:03:33.020 --> 00:03:35.660
- because of the robots.txt, it's there.
+00:03:35.160 --> 00:03:37.720
+It's there and you can go
+and you can actually see
 
-00:03:35.660 --> 00:03:40.220
- And you can go and you can actually see a robots.txt,
+00:03:37.720 --> 00:03:40.180
+a robots.txt.
 
-00:03:40.220 --> 00:03:43.820
- like on, just go to any website, it's at the top root,
+00:03:40.180 --> 00:03:43.800
+Like on, just go to any website,
+it's at the top root,
 
-00:03:43.820 --> 00:03:46.940
- blah, blah, blah, blah, blah, slash robots.txt.
+00:03:43.800 --> 00:03:46.880
+blah, blah, blah, blah,
+blah, slash robots.txt.
 
-00:03:46.940 --> 00:03:49.260
- It's not a path, it's not slash this, slash that,
+00:03:46.880 --> 00:03:49.200
+It's not a path,
+it's not slash this, slash that,
 
-00:03:49.260 --> 00:03:50.820
- slash something else robots.
+00:03:49.200 --> 00:03:50.800
+slash something else robots.
 
-00:03:50.820 --> 00:03:53.300
- It's at the very, very top of a website.
+00:03:50.800 --> 00:03:53.260
+It's at the very,
+very top of a website.
 
-00:03:53.300 --> 00:03:56.900
- The index building uses the PageRank algorithm.
+00:03:53.260 --> 00:03:56.840
+The index building uses
+the PageRank algorithm
 
-00:03:56.900 --> 00:04:01.820
- And the whole goal of PageRank algorithm is to figure out
+00:03:56.840 --> 00:03:58.680
+and the whole goal of
+the PageRank algorithm
 
-00:04:01.820 --> 00:04:06.820
- which pages have the most best links.
+00:03:58.680 --> 00:04:03.680
+is to figure out which pages
+have the most best links.
 
-00:04:06.820 --> 00:04:08.700
- So having the most links is really easy.
+00:04:03.680 --> 00:04:08.680
+So having the most
+links is really easy.
 
-00:04:08.700 --> 00:04:10.500
- You can just say how many links go to this.
+00:04:08.680 --> 00:04:10.440
+You can just say how
+many links go to this.
 
-00:04:10.500 --> 00:04:12.140
- But the problem is, is you got to figure out
+00:04:10.440 --> 00:04:12.080
+But the problem is,
+is you gotta figure out
 
-00:04:12.140 --> 00:04:13.460
- the value of those links.
+00:04:12.080 --> 00:04:14.320
+the value of those links
+and then you have to,
 
-00:04:13.460 --> 00:04:15.100
- And then you have to, how do you figure the value
+00:04:14.320 --> 00:04:16.200
+how do you figure the
+value of those links?
 
-00:04:15.100 --> 00:04:20.100
- of those links by looking at how many good links come to it.
+00:04:16.200 --> 00:04:20.120
+By looking at how many
+good links come to it.
 
-00:04:20.100 --> 00:04:23.060
- So it turns out that it's an infinite problem.
+00:04:20.120 --> 00:04:23.040
+So it turns out that
+it's an infinite problem.
 
-00:04:23.060 --> 00:04:27.140
- It's an infinitely difficult problem to use PageRank.
+00:04:23.040 --> 00:04:27.120
+It's an infinitely difficult
+problem to use PageRank.
 
-00:04:27.140 --> 00:04:29.820
- But you can approximate it and what happens is,
+00:04:27.120 --> 00:04:29.800
+But you can approximate
+it and what happens is
 
-00:04:29.820 --> 00:04:34.260
- after a while, it converges to a reasonable value.
+00:04:29.800 --> 00:04:34.240
+after a while,
+it converges to a reasonable value.
 
-00:04:34.260 --> 00:04:36.300
- And so we're going to run the search index
+00:04:34.240 --> 00:04:36.300
+And so we're gonna
+run the search index
 
-00:04:36.300 --> 00:04:39.140
- and each time it runs, you're going to see that it says,
+00:04:36.300 --> 00:04:39.480
+and each time it runs,
+you're gonna see that it says,
 
-00:04:39.140 --> 00:04:41.180
- you know, how much did these numbers change?
+00:04:39.480 --> 00:04:41.200
+how much did these numbers change?
 
-00:04:41.180 --> 00:04:42.940
- And what happens is, in the beginning,
+00:04:41.200 --> 00:04:42.920
+And what happens is,
+in the beginning,
 
-00:04:42.940 --> 00:04:46.140
- they change very wildly, but quickly they flatten out.
+00:04:42.920 --> 00:04:46.160
+they change very wildly but
+quickly they flatten out
 
-00:04:46.140 --> 00:04:50.940
- And it has, the best way to think about the PageRank
+00:04:46.160 --> 00:04:50.960
+and it has, the best way
+to think about the PageRank
 
-00:04:50.940 --> 00:04:56.180
- is think about how water runs.
+00:04:50.960 --> 00:04:56.180
+is think about how water runs.
 
 00:04:56.180 --> 00:05:01.180
- Where you have a small little stream going by a house
+Where you have a small little
+stream going by a house
 
 00:05:01.180 --> 00:05:05.420
- and sometimes it rains, sometimes it's dry,
+and sometimes it rains,
+sometimes it's dry,
 
 00:05:05.420 --> 00:05:10.420
- and sometimes, you know, and there's like a little lake.
+and sometimes,
+and there's like a little lake
 
 00:05:10.420 --> 00:05:12.700
- And the stream is always running.
+and the stream is always running.
 
-00:05:12.700 --> 00:05:14.420
- And it doesn't go up and it doesn't go down.
+00:05:12.700 --> 00:05:14.400
+And it doesn't go up
+and it doesn't go down.
 
-00:05:14.420 --> 00:05:16.260
- It might go up a little bit if it rains a lot,
+00:05:14.400 --> 00:05:16.240
+It might go up a little
+bit if it rains a lot
 
-00:05:16.260 --> 00:05:18.900
- but in general, they're sort of a steady state,
+00:05:16.240 --> 00:05:18.860
+but in general,
+there's sort of a steady state
 
-00:05:18.900 --> 00:05:20.980
- meaning that whatever water's coming in
+00:05:18.860 --> 00:05:20.960
+meaning that whatever
+water's coming in
 
-00:05:20.980 --> 00:05:23.660
- is about the same as the water going out.
+00:05:20.960 --> 00:05:23.640
+is about the same as
+the water going out.
 
-00:05:23.660 --> 00:05:26.260
- So we think about this in terms of webpages.
+00:05:23.640 --> 00:05:26.240
+So we think about this
+in terms of webpages.
 
-00:05:26.260 --> 00:05:30.060
- The value of the links coming in is roughly the same
+00:05:26.240 --> 00:05:30.040
+The value of the links
+coming in is roughly the same
 
-00:05:30.060 --> 00:05:31.380
- as the value of links going out.
+00:05:30.040 --> 00:05:31.360
+as the value of links going out.
 
-00:05:31.380 --> 00:05:35.100
- So when that starts to balance the in and the out value
+00:05:31.360 --> 00:05:35.040
+So when that starts to balance
+the in and the out value
 
-00:05:35.100 --> 00:05:38.980
- from each of the nodes, then you've got a pretty stable.
+00:05:35.040 --> 00:05:38.960
+from each of the nodes,
+then you've got a pretty stable.
 
-00:05:38.980 --> 00:05:41.660
- And so what Google does is they have a really,
+00:05:38.960 --> 00:05:41.600
+And so what Google does
+is they have a really
 
-00:05:41.660 --> 00:05:43.620
- relatively stable assessment of goodness
+00:05:41.600 --> 00:05:45.480
+relatively stable assessment
+of goodness and value of pages
 
-00:05:43.620 --> 00:05:47.220
-and value of pages, and they use that to compute PageRank.
+00:05:45.480 --> 00:05:47.240
+and they use that
+to commute PageRank.
 
-00:05:47.220 --> 00:05:48.820
- And then they throw a few more pages in
+00:05:47.240 --> 00:05:48.800
+And then they throw
+a few more pages in
 
-00:05:48.820 --> 00:05:50.740
- and it kind of has to adjust for a while,
+00:05:48.800 --> 00:05:51.680
+and it kind of has to adjust
+for a while but it reconverges.
 
-00:05:50.740 --> 00:05:51.660
- but it reconverges.
+00:05:51.680 --> 00:05:55.800
+And so this is a calculation
+that generally converges
 
-00:05:51.660 --> 00:05:55.820
- And so this is a calculation that generally converges
+00:05:55.800 --> 00:05:59.440
+and it doesn't vary wildly
+and that's why Google's
 
-00:05:55.820 --> 00:05:58.100
- and it doesn't vary wildly.
+00:05:59.440 --> 00:06:03.880
+pretty good at kind of arriving
+at the true value of something.
 
-00:05:58.100 --> 00:06:01.940
- And that's why Google's pretty good at kind of arriving
+00:06:03.880 --> 00:06:05.680
+So let's take a look
+at what we're gonna do
 
-00:06:01.940 --> 00:06:03.420
- at the true value of something.
-
-00:06:03.420 --> 00:06:05.660
- So let's take a look at what we're going to do
-
-00:06:05.660 --> 00:06:07.440
- in this application.
+00:06:05.680 --> 00:06:07.440
+in this application.
 
 00:06:07.440 --> 00:06:12.440
- Again, we have a file that is going to Spider the web,
+Again we have a file that
+is going to Spider the Web
 
-00:06:12.440 --> 00:06:15.340
- and we only have one database.
+00:06:12.440 --> 00:06:15.360
+and we only have one database.
 
-00:06:15.340 --> 00:06:17.100
- Again, in this one, we'll have two databases
+00:06:15.360 --> 00:06:18.840
+Again in this one we'll have
+two databases in the next one.
 
-00:06:17.100 --> 00:06:18.820
- in the next one.
+00:06:18.840 --> 00:06:22.400
+And so this is Spider
+is the restartable part
 
-00:06:18.820 --> 00:06:22.400
- And so this is Spider, is the restartable part.
+00:06:22.400 --> 00:06:25.480
+and what we actually do
+is we put one URL in,
 
-00:06:22.400 --> 00:06:25.460
- And what we actually do is we put one URL in,
-
-00:06:25.460 --> 00:06:29.660
- the starting URL, and then Spider walks in and asks,
+00:06:25.480 --> 00:06:29.660
+the starting URL,
+and then Spider walks in and asks
 
 00:06:29.660 --> 00:06:31.660
- are there any unretrieved pages?
+are there any unretrieved pages?
 
-00:06:31.660 --> 00:06:33.700
- And it does that randomly and sort of picks
+00:06:31.660 --> 00:06:33.680
+And it does that randomly
+and sort of picks
 
-00:06:33.700 --> 00:06:35.940
- among the unretrieved pages and says, okay, great,
+00:06:33.680 --> 00:06:35.920
+among the unretrieved
+pages and says okay great,
 
-00:06:35.940 --> 00:06:39.100
- I'll go retrieve that page, and then I'll parse that page,
+00:06:35.920 --> 00:06:39.080
+I'll go retrieve that page
+and then I'll parse that page
 
-00:06:39.100 --> 00:06:42.500
- and then I'll put in a bunch of new unretrieved pages.
+00:06:39.080 --> 00:06:42.520
+and then I'll put in a bunch
+of new unretrieved pages.
 
-00:06:42.500 --> 00:06:44.540
- Okay, as well as the text of that page
+00:06:42.520 --> 00:06:44.520
+Okay, as well as the
+text of that page
 
-00:06:44.540 --> 00:06:46.820
- and then a bunch of unretrieved pages.
+00:06:44.520 --> 00:06:46.800
+and then a bunch of
+unretrieved pages.
 
-00:06:46.820 --> 00:06:49.000
- And then it'll go back up and it'll say,
+00:06:46.800 --> 00:06:49.120
+And then it'll go back
+up and it'll say oh,
 
-00:06:49.000 --> 00:06:51.460
- oh, give me one of the randomly non-retrieved pages
+00:06:49.120 --> 00:06:51.440
+give me one of the randomly
+non-retrieved pages
 
-00:06:51.460 --> 00:06:53.580
- and I'll grab the next page and pull that page down
+00:06:51.440 --> 00:06:53.600
+and I'll grab the next page
+and pull that page down
 
-00:06:53.580 --> 00:06:54.700
- and then add to it.
+00:06:53.600 --> 00:06:54.720
+and then add to it.
 
-00:06:54.700 --> 00:06:58.300
- And so this is like, there's a page and then a to-do list.
+00:06:54.720 --> 00:06:58.280
+And so this is like there's
+a page and then a to-do list
 
-00:06:58.300 --> 00:06:59.900
- And then this one becomes a page
+00:06:58.280 --> 00:06:59.880
+and then this one becomes a page
 
-00:06:59.900 --> 00:07:01.940
- and then adds a few more things to the to-do list.
+00:06:59.880 --> 00:07:01.960
+and then adds a few more
+things to the to-do list.
 
-00:07:01.940 --> 00:07:04.660
- And so the to-do list or the unretrieved URLs
+00:07:01.960 --> 00:07:04.640
+And so the to-do list
+or the unretrieved URLs
 
-00:07:04.660 --> 00:07:06.260
- grows very rapidly.
+00:07:04.640 --> 00:07:06.220
+grows very rapidly.
 
-00:07:06.260 --> 00:07:10.400
- And the retrieved ones grow sort of as
+00:07:06.220 --> 00:07:10.360
+And the retrieved
+ones grow sort of as
 
-00:07:10.400 --> 00:07:11.620
- you retrieve them one at a time.
+00:07:10.360 --> 00:07:11.600
+you retrieve them one at a time.
 
-00:07:11.620 --> 00:07:13.860
- But you've always got this long list.
+00:07:11.600 --> 00:07:13.820
+But you've always
+got this long list.
 
-00:07:13.860 --> 00:07:16.260
- If you have a really short site that only has like two links,
+00:07:13.820 --> 00:07:16.200
+If you have a really short site
+that only has like two links,
 
-00:07:16.260 --> 00:07:20.620
- if you start at drchuck.com/page1.htm,
+00:07:16.200 --> 00:07:20.600
+if you start at
+drchuck.com/page1.htm,
 
-00:07:20.620 --> 00:07:22.420
- it'll go to page two and then go back to page one
+00:07:20.600 --> 00:07:22.400
+it'll go to page two and
+then go back to page one
 
-00:07:22.420 --> 00:07:23.260
- and it'll be out of things.
+00:07:22.400 --> 00:07:25.600
+and it'll be out of things. It'll
+have retrieved all of the pages.
 
-00:07:23.260 --> 00:07:25.620
- It'll have retrieved all of the pages.
+00:07:25.600 --> 00:07:27.840
+And so if you have a website
+that has no external links
 
-00:07:25.620 --> 00:07:27.860
- And so if you have a website that has no external links
+00:07:27.840 --> 00:07:30.200
+or has very few pages and
+they point to each other,
 
-00:07:27.860 --> 00:07:30.260
- or has very few pages and they point to each other,
+00:07:30.200 --> 00:07:32.440
+this will run out of things to do.
 
-00:07:30.260 --> 00:07:32.460
- this will run out of things to do.
+00:07:32.440 --> 00:07:35.400
+But if you go to a page like my blog
 
-00:07:32.460 --> 00:07:37.460
- But if you go to a page like my blog or the sample stuff
+00:07:35.400 --> 00:07:38.640
+or the sample stuff
+that I have up for you
 
-00:07:37.460 --> 00:07:40.060
- that I have up for you to spider for testing
+00:07:38.640 --> 00:07:41.360
+to spider for testing
+on drchuck.net,
 
-00:07:40.060 --> 00:07:43.940
- on drchuck.net, it'll run for a very long time.
+00:07:41.360 --> 00:07:43.900
+it'll run for a very long time.
 
-00:07:43.940 --> 00:07:46.220
- And you'll have far more pages to retrieve
+00:07:43.900 --> 00:07:46.200
+And you'll have far
+more pages to retrieve
 
-00:07:46.220 --> 00:07:47.260
- than pages that you retrieve.
+00:07:46.200 --> 00:07:48.300
+than pages that you retrieve,
+but that's okay.
 
-00:07:47.260 --> 00:07:48.340
- But that's okay.
+00:07:48.300 --> 00:07:50.900
+At some point you can stop this.
 
-00:07:48.340 --> 00:07:50.940
- At some point, you can stop this.
+00:07:50.900 --> 00:07:52.640
+Maybe it stops 'cause
+you ran out of bandwidth
 
-00:07:50.940 --> 00:07:52.680
- Maybe it stops because you ran out of bandwidth
+00:07:52.640 --> 00:07:55.760
+or maybe your computer went
+down or who knows what, right?
 
-00:07:52.680 --> 00:07:55.780
- or maybe your computer went down or who knows what, right?
+00:07:55.760 --> 00:07:57.900
+But it's okay,
+this is a restartable process
 
-00:07:55.780 --> 00:07:57.940
- But it's okay, this is a restartable process
+00:07:57.900 --> 00:08:00.300
+because it always has some
+pages that are retrieved
 
-00:07:57.940 --> 00:08:00.340
- because it always has some pages that are retrieved
+00:08:00.300 --> 00:08:01.720
+and some unretrieved pages.
 
-00:08:00.340 --> 00:08:01.740
- and some unretrieved pages.
+00:08:01.720 --> 00:08:03.360
+You start it back up,
+it picks randomly
 
-00:08:01.740 --> 00:08:03.380
- You start it back up, it picks randomly
+00:08:03.360 --> 00:08:04.800
+from the unretrieved pages.
 
-00:08:03.380 --> 00:08:04.860
- from the unretrieved pages.
+00:08:04.800 --> 00:08:08.100
+The database is the
+sort of persistent state
 
-00:08:04.860 --> 00:08:09.300
- The database is the sort of persistent state of your spider
+00:08:08.100 --> 00:08:10.880
+of your spider rather than
+a bunch of dictionaries
 
-00:08:09.300 --> 00:08:11.300
- rather than a bunch of dictionaries or lists
+00:08:10.880 --> 00:08:12.000
+or lists inside the Python,
 
-00:08:11.300 --> 00:08:14.060
- inside the Python, which go away when the program dies.
+00:08:12.000 --> 00:08:13.940
+which go away when the program dies.
 
-00:08:14.060 --> 00:08:17.820
- And so at some point, you have, let's just say,
+00:08:13.940 --> 00:08:17.240
+And so at some point you have,
 
-00:08:17.820 --> 00:08:19.100
- a few hundred pages in here
+00:08:17.240 --> 00:08:19.060
+let's just say a few
+hundred pages in here
 
-00:08:19.100 --> 00:08:21.480
- and a few thousand unretrieved pages.
+00:08:19.060 --> 00:08:21.440
+and a few thousand
+unretrieved pages.
 
-00:08:21.480 --> 00:08:23.620
- You can run the PageRank algorithm.
+00:08:21.440 --> 00:08:23.600
+You can run the PageRank algorithm.
 
-00:08:23.620 --> 00:08:25.500
- And what the PageRank algorithm does is it loops
+00:08:23.600 --> 00:08:24.920
+And what the PageRank algorithm does
 
-00:08:25.500 --> 00:08:27.660
- through all the pages and figure out which pages are linked
+00:08:24.920 --> 00:08:26.320
+is it loops through all the pages
 
-00:08:27.660 --> 00:08:30.160
- to which pages and then reads the numbers
+00:08:26.320 --> 00:08:28.740
+and figure out which pages
+are linked to which pages
 
-00:08:30.160 --> 00:08:32.740
- and then updates the numbers and then does that
+00:08:28.740 --> 00:08:31.640
+and then reads the numbers
+and then updates the numbers
 
-00:08:32.740 --> 00:08:34.660
- some number of times.
+00:08:31.640 --> 00:08:34.620
+and then does that
+some number of times.
 
-00:08:34.660 --> 00:08:35.940
- And so this is where the numbers,
+00:08:34.620 --> 00:08:35.900
+And so this is where the numbers,
 
-00:08:35.940 --> 00:08:38.540
- all the pages sort of start out with goodness of one.
+00:08:35.900 --> 00:08:39.360
+all the pages sort of start
+out with goodness of one.
 
-00:08:38.540 --> 00:08:41.700
- I think this printout is showing that goodness of one.
+00:08:39.360 --> 00:08:41.680
+I think this printout is
+showing that goodness of one.
 
-00:08:41.700 --> 00:08:43.080
- And then it changes.
+00:08:41.680 --> 00:08:45.080
+And then it changes and
+then the goodness goes to,
 
-00:08:43.080 --> 00:08:45.100
- And then the goodness goes to,
+00:08:45.080 --> 00:08:46.720
+the sum of the goodness
+goes up to two,
 
-00:08:45.100 --> 00:08:46.740
- the sum of the goodness goes up to two,
+00:08:46.720 --> 00:08:49.240
+some of it goes to
+seven and whatever.
 
-00:08:46.740 --> 00:08:49.260
- sum of the goodness goes to seven and whatever.
+00:08:49.240 --> 00:08:50.720
+But then it does this over and over
 
-00:08:49.260 --> 00:08:50.740
- But then it does this over and over
+00:08:50.720 --> 00:08:53.080
+and then it uses these numbers
+and then they change again.
 
-00:08:50.740 --> 00:08:53.140
- and then it uses these numbers and then they change again.
+00:08:53.080 --> 00:08:55.400
+And so there's a
+number of time steps
 
-00:08:53.140 --> 00:08:55.440
- And so there's a number of time steps
+00:08:55.400 --> 00:08:57.040
+that this PageRank runs.
 
-00:08:55.440 --> 00:08:57.100
- that this PageRank runs.
+00:08:57.040 --> 00:08:59.320
+And you will see as
+the PageRank runs,
 
-00:08:57.100 --> 00:08:59.620
- And you will see as the PageRank runs,
+00:08:59.320 --> 00:09:01.040
+when I show you the code,
 
-00:08:59.620 --> 00:09:01.060
- when I show you the code,
+00:09:01.040 --> 00:09:05.960
+you'll see the average sort
+of change in these numbers
 
-00:09:01.060 --> 00:09:05.940
- you'll see the average sort of change in these numbers
+00:09:05.960 --> 00:09:06.960
+across all these things.
 
-00:09:05.940 --> 00:09:06.980
- across all these things.
-
-00:09:06.980 --> 00:09:09.960
- And you'll see that the average goes down very rapidly
+00:09:06.960 --> 00:09:09.960
+And you'll see that the
+average goes down very rapidly
 
 00:09:09.960 --> 00:09:10.800
- as you get through.
+as you get through.
 
 00:09:10.800 --> 00:09:13.640
- And so usually with a few hundred or a thousand pages,
+And so usually with a few
+hundred or even thousand pages,
 
 00:09:13.640 --> 00:09:16.760
- like a hundred plus times you're running this algorithm
+like 100 plus times you're
+running this algorithm
 
 00:09:16.760 --> 00:09:19.340
- and these numbers have converged.
+and these numbers have converged.
 
 00:09:19.340 --> 00:09:22.100
- And that's when you sort of can begin to trust the numbers.
+And that's when you sort of
+can begin to trust the numbers.
 
 00:09:22.100 --> 00:09:24.180
- Now there's this one program called SP Reset
+Now there's this one
+program called spreset,
 
-00:09:24.180 --> 00:09:26.820
- which sets all the pages back to one.
+00:09:24.180 --> 00:09:26.840
+which sets all the
+pages back to one.
 
-00:09:26.820 --> 00:09:28.460
- So you can start this over.
+00:09:26.840 --> 00:09:28.460
+So you can start this over.
 
 00:09:28.460 --> 00:09:30.640
- So if you were to spider for a while,
+So if you were to
+spider for a while,
 
-00:09:30.640 --> 00:09:32.820
- run SP Rank for a while, play around,
+00:09:30.640 --> 00:09:32.840
+run sprank for a while, play around,
 
-00:09:32.820 --> 00:09:35.540
- and then you wanted to spider some more and start it over,
+00:09:32.840 --> 00:09:35.560
+and then you wanted to spider
+some more and start it over,
 
-00:09:35.540 --> 00:09:38.580
- you could say, oh, let's start the PageRank completely over.
+00:09:35.560 --> 00:09:38.600
+you could say, oh, let's start
+the PageRank completely over.
 
-00:09:38.580 --> 00:09:41.700
- Or you could simply take the new pages
+00:09:38.600 --> 00:09:41.680
+Or you could simply
+take the new pages
 
-00:09:41.700 --> 00:09:43.860
- and watch it adapt.
+00:09:41.680 --> 00:09:43.880
+and watch it adapt.
 
-00:09:43.860 --> 00:09:46.660
- Either way, this is just a way to reset all the pages
+00:09:43.880 --> 00:09:46.640
+Either way, this is just a
+way to reset all the pages
 
-00:09:46.660 --> 00:09:50.940
- to have sort of their initial value of a goodness of 1.0.
+00:09:46.640 --> 00:09:50.140
+to have sort of their initial
+value of a goodness of 1.0.
 
-00:09:50.940 --> 00:09:52.220
- So at some point you run this.
+00:09:50.140 --> 00:09:52.240
+So at some point you run this.
 
-00:09:52.220 --> 00:09:55.860
- This runs really, this part here runs really slow.
+00:09:52.240 --> 00:09:55.840
+This runs really,
+this part here runs really slow.
 
-00:09:55.860 --> 00:09:58.620
- This part runs super fast, like in the blink of an eye.
+00:09:55.840 --> 00:09:58.600
+This part runs super fast,
+like in the blink of an eye.
 
-00:09:58.620 --> 00:10:00.920
- This one is pretty fast.
+00:09:58.600 --> 00:10:00.920
+This one is pretty fast.
 
-00:10:00.920 --> 00:10:05.020
- And then at some point you've got these pages
+00:10:00.920 --> 00:10:05.000
+And then at some point
+you've got these pages
 
-00:10:05.020 --> 00:10:06.980
- that have numbers on them.
+00:10:05.000 --> 00:10:07.000
+that have, you know,
+numbers on them.
 
-00:10:06.980 --> 00:10:08.800
- They have values on the pages.
+00:10:07.000 --> 00:10:08.800
+They have values on the pages.
 
-00:10:08.800 --> 00:10:10.380
- And there's a couple of programs
+00:10:08.800 --> 00:10:10.400
+And there's a couple of programs
 
-00:10:10.380 --> 00:10:12.420
- that allow us to visualize that.
+00:10:10.400 --> 00:10:12.420
+that allow us to visualize that.
 
-00:10:12.420 --> 00:10:15.500
- One is the dump which just reads it and checks to see.
+00:10:12.420 --> 00:10:15.480
+One is the dump, which just
+reads it and checks to see.
 
-00:10:15.500 --> 00:10:18.780
- It shows the new PageRank, the old PageRank,
+00:10:15.480 --> 00:10:18.760
+It shows the new PageRank,
+the old PageRank,
 
-00:10:18.780 --> 00:10:23.200
- and various other things and shows just a way to dump it.
+00:10:18.760 --> 00:10:23.200
+and various other things and
+shows just a way to dump it.
 
-00:10:23.200 --> 00:10:25.700
- And then there's this thing that reads the whole thing.
+00:10:23.200 --> 00:10:26.340
+And then there's this thing
+that reads the whole thing.
 
-00:10:25.700 --> 00:10:28.860
- You say, I'd like to do 25 of the best.
+00:10:26.340 --> 00:10:28.280
+You say, I'd like
+to do 25 of the top,
 
-00:10:28.860 --> 00:10:31.940
- It sorts it by PageRank and then produces a JavaScript file
+00:10:28.280 --> 00:10:30.400
+the best, it sorts it by PageRank,
 
-00:10:31.940 --> 00:10:34.220
- that has just the numbers in it.
+00:10:30.400 --> 00:10:31.960
+and then produces a JavaScript file
 
-00:10:34.220 --> 00:10:37.700
- And then there is some HTML and a visualization library
+00:10:31.960 --> 00:10:34.200
+that has just the numbers in it.
 
-00:10:37.700 --> 00:10:40.120
- called d3.js, which you can read about,
+00:10:34.200 --> 00:10:37.720
+And then there is some HTML
+and a visualization library
 
-00:10:40.120 --> 00:10:42.340
- that when the HTML starts it reads this
+00:10:37.720 --> 00:10:40.120
+called d3.js,
+which you can read about,
 
-00:10:42.340 --> 00:10:46.060
- and has this nice force-directed layout of the PageRank.
+00:10:40.120 --> 00:10:42.320
+that when the HTML
+starts it reads this
 
-00:10:46.060 --> 00:10:47.300
- And you can hover over things
+00:10:42.320 --> 00:10:46.080
+and has this nice force-directed
+layout of the PageRank.
 
-00:10:47.300 --> 00:10:51.140
- and you can see what PageRank you've got.
+00:10:46.080 --> 00:10:47.320
+And you can hover over things
 
-00:10:51.140 --> 00:10:55.540
- And so that is the PageRank algorithm
+00:10:47.320 --> 00:10:51.120
+and you can see what
+PageRank you've got.
 
-00:10:55.540 --> 00:10:56.380
- that we're going to do.
+00:10:51.120 --> 00:10:56.380
+And so that is the PageRank
+algorithm that we're going to do.
 
-00:10:56.380 --> 00:10:58.220
- And up next we'll do the largest
+00:10:56.380 --> 00:10:59.080
+Now up next we'll do the
+largest and most complex
 
-00:10:58.220 --> 00:11:02.020
- and most complex of these things, and that is the email.
+00:10:59.080 --> 00:11:02.040
+of these things,
+and that is the email.
 
-00:11:02.020 --> 00:11:03.340
- We're going to spider some email,
+00:11:02.040 --> 00:11:03.360
+We're gonna spider some email,
 
-00:11:03.340 --> 00:11:06.040
- which is about a gigabyte of data, okay?
+00:11:03.360 --> 00:11:06.220
+which is about a
+gigabyte of data, okay?
 
-00:11:06.040 --> 00:11:08.460
- (soft music)
+00:11:06.220 --> 00:11:08.800
+(gentle music)

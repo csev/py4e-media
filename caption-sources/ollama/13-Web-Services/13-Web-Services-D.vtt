@@ -1,0 +1,487 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.200
+So now we're gonna talk about
+the other serialization format,
+
+00:00:03.200 --> 00:00:05.060
+JavaScript Object Notation.
+
+00:00:05.060 --> 00:00:06.880
+Chances are good,
+as you go out there,
+
+00:00:06.880 --> 00:00:10.240
+you will very likely encounter
+more JSON than you will XML.
+
+00:00:10.240 --> 00:00:12.440
+Not that XML is bad.
+
+00:00:12.440 --> 00:00:16.080
+XML is better for rich and
+hierarchical documents,
+
+00:00:16.080 --> 00:00:19.960
+whereas JSON is best for just
+pulling data out of a system
+
+00:00:19.960 --> 00:00:23.320
+and moving it between two
+systems with the minimum of fuss.
+
+00:00:23.320 --> 00:00:26.380
+This is Douglas Crockford.
+
+00:00:26.380 --> 00:00:27.840
+I have a great interview from him.
+
+00:00:27.840 --> 00:00:30.860
+He's a funny guy, very, very smart.
+
+00:00:30.860 --> 00:00:33.720
+He claims he didn't invent JSON,
+he discovered it,
+
+00:00:33.720 --> 00:00:37.440
+because it really is based
+on the literal notation
+
+00:00:37.440 --> 00:00:40.400
+for JavaScript, and it actually
+looks a lot like the Python
+
+00:00:40.400 --> 00:00:44.280
+literal notation for
+objects and for lists.
+
+00:00:44.280 --> 00:00:47.440
+Now Douglas Crockford has
+quite a sense of humor.
+
+00:00:47.440 --> 00:00:49.720
+He wrote this book called
+JavaScript the Good Parts,
+
+00:00:49.720 --> 00:00:51.240
+that's the little one right there,
+
+00:00:51.240 --> 00:00:53.120
+and then JavaScript the
+Comprehensive Guide,
+
+00:00:53.120 --> 00:00:55.100
+and the sense of
+humor is all the stuff
+
+00:00:55.100 --> 00:00:57.240
+that's in JavaScript
+that's not too useful.
+
+00:00:57.240 --> 00:00:59.520
+And while this is sort
+of a tongue in cheek,
+
+00:00:59.520 --> 00:01:01.460
+it also is trying to
+say that JavaScript,
+
+00:01:01.460 --> 00:01:03.560
+what Crockford is really
+saying here is JavaScript
+
+00:01:03.560 --> 00:01:07.200
+is a great language as long
+as you avoid the tricky bits
+
+00:01:07.200 --> 00:01:09.440
+and sort of keep it very,
+very simple.
+
+00:01:09.440 --> 00:01:12.000
+And JavaScript is
+indeed a great language.
+
+00:01:12.000 --> 00:01:14.760
+But JSON comes from JavaScript.
+
+00:01:14.760 --> 00:01:17.680
+You can read about JSON at JSON.org.
+
+00:01:17.680 --> 00:01:21.780
+JSON is not an international standard, it's not like an RFC.
+
+00:01:21.780 --> 00:01:26.440
+It really is, Douglas Crockford
+decided to register JSON.org
+
+00:01:26.440 --> 00:01:29.320
+and typed in some pages and
+people started reading it
+
+00:01:29.320 --> 00:01:30.580
+and people started using it.
+
+00:01:30.580 --> 00:01:33.280
+And partly that was because
+it was truly derived
+
+00:01:33.280 --> 00:01:38.280
+from the JavaScript literal syntax.
+
+00:01:38.280 --> 00:01:40.920
+So we're all ready to code.
+
+00:01:40.920 --> 00:01:45.280
+Here is some Python that's
+gonna process some JSON.
+
+00:01:45.280 --> 00:01:47.940
+Keep it straight,
+Python process JSON.
+
+00:01:47.940 --> 00:01:51.000
+So again, I'm using the
+triple quoted string here.
+
+00:01:51.000 --> 00:01:53.000
+Now you'll notice the
+syntax that we are using
+
+00:01:53.000 --> 00:01:56.520
+is not angle brackets
+but instead curly braces.
+
+00:01:56.520 --> 00:01:59.080
+And so the curly brace,
+and then within the curly brace
+
+00:01:59.080 --> 00:02:01.640
+you have key value pairs,
+name, colon, chuck,
+
+00:02:01.640 --> 00:02:05.480
+and the key, colon, value,
+and both sides have quotes.
+
+00:02:05.480 --> 00:02:08.080
+You can also have
+objects within objects,
+
+00:02:08.080 --> 00:02:11.360
+curly brace, key value pairs,
+key value, key value.
+
+00:02:11.360 --> 00:02:13.440
+Looks a lot like Python.
+
+00:02:13.440 --> 00:02:14.760
+And then you can do this.
+
+00:02:14.760 --> 00:02:17.700
+And so this is a structure
+that has one key value pair
+
+00:02:17.700 --> 00:02:20.060
+that's a string, another key
+value pair that's an object,
+
+00:02:20.060 --> 00:02:21.720
+another key value
+pair that's an object,
+
+00:02:21.720 --> 00:02:24.920
+and then these are key values
+within those contained objects.
+
+00:02:24.920 --> 00:02:29.920
+So this is a string that
+again probably was retrieved
+
+00:02:29.920 --> 00:02:32.600
+across the network
+from some other place.
+
+00:02:32.600 --> 00:02:35.600
+And we're gonna pass
+that string into
+
+00:02:35.600 --> 00:02:37.200
+the JSON library loadS.
+
+00:02:37.200 --> 00:02:39.340
+LoadS stands for load from string.
+
+00:02:39.340 --> 00:02:41.980
+So it reads this, parses it,
+looks at all the white space.
+
+00:02:41.980 --> 00:02:44.560
+White space again doesn't
+matter too much here
+
+00:02:44.560 --> 00:02:46.440
+unless it's in
+between double quotes.
+
+00:02:46.440 --> 00:02:47.960
+The white space doesn't matter.
+
+00:02:47.960 --> 00:02:51.400
+And so it parses it
+and then returns us
+
+00:02:51.400 --> 00:02:53.020
+a dictionary.
+
+00:02:53.020 --> 00:02:55.920
+So the thing that's
+different about JSON
+
+00:02:55.920 --> 00:02:58.780
+is that it's structure
+and representation
+
+00:02:58.780 --> 00:03:00.320
+are simpler than XML.
+
+00:03:00.320 --> 00:03:03.400
+So in Python,
+everything either comes back
+
+00:03:03.400 --> 00:03:05.440
+as a dictionary or a list,
+or a dictionary
+
+00:03:05.440 --> 00:03:08.060
+within a dictionary or a
+list within a dictionary.
+
+00:03:08.060 --> 00:03:09.260
+But it's all dictionaries.
+
+00:03:09.260 --> 00:03:12.020
+It's not a separate structure
+that you have to do gets
+
+00:03:12.020 --> 00:03:15.560
+and finds and find-alls and lookups.
+So it's right there.
+
+00:03:15.560 --> 00:03:20.140
+So when we get this back,
+because this is a curly brace,
+
+00:03:20.140 --> 00:03:21.980
+info is a dictionary.
+
+00:03:21.980 --> 00:03:28.940
+And so we can just use the
+standard syntax of Python.
+
+00:03:28.940 --> 00:03:31.080
+Info sub name.
+
+00:03:31.080 --> 00:03:34.420
+Well, that will bring,
+let's clear this.
+
+00:03:34.420 --> 00:03:41.340
+So info sub name will go find Chuck.
+
+00:03:41.340 --> 00:03:42.920
+So if you compare that with the XML,
+
+00:03:42.920 --> 00:03:44.540
+that's just a lot easier.
+
+00:03:44.540 --> 00:03:48.240
+Now, when we have info sub email,
+that's this thing.
+
+00:03:48.240 --> 00:03:50.480
+So info sub email is that thing.
+
+00:03:50.480 --> 00:03:52.820
+And then sub hide is this.
+
+00:03:52.820 --> 00:03:55.840
+So that's what comes out here.
+
+00:03:55.840 --> 00:03:59.280
+Okay, so it's really nested
+dictionaries and lists.
+
+00:03:59.280 --> 00:04:01.160
+We haven't seen a list yet,
+but this is a set
+
+00:04:01.160 --> 00:04:05.040
+of nested dictionaries
+that it parses.
+
+00:04:05.040 --> 00:04:08.660
+And it's equally simple in
+other programming languages.
+
+00:04:08.660 --> 00:04:10.680
+This is a little
+more complex version
+
+00:04:10.680 --> 00:04:14.700
+where the outer element
+is a square bracket,
+
+00:04:14.700 --> 00:04:17.520
+which means it's going to be a list.
+
+00:04:17.520 --> 00:04:20.920
+And so we have a list
+of one comma two things.
+
+00:04:20.920 --> 00:04:25.040
+So this is a list
+of two dictionaries.
+
+00:04:25.040 --> 00:04:28.540
+So there's two dictionaries
+inside that list.
+
+00:04:28.540 --> 00:04:32.760
+So again, we take this
+string and we load it into,
+
+00:04:32.760 --> 00:04:36.420
+use the JSON parser to read
+the string and give us back,
+
+00:04:36.420 --> 00:04:39.140
+in this case, info is a list.
+
+00:04:39.140 --> 00:04:40.440
+It's got two items.
+
+00:04:40.440 --> 00:04:43.380
+If we print out info,
+it'll give us two.
+
+00:04:43.380 --> 00:04:45.820
+And we're going to iterate through.
+
+00:04:45.820 --> 00:04:48.960
+And so if we're going
+to iterate through,
+
+00:04:48.960 --> 00:04:51.620
+item is going to first be this.
+
+00:04:51.620 --> 00:04:55.340
+And then it's going
+to iterate to this.
+
+00:04:55.340 --> 00:04:56.920
+And it's going to print
+out item some name,
+
+00:04:56.920 --> 00:04:58.520
+which is going to print out Chuck.
+
+00:04:58.520 --> 00:05:02.380
+Item sub id,
+which is going to print out 001.
+
+00:05:02.380 --> 00:05:05.540
+Now you'll notice that
+there is no attributes.
+
+00:05:05.540 --> 00:05:08.380
+And that's because JSON is simpler.
+
+00:05:08.380 --> 00:05:11.560
+But we can have the x,
+and it just is another item.
+
+00:05:11.560 --> 00:05:15.340
+So we say item sub x, and that's
+going to print the two out.
+
+00:05:15.340 --> 00:05:17.320
+And then it'll iterate
+to the next one,
+
+00:05:17.320 --> 00:05:20.000
+and it'll print out the
+same thing for those guys.
+
+00:05:20.000 --> 00:05:23.820
+And so JSON is simpler,
+because it is,
+
+00:05:23.820 --> 00:05:27.120
+you can't represent as
+complex a data structure,
+
+00:05:27.120 --> 00:05:29.080
+or you have to compromise and map it
+
+00:05:29.080 --> 00:05:30.860
+into a simpler data structure.
+
+00:05:30.860 --> 00:05:33.700
+But then it is lists
+and dictionaries.
+
+00:05:33.700 --> 00:05:36.080
+And so once you've got it parsed,
+
+00:05:36.080 --> 00:05:39.920
+it is easier to understand
+and to make use of.
+
+00:05:39.920 --> 00:05:41.880
+So that was quick.
+
+00:05:41.880 --> 00:05:45.060
+So that's part of why
+everyone likes JSON better,
+
+00:05:45.060 --> 00:05:47.180
+is once you have
+come up with a format
+
+00:05:47.180 --> 00:05:48.500
+that you're going to
+send it back and forth,
+
+00:05:48.500 --> 00:05:51.520
+it's easy to make it,
+and it's easy to read it.
+
+00:05:51.520 --> 00:05:54.500
+Now we're going to talk about
+is sort of moving up a level.
+
+00:05:54.500 --> 00:05:57.980
+If you've got all these
+data formats and URLs
+
+00:05:57.980 --> 00:06:00.780
+that you can hit to pull
+those data formats down,
+
+00:06:00.780 --> 00:06:05.300
+what approach do you do as you
+start to construct applications
+
+00:06:05.300 --> 00:06:08.060
+that increasingly go
+from a single application
+
+00:06:08.060 --> 00:06:09.580
+to a networked application?
+
+00:06:09.580 --> 00:06:13.680
+(gentle music)
+
+00:06:15.060 --> 00:06:17.640
+(gentle music)

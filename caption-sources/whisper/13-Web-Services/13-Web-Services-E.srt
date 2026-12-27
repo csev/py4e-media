@@ -1,0 +1,174 @@
+1
+00:00:00,000 --> 00:00:04,660
+So, the service-oriented approach
+is a way we approach solving a
+
+2
+00:00:04,660 --> 00:00:06,220
+complex application
+
+3
+00:00:06,220 --> 00:00:09,660
+problem where all the data really
+isn't present in one computer system,
+
+4
+00:00:09,660 --> 00:00:10,760
+it's somehow spread
+
+5
+00:00:10,760 --> 00:00:15,880
+out over the internet, connected via
+the internet or internal network.
+
+6
+00:00:15,880 --> 00:00:17,760
+And so, the idea is that
+
+7
+00:00:17,760 --> 00:00:23,400
+some applications just can't contain
+everything. The perfect example is
+
+8
+00:00:23,400 --> 00:00:24,840
+a travel website that
+
+9
+00:00:24,840 --> 00:00:29,680
+can book you a flight, book you a
+car, buy tickets, book you a hotel,
+
+10
+00:00:29,680 --> 00:00:30,840
+and do all these
+
+11
+00:00:30,840 --> 00:00:35,280
+things. Well, that travel website
+is neither a hotel nor a rental car
+
+12
+00:00:35,280 --> 00:00:36,800
+company nor an airline,
+
+13
+00:00:36,800 --> 00:00:39,400
+but what it really does is it talks
+to all these services somewhere
+
+14
+00:00:39,400 --> 00:00:40,160
+else on the web on
+
+15
+00:00:40,160 --> 00:00:44,050
+your behalf, and it makes reservations
+for you. And so, you have this
+
+16
+00:00:44,050 --> 00:00:44,840
+convenient user
+
+17
+00:00:44,840 --> 00:00:48,160
+interface that says, "Oh, here's
+your whole vacation. I'm gonna figure
+
+18
+00:00:48,160 --> 00:00:48,640
+all this stuff
+
+19
+00:00:48,640 --> 00:00:53,300
+out." Now, you say go, and it goes
+book, book, book, book, and books on
+
+20
+00:00:53,300 --> 00:00:54,960
+all these other systems.
+
+21
+00:00:54,960 --> 00:00:59,710
+Now, it requires a lot of infrastructure,
+a lot of coordination, and a
+
+22
+00:00:59,710 --> 00:01:00,680
+lot of effort
+
+23
+00:01:00,680 --> 00:01:04,240
+to make sure that your application
+can talk, and these other services
+
+24
+00:01:04,240 --> 00:01:05,240
+that are out there
+
+25
+00:01:05,240 --> 00:01:09,730
+in the internet have good contracts,
+and you know exactly how to send
+
+26
+00:01:09,730 --> 00:01:10,880
+data to them and
+
+27
+00:01:10,880 --> 00:01:15,040
+get data back from them. And so,
+initially, when you're building a
+
+28
+00:01:15,040 --> 00:01:16,240
+service-oriented architecture,
+
+29
+00:01:16,240 --> 00:01:20,280
+often you have one application, and
+it's all internal, often it's all
+
+30
+00:01:20,280 --> 00:01:21,380
+one language, and
+
+31
+00:01:21,380 --> 00:01:24,580
+then maybe you'll say, "Oh, wait a
+sec. We wanna take part of what we
+
+32
+00:01:24,580 --> 00:01:25,240
+do and put it in
+
+33
+00:01:25,240 --> 00:01:28,950
+a second system," and then sort of
+come up with a set of rules between
+
+34
+00:01:28,950 --> 00:01:29,880
+the systems, and
+
+35
+00:01:29,880 --> 00:01:33,800
+then more and more and more. And
+this is a video that talks a little
+
+36
+00:01:33,800 --> 00:01:35,120
+bit about the process
+
+37
+00:01:35,120 --> 00:01:39,880
+and complexity about taking these
+interfaces between applications and
+
+38
+00:01:39,880 --> 00:01:41,280
+applying standards
+
+39
+00:01:41,280 --> 00:01:48,280
+to those interfaces.

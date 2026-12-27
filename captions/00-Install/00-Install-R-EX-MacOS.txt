@@ -3,8 +3,7 @@ are working
 through the very first lesson about installing Python. Now you don't
 have to
 install Python to begin the course, but eventually you probably want to
-have
-Python installed on your computer so that you can do the more
+have Python installed on your computer so that you can do the more
 complicated
 assignments later in the course. And so we're going to set up, in this
 case, we're
@@ -84,11 +83,10 @@ Python 3
 minus minus version, you would see that Python is 3.14. And so you can
 always add the version. If you have multiple ones, you can type
 Python 3.14 minus minus version. It'll be the same thing because we
-only have one version and it's Python 3.14. So we have a good version
-of
+only have one version and it's Python 3.14. So we have a good version of
 Python now and away we go. So the next thing we're going to want to do
-is
-install a programmer editor. And if you go in, go to this web page www.pi.4e.com/editors.php
+is install a programmer editor. And if you go in, go to this web page
+www.py4e.com/editors.php
 I can't update this video every few weeks. Programming text editors,
 free
 open-source programming text editors, are difficult. We've gone through
@@ -97,32 +95,27 @@ bunch of them. I should probably add something to this page showing
 over the
 years all the different editors that we have used. I redo this video
 every time there's a new editor. And Brackets was the previous editor,
-but
-Brackets has been turned into Phoenix Code. So here's a couple
+but Brackets has been turned into Phoenix Code. So here's a couple
 different
 choices you have. You can use Phoenix Code, which is the follow-on to
 Brackets,
 and you can download and install it and it's free and open-source. I
 find it a
 little complex. But then the next one I'm going to recommend to you is
-Visual
-Studio. This is free, not, I guess it is open-source, but it is
+Visual Studio. This is free, not, I guess it is open-source, but it is
 extremely
 complex, but it's awesome in the fact that it has AI that you can build
-in. So
-sooner or later professional programmers are going to be running
+in. So sooner or later professional programmers are going to be running
 something like
 Visual Studio Code with AI or whatever. But the one I'm going to show
 you now is
 one that is very much free and a hundred percent open-source and simple.
 And it
 actually builds a copy of Python into it that makes things really easy.
-And so
-this is really great to get you started. Eventually you can use
+And so this is really great to get you started. Eventually you can use
 anything. I just,
 if you have nothing, I think Thonny is the right thing to do. So we're
-gonna
-download it. Download this. It's not very big and now I'm going to
+gonna download it. Download this. It's not very big and now I'm going to
 install it.
 Continue, continue, continue. Install for all users. Okay, I am going
 to enter the
@@ -143,8 +136,7 @@ the one I want.
 You'll only see one of them. Then what I do is I go down here and I
 click on this
 and I option control click and say options keep in dock. So then Thonny
-is
-down here even when I run it. First thing Thonny does is ask you what
+is down here even when I run it. First thing Thonny does is ask you what
 language you
 want. So we'll tell it English. Then Thonny goes through and checks to
 see what
@@ -163,20 +155,21 @@ That's the program I'm going to name it. So if I go into this py folder
 you'll see
 that I got this, I want to show this as a list, you'll see I got this
 first.py.
-Okay now Thonny has a built-in programmer, a Python runner and it's 3.10.
+Okay now Thonny has a built-in programmer, a Python runner and it's
+3.10.
 Maybe you'll get a later version of Thonny and have a later version of
 Python in it. So I'm going to run it. Oh now it wants me to say yes to
 this, allow ask us to desktop, because I'm trying to run it and it ran
 hello world. Now eventually you could use any text editor and they may
-or
-not have these runny things, but I like to show you how programmers
+or not have these runny things, but I like to show you how programmers
 really do it.
 We get into, so this is this is my desktop, oops, and I'm again seeing
 the
-same desktop and there's a folder here named py4e.cd stands for change
+same desktop and there's a folder here named py4e. cd stands for change
 directory to py4e. I can say which directory am I in, it's a print
 working
-directory which is my home folder plus desktop plus py4e and then there's
+directory which is my home folder plus desktop plus py4e and then
+there's
 first.py. Now if you remember we did Python 3 is in your path so you
 can type
 Python 3 and then you give it the file name first.py and it runs. Okay
@@ -188,6 +181,5 @@ Python for
 everybody. I welcome you to the class and I encourage you to keep going,
 work
 towards becoming a master programmer. This is the first step, there's a
-lot of
-work, but I hope that we can make it fun for you. Okay, cheers.
+lot of work, but I hope that we can make it fun for you. Okay, cheers.
 [Music]

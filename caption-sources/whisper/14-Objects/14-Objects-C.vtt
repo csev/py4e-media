@@ -1,0 +1,482 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.160
+Now I'm gonna talk a little
+bit about object life cycle.
+
+00:00:02.160 --> 00:00:05.360
+And what we mean by object life
+cycle is the act of creating
+
+00:00:05.360 --> 00:00:06.480
+and destroying these objects.
+
+00:00:06.480 --> 00:00:09.880
+And I've been using this
+term constructor already.
+
+00:00:09.880 --> 00:00:13.960
+And so when we declare a variable,
+whether it's a string
+
+00:00:13.960 --> 00:00:16.680
+or a dictionary or a party animal,
+whether we create them
+
+00:00:16.680 --> 00:00:19.280
+and then they're discarded,
+and there's all this dynamic
+
+00:00:19.280 --> 00:00:23.560
+memory that comes and goes,
+and we as the writers of objects
+
+00:00:23.560 --> 00:00:26.860
+have the ability to insert
+ourselves at the moment
+
+00:00:26.860 --> 00:00:29.960
+of object creation and at the
+moment of object destruction.
+
+00:00:29.960 --> 00:00:33.040
+And we make special
+functions that we call
+
+00:00:33.040 --> 00:00:34.840
+the constructor,
+the object constructor,
+
+00:00:34.840 --> 00:00:37.520
+or the class constructor,
+and the destructor.
+
+00:00:37.520 --> 00:00:40.140
+And we don't actually
+explicitly call them.
+
+00:00:40.140 --> 00:00:44.600
+They're called automatically
+by Python on our behalf.
+
+00:00:44.600 --> 00:00:47.840
+And so the constructor is
+much more commonly used.
+
+00:00:47.840 --> 00:00:50.560
+It's used to set up any
+initial values of variables
+
+00:00:50.560 --> 00:00:52.680
+if necessary, et cetera, et cetera.
+
+00:00:52.680 --> 00:00:54.760
+Destructors, we'll cover them,
+
+00:00:54.760 --> 00:00:57.460
+but they're used very rarely.
+
+00:00:58.800 --> 00:01:00.880
+So here's a bit of
+code that we've got.
+
+00:01:00.880 --> 00:01:02.920
+It's our party animal,
+and a lot of it is the same
+
+00:01:02.920 --> 00:01:05.720
+as what we've been doing so far.
+
+00:01:05.720 --> 00:01:08.600
+So we have this variable x,
+and the constructor
+
+00:01:08.600 --> 00:01:10.980
+has a special name,
+underscore, underscore,
+
+00:01:10.980 --> 00:01:12.580
+init, underscore.
+
+00:01:12.580 --> 00:01:16.600
+Again, we pass in the
+instance of the object, self.
+
+00:01:16.600 --> 00:01:18.360
+And in this one,
+all we're gonna do is print out
+
+00:01:18.360 --> 00:01:19.880
+that you're constructed.
+
+00:01:19.880 --> 00:01:21.840
+And here's this code
+that we've had before,
+
+00:01:21.840 --> 00:01:24.000
+and now we have underscore,
+underscore, del,
+
+00:01:24.000 --> 00:01:27.040
+and then we pass in self,
+and we'll just print out
+
+00:01:27.040 --> 00:01:29.540
+that we're being destructed,
+and what the current value
+
+00:01:29.540 --> 00:01:32.700
+of x is for that
+particular instance.
+
+00:01:32.700 --> 00:01:38.120
+So let's go ahead and run this.
+
+00:01:38.120 --> 00:01:40.200
+This is the constructing of it.
+
+00:01:40.200 --> 00:01:43.180
+And so in this case,
+this line right here
+
+00:01:43.180 --> 00:01:46.400
+is causing the I am constructed
+message to come out.
+
+00:01:46.400 --> 00:01:50.560
+Then we do an party, an party,
+and that says one and two.
+
+00:01:50.560 --> 00:01:53.580
+And here's an interesting thing.
+
+00:01:53.580 --> 00:01:55.980
+We're actually gonna
+destroy this variable
+
+00:01:55.980 --> 00:02:00.600
+by throwing away an no
+longer points at that object.
+
+00:02:00.600 --> 00:02:02.820
+An's gonna point to 42,
+so we're gonna sort of
+
+00:02:02.820 --> 00:02:05.120
+overwrite an and put 42 in it.
+
+00:02:05.120 --> 00:02:08.360
+And at that point, Python's like,
+oh, this whole little
+
+00:02:08.360 --> 00:02:11.660
+object that I just created,
+somewhere it's out here,
+
+00:02:11.660 --> 00:02:15.120
+it's vaporizing it
+and throwing it away.
+
+00:02:15.120 --> 00:02:18.840
+And so before this line completes,
+it actually calls
+
+00:02:18.840 --> 00:02:22.560
+our destructor on our behalf,
+and so that message comes out.
+
+00:02:22.560 --> 00:02:26.040
+So we are allowed,
+as the builder of these objects,
+
+00:02:26.040 --> 00:02:28.480
+to add these little
+chunks of code that says,
+
+00:02:28.480 --> 00:02:31.280
+I want to be involved at the
+moment this object is created,
+
+00:02:31.280 --> 00:02:32.660
+and I want to be
+involved at the moment
+
+00:02:32.660 --> 00:02:35.040
+that this object is destroyed.
+
+00:02:35.040 --> 00:02:39.260
+Now, in this last line,
+an is no longer a party animal.
+
+00:02:39.260 --> 00:02:41.720
+An is now an integer.
+
+00:02:41.720 --> 00:02:44.540
+It's got a 42 in it,
+it's gone, it's been created,
+
+00:02:44.540 --> 00:02:47.040
+it was used,
+and then it was destroyed, okay?
+
+00:02:47.040 --> 00:02:48.960
+So you gotta be careful if
+you overwrite something,
+
+00:02:48.960 --> 00:02:52.700
+you can sort of throw
+the object away.
+
+00:02:52.700 --> 00:02:55.760
+So, the constructor is
+a special block of code
+
+00:02:55.760 --> 00:02:57.520
+that's called when
+the object is created
+
+00:02:57.520 --> 00:02:59.280
+to set the object up.
+
+00:02:59.280 --> 00:03:03.460
+So, we can create lots of instances.
+
+00:03:03.460 --> 00:03:06.200
+Everything we've done so
+far is we make a class,
+
+00:03:06.200 --> 00:03:09.160
+and then we create one
+instance, one object.
+
+00:03:09.160 --> 00:03:12.600
+And each of these objects end up
+being stored in its own variable.
+
+00:03:12.600 --> 00:03:14.640
+We have a variable an,
+and we've been using it.
+
+00:03:14.640 --> 00:03:16.720
+But the more interesting
+thing begins to happen
+
+00:03:16.720 --> 00:03:20.400
+when we have multiple
+instances of the same class
+
+00:03:20.400 --> 00:03:21.960
+sitting in different variables.
+
+00:03:21.960 --> 00:03:24.720
+And it has its own copy
+of the instance variables.
+
+00:03:24.720 --> 00:03:27.080
+So let's take a look at this.
+
+00:03:27.080 --> 00:03:31.160
+So, this code here,
+I've taken out the destructor,
+
+00:03:31.160 --> 00:03:34.960
+and it shows a little
+bit more information.
+
+00:03:34.960 --> 00:03:36.640
+So now we're gonna put
+two variables in here.
+
+00:03:36.640 --> 00:03:40.480
+We're gonna have a current
+score or whatever, and a name.
+
+00:03:40.480 --> 00:03:43.680
+And this time,
+we're going to add a parameter
+
+00:03:43.680 --> 00:03:45.160
+onto the constructor.
+
+00:03:45.160 --> 00:03:48.200
+And so the self comes
+in sort of automatically
+
+00:03:48.200 --> 00:03:50.280
+as the object is being constructed.
+
+00:03:50.280 --> 00:03:53.180
+But if we put a parameter
+on the constructor call,
+
+00:03:53.180 --> 00:03:55.040
+which is this party animal call,
+
+00:03:55.040 --> 00:03:58.400
+then this comes in
+as the z variable.
+
+00:03:58.400 --> 00:04:00.860
+And so self is the object itself,
+
+00:04:00.860 --> 00:04:03.200
+and z, this first parameter,
+
+00:04:03.200 --> 00:04:04.480
+is whatever parameter we put here.
+
+00:04:04.480 --> 00:04:06.720
+Everything we've done so
+far has no parameter here,
+
+00:04:06.720 --> 00:04:08.380
+but now we have a parameter here.
+
+00:04:08.380 --> 00:04:12.080
+And then, that means that
+when we call this constructor,
+
+00:04:12.080 --> 00:04:14.880
+name is gonna be Sally
+in this particular thing.
+
+00:04:14.880 --> 00:04:16.800
+And then it'll say, "Oh, self.name,"
+
+00:04:16.800 --> 00:04:18.900
+which will be Sally
+has been constructed.
+
+00:04:18.900 --> 00:04:21.120
+And so then, then we have this,
+
+00:04:21.120 --> 00:04:23.540
+and that object is now constructed,
+
+00:04:23.540 --> 00:04:25.720
+and then we put it
+in the variable s.
+
+00:04:25.720 --> 00:04:27.620
+And then we call the
+party method on that,
+
+00:04:27.620 --> 00:04:28.960
+and we construct a different one.
+
+00:04:28.960 --> 00:04:32.980
+And so this time it calls,
+and z is Jim,
+
+00:04:32.980 --> 00:04:37.440
+and we basically have
+another copy of this.
+
+00:04:37.440 --> 00:04:40.400
+As it runs down here,
+when this is called,
+
+00:04:40.400 --> 00:04:44.560
+it makes one instance,
+and stores that in the variable s.
+
+00:04:45.320 --> 00:04:46.840
+And there's a variable x in there,
+
+00:04:46.840 --> 00:04:49.420
+there's a name in there,
+there's an init method in party,
+
+00:04:49.420 --> 00:04:50.600
+and that's all in here, right?
+
+00:04:50.600 --> 00:04:51.900
+All that stuff is in here.
+
+00:04:51.900 --> 00:04:53.760
+And now we say, let's make,
+
+00:04:53.760 --> 00:04:57.340
+and that's gonna
+have Sally in there,
+
+00:04:57.340 --> 00:04:59.660
+on s.party, then this
+turns into a one.
+
+00:04:59.660 --> 00:05:01.280
+Then we're gonna do
+another constructor,
+
+00:05:01.280 --> 00:05:02.940
+and so it's gonna make
+a whole new thing,
+
+00:05:02.940 --> 00:05:04.900
+and it's gonna store that in j,
+
+00:05:04.900 --> 00:05:06.440
+and this one's gonna have Jim in it.
+
+00:05:06.440 --> 00:05:09.200
+And then we're gonna call j.party,
+
+00:05:09.200 --> 00:05:10.680
+that turns that into a one,
+
+00:05:10.680 --> 00:05:13.780
+and then s.party will
+cause this to be a two.
+
+00:05:13.780 --> 00:05:18.140
+And so what happens is,
+is we have now two objects,
+
+00:05:18.140 --> 00:05:20.980
+one in the variable s,
+and one in the variable j,
+
+00:05:20.980 --> 00:05:23.820
+and they have separate copies
+of their instance variables.
+
+00:05:23.820 --> 00:05:25.420
+These are the instance variables,
+
+00:05:25.420 --> 00:05:27.520
+or the object fields, or whatever,
+
+00:05:27.520 --> 00:05:28.800
+but they're the variables.
+
+00:05:28.800 --> 00:05:32.400
+But the key is, is that every
+time we do a new construction,
+
+00:05:32.400 --> 00:05:35.480
+it duplicates this,
+and there's another copy of it.
+
+00:05:35.480 --> 00:05:37.480
+So there's an x within s.
+
+00:05:37.480 --> 00:05:40.020
+So s.x is this variable,
+
+00:05:40.020 --> 00:05:45.020
+and j.x is that variable, okay?
+
+00:05:45.020 --> 00:05:48.740
+So the next thing we'll
+talk about is inheritance,
+
+00:05:48.740 --> 00:05:51.680
+and that's the idea
+of taking one class
+
+00:05:51.680 --> 00:05:53.920
+and extending it to
+make something new.
+
+00:05:53.920 --> 00:05:56.920
+(light piano music)

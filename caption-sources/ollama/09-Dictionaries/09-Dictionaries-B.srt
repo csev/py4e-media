@@ -1,0 +1,778 @@
+1
+00:00:00,000 --> 00:00:03,880
+So now we're gonna talk to you about
+one of the common applications of
+
+2
+00:00:03,880 --> 00:00:06,240
+dictionaries,
+and that is making histograms.
+
+3
+00:00:06,240 --> 00:00:10,020
+It's counting the frequency of
+things. And so if you think of a
+
+4
+00:00:10,020 --> 00:00:11,560
+histogram as, you know,
+
+5
+00:00:11,560 --> 00:00:14,520
+it's a little graph
+and there is, you know,
+
+6
+00:00:14,520 --> 00:00:18,270
+how many A's, how many B's, and how
+many C's, and there's a histogram
+
+7
+00:00:18,270 --> 00:00:18,440
+that says,
+
+8
+00:00:18,440 --> 00:00:20,990
+"Oh, there's this many of that and
+this many of that," and these are
+
+9
+00:00:20,990 --> 00:00:21,800
+like buckets.
+
+10
+00:00:21,800 --> 00:00:24,400
+These are frequencies, and this
+is how many times it happens.
+
+11
+00:00:24,400 --> 00:00:27,680
+So a histogram, but we're gonna do
+this thing where we're gonna count
+
+12
+00:00:27,680 --> 00:00:31,040
+people's names, and we're gonna
+kind of count how many that we see.
+
+13
+00:00:31,040 --> 00:00:34,050
+But the interesting thing that we're
+gonna solve, just like many of the
+
+14
+00:00:34,050 --> 00:00:35,240
+things in the computer,
+
+15
+00:00:35,240 --> 00:00:37,760
+is we can't just sort of look at
+the data. We've got to look at the
+
+16
+00:00:37,760 --> 00:00:41,120
+data iteratively,
+one piece of data at a time.
+
+17
+00:00:41,120 --> 00:00:43,840
+So I'm gonna give you
+a little problem, okay?
+
+18
+00:00:43,840 --> 00:00:48,930
+I'm gonna show you a series of names,
+one at a time, and I want you to
+
+19
+00:00:48,930 --> 00:00:51,440
+count for each name,
+make a little bucket,
+
+20
+00:00:51,440 --> 00:00:54,050
+and then keep counting how many things
+for each of the different names,
+
+21
+00:00:54,050 --> 00:00:54,440
+okay?
+
+22
+00:00:54,440 --> 00:00:58,040
+You'll notice that you have to start
+with one, and then you move across.
+
+23
+00:00:58,040 --> 00:01:05,630
+So just watch this, and tell me how
+many, what's the most common name
+
+24
+00:01:05,630 --> 00:01:07,440
+of the set of names
+I'm about to show you,
+
+25
+00:01:07,440 --> 00:01:09,440
+and how many do we see.
+
+26
+00:01:28,040 --> 00:01:43,040
+[music]
+
+27
+00:01:43,040 --> 00:01:47,350
+So how many, what was the most common
+name, and how many times did you
+
+28
+00:01:47,350 --> 00:01:50,040
+see it? That's the question.
+
+29
+00:01:50,040 --> 00:01:52,040
+Now, here comes the reveal.
+
+30
+00:01:52,040 --> 00:01:55,220
+So for humans, it's so much easier
+for you to just look at this, and
+
+31
+00:01:55,220 --> 00:01:57,040
+you think, "How did my
+brain look at that?"
+
+32
+00:01:57,040 --> 00:02:03,190
+And you're like, "Okay, what is pretty
+common, oh, maybe, maybe Chen is
+
+33
+00:02:03,190 --> 00:02:07,040
+common, oh, Chen, Chen, Chen, no.
+
+34
+00:02:07,040 --> 00:02:12,680
+Maybe Zhen is common, one, two,
+three, four, yeah, that, anybody else
+
+35
+00:02:12,680 --> 00:02:16,040
+have, Marquardt's got three, C7."
+
+36
+00:02:16,040 --> 00:02:21,030
+And so you'll notice how our minds,
+without computers, we just sort of
+
+37
+00:02:21,030 --> 00:02:23,040
+like bounce, branch and bound.
+
+38
+00:02:23,040 --> 00:02:27,510
+We have hypotheses, and then we
+decide, yep, it's Zhen, that's it, and
+
+39
+00:02:27,510 --> 00:02:29,040
+there's four of them.
+
+40
+00:02:29,040 --> 00:02:33,860
+Now, how did your brain think about
+this as we were going through them
+
+41
+00:02:33,860 --> 00:02:35,040
+one at a time?
+
+42
+00:02:35,040 --> 00:02:38,520
+Well, my guess is, if you really had
+to do this a lot, you would make a
+
+43
+00:02:38,520 --> 00:02:40,040
+little picture like this.
+
+44
+00:02:40,040 --> 00:02:45,030
+And then what you would do is, if
+you saw a new name, you know, XYZ,
+
+45
+00:02:45,030 --> 00:02:47,040
+you'd add it to the list and
+give it a tick mark of one.
+
+46
+00:02:47,040 --> 00:02:51,040
+And then if you saw, like, C7 again,
+you'd give that a tick mark.
+
+47
+00:02:51,040 --> 00:02:54,050
+And if you saw XYZ again, you'd make
+a tick mark, and then you'd make,
+
+48
+00:02:54,050 --> 00:02:56,040
+you'd keep adding to
+these tick marks, right?
+
+49
+00:02:56,040 --> 00:02:58,920
+And that's how you would do it,
+and you wouldn't, like many of the
+
+50
+00:02:58,920 --> 00:03:00,040
+things we do in a loop,
+
+51
+00:03:00,040 --> 00:03:03,040
+you wouldn't really know what the
+most common was, one, until the end.
+
+52
+00:03:03,040 --> 00:03:05,976
+And then you'd sort of take a look
+at these numbers, and you'd say,
+
+53
+00:03:05,976 --> 00:03:06,240
+"Okay,
+
+54
+00:03:06,240 --> 00:03:11,040
+that's the most common number,"
+and then you'd be done.
+
+55
+00:03:11,040 --> 00:03:16,040
+But you have to watch them one at a
+time, you can't just bounce around.
+
+56
+00:03:16,040 --> 00:03:21,040
+And so, that's how we're going to
+use dictionaries to achieve that.
+
+57
+00:03:21,040 --> 00:03:24,040
+Again, instinctively as humans,
+we just look at the stuff.
+
+58
+00:03:24,040 --> 00:03:26,640
+But if you add a million things,
+you probably want to write a Python
+
+59
+00:03:26,640 --> 00:03:28,040
+program and use dictionaries.
+
+60
+00:03:28,040 --> 00:03:31,040
+And so this is the idea, and there's
+two basic things that happen.
+
+61
+00:03:31,040 --> 00:03:34,050
+One is the first time you see a name,
+you've got to say, "Is this name
+
+62
+00:03:34,050 --> 00:03:35,040
+there already?"
+
+63
+00:03:35,040 --> 00:03:38,040
+If it's there already, you really
+just want to add one to it, right?
+
+64
+00:03:38,040 --> 00:03:40,040
+That's the adding of a tick.
+
+65
+00:03:40,040 --> 00:03:43,270
+Or, you want to see, for the first
+time, you know, blah, blah, blah,
+
+66
+00:03:43,270 --> 00:03:45,040
+blah, blah, and give it a one.
+
+67
+00:03:45,040 --> 00:03:50,250
+So, you can use the name as the key,
+and then one is the value, and
+
+68
+00:03:50,250 --> 00:03:53,040
+then first time you see Chen,
+you stick one in there.
+
+69
+00:03:53,040 --> 00:03:56,390
+And so, at this point, inside the
+dictionary, sort of dynamically
+
+70
+00:03:56,390 --> 00:04:00,040
+adding, as soon as it sees a new
+name, it adds another slot in here.
+
+71
+00:04:00,040 --> 00:04:03,610
+But then if you see the same name
+again, like Chen again, then you end
+
+72
+00:04:03,610 --> 00:04:07,040
+up with a one, add one to it, and
+so it's two, and so at that point,
+
+73
+00:04:07,040 --> 00:04:08,040
+Chen is two.
+
+74
+00:04:08,040 --> 00:04:13,090
+So you can see how you can both extend
+the dictionary by encountering a
+
+75
+00:04:13,090 --> 00:04:19,040
+new name, or adding when you see a
+name that you've already seen before.
+
+76
+00:04:19,040 --> 00:04:22,880
+The problem with dictionaries is,
+like everything in Python, there are
+
+77
+00:04:22,880 --> 00:04:25,040
+rules about what you
+can and can't do.
+
+78
+00:04:25,040 --> 00:04:28,330
+And one of the, I think, kind of
+frustrating things about dictionaries
+
+79
+00:04:28,330 --> 00:04:31,040
+is that you can't just look
+for a key that doesn't exist.
+
+80
+00:04:31,040 --> 00:04:34,300
+So this is a fresh brand new dictionary,
+we do a constructor there, and
+
+81
+00:04:34,300 --> 00:04:37,040
+we print out some CSEV,
+and boom, it blows up.
+
+82
+00:04:37,040 --> 00:04:41,160
+And that's bad, but we can solve
+this by the in operator, the in
+
+83
+00:04:41,160 --> 00:04:43,460
+operator we've used in the for
+loops, we've used it in lists, we've
+
+84
+00:04:43,460 --> 00:04:45,040
+used it in strings.
+
+85
+00:04:45,040 --> 00:04:49,040
+So that is a question,
+it's saying, is CSEV in CCC?
+
+86
+00:04:49,040 --> 00:04:53,260
+Well, this is this empty one, and
+so it is, no, it is not, CSEV is not
+
+87
+00:04:53,260 --> 00:04:54,040
+in CCC.
+
+88
+00:04:54,040 --> 00:04:58,190
+And so, using this in operator, we
+can avoid the trace back, we can say,
+
+89
+00:04:58,190 --> 00:05:00,040
+if it's not there, put it in.
+
+90
+00:05:00,040 --> 00:05:06,040
+If it is there, add one to it, and
+that leads us to this bit of code.
+
+91
+00:05:06,040 --> 00:05:09,220
+Okay, and that is the kind of
+code that we're going to build a
+
+92
+00:05:09,220 --> 00:05:12,040
+histogram, this is going
+to histogram code, okay?
+
+93
+00:05:12,040 --> 00:05:16,340
+And so, this is going to have name
+as our iterator names, sorry I made
+
+94
+00:05:16,340 --> 00:05:19,040
+them singular and plural,
+that's nice.
+
+95
+00:05:19,040 --> 00:05:21,800
+So name is going to be CSEV Chen,
+CSEV Zhen, now normally we'll be
+
+96
+00:05:21,800 --> 00:05:26,380
+reading this from a file, but for
+now we'll keep it easy, we're going
+
+97
+00:05:26,380 --> 00:05:27,040
+to go through this.
+
+98
+00:05:27,040 --> 00:05:29,660
+And we're going to have counts as
+our dictionary, so that starts out
+
+99
+00:05:29,660 --> 00:05:32,640
+empty, and we're going to do a simple
+if then else, every time through
+
+100
+00:05:32,640 --> 00:05:33,040
+the loop.
+
+101
+00:05:33,040 --> 00:05:36,620
+If the name we're looking at is not
+in the dictionary already, is the
+
+102
+00:05:36,620 --> 00:05:39,040
+key, then set it to be one.
+
+103
+00:05:39,040 --> 00:05:44,050
+If it's not, go get the old value,
+count sub name, and then add one to
+
+104
+00:05:44,050 --> 00:05:46,040
+it and stick it back in.
+
+105
+00:05:46,040 --> 00:05:51,530
+So this is, this line right here is
+new, adding a new thing, and this
+
+106
+00:05:51,530 --> 00:05:55,040
+line right here is adding some
+things to existing things.
+
+107
+00:05:55,040 --> 00:05:58,790
+And you do this long enough, you
+start with an empty one, and you do
+
+108
+00:05:58,790 --> 00:06:02,660
+this long enough, at the very end
+it will print out the histogram that
+
+109
+00:06:02,660 --> 00:06:04,040
+you're looking for.
+
+110
+00:06:04,040 --> 00:06:06,860
+The histogram you're looking for.
+And so you say, oh we've seen CSEV
+
+111
+00:06:06,860 --> 00:06:09,040
+twice, Zhen once, and Chen twice.
+
+112
+00:06:09,040 --> 00:06:17,040
+And so that's the idea, and so this
+can run a million times if you want.
+
+113
+00:06:17,040 --> 00:06:21,510
+Now, this notion of checking to
+see if a key exists, and doing one
+
+114
+00:06:21,510 --> 00:06:26,040
+thing if it doesn't exist, and doing
+another thing if it does exist,
+
+115
+00:06:26,040 --> 00:06:32,940
+is such a common practice that the
+dictionary object has this method
+
+116
+00:06:32,940 --> 00:06:39,040
+called get, that collapses
+these four lines into one line.
+
+117
+00:06:39,040 --> 00:06:42,510
+So the idea is you're gonna do one
+thing if it's in there, and you're
+
+118
+00:06:42,510 --> 00:06:46,400
+gonna retrieve the current thing,
+otherwise you're gonna pick a default
+
+119
+00:06:46,400 --> 00:06:47,040
+value, in this case we'll pick one.
+
+120
+00:06:47,040 --> 00:06:51,390
+I mean, pick zero. This is like the
+default, right, meaning what is not
+
+121
+00:06:51,390 --> 00:06:52,040
+there.
+
+122
+00:06:52,040 --> 00:06:55,970
+And if you say counts, now counts
+is a dictionary, .get, that's like
+
+123
+00:06:55,970 --> 00:07:01,040
+string.upper, that's a method, you
+give it a key, and then a default.
+
+124
+00:07:01,040 --> 00:07:04,082
+And if the key exists, you get
+back what's in the key, if the key
+
+125
+00:07:04,082 --> 00:07:04,410
+doesn't
+
+126
+00:07:04,410 --> 00:07:06,040
+exist, you get the default.
+
+127
+00:07:06,040 --> 00:07:12,550
+Okay, so, and with no trace back,
+this works, so the best way to think
+
+128
+00:07:12,550 --> 00:07:17,040
+about this is those four lines
+are equal to that one line,
+
+129
+00:07:17,040 --> 00:07:20,590
+'cause x is either gonna be whatever
+was in there before if it exists,
+
+130
+00:07:20,590 --> 00:07:22,040
+or it's going to be zero.
+
+131
+00:07:22,040 --> 00:07:24,740
+Now, the nice thing about zero is the
+next thing we're gonna do is we're
+
+132
+00:07:24,740 --> 00:07:27,040
+gonna add one to it,
+so that that's gonna get us to one.
+
+133
+00:07:27,040 --> 00:07:34,070
+So, collapsing that loop that we
+saw before, collapsing that loop, we
+
+134
+00:07:34,070 --> 00:07:37,040
+can make it just a one line loop.
+
+135
+00:07:37,040 --> 00:07:41,280
+And this will become an idiom, this
+will become something that you will
+
+136
+00:07:41,280 --> 00:07:44,040
+get used to, and you will use
+over and over and over again,
+
+137
+00:07:44,040 --> 00:07:47,650
+and after a while, right now you're
+looking at it, boy, that's a lot of
+
+138
+00:07:47,650 --> 00:07:50,040
+syntax, and semicolons,
+and whatever.
+
+139
+00:07:50,040 --> 00:07:53,470
+After a while you just type this
+and not even think about it, it's an
+
+140
+00:07:53,470 --> 00:07:57,580
+idiom. What's basically included in
+this idiom is how to both create new
+
+141
+00:07:57,580 --> 00:07:59,040
+entries in dictionaries
+
+142
+00:07:59,040 --> 00:08:03,040
+and update existing entries
+by adding one to them.
+
+143
+00:08:03,040 --> 00:08:06,380
+So, everything else in this is the
+same, name is gonna go through these
+
+144
+00:08:06,380 --> 00:08:07,040
+five values,
+
+145
+00:08:07,040 --> 00:08:12,120
+and we're gonna say counts of name
+equals counts.get name comma zero
+
+146
+00:08:12,120 --> 00:08:13,040
+plus one.
+
+147
+00:08:13,040 --> 00:08:16,790
+And so if, for example, this already
+has a one in it, then this is
+
+148
+00:08:16,790 --> 00:08:19,040
+gonna be one plus one becomes two.
+
+149
+00:08:19,040 --> 00:08:22,040
+If it's not, it's gonna be
+zero plus one equals two.
+
+150
+00:08:22,040 --> 00:08:26,730
+And so this is the idea of if new,
+set it to one, not zero, set it to
+
+151
+00:08:26,730 --> 00:08:27,040
+one.
+
+152
+00:08:27,040 --> 00:08:30,580
+'Cause the first time you see
+something, the count should be one, not
+
+153
+00:08:30,580 --> 00:08:33,040
+zero. So that's why
+we make this default.
+
+154
+00:08:33,040 --> 00:08:36,340
+Now the get can be used for anything,
+it just so happens that zero is a
+
+155
+00:08:36,340 --> 00:08:37,040
+common default,
+
+156
+00:08:37,040 --> 00:08:40,310
+because it's really common that
+we're using this to basically make a
+
+157
+00:08:40,310 --> 00:08:42,040
+histogram, right?
+
+158
+00:08:42,040 --> 00:08:44,040
+A little histogram of A,
+B, C, right?
+
+159
+00:08:44,040 --> 00:08:48,040
+And so we need to make a D, but then
+the histogram has to start at one.
+
+160
+00:08:48,040 --> 00:08:52,040
+So that's basically the
+simplified counting with get.
+
+161
+00:08:52,040 --> 00:08:57,040
+And, you know, there's a lot of things
+that we're going to do inside of
+
+162
+00:08:57,040 --> 00:08:58,040
+Python
+
+163
+00:08:58,040 --> 00:09:01,560
+that do have to do with frequencies
+and how many times certain things
+
+164
+00:09:01,560 --> 00:09:07,040
+happened. And this pattern is a really
+good pattern to absolutely know.
+
+165
+00:09:07,040 --> 00:09:26,040
+[ Music ]

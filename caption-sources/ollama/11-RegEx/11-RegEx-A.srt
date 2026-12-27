@@ -1,0 +1,1225 @@
+1
+00:00:00,000 --> 00:00:03,480
+Hello and welcome to Chapter 11,
+Regular Expressions.
+
+2
+00:00:03,480 --> 00:00:05,220
+The fun thing about this chapter is,
+
+3
+00:00:05,220 --> 00:00:06,740
+unlike all the rest of the chapters,
+
+4
+00:00:06,740 --> 00:00:10,000
+you sort of had to really
+understand every single thing
+
+5
+00:00:10,000 --> 00:00:12,580
+in chapters one through 11,
+built on one another,
+
+6
+00:00:12,580 --> 00:00:14,420
+one through 10,
+built on one another,
+
+7
+00:00:14,420 --> 00:00:17,880
+but you can really get along
+without using Chapter 11.
+
+8
+00:00:17,880 --> 00:00:20,380
+It's not a really required topic,
+
+9
+00:00:20,380 --> 00:00:22,560
+but it's a fun topic and
+an interesting topic,
+
+10
+00:00:22,560 --> 00:00:25,020
+so you can relax a little bit
+
+11
+00:00:25,020 --> 00:00:28,040
+and realize that you may or may
+not like regular expressions,
+
+12
+00:00:28,040 --> 00:00:30,240
+and if you don't like them, that's
+okay. You don't have to use them.
+
+13
+00:00:30,240 --> 00:00:31,800
+You can go for your whole life
+
+14
+00:00:31,800 --> 00:00:33,880
+without using regular expressions.
+
+15
+00:00:33,880 --> 00:00:35,120
+The idea of a regular expression
+
+16
+00:00:35,120 --> 00:00:39,320
+is that you come up with a language.
+
+17
+00:00:39,320 --> 00:00:41,400
+It's a little character-based
+programming language
+
+18
+00:00:41,400 --> 00:00:45,460
+where you can, you know,
+do smart searching, basically.
+
+19
+00:00:45,460 --> 00:00:47,180
+Start searching,
+and as you'll see in a bit,
+
+20
+00:00:47,180 --> 00:00:50,400
+well, smart extraction.
+
+21
+00:00:50,400 --> 00:00:53,920
+And it's really almost
+programmable wild card expressions.
+
+22
+00:00:53,920 --> 00:00:55,660
+There's no looping,
+but there is looping,
+
+23
+00:00:55,660 --> 00:00:57,080
+and there's all this implicit thing,
+
+24
+00:00:57,080 --> 00:00:59,000
+and you say, look for
+patterns that look like this,
+
+25
+00:00:59,000 --> 00:01:01,960
+and then you get back things
+that match those patterns.
+
+26
+00:01:01,960 --> 00:01:04,120
+You know, we do
+searching for everything.
+
+27
+00:01:04,120 --> 00:01:06,280
+We're looking through
+large blocks of text.
+
+28
+00:01:06,280 --> 00:01:08,780
+Say, go find me everything
+that has the word Python in it
+
+29
+00:01:08,780 --> 00:01:11,480
+or something like that. So that's
+just such a common thing to do,
+
+30
+00:01:11,480 --> 00:01:14,360
+and regular expressions
+are a very structured way
+
+31
+00:01:14,360 --> 00:01:16,600
+to go about searching
+for information.
+
+32
+00:01:16,600 --> 00:01:18,600
+They're very powerful,
+but they're also very cryptic,
+
+33
+00:01:18,600 --> 00:01:19,720
+and you may not like them,
+
+34
+00:01:19,720 --> 00:01:20,960
+but they're a lot of fun, actually,
+
+35
+00:01:20,960 --> 00:01:21,960
+once you understand them.
+
+36
+00:01:21,960 --> 00:01:24,760
+Learning how to program
+them takes a while.
+
+37
+00:01:24,760 --> 00:01:27,840
+Writing good regular expression
+programs requires some,
+
+38
+00:01:27,840 --> 00:01:29,640
+try it, play with it, check it,
+
+39
+00:01:29,640 --> 00:01:30,900
+try it, check it, try it, check it,
+
+40
+00:01:30,900 --> 00:01:33,600
+but once you get them,
+they're really quite cool.
+
+41
+00:01:33,600 --> 00:01:36,640
+It's a very old
+programming language.
+
+42
+00:01:36,640 --> 00:01:39,360
+You know, it comes
+almost from the 1960s.
+
+43
+00:01:39,360 --> 00:01:41,780
+The concept of,
+it's a theory of computing
+
+44
+00:01:41,780 --> 00:01:43,600
+where they were trying to come
+up with theory of languages,
+
+45
+00:01:43,600 --> 00:01:46,580
+and regular expressions
+was one form of languages
+
+46
+00:01:46,580 --> 00:01:48,760
+that computers could understand,
+
+47
+00:01:48,760 --> 00:01:51,320
+and so it has some fun old words.
+
+48
+00:01:51,320 --> 00:01:55,680
+And one of the advantages of
+knowing regular expressions
+
+49
+00:01:55,680 --> 00:01:58,200
+is that you're kind
+of a cool person.
+
+50
+00:01:58,200 --> 00:02:01,480
+You can take a quick
+look at this XKCD
+
+51
+00:02:01,480 --> 00:02:04,800
+that sort of captures
+the devil may care,
+
+52
+00:02:04,800 --> 00:02:08,320
+awesome power that
+regular expressions do.
+
+53
+00:02:08,320 --> 00:02:11,320
+And while we're at it, you know,
+
+54
+00:02:11,320 --> 00:02:13,120
+while we're talking about awesome,
+
+55
+00:02:13,120 --> 00:02:14,520
+I do want to take this moment
+
+56
+00:02:14,520 --> 00:02:16,200
+and show you my awesome tattoos,
+
+57
+00:02:16,200 --> 00:02:18,480
+and so you may not know this,
+
+58
+00:02:18,480 --> 00:02:19,880
+but I got a couple tattoos here.
+
+59
+00:02:19,880 --> 00:02:21,400
+Here's the first tattoo.
+
+60
+00:02:21,400 --> 00:02:23,400
+This is where I went to, got my PhD,
+
+61
+00:02:23,400 --> 00:02:26,600
+and this is my University of
+Michigan faculty member position.
+
+62
+00:02:26,600 --> 00:02:28,280
+I got PhD in engineering,
+
+63
+00:02:28,280 --> 00:02:31,520
+and I teach in a school of
+information in Library Science.
+
+64
+00:02:31,520 --> 00:02:33,280
+And then I have this other tattoo,
+
+65
+00:02:33,280 --> 00:02:37,160
+and this tattoo is what I
+call the ring of compliance.
+
+66
+00:02:37,160 --> 00:02:38,760
+I work on learning
+management systems
+
+67
+00:02:38,760 --> 00:02:40,960
+and educational
+technology and standards,
+
+68
+00:02:40,960 --> 00:02:42,000
+and there's this standard called
+
+69
+00:02:42,000 --> 00:02:43,200
+learning tools and interoperability,
+
+70
+00:02:43,200 --> 00:02:46,680
+which if you're using this
+course and doing the auto-grader,
+
+71
+00:02:46,680 --> 00:02:48,340
+it uses learning tools and interoperability
+
+72
+00:02:48,340 --> 00:02:50,400
+to integrate into whatever
+learning management system
+
+73
+00:02:50,400 --> 00:02:51,900
+you happen to be using.
+
+74
+00:02:51,900 --> 00:02:53,640
+And one of those learning
+management systems
+
+75
+00:02:53,640 --> 00:02:55,280
+is the open source
+learning management system
+
+76
+00:02:55,280 --> 00:02:56,960
+that I helped write called Sakai,
+
+77
+00:02:56,960 --> 00:02:59,500
+and these are the rest
+of the major vendors.
+
+78
+00:02:59,500 --> 00:03:02,720
+And the idea of that tattoo was that
+
+79
+00:03:02,720 --> 00:03:05,520
+I would put the
+tattoo of every vendor
+
+80
+00:03:05,520 --> 00:03:07,480
+that would comply with learning tools and interoperability.
+
+81
+00:03:07,480 --> 00:03:08,440
+So you'll notice Coursera.
+
+82
+00:03:08,440 --> 00:03:11,040
+I helped Coursera put learning tools and interoperability in,
+
+83
+00:03:11,040 --> 00:03:13,280
+and so the auto-grader's
+integrated into Coursera,
+
+84
+00:03:13,280 --> 00:03:15,720
+or Blackboard, or Canvas,
+or Sakai, or Moodle,
+
+85
+00:03:15,720 --> 00:03:16,800
+or half of those are other things.
+
+86
+00:03:16,800 --> 00:03:20,560
+So it's just like a
+cool techno thing,
+
+87
+00:03:20,560 --> 00:03:22,880
+just like regular expressions.
+
+88
+00:03:22,880 --> 00:03:26,020
+So I've got a URL here for
+regular expression quick guide.
+
+89
+00:03:26,020 --> 00:03:27,800
+You might wanna print this out
+
+90
+00:03:27,800 --> 00:03:30,240
+so that you can look at it
+
+91
+00:03:30,240 --> 00:03:32,660
+even while you're
+watching this lecture,
+
+92
+00:03:32,660 --> 00:03:34,600
+because it's a little
+programming language,
+
+93
+00:03:34,600 --> 00:03:35,840
+except that it's character-based,
+
+94
+00:03:35,840 --> 00:03:37,640
+not line-based and
+not keyword-based.
+
+95
+00:03:37,640 --> 00:03:39,840
+It has certain active characters
+
+96
+00:03:39,840 --> 00:03:42,320
+that the character means something
+
+97
+00:03:42,320 --> 00:03:46,160
+versus the character represents
+the character itself.
+
+98
+00:03:46,160 --> 00:03:47,520
+And so the regular expressions
+
+99
+00:03:47,520 --> 00:03:49,080
+is not part of the base Python,
+
+100
+00:03:49,080 --> 00:03:50,420
+but it's distributed with Python,
+
+101
+00:03:50,420 --> 00:03:53,000
+so you have to put an
+import re at the top
+
+102
+00:03:53,000 --> 00:03:54,360
+to say that's really saying
+
+103
+00:03:54,360 --> 00:03:56,360
+pull in the regular
+expression library.
+
+104
+00:03:56,360 --> 00:03:59,160
+And there is a couple of
+functions inside that,
+
+105
+00:03:59,160 --> 00:04:01,960
+re.search, which is kind of
+like a really smart version
+
+106
+00:04:01,960 --> 00:04:04,480
+of the find method
+inside of strings,
+
+107
+00:04:04,480 --> 00:04:08,120
+and re.findall,
+which is kind of like
+
+108
+00:04:08,120 --> 00:04:10,480
+taking and stamping
+your way through a loop,
+
+109
+00:04:10,480 --> 00:04:13,300
+through a string,
+and finding all of the things
+
+110
+00:04:13,300 --> 00:04:17,360
+that match a particular pattern,
+then extracting those.
+
+111
+00:04:17,360 --> 00:04:20,580
+And we'll talk about both
+of these in this lecture.
+
+112
+00:04:20,580 --> 00:04:24,040
+So here's a really
+simple piece of code
+
+113
+00:04:24,040 --> 00:04:25,500
+where I'm just gonna
+sort of show you
+
+114
+00:04:25,500 --> 00:04:27,080
+sort of before and after.
+
+115
+00:04:27,080 --> 00:04:29,960
+So here's a thing where
+we're looking for lines
+
+116
+00:04:29,960 --> 00:04:31,480
+that begin with from colon.
+
+117
+00:04:31,480 --> 00:04:34,360
+And so we open a file,
+we loop through the whole file,
+
+118
+00:04:34,360 --> 00:04:36,360
+we strip off the lines text,
+
+119
+00:04:36,360 --> 00:04:39,080
+and then we say if line.find from
+
+120
+00:04:39,080 --> 00:04:41,640
+is greater than or equal to zero,
+then we print it.
+
+121
+00:04:41,640 --> 00:04:43,200
+It gives you negative
+one if it's not found,
+
+122
+00:04:43,200 --> 00:04:44,760
+and so reads all the lines,
+
+123
+00:04:44,760 --> 00:04:45,760
+and once in a while
+it'll print it out,
+
+124
+00:04:45,760 --> 00:04:47,520
+and reads all the lines once
+in a while it'll print it out.
+
+125
+00:04:47,520 --> 00:04:50,320
+So that's kind of like a
+needle in the haystack.
+
+126
+00:04:50,320 --> 00:04:51,760
+To use regular
+expressions to do that,
+
+127
+00:04:51,760 --> 00:04:54,120
+we have to import the
+regular expression library.
+
+128
+00:04:54,120 --> 00:04:55,760
+These lines are the same,
+we're gonna loop through,
+
+129
+00:04:55,760 --> 00:04:56,880
+we're gonna strip.
+
+130
+00:04:56,880 --> 00:04:59,520
+And now we're gonna
+say if re.search.
+
+131
+00:04:59,520 --> 00:05:01,520
+The way to say this
+is within the library,
+
+132
+00:05:01,520 --> 00:05:04,760
+regular expressions,
+go find the search function,
+
+133
+00:05:04,760 --> 00:05:09,720
+and search for the string
+from in the string line, okay?
+
+134
+00:05:09,720 --> 00:05:10,880
+So this is the line to search,
+
+135
+00:05:10,880 --> 00:05:12,920
+whereas here it was
+more object oriented
+
+136
+00:05:12,920 --> 00:05:14,320
+where we say line.find.
+
+137
+00:05:14,320 --> 00:05:17,200
+We say re.search and we
+pass in line as parameter.
+
+138
+00:05:17,200 --> 00:05:18,280
+These two things are equivalent,
+
+139
+00:05:18,280 --> 00:05:19,560
+which means most of the
+time it's gonna run,
+
+140
+00:05:19,560 --> 00:05:21,880
+and once in a while it'll hit a
+line, and it'll print that out,
+
+141
+00:05:21,880 --> 00:05:23,440
+and then it'll finish
+the whole thing.
+
+142
+00:05:23,440 --> 00:05:27,040
+So that is taking and
+doing what we would do
+
+143
+00:05:27,040 --> 00:05:30,360
+with the find operation
+with regular expressions.
+
+144
+00:05:30,360 --> 00:05:34,360
+Now, searching with
+regular expressions
+
+145
+00:05:34,360 --> 00:05:35,640
+has these special characters,
+
+146
+00:05:35,640 --> 00:05:37,880
+and so here we have
+the same basic code,
+
+147
+00:05:37,880 --> 00:05:40,320
+except now we're saying
+if line starts with from.
+
+148
+00:05:40,320 --> 00:05:41,960
+So we're not using find anymore,
+
+149
+00:05:43,000 --> 00:05:45,400
+and that way we're only
+gonna get that thing
+
+150
+00:05:45,400 --> 00:05:46,520
+in the first position,
+
+151
+00:05:46,520 --> 00:05:50,920
+not like blah, blah, blah, blah from
+colon. We don't want that to match.
+
+152
+00:05:50,920 --> 00:05:53,200
+We only want it to match here
+at the beginning of the line.
+
+153
+00:05:53,200 --> 00:05:54,720
+And so that's what we
+use line starts with.
+
+154
+00:05:54,720 --> 00:05:55,880
+So it's gonna do the same thing
+
+155
+00:05:55,880 --> 00:05:57,520
+and find lines that have the prefix
+
+156
+00:05:57,520 --> 00:05:59,840
+and print those out
+and then be done.
+
+157
+00:05:59,840 --> 00:06:01,000
+Now, in regular expression search,
+
+158
+00:06:01,000 --> 00:06:03,320
+we don't, in a sense,
+change the method.
+
+159
+00:06:03,320 --> 00:06:05,760
+We have a certain number of
+things we can do with strings
+
+160
+00:06:05,760 --> 00:06:08,160
+based on what they've built in.
+But in regular expression,
+
+161
+00:06:08,160 --> 00:06:12,440
+we actually can turn this
+first parameter into code.
+
+162
+00:06:12,440 --> 00:06:16,080
+And so what's happening
+here is the caret,
+
+163
+00:06:16,080 --> 00:06:17,480
+if you go back to the
+little cheat sheet,
+
+164
+00:06:17,480 --> 00:06:20,120
+caret means this is
+the beginning of line.
+
+165
+00:06:20,120 --> 00:06:22,200
+It's a virtual character that
+matches the beginning line.
+
+166
+00:06:22,200 --> 00:06:24,160
+It's like from that
+starts at the beginning.
+
+167
+00:06:24,160 --> 00:06:27,120
+So from at the beginning does match,
+
+168
+00:06:27,120 --> 00:06:28,800
+and from in the
+middle does not match
+
+169
+00:06:28,800 --> 00:06:30,560
+by putting that little caret there.
+
+170
+00:06:30,560 --> 00:06:32,520
+Same thing, line is
+what we're searching,
+
+171
+00:06:32,520 --> 00:06:34,520
+and then from is what we caret from.
+
+172
+00:06:34,520 --> 00:06:37,480
+From at the beginning is
+what we're looking for.
+
+173
+00:06:37,480 --> 00:06:39,480
+And so again,
+it does the exact same thing.
+
+174
+00:06:39,480 --> 00:06:41,080
+It only prints lines
+that have from colon
+
+175
+00:06:41,080 --> 00:06:43,320
+as the first character in the line.
+
+176
+00:06:43,320 --> 00:06:45,840
+So the difference is
+we look for a method,
+
+177
+00:06:45,840 --> 00:06:48,720
+and the other one is we
+program the regular expression.
+
+178
+00:06:48,720 --> 00:06:52,840
+So we're gonna run out of
+methods in the string class
+
+179
+00:06:52,840 --> 00:06:54,380
+long before we run out of things
+
+180
+00:06:54,380 --> 00:06:56,740
+that we can do with
+regular expressions.
+
+181
+00:06:56,740 --> 00:07:00,040
+And so a couple other
+special characters
+
+182
+00:07:00,040 --> 00:07:03,000
+that caret matches the
+beginning of the line.
+
+183
+00:07:03,000 --> 00:07:04,960
+So caret matches the
+beginning of the line.
+
+184
+00:07:04,960 --> 00:07:07,440
+This capital X matches itself.
+
+185
+00:07:07,440 --> 00:07:10,360
+Dot is a wild card that
+matches any character.
+
+186
+00:07:10,360 --> 00:07:12,800
+And then some of the characters
+in regular expressions
+
+187
+00:07:12,800 --> 00:07:15,080
+modify the immediately
+preceding character.
+
+188
+00:07:15,080 --> 00:07:18,720
+And so that says,
+look for a line that starts with X
+
+189
+00:07:18,720 --> 00:07:22,160
+and then has many characters,
+that's these two things,
+
+190
+00:07:22,160 --> 00:07:25,200
+zero or more characters
+followed by a colon.
+
+191
+00:07:25,200 --> 00:07:26,980
+And so you can see
+that it's sort of,
+
+192
+00:07:26,980 --> 00:07:29,000
+it's this sort of
+like expanding stamp.
+
+193
+00:07:29,000 --> 00:07:30,920
+It's like, oh, there's an X
+at the beginning of that line.
+
+194
+00:07:30,920 --> 00:07:33,480
+It looks good. I got some characters
+here, and then I got a colon.
+
+195
+00:07:33,480 --> 00:07:38,060
+That's good. So this is an X,
+some characters, and a colon.
+
+196
+00:07:38,060 --> 00:07:41,160
+Check, X, some characters,
+and a colon.
+
+197
+00:07:41,160 --> 00:07:44,040
+Check, X, and these things,
+you know, away we go.
+
+198
+00:07:44,040 --> 00:07:46,160
+And so you can,
+that's what's gonna match.
+
+199
+00:07:46,160 --> 00:07:48,760
+And so you can see how some of
+these characters are special.
+
+200
+00:07:48,760 --> 00:07:50,320
+Again, go back to your cheat sheet.
+
+201
+00:07:50,320 --> 00:07:51,320
+Some of them are special,
+
+202
+00:07:51,320 --> 00:07:52,960
+and some of them are
+actual characters.
+
+203
+00:07:52,960 --> 00:07:55,640
+And this colon and X are just,
+they're not special,
+
+204
+00:07:55,640 --> 00:07:58,520
+they're just the characters, okay?
+
+205
+00:07:58,520 --> 00:08:03,120
+Now, sometimes you wanna be a
+little more clear on your match.
+
+206
+00:08:03,120 --> 00:08:05,000
+So let's take a look at these lines
+
+207
+00:08:05,000 --> 00:08:08,120
+that match that particular
+thing that we just did.
+
+208
+00:08:08,120 --> 00:08:11,040
+So we have these two,
+X dash sieve colon,
+
+209
+00:08:11,040 --> 00:08:14,340
+X dash destam dash result,
+like these are from mail messages.
+
+210
+00:08:14,340 --> 00:08:16,120
+And then one of the mail
+messages has a line in it
+
+211
+00:08:16,120 --> 00:08:19,120
+that says X dash plain
+is behind schedule.
+
+212
+00:08:19,120 --> 00:08:21,240
+And this matches.
+
+213
+00:08:21,240 --> 00:08:22,880
+Is that what you really wanted?
+
+214
+00:08:22,880 --> 00:08:26,640
+And so what we can basically
+say is because this is an X,
+
+215
+00:08:26,640 --> 00:08:29,540
+this is some number of characters,
+and that's a colon,
+
+216
+00:08:29,540 --> 00:08:30,800
+it matches, it has to match.
+
+217
+00:08:30,800 --> 00:08:35,940
+That's this rule applied to this
+line results in a yes. It does.
+
+218
+00:08:35,940 --> 00:08:39,400
+And so how can you be
+a little more clear
+
+219
+00:08:39,400 --> 00:08:40,800
+as to what you want to match
+
+220
+00:08:40,800 --> 00:08:42,800
+and what you don't want to match?
+
+221
+00:08:42,800 --> 00:08:45,720
+So we can write code.
+
+222
+00:08:45,720 --> 00:08:48,480
+So now what we're going to say is
+
+223
+00:08:48,480 --> 00:08:51,720
+we wanna match the
+beginning of the line,
+
+224
+00:08:51,720 --> 00:08:54,440
+and we wanna capital X,
+and we wanna dash.
+
+225
+00:08:54,440 --> 00:08:56,320
+So now we're gonna match
+those first two characters,
+
+226
+00:08:56,320 --> 00:08:58,760
+X dash, at the
+beginning of the line.
+
+227
+00:08:58,760 --> 00:09:00,820
+Carat X dash says first
+two characters of the line
+
+228
+00:09:00,820 --> 00:09:02,060
+must be X dash.
+
+229
+00:09:02,060 --> 00:09:03,560
+Now we have another
+special character.
+
+230
+00:09:03,560 --> 00:09:05,480
+Now again, refer to
+your cheat sheet.
+
+231
+00:09:05,480 --> 00:09:09,640
+Backslash capital S means a
+non-whitespace character, right?
+
+232
+00:09:09,640 --> 00:09:12,720
+Any character other than whitespace.
+
+233
+00:09:12,720 --> 00:09:15,100
+And then plus means
+one or more times,
+
+234
+00:09:15,100 --> 00:09:17,520
+one or more
+non-whitespace characters.
+
+235
+00:09:17,520 --> 00:09:19,340
+That's what this whole thing says.
+
+236
+00:09:19,340 --> 00:09:21,280
+One or more
+non-whitespace characters,
+
+237
+00:09:21,280 --> 00:09:23,280
+and followed by a colon,
+which is just a character.
+
+238
+00:09:23,280 --> 00:09:25,640
+So now we have X dash
+followed by one or more
+
+239
+00:09:25,640 --> 00:09:27,960
+non-whitespace characters
+followed by a colon.
+
+240
+00:09:27,960 --> 00:09:30,360
+X dash followed by one or
+more non-whitespace characters
+
+241
+00:09:30,360 --> 00:09:31,560
+followed by a colon.
+
+242
+00:09:31,560 --> 00:09:33,800
+And here we have X dash
+followed by one or more,
+
+243
+00:09:33,800 --> 00:09:35,600
+whoops, there's a space there.
+
+244
+00:09:35,600 --> 00:09:36,920
+And so this doesn't match.
+
+245
+00:09:36,920 --> 00:09:38,380
+Even though there's a colon there,
+
+246
+00:09:38,380 --> 00:09:40,800
+it means that between
+the dash and the colon,
+
+247
+00:09:40,800 --> 00:09:43,760
+you can only have some number
+of non-whitespace characters.
+
+248
+00:09:43,760 --> 00:09:47,240
+So this is a no, it does not match.
+
+249
+00:09:47,240 --> 00:09:50,640
+And so you just can,
+if you didn't wanna match this,
+
+250
+00:09:50,640 --> 00:09:53,980
+you then sort of
+create a more precise,
+
+251
+00:09:53,980 --> 00:09:56,920
+you know, we could even
+have a thing that said,
+
+252
+00:09:56,920 --> 00:09:59,660
+I want X dash with an
+uppercase character,
+
+253
+00:09:59,660 --> 00:10:01,700
+uppercase letter, if you wanted to.
+
+254
+00:10:01,700 --> 00:10:03,440
+And so there's all
+kind of fine-tuning
+
+255
+00:10:03,440 --> 00:10:07,840
+if you sort of learn the
+structure that you've got to do.
+
+256
+00:10:07,840 --> 00:10:09,640
+And so that's kind of the matching
+
+257
+00:10:09,640 --> 00:10:11,080
+where you're taking a whole line
+
+258
+00:10:11,080 --> 00:10:13,700
+and taking this template
+and deciding if the template
+
+259
+00:10:13,700 --> 00:10:15,760
+anywhere in that line matches.
+
+260
+00:10:15,760 --> 00:10:17,200
+And now what we're
+gonna do is use this
+
+261
+00:10:17,200 --> 00:10:20,420
+to actually pull data out of strings
+
+262
+00:10:20,420 --> 00:10:23,580
+using the regular
+expression library.
+
+263
+00:10:23,580 --> 00:10:28,060
+(upbeat rock music)
+
+264
+00:10:29,660 --> 00:10:32,660
+(upbeat rock music)

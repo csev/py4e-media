@@ -1,0 +1,791 @@
+1
+00:00:00,000 --> 00:00:03,760
+So now that we've carefully constructed
+our relationships in the tables,
+
+2
+00:00:03,760 --> 00:00:08,000
+we need to reconstruct the
+data to show our users.
+
+3
+00:00:08,000 --> 00:00:11,150
+And you can kind of see how you would
+go pull this stuff together, but
+
+4
+00:00:11,150 --> 00:00:14,500
+there's a wonderful capability in
+relational databases called JOIN that
+
+5
+00:00:14,500 --> 00:00:17,000
+brings this all back together.
+
+6
+00:00:17,000 --> 00:00:21,450
+And so we have done this for
+efficiency of storage, efficiency of
+
+7
+00:00:21,450 --> 00:00:26,000
+scanning, etc., but we do need to
+traverse these foreign keys at times.
+
+8
+00:00:26,000 --> 00:00:31,000
+And the database software will
+do this for us automatically.
+
+9
+00:00:31,000 --> 00:00:34,330
+So the JOIN operation basically
+is a way to specify in a SELECT
+
+10
+00:00:34,330 --> 00:00:38,180
+statement that you want to pull
+data out of more than one table and
+
+11
+00:00:38,180 --> 00:00:42,820
+then specifying using what's called
+the ON clause exactly how you want
+
+12
+00:00:42,820 --> 00:00:45,000
+that data pulled out.
+
+13
+00:00:45,000 --> 00:00:49,460
+And so here we go. We already have
+a table, an album table to the
+
+14
+00:00:49,460 --> 00:00:54,580
+artist table, and the foreign key,
+and we want to, in effect, pull data
+
+15
+00:00:54,580 --> 00:01:00,000
+from both the album and the artist,
+the album title and the artist name,
+
+16
+00:01:00,000 --> 00:01:02,000
+and we want to show that.
+
+17
+00:01:02,000 --> 00:01:06,000
+And so we're going to say SELECT,
+which is the same SELECT statement.
+
+18
+00:01:06,000 --> 00:01:09,000
+Here's a little different syntax.
+This is the list of fields.
+
+19
+00:01:09,000 --> 00:01:14,950
+This is table.field, so it's the
+album title and the artist.name, comma
+
+20
+00:01:14,950 --> 00:01:19,760
+there, from the album, and I always
+start with where the little arrow
+
+21
+00:01:19,760 --> 00:01:22,000
+starts from, album joined with.
+
+22
+00:01:22,000 --> 00:01:26,890
+So that is going to walk down this
+connection from album to artist,
+
+23
+00:01:26,890 --> 00:01:32,330
+album joined with artist, don't say
+with, I just say it, on, and then
+
+24
+00:01:32,330 --> 00:01:35,000
+this is the conditions upon which
+that JOIN is going to happen.
+
+25
+00:01:35,000 --> 00:01:40,900
+When the album's artist ID, which
+is this column here, album's artist
+
+26
+00:01:40,900 --> 00:01:46,030
+ID matches, think of that as is
+equal to or matches the artist's ID,
+
+27
+00:01:46,030 --> 00:01:49,940
+and so it only connects the rows
+here when there is a match between
+
+28
+00:01:49,940 --> 00:01:51,000
+these two tables.
+
+29
+00:01:51,000 --> 00:01:55,600
+And so if we look at this and we
+see that, you know, this one matches
+
+30
+00:01:55,600 --> 00:02:00,290
+this one and this one matches that
+one, and so it's the JOIN connects
+
+31
+00:02:00,290 --> 00:02:05,000
+conditionally and it connects
+when the ON clause is satisfied.
+
+32
+00:02:05,000 --> 00:02:09,830
+And so when this whole JOIN runs,
+this is what we get. So you select
+
+33
+00:02:09,830 --> 00:02:13,200
+all this stuff. Now this is an
+abstraction. Are you writing a loop? Are
+
+34
+00:02:13,200 --> 00:02:16,500
+you doing two nested loops? How are
+you exactly bringing all this data
+
+35
+00:02:16,500 --> 00:02:17,000
+together?
+
+36
+00:02:17,000 --> 00:02:21,630
+We don't care about that because
+that's the beauty of SQL. That's the
+
+37
+00:02:21,630 --> 00:02:24,000
+beauty of how we do
+this in a database.
+
+38
+00:02:24,000 --> 00:02:29,000
+So now if we, we can just run this
+command. So let's grab this command.
+
+39
+00:02:29,000 --> 00:02:32,670
+Select track title, genre name,
+from track, join genre, that exact
+
+40
+00:02:32,670 --> 00:02:33,000
+query.
+
+41
+00:02:33,000 --> 00:02:42,350
+Case of keywords doesn't matter. And
+we go over here and we run this as
+
+42
+00:02:42,350 --> 00:02:49,000
+SQL and we run it, we get,
+oops, I got too far.
+
+43
+00:02:49,000 --> 00:02:55,050
+Let's do this one. So let's do that
+one there. Select artist name. I
+
+44
+00:02:55,050 --> 00:02:58,070
+have to add that one to my little
+cheat sheet. The next time you see
+
+45
+00:02:58,070 --> 00:03:00,000
+the cheat sheet, it'll be right.
+
+46
+00:03:00,000 --> 00:03:06,270
+So the title, so this is coming from
+one table and that's coming from
+
+47
+00:03:06,270 --> 00:03:08,000
+another table.
+
+48
+00:03:08,000 --> 00:03:12,890
+And so that's one. So here is
+something we can do that gives us a
+
+49
+00:03:12,890 --> 00:03:15,000
+little more detail on that.
+
+50
+00:03:15,000 --> 00:03:20,140
+We can say, so this is where the
+connection is. So you can think of the
+
+51
+00:03:20,140 --> 00:03:23,670
+JOIN as sort of spreading one table
+and connecting it to the other
+
+52
+00:03:23,670 --> 00:03:24,000
+table.
+
+53
+00:03:24,000 --> 00:03:27,690
+And so what we're going to show here
+is it's exactly the same. The only
+
+54
+00:03:27,690 --> 00:03:31,270
+thing we're going to do is we're
+going to add these two columns so you
+
+55
+00:03:31,270 --> 00:03:33,000
+can see where the match happens.
+
+56
+00:03:33,000 --> 00:03:37,600
+And so this, this is one table.
+This is another table. And these are
+
+57
+00:03:37,600 --> 00:03:41,000
+the, these are the kind of columns
+in common even though they're not.
+
+58
+00:03:41,000 --> 00:03:42,000
+They're the columns that match.
+
+59
+00:03:42,000 --> 00:03:51,280
+This is where the ON clause is
+happening, right? We've, we have taken
+
+60
+00:03:51,280 --> 00:03:57,380
+this table joined with this table
+on these two things connecting with
+
+61
+00:03:57,380 --> 00:03:58,000
+each other.
+
+62
+00:03:58,000 --> 00:04:00,850
+So you can almost, in some language,
+some variance of SQL, this would
+
+63
+00:04:00,850 --> 00:04:05,230
+even be a WHERE clause. So you connect
+these two rows, but only connect
+
+64
+00:04:05,230 --> 00:04:08,000
+them when those two numbers match.
+
+65
+00:04:08,000 --> 00:04:19,000
+So, so you can see, I mean if
+we run this, I'll just run this.
+
+66
+00:04:19,000 --> 00:04:23,000
+And again you just see these,
+this is where it connects, okay?
+
+67
+00:04:23,000 --> 00:04:30,180
+Now, interestingly, we can see what
+happens and what the purpose of the
+
+68
+00:04:30,180 --> 00:04:33,000
+ON clause is if we omit it.
+
+69
+00:04:33,000 --> 00:04:37,240
+So this is exactly the same as that
+previous query except there's no ON
+
+70
+00:04:37,240 --> 00:04:41,000
+clause. So it's select all four of
+those fields from the track joined
+
+71
+00:04:41,000 --> 00:04:42,000
+with the genre.
+
+72
+00:04:42,000 --> 00:04:46,810
+So it's basically taken the track
+table and the genre with a join, but
+
+73
+00:04:46,810 --> 00:04:51,000
+no ON clause.
+So it's not filtering for matches.
+
+74
+00:04:51,000 --> 00:04:56,180
+This is a match, this is a match,
+that's a match, that's a match. But
+
+75
+00:04:56,180 --> 00:04:59,000
+we don't have an ON clause so
+the matchiness doesn't matter.
+
+76
+00:04:59,000 --> 00:05:03,120
+And so you're gonna get all possible
+combinations and literally if
+
+77
+00:05:03,120 --> 00:05:08,160
+there were, you know, 10 on one
+side and 30 on the other side, you
+
+78
+00:05:08,160 --> 00:05:10,000
+would get 300 rows in that join.
+
+79
+00:05:10,000 --> 00:05:13,020
+So it'd be all combinations
+except the ON clause reduces the
+
+80
+00:05:13,020 --> 00:05:17,000
+combinations. And you might think,
+whoa, this is really inefficient.
+
+81
+00:05:17,000 --> 00:05:20,480
+And I will say that's what my first
+reaction was when I first saw this,
+
+82
+00:05:20,480 --> 00:05:22,000
+but it's not inefficient.
+
+83
+00:05:22,000 --> 00:05:26,740
+That's the beauty of abstraction,
+that's the beauty of SQL. You say do
+
+84
+00:05:26,740 --> 00:05:29,000
+it and it just figures that out.
+
+85
+00:05:29,000 --> 00:05:34,000
+So let me grab this and you will see
+that we can run this one as well.
+
+86
+00:05:34,000 --> 00:05:37,780
+And that kind of gives you why the
+ON clause is important because now
+
+87
+00:05:37,780 --> 00:05:42,110
+we have a whole bunch of these
+things and the ON clause just filters
+
+88
+00:05:42,110 --> 00:05:43,000
+that out.
+
+89
+00:05:43,000 --> 00:05:46,910
+So if we would just add the ON
+clause back in, then that would only
+
+90
+00:05:46,910 --> 00:05:50,000
+show the ones we showed
+on the previous slide.
+
+91
+00:05:50,000 --> 00:05:53,310
+So that's why the ON clause is
+important. The join is like all possible
+
+92
+00:05:53,310 --> 00:05:57,000
+combinations of all pairs of
+rows between these two tables.
+
+93
+00:05:57,000 --> 00:06:00,000
+ON is, oh, but only where
+these two things match.
+
+94
+00:06:00,000 --> 00:06:06,500
+Now you might think that it's
+inefficient, but the ON clause turns out
+
+95
+00:06:06,500 --> 00:06:10,000
+to be the way it becomes efficient.
+
+96
+00:06:10,000 --> 00:06:22,000
+Okay.
+
+97
+00:06:22,000 --> 00:06:25,190
+So now we're going to do the same
+thing where we're just going to take
+
+98
+00:06:25,190 --> 00:06:29,000
+the track title and the genre and
+we're going to connect that together.
+
+99
+00:06:29,000 --> 00:06:33,240
+So we select this, we need to join
+from one table, join to the genre
+
+100
+00:06:33,240 --> 00:06:35,000
+table with an ON clause.
+
+101
+00:06:35,000 --> 00:06:41,830
+So we're going to make those
+connections and the other thing we're
+
+102
+00:06:41,830 --> 00:06:47,000
+going to look at is the
+title and the genre name.
+
+103
+00:06:47,000 --> 00:06:49,000
+Oh, oops.
+
+104
+00:06:49,000 --> 00:06:52,000
+And then run that.
+
+105
+00:06:52,000 --> 00:06:54,000
+And so we got the
+title and genre name.
+
+106
+00:06:54,000 --> 00:06:58,070
+Now the thing you'll notice is
+for the first time we now have
+
+107
+00:06:58,070 --> 00:07:02,000
+replication of string data
+in a vertical dimension.
+
+108
+00:07:02,000 --> 00:07:06,000
+And that's okay because the data
+is not replicated in the database.
+
+109
+00:07:06,000 --> 00:07:09,000
+The data is now replicated
+as a result of the join.
+
+110
+00:07:09,000 --> 00:07:12,300
+And so we are going to reconstruct
+what the user wants to see, which
+
+111
+00:07:12,300 --> 00:07:16,130
+the user originally all the way back
+to the beginning wanted to see the
+
+112
+00:07:16,130 --> 00:07:19,000
+duplicate information
+in the vertical axis.
+
+113
+00:07:19,000 --> 00:07:21,000
+But now we're reconstructing it.
+
+114
+00:07:21,000 --> 00:07:24,810
+We didn't waste the space or performance
+in our database, but we still
+
+115
+00:07:24,810 --> 00:07:26,000
+have to show them.
+
+116
+00:07:26,000 --> 00:07:31,000
+And so now the next thing
+we're going to do is a monster.
+
+117
+00:07:31,000 --> 00:07:34,000
+We are going to reconstruct
+across all four tables.
+
+118
+00:07:34,000 --> 00:07:36,000
+And you might think
+this is really hard.
+
+119
+00:07:36,000 --> 00:07:39,000
+And sure it's going
+to be a little tricky.
+
+120
+00:07:39,000 --> 00:07:41,050
+But as long as you follow the
+naming convention and the naming
+
+121
+00:07:41,050 --> 00:07:44,420
+convention makes sense, we're going
+to do a select from the tracks
+
+122
+00:07:44,420 --> 00:07:48,000
+title, the artist name, the
+albums title, and the genre name.
+
+123
+00:07:48,000 --> 00:07:53,000
+From the track, join genre,
+join the album, join artists.
+
+124
+00:07:53,000 --> 00:07:57,260
+The joins follow the little arrows,
+right, and then the on clause
+
+125
+00:07:57,260 --> 00:07:57,850
+qualifies
+
+126
+00:07:57,850 --> 00:08:01,000
+each of those arrows
+when to follow the arrow.
+
+127
+00:08:01,000 --> 00:08:04,000
+And then this becomes pretty easy.
+
+128
+00:08:04,000 --> 00:08:08,750
+It's a foreign key, the tracks genre
+ID, that's a foreign key, equals
+
+129
+00:08:08,750 --> 00:08:10,000
+genre.id.
+
+130
+00:08:10,000 --> 00:08:14,270
+The primary, that's primary key,
+that's a foreign key because I name it
+
+131
+00:08:14,270 --> 00:08:15,000
+that way.
+
+132
+00:08:15,000 --> 00:08:18,670
+And I know that this goes to that
+genre table because I name it that
+
+133
+00:08:18,670 --> 00:08:19,000
+way.
+
+134
+00:08:19,000 --> 00:08:24,000
+And tracks album ID is equal to the
+albums ID, foreign key, primary key,
+
+135
+00:08:24,000 --> 00:08:29,000
+and albums artist ID
+is equal to artist ID.
+
+136
+00:08:29,000 --> 00:08:31,630
+After a while you can type these
+pretty fast as long as you follow the
+
+137
+00:08:31,630 --> 00:08:34,000
+naming convention and you
+know the naming convention.
+
+138
+00:08:34,000 --> 00:08:38,240
+So this looks like it's really
+hard to do, but after a while it's
+
+139
+00:08:38,240 --> 00:08:40,000
+really just a pattern.
+
+140
+00:08:40,000 --> 00:08:45,920
+So let's go ahead and run that one
+and it will, assuming we've done
+
+141
+00:08:45,920 --> 00:08:50,000
+everything right,
+replicate all the data.
+
+142
+00:08:50,000 --> 00:08:53,000
+So there's all kinds of vertical
+data now being replicated.
+
+143
+00:08:53,000 --> 00:08:55,000
+Every column has vertical data.
+
+144
+00:08:55,000 --> 00:08:57,000
+Again, it's not in the database.
+
+145
+00:08:57,000 --> 00:09:02,300
+The select and the join are reconstructing
+vertical data as it needs to
+
+146
+00:09:02,300 --> 00:09:04,000
+be shown to the user.
+
+147
+00:09:04,000 --> 00:09:09,630
+And so if you've been following
+along, probably a couple hours later
+
+148
+00:09:09,630 --> 00:09:12,730
+now, we started with a picture that
+was our mockup of what we wanted our
+
+149
+00:09:12,730 --> 00:09:14,000
+user interface to look like.
+
+150
+00:09:14,000 --> 00:09:17,040
+And it had vertical stuff and we're
+like, ah, we can't put that in a
+
+151
+00:09:17,040 --> 00:09:18,000
+database model.
+
+152
+00:09:18,000 --> 00:09:22,000
+And then we carefully built a database
+model that didn't have the data.
+
+153
+00:09:22,000 --> 00:09:24,000
+And then we're like, ah,
+we've got to reconstruct it.
+
+154
+00:09:24,000 --> 00:09:26,000
+So we used join to reconstruct it.
+
+155
+00:09:26,000 --> 00:09:30,340
+And so after all that, we went here
+with a clean little model with four
+
+156
+00:09:30,340 --> 00:09:32,000
+tables all beautifully
+connected together.
+
+157
+00:09:32,000 --> 00:09:35,000
+And then we had to join
+it all back together.
+
+158
+00:09:35,000 --> 00:09:37,000
+So join reconstructs it.
+
+159
+00:09:37,000 --> 00:09:41,240
+And again, the key is the storage
+is efficient, the scanning is
+
+160
+00:09:41,240 --> 00:09:42,000
+efficient,
+
+161
+00:09:42,000 --> 00:09:46,000
+and we still use the join to produce
+the output that we ultimately want
+
+162
+00:09:46,000 --> 00:09:52,400
+with all the sort of vertical
+replication that our users really want to
+
+163
+00:09:52,400 --> 00:09:56,000
+see. So there's one more
+kind of relationship.
+
+164
+00:09:56,000 --> 00:09:58,000
+That was called a
+one-to-many relationship.
+
+165
+00:09:58,000 --> 00:10:01,000
+That was actually three
+one-to-many relationships.
+
+166
+00:10:01,000 --> 00:10:04,060
+And the other major relationship
+is what's called a many-to-many
+
+167
+00:10:04,060 --> 00:10:05,000
+relationship.

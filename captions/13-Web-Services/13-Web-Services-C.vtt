@@ -1,833 +1,900 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.440
- So now we're going to talk a little bit about XML Schema.
+00:00:00.000 --> 00:00:03.360
+So now we're going to talk a little
+bit about XML Schema. XML Schema is
 
-00:00:02.440 --> 00:00:06.780
- XML Schema is a language that allows you to decide
+00:00:03.360 --> 00:00:05.920
+a language that allows you
 
-00:00:06.780 --> 00:00:09.640
- on whether or not a particular XML document
+00:00:05.920 --> 00:00:10.450
+to decide on whether or not a
+particular XML document meets a contract
 
-00:00:09.640 --> 00:00:11.740
- meets a contract, an arrangement.
+00:00:10.450 --> 00:00:11.760
+and arrangement so you
 
-00:00:11.740 --> 00:00:15.360
- So you have two pieces of software exchanging data using XML,
+00:00:11.760 --> 00:00:15.920
+have two pieces of software exchanging
+data using XML and what if one
 
-00:00:15.360 --> 00:00:17.700
- and what if one of them, if they're all working,
+00:00:15.920 --> 00:00:17.520
+of them if they're all working
 
-00:00:17.700 --> 00:00:19.400
- nobody really worries too much about it.
+00:00:17.520 --> 00:00:20.210
+nobody really worries too much
+about it but if all of a sudden one
 
-00:00:19.400 --> 00:00:20.720
- But if all of a sudden one breaks,
+00:00:20.210 --> 00:00:21.520
+breaks you change one side and
 
-00:00:20.720 --> 00:00:22.720
- you change one side and the other one breaks,
+00:00:21.520 --> 00:00:25.150
+another one breaks whose fault was
+it right was it the side that got
 
-00:00:22.720 --> 00:00:24.480
- whose fault was it, right?
+00:00:25.150 --> 00:00:27.120
+changed or the other side and so
 
-00:00:24.480 --> 00:00:26.840
- Was it the side that got changed or the other side?
+00:00:27.120 --> 00:00:30.040
+you could argue so what you like
+to do is before you set up these
 
-00:00:26.840 --> 00:00:28.360
- And so you could argue.
+00:00:30.040 --> 00:00:31.600
+arrangements between these
 
-00:00:28.360 --> 00:00:30.460
- So what you'd like to do is before you set up
+00:00:31.600 --> 00:00:36.390
+applications set up a contract in
+a way they're kind of like the RFCs
 
-00:00:30.460 --> 00:00:32.420
- these arrangements between these applications,
+00:00:36.390 --> 00:00:38.480
+are except that their scope
 
-00:00:32.420 --> 00:00:33.960
- set up a contract.
+00:00:38.480 --> 00:00:45.850
+is between pairs of applications and
+so that is it itself is XML and it
 
-00:00:33.960 --> 00:00:37.200
- In a way, they're kind of like the RFCs are,
+00:00:45.850 --> 00:00:48.640
+basically what we do is we
 
-00:00:37.200 --> 00:00:41.280
- except that their scope is between pairs of applications.
+00:00:48.640 --> 00:00:52.800
+take an XML document and an XML
+schema contract and then we either say
 
-00:00:41.280 --> 00:00:44.660
- And so it itself is XML,
+00:00:52.800 --> 00:00:54.240
+that's good or that that
 
-00:00:44.660 --> 00:00:49.660
- and it basically, what we do is we take an XML document
+00:00:54.240 --> 00:00:59.210
+is bad and that's called validation
+a piece of software that validates
 
-00:00:49.660 --> 00:00:51.760
- and an XML Schema contract,
+00:00:59.210 --> 00:01:00.880
+XML when given a schema
 
-00:00:51.760 --> 00:00:54.920
- and then we either say that's good or that that is bad.
+00:01:00.880 --> 00:01:05.820
+is called a validator and so an XML
+document here we have our little
 
-00:00:54.920 --> 00:00:58.000
- And that's called validation, a piece of software
+00:01:05.820 --> 00:01:07.760
+XML document we're passing it
 
-00:00:58.000 --> 00:01:02.960
- that validates XML when given a schema is called a validator.
+00:01:07.760 --> 00:01:12.670
+to the validator and then we have
+a schema contract which is a itself
 
-00:01:02.960 --> 00:01:07.240
- And so an XML document, here we have our little XML document.
+00:01:12.670 --> 00:01:13.920
+XML it's kind of
 
-00:01:07.240 --> 00:01:09.080
- We're passing it to the validator.
+00:01:13.920 --> 00:01:18.670
+a particular kind of XML that
+xs:complexType that's just a
 
-00:01:09.080 --> 00:01:13.360
- And then we have a schema contract, which is a itself XML.
+00:01:18.670 --> 00:01:19.920
+tag colon is a legitimate
 
-00:01:13.360 --> 00:01:15.600
- It's kind of a particular kind of XML,
+00:01:19.920 --> 00:01:23.710
+character for the name of a tag
+name equals person that's just an
 
-00:01:15.600 --> 00:01:17.740
- that excess colon complex type.
+00:01:23.710 --> 00:01:25.680
+attribute and so XML schema is a
 
-00:01:17.740 --> 00:01:18.900
- That's just a tag.
+00:01:25.680 --> 00:01:30.610
+particular format of XML that a lot
+that that renders an opinion about
 
-00:01:18.900 --> 00:01:21.920
- Colon is a legitimate character for the name of a tag.
+00:01:30.610 --> 00:01:32.160
+what XML is supposed
 
-00:01:21.920 --> 00:01:24.480
- Name equals person, that's just an attribute.
+00:01:32.160 --> 00:01:36.360
+to look like so there's a number of
+different XML schema languages the
 
-00:01:24.480 --> 00:01:27.840
- And so XML Schema is a particular format of XML
+00:01:36.360 --> 00:01:37.920
+one we're going to look at
 
-00:01:27.840 --> 00:01:31.160
- that renders an opinion about
+00:01:37.920 --> 00:01:43.510
+as one that's kind of came a little
+bit later that's very common called
 
-00:01:31.160 --> 00:01:33.480
- what XML is supposed to look like.
+00:01:43.510 --> 00:01:45.200
+XSD which is the
 
-00:01:33.480 --> 00:01:36.640
- So there's a number of different XML Schema languages,
+00:01:45.200 --> 00:01:49.030
+World Wide Web Consortium's schema
+specification often you'll find
 
-00:01:36.640 --> 00:01:38.740
- the one we're going to look at
+00:01:49.030 --> 00:01:50.640
+files that have suffixes of
 
-00:01:38.740 --> 00:01:41.060
- as one that kind of came a little bit later,
+00:01:50.640 --> 00:01:55.520
+dot XSD that actually contain the
+XML just like we're going to show you
 
-00:01:41.060 --> 00:01:44.480
- that's very common, called XSD,
+00:01:55.520 --> 00:01:57.840
+so if you recall there
 
-00:01:44.480 --> 00:01:46.880
- which is the World Wide Web Consortium's
+00:01:57.840 --> 00:02:02.090
+are simple elements which have text
+children and then there are complex
 
-00:01:46.880 --> 00:01:48.520
- schema specification.
+00:02:02.090 --> 00:02:04.160
+elements where other other
 
-00:01:48.520 --> 00:01:51.640
- Often you'll find files that have suffixes of .xsd
+00:02:04.160 --> 00:02:08.210
+nodes are children of other nodes
+and so we can say this and so here we
 
-00:01:51.640 --> 00:01:54.380
- that actually contain the XML,
+00:02:08.210 --> 00:02:09.920
+have a little bit of XML
 
-00:01:54.380 --> 00:01:56.940
- just like we're going to show you.
+00:02:09.920 --> 00:02:14.950
+in the XML schema that makes sense
+with that so what we're saying is
 
-00:01:56.940 --> 00:01:59.020
- So if you recall, there are simple elements
+00:02:14.950 --> 00:02:17.040
+the outer tag of this legitimate
 
-00:01:59.020 --> 00:02:01.280
- which have text children,
+00:02:17.040 --> 00:02:20.920
+XML is supposed to be a complex tag
+with a name of person and so there
 
-00:02:01.280 --> 00:02:02.800
- and then there are complex elements
+00:02:20.920 --> 00:02:22.880
+we go that looks good good
 
-00:02:02.800 --> 00:02:06.680
- where other nodes are children of other nodes.
+00:02:22.880 --> 00:02:28.200
+good then there is a sequence and
+then there is a simple element a name
 
-00:02:06.680 --> 00:02:08.200
- And so we can say this.
+00:02:28.200 --> 00:02:30.480
+of last name looks good
 
-00:02:08.200 --> 00:02:10.020
- And so here we have a little bit of XML,
+00:02:30.480 --> 00:02:35.930
+and it's a string that looks good
+another tag that's a unit of type of
 
-00:02:10.020 --> 00:02:13.220
- and the XML Schema that makes sense with that.
+00:02:35.930 --> 00:02:37.440
+a named age that's of
 
-00:02:13.220 --> 00:02:17.640
- So what we're saying is the outer tag of this legitimate XML
+00:02:37.440 --> 00:02:42.190
+type integer that's good and then
+a thing that's called date born and
 
-00:02:17.640 --> 00:02:20.720
- is supposed to be a complex tag with a name of person.
+00:02:42.190 --> 00:02:43.520
+then there it looks like a
 
-00:02:20.720 --> 00:02:23.900
- And so there we go, that looks good, good, good.
+00:02:43.520 --> 00:02:49.020
+date so we check all these things
+and we can basically say yep you know
 
-00:02:23.900 --> 00:02:26.180
- Then there is a sequence,
+00:02:49.020 --> 00:02:50.720
+that is a good XML
 
-00:02:26.180 --> 00:02:28.500
- and then there is a simple element,
+00:02:50.720 --> 00:02:53.720
+document according to this schema
+and you don't have to write this
 
-00:02:28.500 --> 00:02:30.680
- a name of last name, looks good,
+00:02:53.720 --> 00:02:55.200
+generally but there is software
 
-00:02:30.680 --> 00:02:33.860
- and it's a string, that looks good.
+00:02:55.200 --> 00:03:00.000
+that reads these two things and
+comes back with a true or a false and
 
-00:02:33.860 --> 00:02:37.160
- Another tag that's of a named age,
+00:03:00.000 --> 00:03:02.080
+not even have some detail as
 
-00:02:37.160 --> 00:02:39.240
- that's of type integer, that's good.
+00:03:02.080 --> 00:03:07.540
+to what went wrong with this
+particular schema here's some more that
 
-00:02:39.240 --> 00:02:42.500
- And then a thing that's called date born,
+00:03:07.540 --> 00:03:09.440
+you can do with a schema
 
-00:02:42.500 --> 00:02:44.200
- and then there it looks like a date.
+00:03:09.440 --> 00:03:14.560
+we can do things like you know have
+a complex type we have a sequence
 
-00:02:44.200 --> 00:02:45.840
- So we check all these things,
+00:03:14.560 --> 00:03:16.000
+here we have a string full name
 
-00:02:45.840 --> 00:02:48.640
- and we can basically say, yup,
+00:03:16.000 --> 00:03:20.750
+and a string child name but we have
+this min occurs and max occurs so
 
-00:02:48.640 --> 00:02:52.460
- that is a good XML document according to this schema.
+00:03:20.750 --> 00:03:22.160
+min occurs is the minimum
 
-00:02:52.460 --> 00:02:54.480
- And you don't have to write this generally,
+00:03:22.160 --> 00:03:26.260
+number of times it can occur and
+maximum is the maximum so min occurs
 
-00:02:54.480 --> 00:02:56.920
- but there is software that reads these two things
+00:03:26.260 --> 00:03:28.000
+equals one max occurs equals
 
-00:02:56.920 --> 00:02:59.940
- and comes back with a true or a false,
+00:03:28.000 --> 00:03:31.400
+one means it's required and so this
+is required and we don't have two
 
-00:02:59.940 --> 00:03:04.200
- and not even have some detail as to what went wrong
+00:03:31.400 --> 00:03:32.720
+of them two of them would
 
-00:03:04.200 --> 00:03:05.900
- with this particular schema.
+00:03:32.720 --> 00:03:37.580
+be an error one of them is fine so
+that's good here the child name is
 
-00:03:05.900 --> 00:03:09.880
- Here's some more that you can do with a schema.
+00:03:37.580 --> 00:03:39.600
+min occurs zero max occurs
 
-00:03:09.880 --> 00:03:13.440
- We can do things like have a complex type,
+00:03:39.600 --> 00:03:44.700
+10 so we have four here and so that's
+good too and so that is another
 
-00:03:13.440 --> 00:03:16.740
- we have a sequence, here we have a string, full name,
+00:03:44.700 --> 00:03:47.120
+kind of xml schema constraint
 
-00:03:16.740 --> 00:03:18.800
- and a string child name,
+00:03:47.120 --> 00:03:51.910
+that you can have here's a few other
+data types that we can do we've
 
-00:03:18.800 --> 00:03:21.000
- but we have this min occurs and max occurs.
+00:03:51.910 --> 00:03:54.800
+done the string we've done
 
-00:03:21.000 --> 00:03:23.960
- So min occurs is the minimum number of times it can occur,
+00:03:54.800 --> 00:03:59.940
+the date the date looks like this
+dates are four digit year two digit
 
-00:03:23.960 --> 00:03:25.860
- and maximum is the maximum.
+00:03:59.940 --> 00:04:02.320
+month two digit a day with
 
-00:03:25.860 --> 00:03:28.360
- So min occurs equals one, max occurs equals one,
+00:04:02.320 --> 00:04:05.420
+dashes now there's lots of different
+ways to represent dates but the
 
-00:03:28.360 --> 00:03:29.600
- means it's required.
+00:04:05.420 --> 00:04:06.640
+nice thing about this
 
-00:03:29.600 --> 00:03:32.240
- And so this is required, and we don't have two of them,
+00:04:06.640 --> 00:04:10.480
+and you don't you have to put the
+zeros in so zero nine for september
 
-00:03:32.240 --> 00:03:34.620
- two of them would be an error, one of them is fine,
+00:04:10.480 --> 00:04:12.400
+it means that these are
 
-00:03:34.620 --> 00:03:35.640
- so that's good.
+00:04:12.400 --> 00:04:15.640
+sortable as strings so that if you
+do all your dates this way they're
 
-00:03:35.640 --> 00:03:40.220
- Here the child name is min occurs zero, max occurs 10.
+00:04:15.640 --> 00:04:16.800
+sortable as strings so
 
-00:03:40.220 --> 00:03:42.860
- So we have four here, and so that's good too.
+00:04:16.800 --> 00:04:19.840
+you could argue what is prettier but
+for computers we don't worry about
 
-00:03:42.860 --> 00:03:47.240
- And so that is another kind of XML schema constraint
+00:04:19.840 --> 00:04:21.120
+that we're arguing about
 
-00:03:47.240 --> 00:03:48.560
- that you can have.
+00:04:21.120 --> 00:04:25.870
+what's the most functional and then
+the date time is that same date
 
-00:03:48.560 --> 00:03:51.400
- Here's a few other data types that we can do.
+00:04:25.870 --> 00:04:27.840
+format with zeros followed by
 
-00:03:53.420 --> 00:03:55.760
- We've done the string, we've done the date,
+00:04:27.840 --> 00:04:32.630
+the letter t letter t and then
+followed by hours minutes seconds zero
 
-00:03:55.760 --> 00:03:56.920
- the date looks like this.
+00:04:32.630 --> 00:04:34.720
+filled right so nine o'clock
 
-00:03:56.920 --> 00:04:00.400
- Dates are four digit year, two digit month,
+00:04:34.720 --> 00:04:40.010
+is um zero nine and then the time
+zone which we'll talk about a second
 
-00:04:00.400 --> 00:04:02.960
- two digit a day with dashes.
+00:04:40.010 --> 00:04:41.520
+in the next slide
 
-00:04:02.960 --> 00:04:05.400
- Now there's lots of different ways to represent dates,
+00:04:41.520 --> 00:04:45.520
+you can have decimal numbers and
+you can have integer numbers as well
 
-00:04:05.400 --> 00:04:06.700
- but the nice thing about this,
+00:04:45.520 --> 00:04:47.040
+and so we are able to
 
-00:04:06.700 --> 00:04:11.480
- and you have to put the zeros in, so zero nine for September,
+00:04:47.040 --> 00:04:52.060
+sort of render an opinion as to
+what is good and what is bad in the
 
-00:04:11.480 --> 00:04:13.560
- it means that these are sortable as strings,
+00:04:52.060 --> 00:04:54.240
+resulting xml so dates are kind
 
-00:04:13.560 --> 00:04:15.800
- so that if you do all your dates this way,
+00:04:54.240 --> 00:04:58.590
+of interesting there's again we have
+lots of different formats of dates
 
-00:04:15.800 --> 00:04:16.820
- they're sortable as strings.
+00:04:58.590 --> 00:05:00.640
+you know nine ten you
 
-00:04:16.820 --> 00:04:18.560
- So you could argue what is prettier,
+00:05:00.640 --> 00:05:05.530
+know nine slash ten slash two thousand
+and two right um you know that's
 
-00:04:18.560 --> 00:04:20.320
- but for computers we don't worry about that,
+00:05:05.530 --> 00:05:07.120
+that's a format of date
 
-00:04:20.320 --> 00:04:22.840
- we're arguing about what's the most functional.
+00:05:07.120 --> 00:05:10.660
+but that's that's one there's another
+another format of the date which
 
-00:04:22.840 --> 00:04:27.520
- And then the date time is that same date format with zeros,
+00:05:10.660 --> 00:05:12.080
+is you know 12 december
 
-00:04:27.520 --> 00:04:29.920
- followed by the letter T, letter T,
+00:05:13.040 --> 00:05:17.790
+two zero whatever and so this is how
+people show dates computers don't
 
-00:04:29.920 --> 00:04:32.880
- and then followed by hours, minutes, seconds,
+00:05:17.790 --> 00:05:18.560
+want to have all
 
-00:04:32.880 --> 00:04:37.880
- zero filled, right, so nine o'clock is zero nine,
+00:05:18.560 --> 00:05:21.870
+those different dates and don't
+want to figure those out they have
 
-00:04:37.880 --> 00:04:40.400
- and then the time zone, which we'll talk about a second
+00:05:21.870 --> 00:05:23.520
+libraries that produce dates
 
-00:04:40.400 --> 00:04:41.600
- in the next slide.
+00:05:23.520 --> 00:05:27.600
+and make them look pretty and for
+particular locales but computers
 
-00:04:41.600 --> 00:04:42.960
- You can have decimal numbers,
+00:05:27.600 --> 00:05:29.040
+really want dates that
 
-00:04:42.960 --> 00:04:45.520
- and you can have integer numbers as well.
+00:05:29.040 --> 00:05:32.530
+work best for them so we just say
+okay we're going to have this year
 
-00:04:45.520 --> 00:04:48.240
- And so we are able to sort of render an opinion
+00:05:32.530 --> 00:05:36.000
+month day time and then zero fill
 
-00:04:48.240 --> 00:04:51.260
- as to what is good and what is bad
+00:05:36.000 --> 00:05:41.590
+hours minutes seconds h m s and
+then time zone now computers even
 
-00:04:51.260 --> 00:04:53.420
- in the resulting XML.
+00:05:41.590 --> 00:05:44.560
+prefer a time zone if you i don't
 
-00:04:53.420 --> 00:04:55.400
- So dates are kind of interesting.
+00:05:44.560 --> 00:05:47.800
+know if you've used something like
+your google calendar and you take a
 
-00:04:55.400 --> 00:04:58.340
- There's, again, we have lots of different formats of dates,
+00:05:47.800 --> 00:05:48.880
+flight or take a train
 
-00:04:58.340 --> 00:05:03.340
- you know, nine slash 10 slash 2002, right?
+00:05:48.880 --> 00:05:52.700
+trip and you have a different time
+zone everything switches and that's
 
-00:05:03.340 --> 00:05:08.400
- You know, that's a format of a date, but that's one.
+00:05:52.700 --> 00:05:54.480
+because google calendar is not
 
-00:05:08.400 --> 00:05:10.000
- There's another format of the date,
+00:05:54.480 --> 00:05:58.830
+really storing the time zone that
+you're it's not storing the dates
 
-00:05:10.000 --> 00:05:14.760
- which is, you know, 12 December 2011, whatever,
+00:05:58.830 --> 00:06:00.800
+relative in your current time
 
-00:05:14.760 --> 00:05:16.720
- and so this is how people show dates.
+00:06:00.800 --> 00:06:05.530
+zone it's storing them in what we
+call universal time or greenwich mean
 
-00:05:16.720 --> 00:05:19.480
- Computers don't want to have all those different dates
+00:06:05.530 --> 00:06:06.880
+time zulu time is another
 
-00:05:19.480 --> 00:05:21.120
- and don't want to figure those out.
+00:06:06.880 --> 00:06:12.000
+word for that and z means this time
+that is the time in you know london
 
-00:05:21.120 --> 00:05:23.680
- They have libraries that produce dates
+00:06:12.000 --> 00:06:14.160
+england greenwich mean time
 
-00:05:23.680 --> 00:05:26.580
- and make 'em look pretty for particular locales,
+00:06:14.160 --> 00:06:19.450
+and so the thing is is that that
+means if this data moves between time
 
-00:05:26.580 --> 00:05:30.020
- but computers really want dates that work best for them.
+00:06:19.450 --> 00:06:20.560
+zones or crosses the
 
-00:05:30.020 --> 00:05:32.920
- So we just say, okay, we're going to have this year, month,
+00:06:20.560 --> 00:06:24.350
+international dateline or standard
+data like standard savings time or
 
-00:05:32.920 --> 00:05:37.480
- day, time, and then zero filled, hours, minutes, seconds,
+00:06:24.350 --> 00:06:25.440
+anything like that
 
-00:05:37.480 --> 00:05:40.800
- H, M, S, and then time zone.
+00:06:25.440 --> 00:06:30.545
+none of that changes and so so we
+have this internal date and time
 
-00:05:40.800 --> 00:05:43.620
- Now, computers even prefer a time zone.
+00:06:30.545 --> 00:06:32.400
+that's very common in
 
-00:05:43.620 --> 00:05:45.680
- I don't know if you've used something
+00:06:32.400 --> 00:06:36.640
+situations where computers are
+exchanging data that then gets shown
 
-00:05:45.680 --> 00:05:48.240
- like your Google Calendar and you take a flight
+00:06:36.640 --> 00:06:38.560
+with a time zone converted to
 
-00:05:48.240 --> 00:05:51.000
- or take a train trip and you want to put a different time zone,
+00:06:38.560 --> 00:06:42.030
+the time zone or the local format
+that's the right way to do that and
 
-00:05:51.000 --> 00:05:54.320
- everything switches, and that's because Google Calendar
+00:06:42.030 --> 00:06:43.680
+there's a standard for
 
-00:05:54.320 --> 00:05:58.280
- is not really storing the time zone that you're,
+00:06:43.680 --> 00:06:46.940
+how dates and times are supposed
+to look so here's another little
 
-00:05:58.280 --> 00:06:01.200
- not storing the dates in your current time zone,
+00:06:46.940 --> 00:06:49.440
+example of uh some some stuff let's
 
-00:06:01.200 --> 00:06:04.360
- it's storing them in what we call universal time
+00:06:49.440 --> 00:06:53.500
+see what we got now if you see this
+little question mark xml that's not
 
-00:06:04.360 --> 00:06:05.820
- or Greenwich Mean Time.
+00:06:53.500 --> 00:06:55.280
+a problem that just is a way
 
-00:06:05.820 --> 00:06:07.680
- Zulu time is another word for that,
+00:06:55.280 --> 00:06:58.750
+of sort of putting a header on the
+whole document that says it's an xml
 
-00:06:07.680 --> 00:06:12.680
- and Z means this time that is the time in London, England,
+00:06:58.750 --> 00:06:59.760
+document telling it that's
 
-00:06:12.680 --> 00:06:17.400
- Greenwich Mean Time, and so the thing is is that
+00:06:59.760 --> 00:07:04.510
+a utf-8 document um and that that's
+not really a tag that's sort of
 
-00:06:17.400 --> 00:06:20.160
- that means if this data moves between time zones
+00:07:04.510 --> 00:07:06.160
+like a marker on the file
 
-00:06:20.160 --> 00:06:22.080
- or crosses the international dateline
+00:07:06.160 --> 00:07:10.480
+so that you can put that there but
+it doesn't harm the xml the outer
 
-00:06:22.080 --> 00:06:25.480
- or standard data like savings time or anything like that,
+00:07:10.480 --> 00:07:12.400
+tag is this tag right here
 
-00:06:25.480 --> 00:06:30.200
- none of that changes, and so we have this internal date
+00:07:12.400 --> 00:07:18.100
+xs:schema and then um what
+else we got we got an address
 
-00:06:30.200 --> 00:06:33.120
- and time that's very common in situations
+00:07:18.100 --> 00:07:19.680
+we've got a string string
 
-00:06:33.120 --> 00:06:35.240
- where computers are exchanging data
+00:07:19.680 --> 00:07:23.140
+string string string we've seen all
+those um here we have country and
 
-00:06:35.240 --> 00:06:37.800
- that then gets shown with a time zone,
+00:07:23.140 --> 00:07:24.160
+we're going to have a
 
-00:06:37.800 --> 00:06:41.120
- converted to the time zone or the local format
+00:07:24.160 --> 00:07:28.870
+restriction that basically says this
+is a simple string but we're going
 
-00:06:41.120 --> 00:06:43.200
- that's the right way to do that, and there's a standard
+00:07:28.870 --> 00:07:30.240
+to make it so that you have
 
-00:06:43.200 --> 00:06:45.920
- for how dates and times are supposed to look.
+00:07:30.240 --> 00:07:36.160
+to list one of these four as the
+country code and so here we are down
 
-00:06:45.920 --> 00:06:49.400
- So here's another little example of some stuff.
+00:07:36.160 --> 00:07:37.920
+here and that's uk and
 
-00:06:49.400 --> 00:06:50.240
- Let's see what we got.
+00:07:37.920 --> 00:07:45.640
+that's uk and so that is a valid xml
+another couple of examples here uh
 
-00:06:50.240 --> 00:06:53.400
- Now, if you see this little question mark XML,
+00:07:45.640 --> 00:07:47.600
+let's see a string
 
-00:06:53.400 --> 00:06:54.440
- that's not a problem.
+00:07:48.240 --> 00:07:53.040
+string string string string max
+occurs unbounded that means infinite
 
-00:06:54.440 --> 00:06:56.680
- That just is a way of sort of putting a header
+00:07:53.040 --> 00:07:54.880
+number there's no limit on
 
-00:06:56.680 --> 00:06:59.320
- on the whole document that says it's an XML document,
+00:07:54.880 --> 00:07:58.920
+the number you can do that min
+occurs of zero xs:positiveInteger
 
-00:06:59.320 --> 00:07:02.320
- telling it that it's a UTF-8 document,
+00:07:58.920 --> 00:08:00.240
+we've we've seen integer
 
-00:07:02.320 --> 00:07:04.080
- and that's not really a tag.
+00:08:00.240 --> 00:08:03.730
+but you can also say it's got to be
+a positive integer a decimal we've
 
-00:07:04.080 --> 00:07:06.240
- That's sort of like a marker on the file,
+00:08:03.730 --> 00:08:05.120
+seen that and then usql
 
-00:07:06.240 --> 00:07:10.380
- so that you can put that there, but it doesn't harm the XML.
+00:08:05.120 --> 00:08:08.200
+is required is just another statement
+that you can make i'm not trying
 
-00:07:10.380 --> 00:07:14.680
- The outer tag is this tag right here, excess colon schema,
+00:08:08.200 --> 00:08:09.840
+to get you to the point
 
-00:07:14.680 --> 00:07:17.400
- and then what else we got?
+00:08:09.840 --> 00:08:13.780
+where you can do xml schema just
+get you a sense of the kinds of
 
-00:07:17.400 --> 00:07:20.040
- We got an address, we've got a string, string, string,
+00:08:13.780 --> 00:08:16.640
+statements that we can speak about
 
-00:07:20.040 --> 00:07:22.320
- string, string, we've seen all those.
+00:08:16.640 --> 00:08:21.390
+when we're talking about what is
+and is not legitimate xml so let's
 
-00:07:22.320 --> 00:07:24.840
- Here we have country, and we're going to have a restriction
+00:08:21.390 --> 00:08:22.560
+talk a little bit about
 
-00:07:24.840 --> 00:07:28.240
- that basically says this is a simple string,
+00:08:22.560 --> 00:08:28.290
+how we might talk xml inside python
+and so like most things that are in
 
-00:07:28.240 --> 00:07:31.680
- but we're going to make it so that you have to list
+00:08:28.290 --> 00:08:30.080
+this extended part of
 
-00:07:31.680 --> 00:07:34.800
- one of these four as the country code,
+00:08:30.080 --> 00:08:34.390
+python we have to import something
+and so this is the name of a library
 
-00:07:34.800 --> 00:07:37.960
- and so here we are down here, and that's UK,
+00:08:34.390 --> 00:08:36.000
+xml e tree element tree
 
-00:07:37.960 --> 00:07:42.200
- and that's UK, and so that is valid XML.
+00:08:36.000 --> 00:08:39.860
+and then as et this ends up being
+a shortcut so we don't have to type
 
-00:07:42.200 --> 00:07:46.320
- Another couple of examples here.
+00:08:39.860 --> 00:08:42.000
+these long things and so et
 
-00:07:46.320 --> 00:07:51.220
- Well, let's see, string, string, string, string, string.
+00:08:42.000 --> 00:08:46.322
+is the same as typing that it's
+almost like a macro now normally this
 
-00:07:51.220 --> 00:07:54.160
- Max occurs unbounded, that means infinite number,
+00:08:46.322 --> 00:08:47.600
+xml is going to come
 
-00:07:54.160 --> 00:07:56.800
- there's no limit on the number, you can do that.
+00:08:47.600 --> 00:08:50.935
+somewhere from the network but i'm
+just going to put this in a string
 
-00:07:56.800 --> 00:07:59.340
- Min occurs of zero, excess positive integer,
+00:08:50.935 --> 00:08:52.480
+i'm using a triple quoted
 
-00:07:59.340 --> 00:08:01.280
- we've seen integer, but you can also say
+00:08:52.480 --> 00:08:55.890
+string and so that means that this
+triple quoted string starts here and
 
-00:08:01.280 --> 00:08:03.000
- it's got to be a positive integer.
+00:08:55.890 --> 00:08:57.120
+ends here and all these
 
-00:08:03.000 --> 00:08:05.800
- Decimal, we've seen that, and then use equals required
+00:08:57.120 --> 00:09:00.630
+new lines that are here are actually
+part of the string so this is kind
 
-00:08:05.800 --> 00:08:07.880
- is just another statement that you can make.
+00:09:00.630 --> 00:09:01.920
+of like i opened a file and
 
-00:08:07.880 --> 00:08:10.040
- I'm not trying to get you to the point
+00:09:01.920 --> 00:09:05.780
+read the whole thing in but just to
+keep this totally self-contained i'm
 
-00:08:10.040 --> 00:08:12.440
- where you can do XML schema, just get you a sense
+00:09:05.780 --> 00:09:07.200
+putting it in a string
 
-00:08:12.440 --> 00:08:16.820
- of the kinds of statements that we can speak about
+00:09:07.200 --> 00:09:11.200
+so the xml would come from some server
+on the other side of the network
 
-00:08:16.820 --> 00:08:18.320
- when we're talking about what is
+00:09:11.200 --> 00:09:12.720
+we would get this xml
 
-00:08:18.320 --> 00:08:20.460
- and is not legitimate XML.
+00:09:12.720 --> 00:09:19.300
+so that's that's how it would
+normally work okay so this is the xml
 
-00:08:20.460 --> 00:08:23.640
- So let's talk a little bit about how we might
+00:09:19.300 --> 00:09:23.280
+right there and we parse a
 
-00:08:23.640 --> 00:08:28.120
- talk XML inside Python, and so like most things
+00:09:23.280 --> 00:09:28.590
+string of data and we call et from
+string so we're passing in the less
 
-00:08:28.120 --> 00:08:30.720
- that are in this extended part of Python,
+00:09:28.590 --> 00:09:30.240
+than's the new lines the
 
-00:08:30.720 --> 00:08:33.440
- we have to import something, and so this is the name
+00:09:30.240 --> 00:09:34.210
+greater than's all of this stuff
+we're passing in and this could have
 
-00:08:33.440 --> 00:08:36.160
- of a library, XML, E tree, element tree,
+00:09:34.210 --> 00:09:35.520
+syntax errors in it so
 
-00:08:36.160 --> 00:08:38.760
- and then as ET, this ends up being a shortcut,
+00:09:35.520 --> 00:09:40.270
+this might blow up if this had a
+syntax error like we forgot the little
 
-00:08:38.760 --> 00:08:41.300
- so we don't have to type these long things,
+00:09:40.270 --> 00:09:41.200
+slash or something there
 
-00:08:41.300 --> 00:08:43.600
- and so ET is the same as typing that,
+00:09:41.200 --> 00:09:46.080
+was a syntax error but this doesn't
+have a syntax error so then what we
 
-00:08:43.600 --> 00:08:45.400
- it's almost like a macro.
+00:09:46.080 --> 00:09:48.160
+do is we get back an object
 
-00:08:45.400 --> 00:08:47.720
- Now, normally this XML is going to come
+00:09:48.160 --> 00:09:51.890
+i just happen to call it tree
+because it kind of is like that tree
 
-00:08:47.720 --> 00:08:49.520
- somewhere from the network, but I'm just going
+00:09:51.890 --> 00:09:54.640
+version of the xml that is an
 
-00:08:49.520 --> 00:08:53.360
- to put this in a string, I'm using a triple quoted string,
+00:09:54.640 --> 00:09:59.430
+object that we can then query to pull
+data out of it so we say tree dot
 
-00:08:53.360 --> 00:08:55.160
- and so that means that this triple quoted string
+00:09:59.430 --> 00:10:02.320
+find and look for a tag name
 
-00:08:55.160 --> 00:08:58.160
- starts here and ends here, and all these new lines
+00:10:02.320 --> 00:10:08.400
+name so that finds the tag name name
+is this it's it's everything it's
 
-00:08:58.160 --> 00:09:00.400
- that are here are actually part of the string,
+00:10:08.400 --> 00:10:10.480
+the tag and the text if we
 
-00:09:00.400 --> 00:09:02.040
- so this is kind of like I opened a file
+00:10:10.480 --> 00:10:15.270
+want the text we add dot text and
+then that dot text that dot text that
 
-00:09:02.040 --> 00:09:05.040
- and read the whole thing in, but just to keep this
+00:10:15.270 --> 00:10:17.360
+actually refines it to
 
-00:09:05.040 --> 00:09:07.440
- totally self-contained, I'm putting it in a string.
+00:10:17.360 --> 00:10:23.570
+only the word chuck and similarly
+if we do tree dot find email that
 
-00:09:07.440 --> 00:09:10.600
- So the XML would come from some server
+00:10:23.570 --> 00:10:26.640
+tree dot find email that finds
 
-00:09:10.600 --> 00:09:12.880
- on the other side of the network, we would get this XML,
+00:10:26.640 --> 00:10:30.760
+the email tag which is this tag it
+has a child attribute and you can
 
-00:09:12.880 --> 00:09:16.120
- so that's how it would normally work, okay?
+00:10:30.760 --> 00:10:32.480
+get any of the attributes
 
-00:09:16.120 --> 00:09:18.960
- So, this is the XML, right there,
+00:10:32.480 --> 00:10:37.230
+you say dot get there's only one
+text child but there are many
 
-00:09:18.960 --> 00:09:23.780
- and we parse a string of data,
+00:10:37.230 --> 00:10:39.040
+attribute children and so you have
 
-00:09:23.780 --> 00:09:28.820
- and we call ET from string, so we're passing in
+00:10:39.040 --> 00:10:43.790
+to tell it which one you want and
+so this said this this here this bit
 
-00:09:28.820 --> 00:09:31.040
- the less than, the new lines, the greater than,
+00:10:43.790 --> 00:10:45.200
+right here all of that
 
-00:09:31.040 --> 00:09:33.220
- all of this stuff, we're passing it in,
+00:10:45.200 --> 00:10:48.750
+will reserve will resolve down to
+that string yes that's what you're
 
-00:09:33.220 --> 00:09:35.460
- and this could have syntax errors in it,
+00:10:48.750 --> 00:10:50.080
+going to get there yes
 
-00:09:35.460 --> 00:09:39.400
- so this might blow up if this had a syntax error,
+00:10:51.040 --> 00:10:56.500
+and so you you kind of build up
+these little finds and call methods
 
-00:09:39.400 --> 00:09:41.260
- like we forgot the little slash or something,
+00:10:56.500 --> 00:10:57.920
+this is not a clearly
 
-00:09:41.260 --> 00:09:43.320
- there was a syntax error, but this doesn't have
+00:10:57.920 --> 00:11:01.500
+a full introduction to element tree
+but you get the idea that you sort
 
-00:09:43.320 --> 00:09:47.480
- a syntax error, so then what we do is we get back an object,
+00:11:01.500 --> 00:11:03.760
+of dive down in with these
 
-00:09:47.480 --> 00:09:50.720
- I just happen to call it tree, because it kind of is like
+00:11:03.760 --> 00:11:07.640
+methods the call methods the call
+methods to get little pieces out and
 
-00:09:50.720 --> 00:09:55.140
- that tree version of the XML, that is an object
+00:11:07.640 --> 00:11:08.640
+parse all of that
 
-00:09:55.140 --> 00:09:58.060
- that we can then query to pull data out of it,
+00:11:08.640 --> 00:11:14.760
+here is a different example in this
+one again we're using triple quoted
 
-00:09:58.060 --> 00:10:02.220
- so we say tree.find, and look for a tag name name,
+00:11:14.760 --> 00:11:17.280
+string we always have a
 
-00:10:02.220 --> 00:10:08.060
- so that finds, the tag name name is this, it's everything,
+00:11:17.280 --> 00:11:22.030
+single tag on the outside and then
+i have a complex type of users and
 
-00:10:08.060 --> 00:10:11.480
- it's the tag and the text, if we want the text,
+00:11:22.030 --> 00:11:23.280
+in it there are two
 
-00:10:11.480 --> 00:10:15.480
- we add .txt, and then that .txt, that .txt,
+00:11:23.280 --> 00:11:28.030
+user objects so this is kind of like
+a list right so this is more than
 
-00:10:15.480 --> 00:10:19.700
- that actually refines it to only the word chuck,
+00:11:28.030 --> 00:11:29.360
+one of these things so this
 
-00:10:19.700 --> 00:10:23.120
- and similarly, if we do tree.find email,
+00:11:29.360 --> 00:11:35.260
+user can occur more than one time
+and again we take this we pass that
 
-00:10:23.120 --> 00:10:27.640
- that tree.find email, that finds the email tag,
+00:11:35.260 --> 00:11:37.280
+into from string and get
 
-00:10:27.640 --> 00:10:30.720
- which is this tag, it has a child attribute,
+00:11:37.280 --> 00:11:42.400
+back an object that represents the
+name stuff does not necessarily have
 
-00:10:30.720 --> 00:10:33.820
- and you can get any of the attributes, you say .get,
+00:11:42.400 --> 00:11:44.160
+to be the same as this outer
 
-00:10:33.820 --> 00:10:37.360
- there's only one text child, but there are many
+00:11:44.160 --> 00:11:49.620
+tag just a variable this could just
+as be easily x if i wanted so now
 
-00:10:37.360 --> 00:10:39.600
- child attribute children, and so you have to tell it
+00:11:49.620 --> 00:11:51.680
+what i'm going to say is hey
 
-00:10:39.600 --> 00:10:43.760
- which one you want, and so this here, this bit right here,
+00:11:51.680 --> 00:11:56.980
+hey stuff i want to find the tag
+the path users slash user i want to
 
-00:10:43.760 --> 00:10:48.640
- all of that will resolve down to that string, yes,
+00:11:56.980 --> 00:11:58.800
+find all tags that match
 
-00:10:48.640 --> 00:10:51.280
- that's what you're going to get there, yes.
+00:11:58.800 --> 00:12:04.880
+users slash user so that's going to
+give me a list of two tags one tag
 
-00:10:51.280 --> 00:10:54.660
- And so you kind of build up these little finds
+00:12:04.880 --> 00:12:08.560
+two tags in a list tag
 
-00:10:54.660 --> 00:10:59.240
- and call methods, this is not clearly a full introduction
+00:12:10.000 --> 00:12:17.260
+tag oops so two tags now i can print
+out how many i get that'll be two
 
-00:10:59.240 --> 00:11:01.640
- to element tree, but you get the idea that you sort of
+00:12:17.260 --> 00:12:18.080
+in this case because
 
-00:11:01.640 --> 00:11:05.280
- dive down in with these methods, the call methods,
+00:12:18.080 --> 00:12:23.090
+i got two tags and then i can
+actually iterate through the list all
 
-00:11:05.280 --> 00:11:09.440
- call methods, to get little pieces out and parse all of that.
+00:12:23.090 --> 00:12:24.880
+right so i can i can iterate
 
-00:11:09.440 --> 00:11:14.040
- Here is a different example, in this one, again,
+00:12:24.880 --> 00:12:30.660
+through the list so this item is
+going to iterate first to this tag and
 
-00:11:14.040 --> 00:11:18.180
- we're using triple quoted string, we always have a single
+00:12:30.660 --> 00:12:32.320
+that tag now it's like it's
 
-00:11:18.180 --> 00:11:22.400
- tag on the outside, and then I have a complex type of users,
+00:12:32.320 --> 00:12:36.400
+like in the previous example we can
+look for the name tag within there
 
-00:11:22.400 --> 00:11:25.340
- and in it there are two user objects, so this is kind of
+00:12:36.400 --> 00:12:38.160
+and pull the text out so we
 
-00:11:25.340 --> 00:11:29.160
- like a list, right, so this is more than one of these things,
+00:12:38.160 --> 00:12:42.370
+pull that text out find the name tag
+find the name tag and then within
 
-00:11:29.160 --> 00:11:33.360
- so this user can occur more than one time.
+00:12:42.370 --> 00:12:44.160
+that find the text and we can
 
-00:11:33.360 --> 00:11:37.140
- Then again, we take this, we pass that into from string,
+00:12:44.160 --> 00:12:50.530
+find the id tag and pull the text of
+that out so that pulls out this 001
 
-00:11:37.140 --> 00:11:41.320
- and get back an object that represents, the name stuff
+00:12:50.530 --> 00:12:55.200
+and i've scribbled too much
 
-00:11:41.320 --> 00:11:45.360
- does not necessarily have to be the same as this outer tag,
+00:12:55.200 --> 00:13:03.760
+and then we can item which is this
+is item is that whole tag dot get x
 
-00:11:45.360 --> 00:11:50.520
- just a variable, this could just as easily be X if I wanted.
+00:13:03.760 --> 00:13:05.040
+so that gets the attribute
 
-00:11:50.520 --> 00:11:52.960
- So now what I'm going to say is hey, hey stuff,
+00:13:05.040 --> 00:13:11.750
+that gets the two that two comes
+down here okay and then item goes to
 
-00:11:52.960 --> 00:11:56.920
- I want to find the tag, the path, user slash user,
+00:13:11.750 --> 00:13:14.960
+the next one because item
 
-00:11:56.920 --> 00:12:00.460
- I want to find all tags that match user slash user,
+00:13:14.960 --> 00:13:20.420
+is looping through so item iterates
+down to that one and pulls out the
 
-00:12:00.460 --> 00:12:02.840
- so that's going to give me a list of two tags,
+00:13:20.420 --> 00:13:22.800
+name dot text the id dot
 
-00:12:02.840 --> 00:12:07.000
- one tag, two tags, in a list, tag, tag, oops, so two tags.
+00:13:22.800 --> 00:13:27.550
+text and the attribute dot x and
+pulls all those pieces out so this is
 
-00:12:07.000 --> 00:12:17.820
- Now I can print out how many I get, that'll be two in this
+00:13:27.550 --> 00:13:29.280
+the basic pattern you saw
 
-00:12:17.820 --> 00:12:20.400
- case, because I got two tags, and then I can actually
+00:13:29.280 --> 00:13:33.560
+one where you just you're tearing
+into a single um a single thing and
 
-00:12:20.400 --> 00:12:24.560
- iterate through the list, so I can iterate through the list,
+00:13:33.560 --> 00:13:35.360
+here you're tearing into something
 
-00:12:24.560 --> 00:12:29.880
- so this item is going to iterate first to this tag,
+00:13:35.360 --> 00:13:39.620
+that is expected to occur more
+than one time and so that's a quick
 
-00:12:29.880 --> 00:12:33.700
- and that tag, now, it's like in the previous example,
+00:13:39.620 --> 00:13:42.960
+summary of how you talk to xml
 
-00:12:33.700 --> 00:12:36.800
- we can look for the name tag within there,
+00:13:42.960 --> 00:13:47.090
+in python up next we're going to
+talk about the other serialization
 
-00:12:36.800 --> 00:12:39.600
- and pull the text out, so we pull that text out,
+00:13:47.090 --> 00:13:49.120
+format javascript object notation
 
-00:12:39.600 --> 00:12:41.920
- find the name tag, find the name tag,
-
-00:12:41.920 --> 00:12:43.800
- and then within that, find the text,
-
-00:12:43.800 --> 00:12:48.480
- and we can find the ID tag, and pull the text of that out,
-
-00:12:48.480 --> 00:12:52.060
- so that pulls out this zero, zero, one, and,
-
-00:12:52.060 --> 00:12:58.420
- I've scribbled too much, and then we can item,
-
-00:12:59.440 --> 00:13:04.040
- which is, this is item, it's that whole tag, dot get x,
-
-00:13:04.040 --> 00:13:06.260
- so that gets the attribute, that gets the two,
-
-00:13:06.260 --> 00:13:09.680
- that two comes down here, okay, and then,
-
-00:13:09.680 --> 00:13:16.100
- item goes to the next one, because item is looping through,
-
-00:13:16.100 --> 00:13:20.080
- so item iterates down to that one, and pulls out
-
-00:13:20.080 --> 00:13:24.240
- the name dot text, the ID dot text, and the attribute dot x,
-
-00:13:24.240 --> 00:13:29.120
- and pulls all those pieces out, so this is the basic pattern,
-
-00:13:29.120 --> 00:13:32.980
- you saw one where you just, you're tearing into a single,
-
-00:13:32.980 --> 00:13:35.560
- a single thing, and here you're tearing into something
-
-00:13:35.560 --> 00:13:38.780
- that is expected to occur more than one time,
-
-00:13:38.780 --> 00:13:43.140
- and so that's a quick summary of how you talk to XML
-
-00:13:43.140 --> 00:13:44.980
- in Python.
-
-00:13:44.980 --> 00:13:47.080
- Up next, we're going to talk about the other serialization
-
-00:13:47.080 --> 00:13:50.160
- format, JavaScript Object Notation.
-
-00:13:50.160 --> 00:13:52.660
- (piano music)
-
-00:13:59.120 --> 00:14:01.620
- (piano music)
-
+00:13:59.600 --> 00:14:07.920
+so

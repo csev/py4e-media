@@ -1,130 +1,568 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:04.400
- Hello, and welcome to our lecture on Python dictionaries.
+00:00:00.000 --> 00:00:05.240
+Hello and welcome to our lecture
+on Python dictionaries. So Python
 
-00:00:04.400 --> 00:00:18.300
- So Python dictionaries are an example of a collection, and a collection is just a way for us to put more than one value in a variable and sort of take a group of values that are usually similar in one way or the other, but move them around together.
+00:00:05.240 --> 00:00:09.010
+dictionaries are an example of a
+collection. And a collection is just a
 
-00:00:18.300 --> 00:00:27.660
- It's kind of like putting things in a piece of luggage and carrying them all around together. Each of the things is distinct, but we can carry them around together.
+00:00:09.010 --> 00:00:12.660
+way for us to put more than one value
+in a variable and sort of take a
 
-00:00:27.660 --> 00:00:38.360
- And so it's just nice and convenient, but we do have to organize them. So a good example of a disorganized collection is the desktop that I'm sitting at in front of right now as I'm making this lecture.
+00:00:12.660 --> 00:00:16.450
+group of values that are usually
+similar in one way or the other, but
 
-00:00:38.360 --> 00:00:49.560
-And you can see that's just very disorganized. And so part of the goal of a collection is organizing it. Now what's not a collection? A scalar variable is not a collection.
+00:00:16.450 --> 00:00:20.830
+move them around together. It's kind
+of like putting things in a piece
 
-00:00:49.560 --> 00:01:01.660
- So we put x equals two, two's in x. One statement later we say x equals four, and four is in x, but two is long gone. So we can't put two things in x at the same time.
+00:00:20.830 --> 00:00:25.050
+of luggage and carrying them all
+around together. Each of the things is
 
-00:01:01.660 --> 00:01:15.560
- But if x is a collection, we can put two things in at the same time. Now we've already covered lists. A list is a linear collection of values, and you can look it up by position, somewhere between zero and the length of that list minus one.
+00:00:25.050 --> 00:00:28.670
+distinct, but we can carry them
+around together. And so it's just nice
 
-00:01:15.560 --> 00:01:29.260
- But a dictionary is a collection of key-value pairs. You can look them up by tag or key. Now it turns out that dictionaries also have an order. So a filing cabinet with a bunch of tabs is a good example.
+00:00:28.670 --> 00:00:29.800
+and convenient.
 
-00:01:29.260 --> 00:01:38.260
- If you have a bunch of books in a bookshelf and you can read the names of the books, the content is the book itself, but you've got the titles on the back of books.
+00:00:29.800 --> 00:00:33.120
+But we do have to organize them.
+So a good example of a disorganized
 
-00:01:38.260 --> 00:01:54.260
- Another thing that you might imagine is, I bet we all have like a box or a drawer that has a bunch of computer cables in it, and I did too. And I used to just throw extra computer cables in, but I had so many extra computer cables, so I came up with a new trick.
+00:00:33.120 --> 00:00:36.730
+collection is the desktop that I'm
+sitting at in front of right now as
 
-00:01:54.260 --> 00:02:10.260
- The new trick is to put all the cables of a certain type into the same bag. And then I would put a label on, and that's the key essence of key-value pairs. The key in this is HDMI. The value is what's inside of it.
+00:00:36.730 --> 00:00:40.960
+I'm making this lecture. And you can
+see that's just very disorganized.
 
-00:02:10.260 --> 00:02:30.260
- So I should be able to go into my junk drawer and say, "Hey, give me my HDMI cables." And I would get them back. Now Python's collection is very efficient at getting it back. So I say like, "Hey, get my firewire cables." And this would just come out, because this is my firewire bag, my bag of firewire cables.
+00:00:40.960 --> 00:00:45.960
+And so part of the goal of a
+collection is organizing it. Now what's
 
-00:02:30.260 --> 00:02:36.260
- That's how long I've been doing video, is I have a bag of firewire cables that I don't use very often.
+00:00:45.960 --> 00:00:49.560
+not a collection? A symbol
+variable is not a collection.
 
-00:02:36.260 --> 00:02:57.260
- Now, the collection, whether it's a bookshelf or a drawer full of bags of cables that are marked, has a key value, but it also then has an order. But the key thing is that in Python, unlike in the real world, the best way to look things up is by the tag or the key, not going all the way through them.
+00:00:49.560 --> 00:00:54.630
+So we put x equals two, two's in x.
+One statement later we say x equals
 
-00:02:57.260 --> 00:03:20.260
- So dictionaries are Python's most powerful data collection, and they allow us to do fast database-like operations in Python. There are similar concepts in many different programming languages that you may or may not have heard of, like associative arrays, like Perl or PHP, properties, property maps or hash maps or tree maps in Java or property bags.
+00:00:54.630 --> 00:00:59.600
+four and four is in x, but two is
+long gone. So we can't put two things
 
-00:03:20.260 --> 00:03:44.260
- In C#, C++ also has a map concept. Now, dictionaries have changed over time in Python. Prior to 2018, dictionaries did not keep entries in their order of insertion. You'd put them in and they'd kind of get all jumbled up and randomized, and that's because the underlying storage mechanism, what's called a hash table, purely hash table, which does not keep things in order.
+00:00:59.600 --> 00:01:05.470
+in x at the same time. But if x is
+a collection, we can put two things
 
-00:03:44.260 --> 00:03:59.260
- And since 2018, Python 3.7, the dictionaries keep entries in the order that they were inserted. Now, they're not sorted, not sorted by key, not sorted by value, and one of the things we're going to do is do a lot of sorting by key and value.
+00:01:05.470 --> 00:01:07.480
+in at the same time.
 
-00:03:59.260 --> 00:04:22.260
- They're stored in insertion order, and so it's almost like dictionaries after Python 3.7 are kind of like lists, but with a very different way of storing and looking things up. So you store them, they kind of stay in order, but in lists you use numbers to get them out, and in Python you use whatever the keys are that you've done.
+00:01:07.480 --> 00:01:10.400
+Now we've already covered lists.
+A list is a linear collection of
 
-00:04:22.260 --> 00:04:35.260
- Now, Python lists and dictionaries are elegant, abstract, beautiful, easy to use objects, and that's part of the reason people like using Python is because things like lists and dictionaries just work so well.
+00:01:10.400 --> 00:01:13.620
+values and you can look it up by
+position somewhere between zero and
 
-00:04:35.260 --> 00:04:47.260
- For now, let's just pretend they're magical. We're going to understand them and be thankful that Guido and the others who built Python for us just made them well designed and easy for us to use.
+00:01:13.620 --> 00:01:15.520
+the length of that list minus one.
 
-00:04:47.260 --> 00:05:12.260
- But underneath the covers, the code to support them is actually pretty complex. The way that computer scientists built the implementation for dictionaries and lists are things like dynamic memory, arrays, linked lists, hash maps, and trees, and those are all computer science concepts that for now I might mention the word hash in passing,
+00:01:15.520 --> 00:01:21.760
+But a dictionary is a collection of
+key-value pairs. You can look them
 
-00:05:12.260 --> 00:05:28.260
- but in general that implementation detail is for a later course, and it's most commonly a course that we do in C. So we can go from super easy to use in Python to like, "Whoa, this is hard to build!" That's actually part of the skill.
+00:01:21.760 --> 00:01:25.680
+up by tag or key. Now it turns out
+that dictionaries also have an order.
 
-00:05:28.260 --> 00:05:40.260
- But for now, just ignore this. So let's take a quick review of how lists work. So we append values to the end of the list, it's the only thing we can do, and we look at them by position.
+00:01:25.680 --> 00:01:29.320
+So a filing cabinet with a
+bunch of tabs is a good example.
 
-00:05:40.260 --> 00:05:50.260
- We can change things, but if we want to insert something then they all got to be shuffled down a little bit. So we're going to call cards equals list, open print, closed print, which is the list constructor.
+00:01:29.320 --> 00:01:32.910
+If you have a bunch of books in a
+bookshelf and you can read the names
 
-00:05:50.260 --> 00:06:02.260
- We're going to append in order 12, 3, and 75, and then we're going to print them out and we get them out with square brackets 12, 3, and 75. We can look them up by position.
+00:01:32.910 --> 00:01:36.950
+of the books, the content is the book
+itself, but you've got the titles
 
-00:06:02.260 --> 00:06:17.260
- Cards sub 1. So they start at 0, so that's actually the second one, and that value there is 3, right? So in the second position in the list, which is the sub 1 position in the list, the value is 3.
+00:01:36.950 --> 00:01:38.360
+on the back of books.
 
-00:06:17.260 --> 00:06:31.260
- We can use this sort of index syntax of square brackets cards sub 1 plus 2 on the right hand side of an assignment statement, so that will retrieve the value 3, add 2 to it, and then store it back in the cards sub 1.
+00:01:38.360 --> 00:01:42.660
+Another thing that you might imagine
+is, I bet we all have like a box
 
-00:06:31.260 --> 00:06:38.260
- And so we can, if we're using the index expression, we can treat that kind of like a variable.
+00:01:42.660 --> 00:01:47.630
+or a drawer that has a bunch of
+computer cables in it. And I did too.
 
-00:06:38.260 --> 00:06:44.260
- And if we print cards afterwards, we see that the second value has moved from 3 to 5.
+00:01:47.630 --> 00:01:51.480
+And I used to just throw extra
+computer cables in, but I had so many
 
-00:06:44.260 --> 00:07:02.260
- Doing a similar kind of thing in dictionaries, we make a thing called cabinet, and we call the dictionary constructor, and we say cabinet subs summer equals 12. So just like in my drawer of cables, I had to pick a label before I threw it in.
+00:01:51.480 --> 00:01:54.880
+extra computer cables so I
+came up with a new trick.
 
-00:07:02.260 --> 00:07:15.260
- And so in this case, summer is the label and 12 is the value. Now they can be much larger than that. I'm using keys as strings and integers as values, because it's a very common use case, but they can be much more complex than that.
+00:01:54.880 --> 00:02:00.390
+The new trick is to put all the
+cables of a certain type into the same
 
-00:07:15.260 --> 00:07:34.260
- Cabinets of fall equals 3 and cabinets of spring equals 75. They're being inserted. So when you print them, you see summer 12, fall 3, spring 75. But the thing that's key about this is you might put a million things in there, but printing cabinets of fall does not need to read all million things.
+00:02:00.390 --> 00:02:04.446
+bag. And then I would put a label
+on and that's the key essence of
 
-00:07:34.260 --> 00:07:49.260
- A list, you might have to read all million things to find something. But dictionaries and how they're built, using hash maps, how they're built, cabinet sub fall is, in a sense, guaranteed to you to be instant, virtually instantaneous.
+00:02:04.446 --> 00:02:07.560
+key-value pairs.
+The key in this is HDMI.
 
-00:07:49.260 --> 00:08:04.260
- So we, even though there's only three in this one, if there's a million, it would be just about as fast. And so we get that three. We can also use this index syntax with a string as index, pull off the old version, which is three, add two to it, becomes five, goes back in.
+00:02:07.560 --> 00:02:12.780
+The value is what's inside of it.
+So I should be able to go into my
 
-00:08:04.260 --> 00:08:15.260
- The cabinets of fall, and you print it, and you can see that the entire cabinet is unchanged, except the key fall is now five.
+00:02:12.780 --> 00:02:17.960
+junk drawer and say, "Hey, give me
+my HDMI cables." And I would get
 
-00:08:15.260 --> 00:08:28.260
- So you can kind of see this, right? The only real difference is how we index these things. If we look at them, they kind of accumulate values in order, but in dictionaries we're accumulating keys and values.
+00:02:17.960 --> 00:02:18.520
+them back.
 
-00:08:28.260 --> 00:08:43.260
- And then the way we look things up is by key in dictionaries and by position in values. And we can both look things up and we can change them in both dictionaries and lists.
+00:02:18.520 --> 00:02:23.010
+Now Python's collection is very
+efficient at getting it back. So I say
 
-00:08:43.260 --> 00:08:53.260
- Like anything, you've got to have a way to put a constant, because you want to say a set of key-value pairs, so it's really simple. The constant looks exactly like the printout.
+00:02:23.010 --> 00:02:26.990
+like, "Hey, get my firewire cables."
+And this would just come out
 
-00:08:53.260 --> 00:09:00.260
- So if you print a dictionary, it has a curly brace and then a key, colon, value, comma, key, colon, value, comma, key, colon, value.
+00:02:26.990 --> 00:02:30.360
+because this is my firewire bag,
+my bag of firewire cables.
 
-00:09:00.260 --> 00:09:11.260
- And so you can do that, and that's a literal, that's a dictionary constant, sign that into JJJ, and then you print that out and you get back basically the same thing.
+00:02:30.360 --> 00:02:35.150
+That's how long I've been doing
+video is I have a bag of firewire
 
-00:09:11.260 --> 00:09:16.260
- And if you just do curly brace, curly brace, you get an empty dictionary.
+00:02:35.150 --> 00:02:39.980
+cables that I don't use very often.
+Now the collection, whether it's a
 
-00:09:16.260 --> 00:09:45.260
- So up next, we're going to use dictionaries to go through a seemingly unlimited length list of names or eventually words, and we're going to use dictionaries to accumulate a histogram of the frequency of names in a list of names, and then look and find the most common name.
+00:02:39.980 --> 00:02:46.530
+bookshelf or a drawer full of bags
+of cables that are marked, has a key
 
-00:09:45.260 --> 00:09:50.260
- [ Music ]
+00:02:46.530 --> 00:02:48.720
+value, but it also
+then has an order.
+
+00:02:48.720 --> 00:02:52.990
+But the key thing is that in Python,
+unlike in the real world, the best
+
+00:02:52.990 --> 00:02:56.950
+way to look things up is by the tag
+or the key, not going all the way
+
+00:02:56.950 --> 00:02:58.120
+through them.
+
+00:02:58.120 --> 00:03:02.240
+So dictionaries are Python's most
+powerful data collection and they
+
+00:03:02.240 --> 00:03:05.720
+allow us to do fast database
+like operations in Python.
+
+00:03:05.720 --> 00:03:10.110
+There are similar concepts in many
+different programming languages that
+
+00:03:10.110 --> 00:03:14.360
+you may or may not have heard of,
+like associative arrays, like Perl or
+
+00:03:14.360 --> 00:03:19.990
+PHP, properties, property maps or
+hash maps or tree maps in Java or
+
+00:03:19.990 --> 00:03:21.320
+property bags.
+
+00:03:21.320 --> 00:03:27.440
+In C#, C++ also has a map concept.
+Now dictionaries have changed over
+
+00:03:27.440 --> 00:03:29.080
+time in Python.
+
+00:03:29.080 --> 00:03:34.240
+Prior to 2018, dictionaries did
+not keep entries in their order of
+
+00:03:34.240 --> 00:03:37.720
+insertion. You'd put them in and
+they kind of get all jumbled up and
+
+00:03:37.720 --> 00:03:41.170
+randomized, and that's because the
+underlying storage mechanism, what's
+
+00:03:41.170 --> 00:03:44.800
+called a hash table, purely hash
+table, which does not keep things in
+
+00:03:44.800 --> 00:03:45.200
+order.
+
+00:03:45.200 --> 00:03:50.950
+And since 2018, Python 3.7, the
+dictionaries keep entries in the order
+
+00:03:50.950 --> 00:03:52.840
+that they were inserted.
+
+00:03:52.840 --> 00:03:56.490
+Now they're not sorted, not sorted
+by key, not sorted by value, and one
+
+00:03:56.490 --> 00:04:00.080
+of the things we're going to do is
+do a lot of sorting by key and value.
+
+00:04:00.080 --> 00:04:06.280
+They're stored in insertion order.
+And so it's almost like dictionaries
+
+00:04:06.280 --> 00:04:11.580
+after Python 3.7 are kind of like
+lists, but with a very different way
+
+00:04:11.580 --> 00:04:13.600
+of storing and looking things up.
+
+00:04:13.600 --> 00:04:17.590
+So you store them, they kind of
+stay in order, but in lists you use
+
+00:04:17.590 --> 00:04:21.980
+numbers to get them out, and in
+Python you use whatever the keys are
+
+00:04:21.980 --> 00:04:23.360
+that you've done.
+
+00:04:23.360 --> 00:04:29.250
+Now Python lists and dictionaries
+are elegant, abstract, beautiful,
+
+00:04:29.250 --> 00:04:33.000
+easy to use objects, and that's
+part of the reason people like using
+
+00:04:33.000 --> 00:04:36.200
+Python is because things like lists
+and dictionaries just work so well.
+
+00:04:36.200 --> 00:04:41.000
+For now, let's just pretend they're
+magical. We're going to understand
+
+00:04:41.000 --> 00:04:45.020
+them and be thankful that Guido and
+the others who built Python for us
+
+00:04:45.020 --> 00:04:48.480
+just made them well designed
+and easy for us to use.
+
+00:04:48.480 --> 00:04:53.900
+But underneath the covers, the code
+to support them is actually pretty
+
+00:04:53.900 --> 00:04:59.409
+complex. The way that computer
+scientists built the implementation for
+
+00:04:59.409 --> 00:05:00.300
+dictionaries
+
+00:05:00.300 --> 00:05:05.370
+and lists are things like dynamic
+memory, arrays, linked lists, hash
+
+00:05:05.370 --> 00:05:06.920
+maps, and trees.
+
+00:05:06.920 --> 00:05:10.670
+And those are all computer science
+concepts that for now I might
+
+00:05:10.670 --> 00:05:15.390
+mention the word hash in passing,
+but in general that implementation
+
+00:05:15.390 --> 00:05:20.450
+detail is for a later course, and
+it's most commonly a course that we
+
+00:05:20.450 --> 00:05:21.240
+do in C.
+
+00:05:21.240 --> 00:05:26.080
+So we can go from super easy to use
+in Python to like, "Whoa, this is
+
+00:05:26.080 --> 00:05:30.410
+hard to build!" That's actually
+part of the skill. But for now, just
+
+00:05:30.410 --> 00:05:35.240
+ignore this. So let's take a
+quick review of how lists work.
+
+00:05:35.240 --> 00:05:38.370
+So we append values to the end of
+the list, it's the only thing we can
+
+00:05:38.370 --> 00:05:41.770
+do, and we look at them by position.
+We can change things, but if we
+
+00:05:41.770 --> 00:05:45.210
+want to insert something then they
+all got to be shuffled down a little
+
+00:05:45.210 --> 00:05:49.180
+bit. So we're going to call cards
+equals list, open print, closed print,
+
+00:05:49.180 --> 00:05:53.870
+which is the list constructor. We're
+going to append in order 12, 3,
+
+00:05:53.870 --> 00:05:54.760
+and 75.
+
+00:05:54.760 --> 00:05:57.960
+And then we're going to print them
+out and we get them out with square
+
+00:05:57.960 --> 00:06:02.760
+brackets, 12, 3, and 75.
+We can look them up by position.
+
+00:06:02.760 --> 00:06:08.020
+Cards sub 1, so they start at 0, so
+that's actually the second one, and
+
+00:06:08.020 --> 00:06:13.030
+that value there is 3, right? So
+in the second position in the list,
+
+00:06:13.030 --> 00:06:17.480
+which is the sub 1 position
+in the list, the value is 3.
+
+00:06:17.480 --> 00:06:21.750
+We can use this sort of index syntax
+of square brackets cards sub 1
+
+00:06:21.750 --> 00:06:26.280
+plus 2 on the right hand side of an
+assignment statement, so that will
+
+00:06:26.280 --> 00:06:30.480
+retrieve the value 3, add 2 to it,
+and then store it back in the cards
+
+00:06:30.480 --> 00:06:31.240
+sub 1.
+
+00:06:31.240 --> 00:06:36.130
+And so we can, if we're using the
+index expression, we can treat that
+
+00:06:36.130 --> 00:06:40.740
+kind of like a variable. And if we
+print cards afterwards, we see that
+
+00:06:40.740 --> 00:06:44.360
+the second value has
+moved from 3 to 5.
+
+00:06:44.360 --> 00:06:49.390
+Doing a similar kind of thing in
+dictionaries, we make a thing called
+
+00:06:49.390 --> 00:06:54.520
+cabinet, and we call the dictionary
+constructor, and we say cabinet
+
+00:06:54.520 --> 00:06:59.790
+subs summer equals 12. So just like
+in my drawer of cables, I had to
+
+00:06:59.790 --> 00:07:02.600
+pick a label before I threw it in.
+
+00:07:02.600 --> 00:07:06.610
+And so in this case, summer is the
+label and 12 is the value. Now they
+
+00:07:06.610 --> 00:07:10.500
+can be much larger than that. I'm
+using keys as strings and integers as
+
+00:07:10.500 --> 00:07:14.330
+values, because it's a very common
+use case, but they can be much more
+
+00:07:14.330 --> 00:07:15.800
+complex than that.
+
+00:07:15.800 --> 00:07:20.580
+Cabinets of fall equals 3 and
+cabinets of spring equals 75. They're
+
+00:07:20.580 --> 00:07:24.850
+being inserted. So when you print
+them, you see summer 12, fall 3,
+
+00:07:24.850 --> 00:07:28.920
+spring 75. But the thing that's
+key about this is you might put a
+
+00:07:28.920 --> 00:07:33.260
+million things in there, but printing
+cabinets of fall does not need to
+
+00:07:33.260 --> 00:07:34.760
+read all million things.
+
+00:07:34.760 --> 00:07:39.030
+A list, you might have to read all
+million things to find something.
+
+00:07:39.030 --> 00:07:43.250
+But dictionaries and how they're
+built using hash maps, how they're
+
+00:07:43.250 --> 00:07:47.780
+built, cabinet sub fall is, in a sense,
+guaranteed to you to be instant,
+
+00:07:47.780 --> 00:07:49.880
+virtually instantaneous.
+
+00:07:49.880 --> 00:07:52.790
+So we, even though there's only three
+in this one, if there's a million,
+
+00:07:52.790 --> 00:07:56.380
+it would be just about as fast. And
+so we get that three. We can also
+
+00:07:56.380 --> 00:08:01.390
+use this index syntax with a string
+as index, pull off the old version,
+
+00:08:01.390 --> 00:08:04.360
+which is 3, add 2 to it becomes 5,
+goes back in.
+
+00:08:04.360 --> 00:08:10.390
+The cabinets of fall, and you print
+it, and you can see that the entire
+
+00:08:10.390 --> 00:08:15.320
+cabinet is unchanged,
+except the key fall is now 5.
+
+00:08:15.320 --> 00:08:20.120
+So you can kind of see this, right?
+The only real difference is how we
+
+00:08:20.120 --> 00:08:24.700
+index these things. If we look at
+them, they kind of accumulate values
+
+00:08:24.700 --> 00:08:28.520
+in order, but in dictionaries
+we're accumulating keys and values.
+
+00:08:28.520 --> 00:08:33.320
+And then the way we look things up
+is by key in dictionaries and by
+
+00:08:33.320 --> 00:08:38.650
+position in values. And we can both
+look things up and we can change
+
+00:08:38.650 --> 00:08:42.280
+them in both dictionaries and lists.
+
+00:08:42.280 --> 00:08:46.420
+Like anything, you've got to have a
+way to put a constant, because you
+
+00:08:46.420 --> 00:08:50.190
+want to say a set of key value
+pairs, so it's really simple. The
+
+00:08:50.190 --> 00:08:54.730
+constant looks exactly like the
+printout. So if you print a dictionary,
+
+00:08:54.730 --> 00:08:58.450
+it has a curly brace and then a key
+colon value comma key colon value
+
+00:08:58.450 --> 00:09:00.040
+comma key colon value.
+
+00:09:00.040 --> 00:09:04.840
+And so you can do that, and that's
+a literal, that's a dictionary
+
+00:09:04.840 --> 00:09:09.110
+constant, sign that into JJJ, and
+then you print that out and you get
+
+00:09:09.110 --> 00:09:13.680
+back basically the same thing.
+And if you just do curly brace curly
+
+00:09:13.680 --> 00:09:16.600
+brace, you get an empty dictionary.
+
+00:09:16.600 --> 00:09:21.440
+So up next, we're going to use
+dictionaries to go through a seemingly
+
+00:09:21.440 --> 00:09:26.220
+unlimited length list of names or
+eventually words, and we're going to
+
+00:09:26.220 --> 00:09:31.010
+use dictionaries to accumulate a
+histogram of the frequency of names in
+
+00:09:31.010 --> 00:09:35.320
+a list of names and then look
+and find the most common name.
+
+00:09:46.600 --> 00:09:49.100
+(piano music)

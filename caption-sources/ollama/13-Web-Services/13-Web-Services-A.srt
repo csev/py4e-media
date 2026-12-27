@@ -1,0 +1,274 @@
+1
+00:00:00,000 --> 00:00:03,040
+- Hello and welcome to Chapter 13,
+Web Services.
+
+2
+00:00:03,040 --> 00:00:05,760
+So what we've been doing
+so far is we've been using
+
+3
+00:00:05,760 --> 00:00:08,360
+the request response cycle,
+we've learned about sockets,
+
+4
+00:00:08,360 --> 00:00:10,920
+we've learned about urllib,
+and we've actually learned
+
+5
+00:00:10,920 --> 00:00:14,840
+how to pull HTML and even
+flat text off the internet.
+
+6
+00:00:14,840 --> 00:00:17,460
+But what we're gonna talk
+about now is using that same
+
+7
+00:00:17,460 --> 00:00:20,440
+request response cycle
+to retrieve information
+
+8
+00:00:20,440 --> 00:00:24,520
+that is specifically designed
+for programmatic consumption.
+
+9
+00:00:24,520 --> 00:00:27,240
+So that, you know,
+we had to have this beautiful soup
+
+10
+00:00:27,240 --> 00:00:31,960
+which sort of did a hack job
+or solve the hard problem
+
+11
+00:00:31,960 --> 00:00:35,600
+of parsing HTML,
+but why not produce data in a format
+
+12
+00:00:35,600 --> 00:00:38,080
+that makes good sense to
+a program because programs
+
+13
+00:00:38,080 --> 00:00:39,380
+want to talk to each other.
+
+14
+00:00:39,380 --> 00:00:42,160
+If you recall, the whole
+idea of a socket is to have
+
+15
+00:00:42,160 --> 00:00:45,360
+one application process
+sending data to another
+
+16
+00:00:45,360 --> 00:00:47,280
+application process.
+
+17
+00:00:47,280 --> 00:00:50,960
+And so if we think about this
+for a moment and we realize
+
+18
+00:00:50,960 --> 00:00:53,840
+that we have all these programs,
+they could be written
+
+19
+00:00:53,840 --> 00:00:56,560
+in different programming languages
+and they're all connected.
+
+20
+00:00:56,560 --> 00:00:59,100
+And so they might want to
+send data back and forth
+
+21
+00:00:59,100 --> 00:01:03,120
+through the network,
+PHP programs, JavaScript programs,
+
+22
+00:01:03,120 --> 00:01:07,880
+Java programs, and so we
+have to decide on a protocol
+
+23
+00:01:07,880 --> 00:01:10,000
+that is independent of
+any programming language.
+
+24
+00:01:10,000 --> 00:01:12,680
+And then we call that the wire
+protocol because if you were
+
+25
+00:01:12,680 --> 00:01:15,800
+to sort of take some
+connection and watch the exact
+
+26
+00:01:15,800 --> 00:01:18,560
+characters that go back and forth,
+that's what you would see
+
+27
+00:01:18,560 --> 00:01:20,560
+if you were monitoring the wire.
+
+28
+00:01:20,560 --> 00:01:23,220
+So that's why we call
+that the wire protocol.
+
+29
+00:01:23,220 --> 00:01:28,140
+And so the idea is that we
+have to agree on a format
+
+30
+00:01:28,140 --> 00:01:30,360
+that is going to represent
+the data and we can't make it
+
+31
+00:01:30,360 --> 00:01:33,320
+a Python specific
+format or a Java format.
+
+32
+00:01:33,320 --> 00:01:37,260
+And when we take the data from
+the internal representation,
+
+33
+00:01:37,260 --> 00:01:39,800
+maybe a Python dictionary,
+to send it to the wire,
+
+34
+00:01:39,800 --> 00:01:42,340
+we call that act serialization
+and that is going from
+
+35
+00:01:42,340 --> 00:01:44,920
+sort of the internal
+representation to the serial
+
+36
+00:01:44,920 --> 00:01:47,280
+representation or the
+wire representation.
+
+37
+00:01:47,280 --> 00:01:50,640
+And then here is an example
+of a person with a name
+
+38
+00:01:50,640 --> 00:01:53,440
+and phone number, with using
+less than's and greater than's,
+
+39
+00:01:53,440 --> 00:01:55,200
+this is an XML example.
+
+40
+00:01:55,200 --> 00:01:57,360
+And then in the far end in a
+different programming language,
+
+41
+00:01:57,360 --> 00:02:00,660
+it receives this and then
+deserializes it and then turns it
+
+42
+00:02:00,660 --> 00:02:04,320
+into some useful structure
+inside that programming language.
+
+43
+00:02:04,320 --> 00:02:07,560
+And so this is an example
+of a wire protocol
+
+44
+00:02:07,560 --> 00:02:09,880
+that's using XML and
+that's one of the formats
+
+45
+00:02:09,880 --> 00:02:11,600
+we're going to talk about.
+
+46
+00:02:11,600 --> 00:02:14,600
+Another format that we're
+going to talk about is a format
+
+47
+00:02:14,600 --> 00:02:18,920
+called JSON, JavaScript Object
+Notation, and it is simpler
+
+48
+00:02:18,920 --> 00:02:24,100
+and easier, but it's not as
+precise and descriptive as XML is.
+
+49
+00:02:24,100 --> 00:02:26,280
+And so, while you'll find
+that most of the things
+
+50
+00:02:26,280 --> 00:02:28,480
+you run into,
+especially if you're talking to APIs
+
+51
+00:02:28,480 --> 00:02:31,400
+of one form or another,
+you'll find that JSON
+
+52
+00:02:31,400 --> 00:02:35,720
+is very common, XML still holds
+sway in places like documents.
+
+53
+00:02:35,720 --> 00:02:38,960
+So if you look at docx at
+the end of a Microsoft Word
+
+54
+00:02:38,960 --> 00:02:42,560
+document, docx means
+that it's an XML version
+
+55
+00:02:42,560 --> 00:02:46,240
+of the representation of a
+word processing document.
+
+56
+00:02:46,240 --> 00:02:48,560
+So the first thing
+we'll talk about is XML.

@@ -1,815 +1,956 @@
 1
-00:00:00,000 --> 00:00:02,240
- So now we're going to move from merely matching
+00:00:00,000 --> 00:00:02,880
+So now we're going to move from
+merely matching to matching and
 
 2
-00:00:02,240 --> 00:00:03,520
- to matching and extracting.
+00:00:02,880 --> 00:00:03,760
+extracting. So
 
 3
-00:00:03,520 --> 00:00:06,120
- So we're going to say, hey, I would like to not only have
+00:00:03,760 --> 00:00:06,580
+we're going to say hey, I would
+like to not only have you take this
 
 4
-00:00:06,120 --> 00:00:08,120
- you take this template, this little pattern,
+00:00:06,580 --> 00:00:07,120
+template
 
 5
-00:00:08,120 --> 00:00:10,320
- the string pattern, regular expression pattern,
+00:00:07,120 --> 00:00:10,430
+this little pattern, the string pattern,
+regular expression pattern, run
 
 6
-00:00:10,320 --> 00:00:11,840
- run it across the line.
+00:00:10,430 --> 00:00:10,760
+it across
 
 7
-00:00:11,840 --> 00:00:14,320
- I want you to give me all the ones that match,
+00:00:10,760 --> 00:00:14,760
+the line. I want you to give me all
+the ones that match and I want a
 
 8
-00:00:14,320 --> 00:00:15,640
- and I want a list of those.
+00:00:14,760 --> 00:00:15,200
+list of
 
 9
-00:00:15,640 --> 00:00:17,680
-And that's what we're going to use the findall.
+00:00:15,200 --> 00:00:18,740
+those, and that's what we're going
+to use the find all. So search gives
 
 10
-00:00:17,680 --> 00:00:19,720
- So search gives a true false.
+00:00:18,740 --> 00:00:18,790
+a
 
 11
-00:00:19,720 --> 00:00:22,760
-Findall gives a list of all the strings that match.
+00:00:18,790 --> 00:00:19,120
+true
 
 12
-00:00:22,760 --> 00:00:23,720
- So if there's four of them,
+00:00:19,120 --> 00:00:22,740
+false. Find all gives a list of
+all the strings that match. So if
 
 13
-00:00:23,720 --> 00:00:25,080
- you'll get four things in the list.
+00:00:22,740 --> 00:00:23,130
+there's
 
 14
-00:00:25,080 --> 00:00:27,640
- If there's nothing that matches, you'll get an empty list.
+00:00:23,130 --> 00:00:23,520
+four of
 
 15
-00:00:27,640 --> 00:00:30,800
- So let's take a look at what we got going here.
+00:00:23,520 --> 00:00:25,648
+them, you'll get four things in
+the list. If there's nothing that
 
 16
-00:00:30,800 --> 00:00:33,960
-So instead of calling search, we call findall.
+00:00:25,648 --> 00:00:25,910
+matches,
 
 17
-00:00:33,960 --> 00:00:36,320
- We still pass in the string that we're looking through,
+00:00:25,910 --> 00:00:26,240
+you'll
 
 18
-00:00:36,320 --> 00:00:39,500
- and then we have our little template pattern.
+00:00:26,240 --> 00:00:30,820
+get an empty list. So let's take a
+look at what we got going here. So
 
 19
-00:00:39,500 --> 00:00:43,120
- And this is a new bit of regular expression.
+00:00:30,820 --> 00:00:31,580
+instead of
 
 20
-00:00:43,120 --> 00:00:44,680
- Any little bracket operation,
+00:00:31,580 --> 00:00:35,560
+calling search, we call find all. We
+still pass in the string that we're
 
 21
-00:00:44,680 --> 00:00:47,920
- square bracket is one character.
+00:00:35,560 --> 00:00:35,840
+looking
 
 22
-00:00:47,920 --> 00:00:50,360
- That's just a character, but then in between here
+00:00:35,840 --> 00:00:40,790
+through and then we have our little
+template pattern. And this is a new
 
 23
-00:00:50,360 --> 00:00:53,520
- is a set of allowed characters.
+00:00:40,790 --> 00:00:46,248
+bit of regular expression. Any little
+bracket operation, square bracket,
 
 24
-00:00:53,520 --> 00:00:57,560
- So zero dash nine means eight single digit, zero, one, two,
+00:00:46,248 --> 00:00:46,400
+is
 
 25
-00:00:57,560 --> 00:01:00,240
- three, four, five, six, seven, eight, or nine.
+00:00:46,400 --> 00:00:47,840
+one character
 
 26
-00:01:00,240 --> 00:01:02,200
- But that's really one character.
+00:00:47,840 --> 00:00:51,490
+that's just a character. But then
+there in between here is a set of
 
 27
-00:01:02,200 --> 00:01:04,700
- And then we have, so that's one character.
+00:00:51,490 --> 00:00:52,160
+allowed
 
 28
-00:01:04,700 --> 00:01:07,240
- And then when the plus applies to that,
+00:00:52,160 --> 00:00:57,360
+characters. So zero dash nine means
+eight single digit zero, one, two,
 
 29
-00:01:07,240 --> 00:01:10,460
- which means if we look at this whole thing,
+00:00:57,360 --> 00:00:57,960
+three, four
 
 30
-00:01:10,460 --> 00:01:13,280
- this whole thing says one or more digits.
+00:00:57,960 --> 00:01:02,191
+five, six, seven, eight or nine.
+But that's really one character and
 
 31
-00:01:13,280 --> 00:01:15,960
- That's the code we write in a regular expression
+00:01:02,191 --> 00:01:02,440
+then
 
 32
-00:01:15,960 --> 00:01:17,380
- that says one or more digits.
+00:01:02,440 --> 00:01:03,520
+we have so
 
 33
-00:01:17,380 --> 00:01:18,320
- And we're just going to use that
+00:01:03,520 --> 00:01:07,920
+that's one character and then when
+the plus applies to that, which means
 
 34
-00:01:18,320 --> 00:01:20,200
- in our regular expression by itself.
+00:01:07,920 --> 00:01:08,360
+if we
 
 35
-00:01:20,200 --> 00:01:23,080
- So we're going to look for any string
+00:01:08,360 --> 00:01:12,985
+look at this whole thing, this
+whole thing says one or more digits.
 
 36
-00:01:23,080 --> 00:01:25,600
- that's one or more digits and pull it out
+00:01:12,985 --> 00:01:13,400
+That's
 
 37
-00:01:25,600 --> 00:01:26,440
- and give it back to me.
+00:01:13,400 --> 00:01:13,680
+the
 
 38
-00:01:26,440 --> 00:01:27,520
- So it's going to look.
+00:01:13,680 --> 00:01:17,270
+code we write in a regular expression
+that says one or more digits and
 
 39
-00:01:27,520 --> 00:01:29,560
- So that's my little template, stamp, stamp, stamp, stamp.
+00:01:17,270 --> 00:01:17,600
+we're
 
 40
-00:01:29,560 --> 00:01:30,800
- Oop, got it.
+00:01:17,600 --> 00:01:20,380
+just going to use that in our regular
+expression by itself. So we're
 
 41
-00:01:30,800 --> 00:01:32,600
- Stamp, stamp, stamp, stamp, stamp, stamp, stamp, stamp,
+00:01:20,380 --> 00:01:20,840
+going to
 
 42
-00:01:32,600 --> 00:01:34,080
- stamp, stamp, oop, got it.
+00:01:20,840 --> 00:01:25,470
+look for any string that's one or
+more digits and pull it out and give
 
 43
-00:01:34,080 --> 00:01:35,920
- Stamp, stamp, stamp, stamp, got it.
+00:01:25,470 --> 00:01:26,080
+it back
 
 44
-00:01:35,920 --> 00:01:38,680
-So what we get back after we ask findall
+00:01:26,080 --> 00:01:28,452
+to me. So we look. It's going to
+look. So that's my little template
 
 45
-00:01:38,680 --> 00:01:41,620
- to find all of the one or more digit strings
+00:01:28,452 --> 00:01:28,630
+stamp
 
 46
-00:01:41,620 --> 00:01:44,480
- is two, nine, and 42.
+00:01:28,630 --> 00:01:28,960
+stamp
 
 47
-00:01:44,480 --> 00:01:46,120
- So it actually parsed it, it split it,
+00:01:28,960 --> 00:01:32,560
+stamp stamp oh got it. Stamp stamp
+stamp stamp stamp stamp stamp stamp
 
 48
-00:01:46,120 --> 00:01:48,840
- it found all these things and said I found them all for you
+00:01:32,560 --> 00:01:32,960
+stamp
 
 49
-00:01:48,840 --> 00:01:51,740
- and here they are, two, 19, and 42.
+00:01:32,960 --> 00:01:37,830
+got it. Stamp stamp stamp stamp stamp
+got it. So what we get back after
 
 50
-00:01:51,740 --> 00:01:54,440
- So it's a list of three strings
+00:01:37,830 --> 00:01:38,440
+we ask find
 
 51
-00:01:54,440 --> 00:01:55,360
- because that's how many it found.
+00:01:38,440 --> 00:01:43,900
+all to find all of the one or more
+digit strings is two, nine and forty
 
 52
-00:01:55,360 --> 00:01:56,680
- Now it might have found none
+00:01:43,900 --> 00:01:44,680
+two. So it
 
 53
-00:01:56,680 --> 00:01:59,320
- and we would have got an empty list at that point.
+00:01:44,680 --> 00:01:47,390
+actually parsed it, it split it,
+it found all these things and said I
 
 54
-00:01:59,320 --> 00:02:00,660
- But it found some.
+00:01:47,390 --> 00:01:47,880
+found them
 
 55
-00:02:00,660 --> 00:02:05,260
- Okay, so just as an example, we did this thing,
+00:01:47,880 --> 00:01:52,148
+all for you and here they are two,
+nineteen and forty two. So it's a
 
 56
-00:02:05,260 --> 00:02:08,440
- we get two, 19, and 42, but if I said this,
+00:01:52,148 --> 00:01:52,400
+list
 
 57
-00:02:08,440 --> 00:02:13,440
- that basically is an uppercase vowel, A, E, I, O, or U.
+00:01:52,400 --> 00:01:52,920
+of
 
 58
-00:02:13,440 --> 00:02:18,120
- So that's one letter and that's one or more.
+00:01:52,920 --> 00:01:55,970
+three strings because that's how many
+you found. Now I might have found
 
 59
-00:02:18,120 --> 00:02:21,680
- So it's saying something like A, A would match,
+00:01:55,970 --> 00:02:02,177
+none and we've got an empty list at
+that point, but it found some. Okay,
 
 60
-00:02:21,680 --> 00:02:25,720
- E, I would match, O, O would match.
+00:02:02,177 --> 00:02:02,350
+so
 
 61
-00:02:25,720 --> 00:02:27,640
- But if you look now, it's saying, okay,
+00:02:02,350 --> 00:02:03,160
+just as
 
 62
-00:02:27,640 --> 00:02:30,040
- I'm looking for one or more, minimum one,
+00:02:03,160 --> 00:02:06,612
+an example, you know we did this
+thing. We get two, nineteen and forty
 
 63
-00:02:30,040 --> 00:02:34,000
- or more uppercase, A, E, I, O, U is a set of characters,
+00:02:06,612 --> 00:02:06,810
+two.
 
 64
-00:02:34,000 --> 00:02:36,360
- one or more uppercase letters.
+00:02:06,810 --> 00:02:07,160
+But if I
 
 65
-00:02:36,360 --> 00:02:38,120
- And so it's like, look, do you find,
+00:02:07,160 --> 00:02:13,621
+said this, that basically is an
+uppercase vowel a, e, i, o or u. So
 
 66
-00:02:38,120 --> 00:02:40,440
- oh, there's an uppercase, but it's an M, no, no, no, no,
+00:02:13,621 --> 00:02:14,200
+that's
 
 67
-00:02:40,440 --> 00:02:43,000
- uppercase, no uppercase, no uppercase, no uppercase,
+00:02:14,200 --> 00:02:14,680
+one letter
 
 68
-00:02:43,000 --> 00:02:46,120
- found nothing, did not find anything,
+00:02:14,680 --> 00:02:20,263
+and that's one or more. So it's
+saying you know something like a, a
 
 69
-00:02:46,120 --> 00:02:48,800
- and so it gives us back an empty list.
+00:02:20,263 --> 00:02:20,680
+would
 
 70
-00:02:48,800 --> 00:02:51,600
- And so it's like, find all the things that match this
+00:02:20,680 --> 00:02:20,900
+match
 
 71
-00:02:51,600 --> 00:02:53,280
- and the answer is, none matched,
+00:02:20,900 --> 00:02:26,706
+e, I would match, o, o would match.
+But if you look now it's saying
 
 72
-00:02:53,280 --> 00:02:55,040
- here's your list of nothing.
+00:02:26,706 --> 00:02:27,140
+okay,
 
 73
-00:02:55,040 --> 00:02:57,040
- Okay, and so you have to check,
+00:02:27,140 --> 00:02:27,720
+that's I'm
 
 74
-00:02:57,040 --> 00:02:58,880
- that's how you have to check even if you got something,
+00:02:27,720 --> 00:02:32,760
+looking for one or more minimum one
+or more uppercase a, e, i, o, u is a
 
 75
-00:02:58,880 --> 00:03:00,720
- because it's not going to return you false,
+00:02:32,760 --> 00:02:33,560
+set of
 
 76
-00:03:00,720 --> 00:03:03,180
- it returns you a list with no items in it.
+00:02:33,560 --> 00:02:37,880
+characters. One or more uppercase
+letters and so it's like look do you
 
 77
-00:03:03,180 --> 00:03:07,440
- Now, the way it works, like I said,
+00:02:37,880 --> 00:02:38,240
+find hope
 
 78
-00:03:07,440 --> 00:03:09,120
- it sort of is taking this template
+00:02:38,240 --> 00:02:40,973
+there's an uppercase but it's an M.
+No, no, no, no, uppercase, no
 
 79
-00:03:09,120 --> 00:03:11,680
- and stamping it across the line,
+00:02:40,973 --> 00:02:41,520
+uppercase, no
 
 80
-00:03:11,680 --> 00:03:13,040
- stamping across the characters.
+00:02:41,520 --> 00:02:47,080
+uppercase, no uppercase. Found nothing.
+Did not find anything and so it
 
 81
-00:03:13,040 --> 00:03:17,640
- Now, there's a behavior that might not be intuitive you
+00:02:47,080 --> 00:02:47,400
+gives us
 
 82
-00:03:17,640 --> 00:03:19,800
- at the very beginning, but the notion
+00:02:47,400 --> 00:02:51,260
+back an empty list. And so it's like
+find all the things that match this
 
 83
-00:03:19,800 --> 00:03:21,800
- of what we call greedy matching.
+00:02:51,260 --> 00:02:51,800
+and the
 
 84
-00:03:21,800 --> 00:03:26,320
- And that is, when it can match more than one possible string,
+00:02:51,800 --> 00:02:56,030
+answer is none matched. Here's your
+list of nothing. Okay, and so that's
 
 85
-00:03:26,320 --> 00:03:29,040
- overlapping string, it chooses the largest
+00:02:56,030 --> 00:02:56,360
+and so you
 
 86
-00:03:29,040 --> 00:03:30,240
- of the overlapping strings.
+00:02:56,360 --> 00:02:58,800
+have to check. That's how you have
+to check even if you got something
 
 87
-00:03:30,240 --> 00:03:33,000
- And so the easiest way to show this with an example,
+00:02:58,800 --> 00:02:59,000
+because
 
 88
-00:03:33,000 --> 00:03:35,520
- and we're saying, I want something that starts with an F
+00:02:59,000 --> 00:03:02,920
+it's not going to return you false.
+It returns you a list with no items
 
 89
-00:03:35,520 --> 00:03:39,040
- with one or more characters and ends with a colon.
+00:03:02,920 --> 00:03:03,240
+in it.
 
 90
-00:03:39,040 --> 00:03:42,520
- So that's my little stamp, that's my template.
+00:03:03,240 --> 00:03:09,120
+Now the way it works like I said it
+sort of is taking this template and
 
 91
-00:03:42,520 --> 00:03:45,320
- So, starts with an F, good, that's good.
+00:03:09,120 --> 00:03:09,920
+stamping
 
 92
-00:03:45,320 --> 00:03:46,880
- One or more characters, dah, dah, dah, dah, dah,
+00:03:09,920 --> 00:03:13,990
+it across the line, scampering across
+the characters. Now there might
 
 93
-00:03:46,880 --> 00:03:51,640
- have a colon, so that could be from colon, that would match.
+00:03:13,990 --> 00:03:14,320
+be a
 
 94
-00:03:51,640 --> 00:03:53,040
- But look, I've got another colon here,
+00:03:14,320 --> 00:03:17,740
+behavior that might not be intuitive.
+You at the intuitive. You at the
 
 95
-00:03:53,040 --> 00:03:54,440
- and this is just continuing on
+00:03:17,740 --> 00:03:18,060
+very
 
 96
-00:03:54,440 --> 00:03:56,600
- with one or more characters, and this.
+00:03:18,060 --> 00:03:22,560
+beginning, but the notion of what
+we call greedy matching and that is
 
 97
-00:03:56,600 --> 00:03:58,920
- So the question is, do we get this,
+00:03:22,560 --> 00:03:23,360
+when it can
 
 98
-00:03:58,920 --> 00:04:01,000
- or do we get this part, right?
+00:03:23,360 --> 00:03:28,200
+match more than one possible string,
+overlapping string, it chooses the
 
 99
-00:04:01,000 --> 00:04:03,360
- And the answer is, with greedy matching,
+00:03:28,200 --> 00:03:31,320
+largest overlap of the overlapping
+strings and so the easiest way to
 
 100
-00:04:03,360 --> 00:04:05,680
- is we get the larger of the two.
+00:03:31,320 --> 00:03:31,480
+show
 
 101
-00:04:05,680 --> 00:04:09,780
- Okay, and so what you get back is somewhat counterintuitive.
+00:03:31,480 --> 00:03:35,050
+this with an example and we're saying
+I want something that starts with
 
 102
-00:04:09,780 --> 00:04:13,160
- You get the whole thing as the match, from colon using the.
+00:03:35,050 --> 00:03:40,200
+an F with one or more characters and
+ends with a colon. So that's there
 
 103
-00:04:13,160 --> 00:04:16,320
- We could've got from colon, but the reason it picks this
+00:03:40,200 --> 00:03:40,440
+that's
 
 104
-00:04:16,320 --> 00:04:19,240
- is this one's longer, so any time it has a choice,
+00:03:40,440 --> 00:03:44,546
+my little stamp. That's my template.
+So starts with an F. Good, that's
 
 105
-00:04:19,240 --> 00:04:21,320
- it picks the longer one, and that's what greedy is,
+00:03:44,546 --> 00:03:44,840
+good.
 
 106
-00:04:21,320 --> 00:04:24,440
- meaning it probably better described as larger,
+00:03:44,840 --> 00:03:45,640
+One or
 
 107
-00:04:24,440 --> 00:04:28,120
- or tending toward the longest string,
+00:03:45,640 --> 00:03:49,240
+more characters, da da da da have a
+colon. That's so that could be from
 
 108
-00:04:28,120 --> 00:04:29,880
- or something like that.
+00:03:49,240 --> 00:03:50,600
+colon that
 
 109
-00:04:29,880 --> 00:04:31,920
- So you can, of course, suppress this behavior,
+00:03:50,600 --> 00:03:53,680
+would match. But look I've got
+another colon here and this is just
 
 110
-00:04:31,920 --> 00:04:34,480
- like everything, in programming regular expressions,
+00:03:53,680 --> 00:03:54,240
+continuing
 
 111
-00:04:34,480 --> 00:04:37,200
- you simply add another character.
+00:03:54,240 --> 00:03:58,280
+on with one or more characters and
+this. So the question is do we get
 
 112
-00:04:37,200 --> 00:04:40,220
- And so now, it's going to say,
+00:03:58,280 --> 00:03:59,240
+this or do
 
 113
-00:04:40,220 --> 00:04:43,640
- I would like to start with letter F, any character,
+00:03:59,240 --> 00:04:03,710
+we get this part right? And the answer
+is with greedy matching is we get
 
 114
-00:04:43,640 --> 00:04:45,840
- one or more times, and then this question mark,
+00:04:03,710 --> 00:04:08,080
+the larger of the two. Okay,
+and so what you get back is somewhat
 
 115
-00:04:45,840 --> 00:04:50,000
- this is still, you know, one little thing, non-greedy.
+00:04:08,080 --> 00:04:12,510
+counterintuitive. You get the whole
+thing is the match from colon using
 
 116
-00:04:50,000 --> 00:04:54,800
- And so that just says, do it not greedy,
+00:04:12,510 --> 00:04:13,320
+the we
 
 117
-00:04:54,800 --> 00:04:58,400
- which just means that it prefers the shorter of the strings.
+00:04:13,320 --> 00:04:16,910
+could have got from colon, but the
+reason it picks this is this one's
 
 118
-00:04:58,400 --> 00:05:02,120
- And so now, it could still match this string or this string,
+00:04:16,910 --> 00:04:17,600
+longer. So
 
 119
-00:05:02,120 --> 00:05:04,360
- but because it's been told to not be greedy,
+00:04:17,600 --> 00:04:21,170
+anytime it has a choice, it picks the
+longer one. And that's what greedy
 
 120
-00:05:04,360 --> 00:05:05,800
- it chooses this string instead,
+00:04:21,170 --> 00:04:25,960
+is meaning it probably better described
+as larger or tending toward the
 
 121
-00:05:05,800 --> 00:05:07,020
- and that's the string that we get.
+00:04:25,960 --> 00:04:30,908
+longest string or something like
+that. So you can of course suppress
 
 122
-00:05:07,020 --> 00:05:08,520
- And so that's the not greedy,
+00:04:30,908 --> 00:04:31,200
+this
 
 123
-00:05:08,520 --> 00:05:11,040
- and you just add the question mark after the asterisk.
+00:04:31,200 --> 00:04:32,080
+behavior like
 
 124
-00:05:11,040 --> 00:05:13,420
- So it's usually an asterisk question mark,
+00:04:32,080 --> 00:04:36,320
+everything in programming regular
+expressions, you simply add another
 
 125
-00:05:13,420 --> 00:05:15,560
- or a plus question mark.
+00:04:36,320 --> 00:04:41,300
+character. And so now it's going
+to say I would like to start with
 
 126
-00:05:15,560 --> 00:05:18,480
- That's a two thing, that's zero more characters non-greedy,
+00:04:41,300 --> 00:04:42,880
+letter F as any
 
 127
-00:05:18,480 --> 00:05:21,160
- and that's one or more characters non-greedy.
+00:04:42,880 --> 00:04:46,470
+character one or more times and then
+this question mark. This is still
 
 128
-00:05:21,160 --> 00:05:23,840
- Actually, most of the time,
+00:04:46,470 --> 00:04:47,080
+one you
 
 129
-00:05:23,840 --> 00:05:26,000
- it seems to me that the non-greedy
+00:04:47,080 --> 00:04:53,440
+know one little thing. Non-greedy.
+Okay, and so that's just says do that
 
 130
-00:05:26,000 --> 00:05:27,280
- would be the more reasonable default,
+00:04:53,440 --> 00:04:53,800
+do it
 
 131
-00:05:27,280 --> 00:05:28,520
- but that's not how it is.
+00:04:53,800 --> 00:04:58,330
+not greedy, which just means that it
+prefers the shorter of the strings.
 
 132
-00:05:28,520 --> 00:05:31,440
- Greedy is the default, and non-greedy is optional.
+00:04:58,330 --> 00:04:58,520
+And
 
 133
-00:05:31,440 --> 00:05:35,600
- Now, we can play some more with this stuff, okay?
+00:04:58,520 --> 00:05:02,590
+so now it could still match this
+string or this string, but because it's
 
 134
-00:05:35,600 --> 00:05:39,320
- And so let's take a look at this little example,
+00:05:02,590 --> 00:05:06,128
+been told to not be greedy, it chooses
+this string instead. And that's
 
 135
-00:05:39,320 --> 00:05:43,960
- where we have a non-blank characters, backslash capital S,
+00:05:06,128 --> 00:05:06,280
+the
 
 136
-00:05:43,960 --> 00:05:46,520
- one or more of those non-blank characters,
+00:05:06,280 --> 00:05:06,640
+string that
 
 137
-00:05:46,520 --> 00:05:47,840
- followed by an at sign,
+00:05:06,640 --> 00:05:10,010
+we get. And so that's the not greedy,
+and you just had the question mark
 
 138
-00:05:47,840 --> 00:05:50,160
- and then again, one or more non-blank characters.
+00:05:10,010 --> 00:05:10,540
+after the
 
 139
-00:05:50,160 --> 00:05:52,240
- So this is looking for strings that have an at sign
+00:05:10,540 --> 00:05:14,580
+asterisk. So it's usually an asterisk
+question mark or a plus question
 
 140
-00:05:52,240 --> 00:05:54,480
- with non-blank characters on both sides.
+00:05:14,580 --> 00:05:14,960
+mark
 
 141
-00:05:54,480 --> 00:05:57,660
- This is an example of where it sort of comes to this at,
+00:05:14,960 --> 00:05:18,280
+though. That's a two thing that's
+zero more characters non-greedy and
 
 142
-00:05:57,660 --> 00:06:00,140
- and it goes this way, and it does it in a greedy manner.
+00:05:18,280 --> 00:05:18,760
+that's
 
 143
-00:06:00,140 --> 00:06:02,040
- If you told it to not be greedy,
+00:05:18,760 --> 00:05:23,804
+one or more characters non-greedy.
+Actually most of the time I think it
 
 144
-00:06:02,040 --> 00:06:04,600
- it would give you this, these three characters.
+00:05:23,804 --> 00:05:24,160
+seems
 
 145
-00:06:04,600 --> 00:06:06,000
- But we're telling it to go greedy,
+00:05:24,160 --> 00:05:27,203
+to me that the non-greedy would be
+the more reasonable default, but
 
 146
-00:06:06,000 --> 00:06:07,440
- so it goes all the way to here,
+00:05:27,203 --> 00:05:27,720
+that's not
 
 147
-00:06:07,440 --> 00:06:11,000
- and stops at this blank, and then stops at this blank.
+00:05:27,720 --> 00:05:32,387
+how it is. A greedy is the default
+and non-greedy is optional. Now we
 
 148
-00:06:11,000 --> 00:06:12,400
- And so that's a nice little thing.
+00:05:32,387 --> 00:05:32,590
+can
 
 149
-00:06:12,400 --> 00:06:17,080
- Find the at signs, go to the first blank, blank,
+00:05:32,590 --> 00:05:33,400
+play
 
 150
-00:06:17,080 --> 00:06:18,120
- and pull that stuff out.
+00:05:33,400 --> 00:05:38,400
+some more with this stuff. Okay, and
+so let's take a look at this little
 
 151
-00:06:18,120 --> 00:06:20,220
- And so that, with one little match,
+00:05:38,400 --> 00:05:38,880
+example
 
 152
-00:06:20,220 --> 00:06:21,320
- you've pulled this thing out.
+00:05:38,880 --> 00:05:44,920
+where we have a non-blank characters
+backslash capital S one or more of
 
 153
-00:06:21,320 --> 00:06:24,480
- Now, of course, we've done that before with other techniques.
+00:05:44,920 --> 00:05:45,120
+those
 
 154
-00:06:24,480 --> 00:06:29,280
- So that's just another way to pull stuff out.
+00:05:45,120 --> 00:05:48,960
+non-blank characters followed by an
+at sign and then again one or more
 
 155
-00:06:29,280 --> 00:06:32,640
- Now, if we,
+00:05:48,960 --> 00:05:51,830
+non-blank characters. So this is
+looking for strings that have an at
 
 156
-00:06:32,640 --> 00:06:34,840
- we get this whole thing,
+00:05:51,830 --> 00:05:52,320
+sign with
 
 157
-00:06:34,840 --> 00:06:37,400
- but what if that's not exactly what we wanted?
+00:05:52,320 --> 00:05:55,930
+non-blank characters on both sides.
+This is an example of where it sort
 
 158
-00:06:37,400 --> 00:06:38,640
- We can tell,
+00:05:55,930 --> 00:05:56,720
+of comes
 
 159
-00:06:40,040 --> 00:06:43,880
- we can give it a matching string
+00:05:56,720 --> 00:06:00,050
+to this at and it goes this way and
+it does it in a greedy manner. If
 
 160
-00:06:43,880 --> 00:06:45,680
- that's different than the extracting string
+00:06:00,050 --> 00:06:00,480
+you told
 
 161
-00:06:45,680 --> 00:06:46,840
- by adding parentheses.
+00:06:00,480 --> 00:06:04,520
+it to not be greedy it would give
+you this these three characters, but
 
 162
-00:06:46,840 --> 00:06:48,680
- And so here's another example
+00:06:04,520 --> 00:06:04,880
+we're
 
 163
-00:06:48,680 --> 00:06:50,240
- where we basically say,
+00:06:04,880 --> 00:06:07,950
+telling it to go greedy, so it goes
+all the way to here and stops at
 
 164
-00:06:50,240 --> 00:06:54,080
- this is our string, we want to match,
+00:06:07,950 --> 00:06:08,560
+this blank
 
 165
-00:06:54,080 --> 00:06:57,620
- from at the beginning, followed by a space,
+00:06:08,560 --> 00:06:12,680
+and then stops at this blank and so
+that's a nice little thing. Find the
 
 166
-00:06:57,620 --> 00:07:00,840
- followed by, ignore the parentheses for the minute,
+00:06:12,680 --> 00:06:18,320
+at signs go to the first blank blank
+and pull that stuff out. And so
 
 167
-00:07:00,840 --> 00:07:02,120
- one or more non-blank characters,
+00:06:18,320 --> 00:06:18,800
+that with
 
 168
-00:07:02,120 --> 00:07:03,320
- followed by an at sign,
+00:06:18,800 --> 00:06:22,110
+one little match you pulled this
+thing out. Now of course we've done
 
 169
-00:07:03,320 --> 00:07:05,240
- followed by one or more non-blank characters.
+00:06:22,110 --> 00:06:22,520
+that before
 
 170
-00:07:05,240 --> 00:07:07,720
- So this is also going to, if there's no from,
+00:06:22,520 --> 00:06:29,090
+other with other techniques. So
+that's just another way to pull stuff
 
 171
-00:07:07,720 --> 00:07:09,700
- it's not going to be looking for that, right?
+00:06:29,090 --> 00:06:30,480
+out now
 
 172
-00:07:09,700 --> 00:07:12,480
- So it demands the from is here, so it matches that.
+00:06:30,480 --> 00:06:36,530
+if we we get this whole thing but
+what if that's not exactly what we
 
 173
-00:07:12,480 --> 00:07:14,520
- And the space is demanded as well.
+00:06:36,530 --> 00:06:37,480
+wanted? We
 
 174
-00:07:14,520 --> 00:07:17,280
- And then it says, oh, non-blank characters, great.
+00:06:37,480 --> 00:06:44,600
+can tell. We can we can give it a
+matching string that's different than
 
 175
-00:07:17,280 --> 00:07:18,720
- I got an at sign, great.
+00:06:44,600 --> 00:06:47,520
+the extracting string by adding
+parentheses. And so here's another
 
 176
-00:07:18,720 --> 00:07:20,640
- Non-blank characters, oops, stop there.
+00:06:47,520 --> 00:06:54,000
+example where we basically say this
+is our string we want to match from
 
 177
-00:07:20,640 --> 00:07:23,220
- And so this is what's going to match.
+00:06:54,000 --> 00:06:54,640
+at the
 
 178
-00:07:23,220 --> 00:07:25,560
- Now, the key is that we don't actually want that back
+00:06:54,640 --> 00:06:59,640
+beginning followed by a space
+followed by ignore the parentheses for
 
 179
-00:07:25,560 --> 00:07:26,760
- in our extraction.
+00:06:59,640 --> 00:07:00,040
+the minute
 
 180
-00:07:26,760 --> 00:07:28,880
- What we really want back in our extraction
+00:07:00,040 --> 00:07:03,600
+one or more non-blank characters
+followed by an at sign. Fun or followed
 
 181
-00:07:28,880 --> 00:07:30,640
- is this part right here.
+00:07:03,600 --> 00:07:07,170
+by one or more non-blank characters.
+So this is also going to if there's
 
 182
-00:07:30,640 --> 00:07:33,160
- So what we do is we put parentheses in.
+00:07:07,170 --> 00:07:07,600
+no from
 
 183
-00:07:33,160 --> 00:07:35,760
- Parentheses don't, our code,
+00:07:07,600 --> 00:07:10,839
+it's not going to be looking for
+that, right? So it's it demands the
 
 184
-00:07:35,760 --> 00:07:38,400
- they're code in the regular expression world.
+00:07:10,839 --> 00:07:11,030
+from
 
 185
-00:07:38,400 --> 00:07:40,280
- Parentheses say start your extraction
+00:07:11,030 --> 00:07:14,909
+is here, so it matches that and the
+space is demanded as well and then
 
 186
-00:07:40,280 --> 00:07:41,600
- and end your extraction.
+00:07:14,909 --> 00:07:15,020
+it
 
 187
-00:07:41,600 --> 00:07:44,440
- And so when you do this with a parentheses,
+00:07:15,020 --> 00:07:15,440
+says oh
 
 188
-00:07:44,440 --> 00:07:47,500
- when you do it without a parentheses,
+00:07:15,440 --> 00:07:19,480
+non-blank characters great I got an
+at sign great non-blank characters
 
 189
-00:07:47,500 --> 00:07:50,000
- you get the whole from, right?
+00:07:19,480 --> 00:07:19,720
+oops
 
 190
-00:07:50,000 --> 00:07:51,300
- Without a parentheses.
+00:07:19,720 --> 00:07:23,870
+stop there and so this is what's
+going to match. Now the key is that we
 
 191
-00:07:51,300 --> 00:07:55,560
- Oh wait, no, okay, that doesn't have the from in it.
+00:07:23,870 --> 00:07:24,080
+don't
 
 192
-00:07:55,560 --> 00:08:00,040
- So, but if you do that with the parentheses,
+00:07:24,080 --> 00:07:28,120
+actually want that back in our
+extraction. What we really want back in
 
 193
-00:08:00,040 --> 00:08:03,380
- you match the from, but you only get the,
+00:07:28,120 --> 00:07:31,770
+our extraction is this part right
+here. So what we do is we put
 
 194
-00:08:03,380 --> 00:08:05,520
- this bit to come out as well.
+00:07:31,770 --> 00:07:32,920
+parentheses in
 
 195
-00:08:05,520 --> 00:08:08,300
- So you can add this to make the matching part
+00:07:32,920 --> 00:07:37,790
+parentheses don't our code their
+their code in the regular expression
 
 196
-00:08:08,300 --> 00:08:11,840
- more precise, but without changing what you get returned
+00:07:37,790 --> 00:07:38,040
+world
 
 197
-00:08:11,840 --> 00:08:14,040
- and you specify what you want to get returned
+00:07:38,040 --> 00:07:41,720
+parentheses say start your extraction
+and end your extraction. And so
 
 198
-00:08:14,040 --> 00:08:15,580
- with the parentheses.
+00:07:41,720 --> 00:07:42,480
+when you
 
 199
-00:08:15,580 --> 00:08:20,200
- So next I want to show you just a couple of different ways
+00:07:42,480 --> 00:07:46,400
+do this with a parentheses when you
+when you do it you know without a
 
 200
-00:08:20,200 --> 00:08:21,880
- to use these newfound skills.
+00:07:46,400 --> 00:07:52,280
+parentheses you get you get the whole
+from right. Without a parentheses
 
 201
-00:08:21,880 --> 00:08:26,040
- (upbeat rock music)
+00:07:52,280 --> 00:07:53,280
+oh wait
 
 202
-00:08:38,300 --> 00:08:41,300
- (upbeat rock music)
+00:07:53,280 --> 00:07:57,740
+no okay that that doesn't have the
+from in it. So but if you do that
 
 203
-00:08:41,300 --> 00:08:44,300
- (upbeat rock music)
+00:07:57,740 --> 00:07:58,360
+with the
 
 204
-00:08:44,300 --> 00:08:46,740
- (upbeat rock music)
+00:07:58,360 --> 00:08:03,810
+parentheses that you match the from
+but you only get the this bit to
+
+205
+00:08:03,810 --> 00:08:04,920
+come out as
+
+206
+00:08:04,920 --> 00:08:09,410
+well. So you can add this to make
+the matching part more precise but
+
+207
+00:08:09,410 --> 00:08:10,040
+without
+
+208
+00:08:10,040 --> 00:08:13,090
+changing what you get returned and
+you specify what you want to get
+
+209
+00:08:13,090 --> 00:08:13,600
+returned
+
+210
+00:08:13,600 --> 00:08:18,470
+with the parentheses. So next I
+want to show you just a couple of
+
+211
+00:08:18,470 --> 00:08:19,520
+different ways
+
+212
+00:08:19,520 --> 00:08:23,480
+to use these newfound skills.
+
+213
+00:08:40,040 --> 00:08:42,100
+You

@@ -1,0 +1,156 @@
+Hello, and welcome to another walkthrough in Python for Everybody. In
+this one, we're
+going to be working on Chapter 5, and we're going to go and see
+Exercise 5.1. Now, just
+to kind of give you a sense here, I am going to work Exercise 5.1, but
+you're assigned
+to Exercise 5.2. So, let's take a look at Chapter 5 and look at the
+instructions. So,
+in Exercise 1, I'm going to have you write a program that repeatedly
+reads integers until
+the user enters "done." Once done is entered, print out the total,
+count, and average of
+the integers. And if the user enters anything other than an integer,
+detect their mistake
+using "try" and "accept" and print the error message and skip to the
+next integers. Okay?
+And so, here we have some sample code. So, I'm going to go over into
+the Python shell.
+And you'll notice that everywhere I've got sort of an exercise, I give
+you a link to
+the Python shell. So, here's our Python shell. And let's create a new
+file, ex_0501.py.
+So, now we have a file. And what I'm going to do is I'm going to
+actually also create
+a text file called instructions.txt. So, here we have instructions.txt.
+And I am going to
+copy, I think, we'll see how well this copy does, this into
+instructions.txt. Okay. So,
+there we go. Let me put it like an enter here so we can see this. So, I
+can go back and
+forth really quick to see the instructions. Okay. So, here are the
+instructions. And so,
+let's take a look at... Where do we start here? How about if we write a
+simple while
+loop, while true, this is an infinite loop, num equals int input, enter
+a number, colon
+space. And then let's print num. Okay. So, we put it... This is an
+infinite loop. Let's
+run it. So, 1, 2, 3, 4, 5, 6, 9, 9, 9. We got to get out of this. Now,
+if we put Bob
+in here, it's going to blow up because that int of input number is
+going to blow it up.
+Okay. So, there's a couple things you can do. Blowing things up might
+be something you
+want to do because you built an infinite loop. Oops, I didn't... Let's
+run that one again.
+And there's this little stop button here which will, if a program is a
+runaway, you can stop
+it. Okay. You can also stop it by pressing Ctrl C. Oops. Ctrl C. And
+that's a keyboard
+interrupt. And that works. That works in Linux and other shells. Ctrl C
+blows it up. It might
+be Command C in Windows. But you got some ways to stop a running
+program. And if we
+start writing infinite loops, it's not a bad idea. Okay. So, it turns
+out we got to check
+to see if we're done. So, we're going to have to change this. We're
+going to have to prompt
+for the string first and not convert it to an integer right now. And
+then we're going
+to have to take num and take the integer of numster. I just put str at
+the end of it.
+And this should do the same thing. But now I can say if numster equals
+done, break. So,
+that's going to jump out. And let's put a print down here. Print. All
+done. At the end
+of the loop where we de-indented on line nine. So, let's see what this
+does. Oh. Let's put
+that on a separate line. Oh. My typo was if. There we go. One, two,
+done. Look at that.
+We are exiting from our program successfully. I was confused because I
+typo'd the if. And
+I'm like, I thought that was good Python. But if is the bad Python.
+Okay. So, here we
+go. So, we are converting it. Now, the one thing that's going to happen
+is if we type
+a string like bob, it's going to blow up. So, we're going to type one,
+two, bob, kablooey.
+Okay. So, this line six, num equals int numster is the dangerous line.
+Right? That's the line.
+It's blowing up on line six, right? So, we're going to say try. Again,
+I always call this
+take out an insurance policy and then indent num equals int numster
+except on line eight
+here and then say print. What are we supposed to print? Let's take a
+look at our instructions.
+We're supposed to say invalid input if it's bad. Print invalid input.
+And then we're going
+to continue. So, if this num int fails, we're going to print invalid
+input and continue
+which goes back up to the top. So, now, clear our page here and we can
+run it. And we can
+have one, two, bad, three, four, five. So, we have solved the problem.
+We have solved
+the problem if the user enters anything other than integer, detect
+their mistake using try
+and accept and print an error message and skip to the next integer.
+You'll
+have to go
+and see if I remember to fix next integer. When you go and you look at
+that page, it
+ought to be fixed. Just saying. And if you find a thing in a book, let
+me know. Okay.
+So, where are we? Let's go back to our instructions. Okay. We are
+supposed to print out the total,
+count, and average. Oh, okay. So, now, we're going to have some
+loop-carried
+variables.
+Total, count, and average. Well, I assume that you watched the lectures.
+So, let's go
+back to exercise 5. So, count equals 0. Total equals 0. We'll just name
+them count and total.
+And so, we have to be careful here. We don't want to do count equals
+count plus 1 until
+after we have valid data, which means, let's just make this a comment.
+We have valid data.
+And we can say count equals count plus 1. So, on line 14, we're adding
+1 to count. And
+on line, the new line 15, we're going to have total equals total plus
+num. Now, if you don't
+recognize the loop-carried variables like total and count, go watch the
+lecture. That's
+what the lecture is for. So, now, when we're done, we have to print.
+Well, we calculate
+the average. Let's calculate the average. Average equals total over
+count. And then,
+we're going to... What are we supposed to print? We're supposed to
+print... Oh, we just
+print the three numbers. So, it looks like total, count, and average.
+I'll
+go back. Oh,
+look at this. We can print down here. I can maximize the screen. If you
+are on a real
+keyboard, you can say command shift E or control shift E to go to the
+maximized editor. Look
+how cool that is. Or you can just make it small. And then, have to page
+back and forth.
+So, let's clear this. And then... Oh, it's running right now. So, let's
+stop it. Let's
+clear the screen. And let's run it again. And say one, two, bad, three,
+four. And then
+done. Average, what'd I do wrong? Oh, I called it average here. I
+called it A-V-E here. And...
+Well, let's just call this... I'll call it A-V-E here. You'll notice
+you don't have to
+save stuff. Okay. So, one, two, bad, three, four. Done. There we go.
+And now, we have
+to finish this. And so, the key thing now is, I walked through this,
+but you have got
+to do exercise 5.2, which is, do the same thing, adapt this so that
+instead it prints
+out the maximum and minimum of the numbers instead of average. So, you
+can see what I'm
+doing there. I'm showing you sort of getting close, and then you have
+to do some adaptation.
+Okay. So, I hope you found this work useful. Cheers. See you on the net.

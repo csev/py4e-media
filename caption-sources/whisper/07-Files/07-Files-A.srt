@@ -1,0 +1,850 @@
+1
+00:00:00,000 --> 00:00:02,200
+- Hello and welcome
+to chapter seven.
+
+2
+00:00:02,200 --> 00:00:04,880
+This is the chapter where it
+all really starts to pay off.
+
+3
+00:00:04,880 --> 00:00:07,920
+We have been learning
+bits and pieces
+
+4
+00:00:07,920 --> 00:00:12,760
+and doing little two lines,
+three lines, four lines of code
+
+5
+00:00:12,760 --> 00:00:15,360
+to learn the basic
+building blocks of Python
+
+6
+00:00:15,360 --> 00:00:18,600
+and learn some of the syntax
+and define lots of terms.
+
+7
+00:00:18,600 --> 00:00:22,080
+But now we're actually going
+to start doing something.
+
+8
+00:00:22,080 --> 00:00:25,000
+So if you look at what
+we've been doing so far,
+
+9
+00:00:25,000 --> 00:00:28,500
+you know, we are inside
+this little computer
+
+10
+00:00:28,500 --> 00:00:31,600
+and you type up, you know,
+the Python says what next
+
+11
+00:00:31,600 --> 00:00:33,540
+and you give it its command
+and it does something
+
+12
+00:00:33,540 --> 00:00:35,840
+and you do something
+else and does something
+
+13
+00:00:35,840 --> 00:00:37,400
+and you do this three or four times
+
+14
+00:00:37,400 --> 00:00:39,480
+unless you write a loop and
+then it goes like, you know,
+
+15
+00:00:39,480 --> 00:00:41,440
+10, 20 times and that's it.
+
+16
+00:00:41,440 --> 00:00:44,320
+And then maybe we write a
+thing that reads something
+
+17
+00:00:44,320 --> 00:00:46,520
+from our keyboard,
+gives us something back
+
+18
+00:00:46,520 --> 00:00:48,660
+and then we write something
+and print something out,
+
+19
+00:00:48,660 --> 00:00:50,240
+print a few things out.
+
+20
+00:00:50,240 --> 00:00:53,180
+And so we've been pretty
+much using the keyboard,
+
+21
+00:00:53,180 --> 00:00:56,400
+the screen, the CPU and the memory.
+
+22
+00:00:56,400 --> 00:00:58,700
+That's kind of where
+we've been living.
+
+23
+00:00:58,700 --> 00:01:00,600
+And while it's important
+to talk to the keyboard
+
+24
+00:01:00,600 --> 00:01:04,560
+and the screen, the real
+world is things like databases
+
+25
+00:01:04,560 --> 00:01:07,360
+that live out here,
+files that live on our systems
+
+26
+00:01:07,360 --> 00:01:09,560
+and, you know,
+connecting to the network
+
+27
+00:01:09,560 --> 00:01:12,280
+and reading data from the network.
+
+28
+00:01:12,280 --> 00:01:14,400
+And so that's what we're
+starting to do right now
+
+29
+00:01:14,400 --> 00:01:18,120
+is we're starting to
+be able to work outside
+
+30
+00:01:18,120 --> 00:01:20,820
+kind of our code and create
+things that are permanent.
+
+31
+00:01:20,820 --> 00:01:23,160
+And so we're going to be talking,
+
+32
+00:01:23,160 --> 00:01:25,260
+initially we're going
+to work on files.
+
+33
+00:01:25,260 --> 00:01:27,440
+We'll later talk to
+databases and the network
+
+34
+00:01:27,440 --> 00:01:31,000
+and other stuff, but for now
+we are talking about files.
+
+35
+00:01:31,000 --> 00:01:33,760
+And so really kind of,
+we're stepping out a little bit
+
+36
+00:01:33,760 --> 00:01:36,300
+and creating,
+reading things that are permanent
+
+37
+00:01:36,300 --> 00:01:38,980
+and creating things
+that are permanent.
+
+38
+00:01:38,980 --> 00:01:40,680
+The kinds of files that
+we're going to talk about
+
+39
+00:01:40,680 --> 00:01:44,320
+mostly are text files and
+you can think of these
+
+40
+00:01:44,320 --> 00:01:47,240
+as a sequence of lines in a file
+
+41
+00:01:47,240 --> 00:01:49,000
+that are easily read by Python.
+
+42
+00:01:49,000 --> 00:01:51,880
+You've been making
+text files all along.
+
+43
+00:01:51,880 --> 00:01:56,880
+You're, you know, hello.py,
+that file's a text file too.
+
+44
+00:01:56,880 --> 00:01:59,600
+You're using a text editor
+to create that file.
+
+45
+00:01:59,600 --> 00:02:01,120
+You put your Python
+commands in a file,
+
+46
+00:02:01,120 --> 00:02:03,480
+you run those files
+and that's what it is.
+
+47
+00:02:03,480 --> 00:02:06,920
+And so a file can be thought
+of as a bunch of lines,
+
+48
+00:02:06,920 --> 00:02:09,000
+you know, one, two, three,
+four, five, six, seven,
+
+49
+00:02:09,000 --> 00:02:10,240
+a blank line here.
+
+50
+00:02:10,240 --> 00:02:14,480
+That's possible and,
+but the reality is
+
+51
+00:02:14,480 --> 00:02:16,460
+is that these are
+actually just lines
+
+52
+00:02:16,460 --> 00:02:18,520
+and we have a special
+character called the new line
+
+53
+00:02:18,520 --> 00:02:20,260
+that we'll talk about in a second.
+
+54
+00:02:21,640 --> 00:02:25,160
+So to read a file,
+you have to call the open function
+
+55
+00:02:25,160 --> 00:02:27,920
+and open returns what
+we call a file handle.
+
+56
+00:02:27,920 --> 00:02:30,280
+Open doesn't actually read the file.
+
+57
+00:02:30,280 --> 00:02:34,500
+Open makes it possible so
+that you can read the file.
+
+58
+00:02:34,500 --> 00:02:38,340
+So the parameters to open are,
+
+59
+00:02:38,340 --> 00:02:40,280
+it takes one parameter
+that's required
+
+60
+00:02:40,280 --> 00:02:41,720
+which is the name of the file
+
+61
+00:02:41,720 --> 00:02:42,920
+and another parameter
+that's optional
+
+62
+00:02:42,920 --> 00:02:44,880
+whether or not to
+read it or write it.
+
+63
+00:02:44,880 --> 00:02:47,040
+If we're reading the file,
+it doesn't harm it.
+
+64
+00:02:47,040 --> 00:02:48,080
+You can read it over and over.
+
+65
+00:02:48,080 --> 00:02:50,160
+If you write it, it actually,
+if there's already data
+
+66
+00:02:50,160 --> 00:02:52,120
+in that file, it truncates
+it and writes something.
+
+67
+00:02:52,120 --> 00:02:53,560
+And we're not gonna
+really write files,
+
+68
+00:02:53,560 --> 00:02:54,920
+we're mostly gonna read them.
+
+69
+00:02:54,920 --> 00:02:57,640
+And so open sort of,
+you pass it in a file,
+
+70
+00:02:57,640 --> 00:02:59,220
+it gives you back this file handle
+
+71
+00:02:59,220 --> 00:03:01,800
+and then you have a variable
+in which you store it.
+
+72
+00:03:01,800 --> 00:03:05,400
+I often call it
+fhand to be mnemonic.
+
+73
+00:03:05,400 --> 00:03:08,360
+Just, you'll see my code,
+I use fhand all the time
+
+74
+00:03:08,360 --> 00:03:11,000
+to indicate that that
+is a file handle.
+
+75
+00:03:11,000 --> 00:03:15,720
+And so if we were to run
+this in an interactive mode,
+
+76
+00:03:15,720 --> 00:03:19,880
+we'll open mbox.txt
+and that is a function
+
+77
+00:03:19,880 --> 00:03:22,280
+built into Python and then
+it gives us back a handle,
+
+78
+00:03:22,280 --> 00:03:23,800
+it does not give the data.
+
+79
+00:03:23,800 --> 00:03:26,880
+You can kinda see this when
+we print out the file handle
+
+80
+00:03:26,880 --> 00:03:28,400
+using the print statement.
+
+81
+00:03:28,400 --> 00:03:31,200
+It doesn't print the lines
+that are in the file.
+
+82
+00:03:31,200 --> 00:03:32,840
+The lines that are in the
+file are sort of out there.
+
+83
+00:03:32,840 --> 00:03:36,720
+There could be like 10
+million lines for all we know,
+
+84
+00:03:36,720 --> 00:03:37,720
+lines in the file.
+
+85
+00:03:37,720 --> 00:03:41,660
+The handle's like a little
+opening outside of your program
+
+86
+00:03:41,660 --> 00:03:43,860
+and you can talk to
+the file by opening it,
+
+87
+00:03:43,860 --> 00:03:46,360
+then you can read stuff,
+if you're writing the file,
+
+88
+00:03:46,360 --> 00:03:48,600
+you can write stuff,
+and then you close the file
+
+89
+00:03:48,600 --> 00:03:51,400
+to shut the handle down,
+but the handle is a thing
+
+90
+00:03:51,400 --> 00:03:53,440
+that allows you to get to the file.
+
+91
+00:03:53,440 --> 00:03:56,500
+It is not the file itself and
+it's not the data in the file,
+
+92
+00:03:56,500 --> 00:03:59,400
+it's just a wrapper
+that kind of allows you.
+
+93
+00:03:59,400 --> 00:04:01,280
+So this, if you print it out,
+it's like that's the file
+
+94
+00:04:01,280 --> 00:04:03,800
+we opened, we're reading it,
+and encoding has to do
+
+95
+00:04:03,800 --> 00:04:05,780
+with the different
+kinds of character sets,
+
+96
+00:04:05,780 --> 00:04:07,600
+which we talked about at
+the end of the last lecture,
+
+97
+00:04:07,600 --> 00:04:09,600
+the Unicode character
+set, et cetera.
+
+98
+00:04:09,600 --> 00:04:12,240
+UTF-8 is a great character set.
+
+99
+00:04:12,240 --> 00:04:15,780
+It's probably the most
+typical character set
+
+100
+00:04:15,780 --> 00:04:18,320
+that you will run into,
+although you can have
+
+101
+00:04:18,320 --> 00:04:19,840
+the different character
+sets of files,
+
+102
+00:04:19,840 --> 00:04:23,000
+but most of them are UTF-8.
+
+103
+00:04:23,000 --> 00:04:25,340
+So, of course, this is Python.
+
+104
+00:04:25,340 --> 00:04:28,040
+If you make a mistake and there's
+a file that doesn't exist,
+
+105
+00:04:28,040 --> 00:04:31,040
+we get a traceback and it blows up.
+
+106
+00:04:31,040 --> 00:04:36,680
+We'll show you in a second
+how to deal with that.
+
+107
+00:04:36,680 --> 00:04:39,440
+Now, the newline character
+is an important part
+
+108
+00:04:39,440 --> 00:04:43,640
+of file reading,
+and in files, in strings,
+
+109
+00:04:43,640 --> 00:04:45,560
+we can put the newline character in
+
+110
+00:04:45,560 --> 00:04:47,800
+by this backslash n character.
+
+111
+00:04:47,800 --> 00:04:50,400
+And the backslash n is the
+character that indicates
+
+112
+00:04:50,400 --> 00:04:53,160
+that we're supposed
+to go to another line.
+
+113
+00:04:53,160 --> 00:04:54,760
+Go to a new line.
+
+114
+00:04:54,760 --> 00:04:56,040
+Go to a new line.
+
+115
+00:04:56,040 --> 00:04:57,200
+And so we have, what is this?
+
+116
+00:04:57,200 --> 00:05:01,680
+Well, that's a backslash n,
+that's a backslash n.
+
+117
+00:05:01,680 --> 00:05:04,200
+And so, if we print it out,
+we print it this way,
+
+118
+00:05:04,200 --> 00:05:06,000
+we see that the
+backslash n is in there.
+
+119
+00:05:06,000 --> 00:05:08,880
+This is how we type it,
+we actually type backslash n
+
+120
+00:05:08,880 --> 00:05:13,040
+to Python to indicate that we're
+supposed to put that there.
+
+121
+00:05:13,040 --> 00:05:16,760
+But if we do a print statement,
+it actually interprets
+
+122
+00:05:16,760 --> 00:05:19,200
+the backslash n,
+so the backslash n causes kind of
+
+123
+00:05:19,200 --> 00:05:20,440
+this movement to the beginning.
+
+124
+00:05:20,440 --> 00:05:22,800
+Now, the print actually,
+at the end of this,
+
+125
+00:05:22,800 --> 00:05:24,200
+adds another backslash n.
+
+126
+00:05:24,200 --> 00:05:27,520
+So the backslash n that we
+put in by putting it into
+
+127
+00:05:27,520 --> 00:05:30,360
+this string is that one,
+and then print always puts
+
+128
+00:05:30,360 --> 00:05:32,680
+a backslash n at the end.
+
+129
+00:05:32,680 --> 00:05:36,040
+There's actually a way to
+override that backslash n behavior
+
+130
+00:05:36,040 --> 00:05:37,840
+by putting something
+on the print statement,
+
+131
+00:05:37,840 --> 00:05:39,520
+which we'll talk about later.
+
+132
+00:05:39,520 --> 00:05:42,880
+Now, it's important to
+note that the backslash n
+
+133
+00:05:42,880 --> 00:05:44,360
+is one character, right?
+
+134
+00:05:44,360 --> 00:05:48,880
+And so, even though this x
+backslash ny prints this,
+
+135
+00:05:48,880 --> 00:05:51,440
+and then print adds another
+new line to go down to here,
+
+136
+00:05:51,440 --> 00:05:54,440
+if you ask how many characters,
+what is the length of this?
+
+137
+00:05:54,440 --> 00:05:55,840
+Well, it's only three.
+
+138
+00:05:55,840 --> 00:05:58,480
+That's because that's a character,
+the backslash n's
+
+139
+00:05:58,480 --> 00:06:00,240
+a character,
+and the y is a character.
+
+140
+00:06:00,240 --> 00:06:01,760
+So it's a three-character string.
+
+141
+00:06:01,760 --> 00:06:04,280
+So the backslash n is a
+character like all the rest
+
+142
+00:06:04,280 --> 00:06:08,880
+of the characters,
+but it's only, we encode it
+
+143
+00:06:08,880 --> 00:06:11,140
+by typing backslash n,
+it's called an escape,
+
+144
+00:06:11,140 --> 00:06:14,080
+where the backslash is the escape,
+backslash n is a way
+
+145
+00:06:14,080 --> 00:06:16,480
+to say new line,
+'cause we can't see it.
+
+146
+00:06:16,480 --> 00:06:19,040
+It's a way for us to
+encode in a string
+
+147
+00:06:19,040 --> 00:06:22,640
+this non-printable character,
+this invisible character.
+
+148
+00:06:22,640 --> 00:06:24,760
+The white space,
+it's part of white space.
+
+149
+00:06:24,760 --> 00:06:27,480
+So as we're reading
+through the file,
+
+150
+00:06:27,480 --> 00:06:29,240
+we can think of it as
+a sequence of lines,
+
+151
+00:06:29,240 --> 00:06:31,140
+and we can read these
+a line at a time.
+
+152
+00:06:31,140 --> 00:06:33,640
+We can also read 'em a
+character at a time if we want.
+
+153
+00:06:33,640 --> 00:06:36,000
+And so, but it's more common
+to say read this line,
+
+154
+00:06:36,000 --> 00:06:38,160
+read the next line,
+read the line after that,
+
+155
+00:06:38,160 --> 00:06:39,960
+et cetera, et cetera, et cetera.
+
+156
+00:06:39,960 --> 00:06:42,000
+But the way to best
+think about this,
+
+157
+00:06:42,000 --> 00:06:45,520
+it doesn't really matter,
+you can think about it as lines,
+
+158
+00:06:45,520 --> 00:06:47,900
+and we will in most of the
+programs that we write.
+
+159
+00:06:47,900 --> 00:06:50,800
+But realize that the
+way when we see this,
+
+160
+00:06:50,800 --> 00:06:55,960
+we see it like this,
+it comes back to the beginning,
+
+161
+00:06:55,960 --> 00:06:58,960
+it comes back to the beginning,
+there's a character in the file.
+
+162
+00:06:58,960 --> 00:07:01,120
+At each of these points to
+say go back to the beginning,
+
+163
+00:07:01,120 --> 00:07:04,360
+it's like hitting the
+enter key on your computer.
+
+164
+00:07:04,360 --> 00:07:05,440
+And that is a new line.
+
+165
+00:07:05,440 --> 00:07:07,920
+So you have to think
+that in the file,
+
+166
+00:07:07,920 --> 00:07:11,240
+in order for your text editor
+and Python and everybody
+
+167
+00:07:11,240 --> 00:07:14,600
+to know where the lines end,
+you put new lines in the file,
+
+168
+00:07:14,600 --> 00:07:16,360
+and that's another character.
+
+169
+00:07:16,360 --> 00:07:19,680
+So, you know,
+this looks like an empty line,
+
+170
+00:07:19,680 --> 00:07:21,340
+this line here looks
+like an empty line,
+
+171
+00:07:21,340 --> 00:07:22,680
+but really it has
+a single character,
+
+172
+00:07:22,680 --> 00:07:24,240
+and the character is a new line.
+
+173
+00:07:24,240 --> 00:07:25,880
+And it turns out that in a bit,
+
+174
+00:07:25,880 --> 00:07:27,680
+we're gonna need to
+keep track of the fact
+
+175
+00:07:27,680 --> 00:07:31,360
+that every line is
+ended by a new line.
+
+176
+00:07:31,360 --> 00:07:33,120
+So up next, I'm gonna
+talk a little bit
+
+177
+00:07:33,120 --> 00:07:35,620
+about how to read files in Python.
+
+178
+00:07:35,620 --> 00:07:38,040
+(soft music)
+
+179
+00:07:42,240 --> 00:07:44,660
+(soft music)

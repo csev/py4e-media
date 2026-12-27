@@ -1,0 +1,994 @@
+1
+00:00:00,000 --> 00:00:02,920
+Hello and welcome to chapter six.
+In this chapter we're going to talk
+
+2
+00:00:02,920 --> 00:00:03,800
+about strings.
+
+3
+00:00:03,800 --> 00:00:08,120
+And chapter seven is the payoff
+chapter. So we, you know, up to this
+
+4
+00:00:08,120 --> 00:00:08,720
+point we're still
+
+5
+00:00:08,720 --> 00:00:12,290
+learning sort of basic building
+blocks and actually we're going to
+
+6
+00:00:12,290 --> 00:00:13,440
+write a real program
+
+7
+00:00:13,440 --> 00:00:18,540
+in chapter seven. So just learn this
+and the payoffs in chapter seven.
+
+8
+00:00:18,540 --> 00:00:21,220
+So we actually have been using
+strings from the very first lecture
+
+9
+00:00:21,220 --> 00:00:22,120
+because if you print
+
+10
+00:00:22,120 --> 00:00:26,930
+Hello World, well, that's a string.
+And so we've been doing things.
+
+11
+00:00:26,930 --> 00:00:27,520
+This little, this
+
+12
+00:00:27,520 --> 00:00:31,770
+slide here is all review. We use
+plus to concatenate strings. We use
+
+13
+00:00:31,770 --> 00:00:33,400
+print to print them out. Print's
+
+14
+00:00:33,400 --> 00:00:38,650
+just a function that takes as a
+parameter something, strings, integers,
+
+15
+00:00:38,650 --> 00:00:39,800
+etc. We, we,
+
+16
+00:00:39,800 --> 00:00:43,810
+we can put digits in strings,
+but we can't add to them. By now you
+
+17
+00:00:43,810 --> 00:00:44,880
+figured this out,
+
+18
+00:00:44,880 --> 00:00:48,790
+but you can use things like ints to
+convert the strings to integers and
+
+19
+00:00:48,790 --> 00:00:49,960
+then print things
+
+20
+00:00:49,960 --> 00:00:53,180
+out. So, you know, we've, we've been
+doing this for a while and we've
+
+21
+00:00:53,180 --> 00:00:54,000
+been talking about
+
+22
+00:00:54,000 --> 00:00:59,040
+strings all along. Now today what
+we're going to do is going to just
+
+23
+00:00:59,040 --> 00:01:01,440
+get into strings in
+
+24
+00:01:01,440 --> 00:01:07,670
+more detail. We're reading, we input
+data with the input function. Input
+
+25
+00:01:07,670 --> 00:01:08,040
+returns us
+
+26
+00:01:08,040 --> 00:01:13,440
+a string. And if we want to input a
+number, we have to run some kind of
+
+27
+00:01:13,440 --> 00:01:14,220
+conversion like
+
+28
+00:01:14,220 --> 00:01:19,620
+we have to do on int before we take
+this data that we read from input,
+
+29
+00:01:19,620 --> 00:01:21,000
+you know. And so
+
+30
+00:01:21,000 --> 00:01:23,550
+there's, there's things that we've
+got to do, and we've been doing all
+
+31
+00:01:23,550 --> 00:01:24,160
+these things
+
+32
+00:01:24,160 --> 00:01:28,160
+in, in programs so far. But if we
+look a little, in a little more
+
+33
+00:01:28,160 --> 00:01:29,360
+detail inside strings, we
+
+34
+00:01:29,360 --> 00:01:33,970
+can index within strings each
+character. So each character has a
+
+35
+00:01:33,970 --> 00:01:35,400
+separate position and
+
+36
+00:01:35,400 --> 00:01:41,000
+a separate index. And they,
+basically the, the letters are, have
+
+37
+00:01:41,000 --> 00:01:43,200
+positions. And the positions
+
+38
+00:01:43,200 --> 00:01:47,800
+start at zero. And the best way to,
+I explain this to remember this is
+
+39
+00:01:47,800 --> 00:01:49,040
+it's the elevators
+
+40
+00:01:49,040 --> 00:01:52,640
+as we used in one of our examples a
+long time ago. Elevators in Europe
+
+41
+00:01:52,640 --> 00:01:53,840
+start at zero and
+
+42
+00:01:53,840 --> 00:01:58,430
+so strings start at zero as well.
+Turns out in the old days there's
+
+43
+00:01:58,430 --> 00:01:59,720
+some efficiency with
+
+44
+00:01:59,720 --> 00:02:03,040
+the notion of lists of things
+starting with zero. These days the
+
+45
+00:02:03,040 --> 00:02:04,160
+efficiency isn't the
+
+46
+00:02:04,160 --> 00:02:07,690
+issue. But there's a certain
+elegance starting at zero even though
+
+47
+00:02:07,690 --> 00:02:09,120
+intellectually you might
+
+48
+00:02:09,120 --> 00:02:13,730
+think one would be the, the first
+character in the string might make
+
+49
+00:02:13,730 --> 00:02:14,800
+most sense to be
+
+50
+00:02:14,800 --> 00:02:20,420
+sub one, but it's not. It's sub zero.
+But just remember that. And so we
+
+51
+00:02:20,420 --> 00:02:21,120
+have this operator
+
+52
+00:02:21,120 --> 00:02:26,850
+called the index operator, and it's
+square brackets. So you know, fruit
+
+53
+00:02:26,850 --> 00:02:28,720
+is a variable
+
+54
+00:02:28,720 --> 00:02:32,610
+that contains the string banana.
+And then fruit sub one is the
+
+55
+00:02:32,610 --> 00:02:34,560
+character that's in position
+
+56
+00:02:34,560 --> 00:02:38,060
+one. Now that actually is the second
+character. I'll keep reminding you
+
+57
+00:02:38,060 --> 00:02:38,680
+until I get tired
+
+58
+00:02:38,680 --> 00:02:45,730
+of reminding you. And so that, that
+assigns a, the letter a into I mean
+
+59
+00:02:45,730 --> 00:02:47,240
+a, the letter
+
+60
+00:02:47,240 --> 00:02:50,620
+a into the variable letter. Of course
+that's a badly chose, it's either
+
+61
+00:02:50,620 --> 00:02:51,600
+a well chosen variable
+
+62
+00:02:51,600 --> 00:02:55,930
+name or a badly chosen variable
+name. And the thing that goes inside
+
+63
+00:02:55,930 --> 00:02:56,400
+this can either
+
+64
+00:02:56,400 --> 00:03:00,160
+be a constant or it can be an expression.
+So this is x equals three and
+
+65
+00:03:00,160 --> 00:03:00,960
+then fruit sub
+
+66
+00:03:00,960 --> 00:03:04,830
+x minus one, well that means two,
+which is position two, which is an n
+
+67
+00:03:04,830 --> 00:03:05,880
+and so that gives
+
+68
+00:03:05,880 --> 00:03:11,280
+us an n. So the index is an operator
+and you can add this bracket
+
+69
+00:03:11,280 --> 00:03:12,720
+syntax to the end of
+
+70
+00:03:12,720 --> 00:03:18,980
+a string variable. You can't index
+beyond the length of the string, so
+
+71
+00:03:18,980 --> 00:03:19,760
+if I say zot
+
+72
+00:03:19,760 --> 00:03:23,580
+sub five, well there's only three
+characters, which means zero, one,
+
+73
+00:03:23,580 --> 00:03:25,160
+two, but sub five doesn't,
+
+74
+00:03:25,160 --> 00:03:30,450
+doesn't work. And of course we get
+a happy little trace back. So you
+
+75
+00:03:30,450 --> 00:03:31,960
+have to be careful
+
+76
+00:03:31,960 --> 00:03:34,440
+when you're starting to pull stuff
+out of strings. Although some of the
+
+77
+00:03:34,440 --> 00:03:35,000
+things allow
+
+78
+00:03:35,000 --> 00:03:38,780
+it, some of them don't and then you'll
+kind of get used to that. We can
+
+79
+00:03:38,780 --> 00:03:39,600
+ask how long a
+
+80
+00:03:39,600 --> 00:03:44,210
+string is and so we use the len
+function and we pass the string
+
+81
+00:03:44,210 --> 00:03:45,800
+variable and we pass it
+
+82
+00:03:45,800 --> 00:03:50,400
+into len as parameter and len gives
+us back the length of the string,
+
+83
+00:03:50,400 --> 00:03:51,620
+not the position.
+
+84
+00:03:51,620 --> 00:03:57,850
+So it's zero through len minus one.
+So it's zero through length minus
+
+85
+00:03:57,850 --> 00:03:59,360
+one. So length is
+
+86
+00:03:59,360 --> 00:04:03,320
+just another function that we've
+been doing functions now for a while,
+
+87
+00:04:03,320 --> 00:04:04,640
+you pass in a parameter
+
+88
+00:04:04,640 --> 00:04:09,250
+and then len does some work and out
+comes six and that goes back into x
+
+89
+00:04:09,250 --> 00:04:10,040
+because the
+
+90
+00:04:10,040 --> 00:04:14,900
+function has a residual value.
+It just happens to be a built-in
+
+91
+00:04:14,900 --> 00:04:17,360
+function. And so, you know,
+
+92
+00:04:17,360 --> 00:04:22,360
+somewhere deep inside Python there
+is code that takes this and somebody
+
+93
+00:04:22,360 --> 00:04:23,280
+wrote a loop
+
+94
+00:04:23,280 --> 00:04:28,190
+or looked something up and then
+returned a return value and sent back a
+
+95
+00:04:28,190 --> 00:04:29,200
+six to go into
+
+96
+00:04:29,200 --> 00:04:33,830
+our x variable. And so a function
+is there and like I said, we've been
+
+97
+00:04:33,830 --> 00:04:34,880
+using this for
+
+98
+00:04:34,880 --> 00:04:38,750
+a while. Another thing we tend to
+do is to look through strings and
+
+99
+00:04:38,750 --> 00:04:39,840
+look at strings and
+
+100
+00:04:39,840 --> 00:04:45,110
+dig data out of strings. Python is
+excellent for doing sort of these
+
+101
+00:04:45,110 --> 00:04:46,760
+kinds of lookups.
+
+102
+00:04:46,760 --> 00:04:52,980
+And so we can write a simple loop.
+We can write a for loop that creates
+
+103
+00:04:52,980 --> 00:04:54,160
+some kind of
+
+104
+00:04:54,160 --> 00:04:58,220
+an iteration variable like index.
+And given that we know that these
+
+105
+00:04:58,220 --> 00:04:59,400
+positions are zero
+
+106
+00:04:59,400 --> 00:05:03,210
+through five, we can set this to be
+zero. And then write a while loop
+
+107
+00:05:03,210 --> 00:05:04,160
+while the iteration
+
+108
+00:05:04,160 --> 00:05:07,930
+variable is less than the length of
+fruit. And remember this is six, so
+
+109
+00:05:07,930 --> 00:05:08,520
+it's going to
+
+110
+00:05:08,520 --> 00:05:14,050
+be zero through five. Zero through
+five are the values we want to
+
+111
+00:05:14,050 --> 00:05:15,520
+generate. And then we
+
+112
+00:05:15,520 --> 00:05:19,550
+can look up one at a time, pull out
+fruits of index, so fruits of zero,
+
+113
+00:05:19,550 --> 00:05:20,560
+fruits of one,
+
+114
+00:05:20,560 --> 00:05:24,810
+three, four, five, and then print
+out the position and the letter.
+
+115
+00:05:24,810 --> 00:05:25,720
+Index and then add
+
+116
+00:05:25,720 --> 00:05:29,790
+one to index and it runs, this will
+run six times, zero through five
+
+117
+00:05:29,790 --> 00:05:30,720
+and out we go to
+
+118
+00:05:30,720 --> 00:05:35,320
+produce this output right here.
+And so that's one way of looping
+
+119
+00:05:35,320 --> 00:05:36,400
+through strings. That is
+
+120
+00:05:36,400 --> 00:05:42,730
+a basic indeterminate loop, but we
+construct carefully an iteration
+
+121
+00:05:42,730 --> 00:05:44,760
+value, construct an
+
+122
+00:05:44,760 --> 00:05:51,710
+iteration value and work our way
+through that loop data. The other way
+
+123
+00:05:51,710 --> 00:05:52,840
+is to use a determinant
+
+124
+00:05:52,840 --> 00:05:57,640
+loop, a for loop. And generally when
+we are able to use a while loop or
+
+125
+00:05:57,640 --> 00:05:58,800
+a for loop, all
+
+126
+00:05:58,800 --> 00:06:03,850
+else being equal, we generally prefer
+a for loop. And so here we have
+
+127
+00:06:03,850 --> 00:06:04,800
+the for keyword
+
+128
+00:06:04,800 --> 00:06:09,420
+and fruit and it's an in. And so
+for letter in fruit, well that just
+
+129
+00:06:09,420 --> 00:06:10,760
+says letter is our
+
+130
+00:06:10,760 --> 00:06:14,520
+iteration variable and it's gonna
+take on the successive values of each
+
+131
+00:06:14,520 --> 00:06:15,680
+of the characters.
+
+132
+00:06:15,680 --> 00:06:20,690
+So this loop is gonna run six times
+and letter is gonna be B, A, N, A,
+
+133
+00:06:20,690 --> 00:06:22,360
+and A, banana. I'm
+
+134
+00:06:22,360 --> 00:06:25,140
+always terrified when I make these
+slides that I'm gonna misspell
+
+135
+00:06:25,140 --> 00:06:26,200
+banana 'cause somehow
+
+136
+00:06:26,200 --> 00:06:31,170
+I always think that there are two
+N's somewhere. I don't know. It's not
+
+137
+00:06:31,170 --> 00:06:32,480
+one of my favorite
+
+138
+00:06:32,480 --> 00:06:36,450
+words to spell. I actually didn't
+choose banana as the constant. The
+
+139
+00:06:36,450 --> 00:06:37,720
+author who I borrowed
+
+140
+00:06:37,720 --> 00:06:41,800
+the textbook from, Alan Downie and
+Jeff Elkner, they used banana and so
+
+141
+00:06:41,800 --> 00:06:43,480
+I'm still using banana.
+
+142
+00:06:43,480 --> 00:06:46,800
+So some of the jokes in the book
+aren't my book, aren't my jokes, they
+
+143
+00:06:46,800 --> 00:06:47,560
+are the jokes
+
+144
+00:06:47,560 --> 00:06:53,850
+of Jeff and Alan. So here are just
+two equivalent, so you can have the
+
+145
+00:06:53,850 --> 00:06:54,720
+while loop. They sort
+
+146
+00:06:54,720 --> 00:06:58,040
+of both do the same thing. They
+both just print the letters out one
+
+147
+00:06:58,040 --> 00:06:59,160
+time through. Each
+
+148
+00:06:59,160 --> 00:07:03,200
+of these loops runs five times.
+But you can see how the determinant
+
+149
+00:07:03,200 --> 00:07:04,480
+loop, the for loop,
+
+150
+00:07:04,480 --> 00:07:08,160
+is a prettier loop unless you truly
+somehow need to know this number as
+
+151
+00:07:08,160 --> 00:07:09,120
+you're going through
+
+152
+00:07:09,120 --> 00:07:11,940
+the loop. But if all you're doing
+is going through and you wanna touch
+
+153
+00:07:11,940 --> 00:07:12,420
+in order each
+
+154
+00:07:12,420 --> 00:07:16,620
+of the characters of the string, you
+then simply write a for loop 'cause
+
+155
+00:07:16,620 --> 00:07:17,880
+it's more elegant.
+
+156
+00:07:17,880 --> 00:07:22,480
+The less code you write, the less
+chance there is for you to make a
+
+157
+00:07:22,480 --> 00:07:23,920
+mistake. And so the fact
+
+158
+00:07:23,920 --> 00:07:26,960
+that these are equivalent, this is
+three lines, well, two lines of a
+
+159
+00:07:26,960 --> 00:07:27,920
+loop and this is four
+
+160
+00:07:27,920 --> 00:07:31,400
+lines of a loop, that's twice as
+many places as you could make a
+
+161
+00:07:31,400 --> 00:07:32,960
+mistake 'cause you might
+
+162
+00:07:32,960 --> 00:07:36,420
+misspell index or something.
+I mean, why even make an iteration
+
+163
+00:07:36,420 --> 00:07:38,080
+variable if you don't need
+
+164
+00:07:38,080 --> 00:07:43,920
+to make an iteration variable? And
+so we can do things that harken back
+
+165
+00:07:43,920 --> 00:07:45,080
+to our iterations
+
+166
+00:07:45,080 --> 00:07:48,770
+and loops chapter where anything
+that you can do in those things, like
+
+167
+00:07:48,770 --> 00:07:49,440
+look for the
+
+168
+00:07:49,440 --> 00:07:54,050
+largest letter, look for the smallest
+letter, search to see if a letter
+
+169
+00:07:54,050 --> 00:07:55,320
+exists or say count
+
+170
+00:07:55,320 --> 00:08:00,280
+the number of A's in the word banana.
+And so that's what this is doing.
+
+171
+00:08:00,280 --> 00:08:02,120
+And so we have
+
+172
+00:08:02,120 --> 00:08:05,930
+a counter. So again, we do something
+at the top of the loop. We're
+
+173
+00:08:05,930 --> 00:08:06,480
+gonna do something
+
+174
+00:08:06,480 --> 00:08:08,300
+in the middle loop and then we're
+gonna print it out at the bottom. So
+
+175
+00:08:08,300 --> 00:08:08,920
+we start our counter
+
+176
+00:08:08,920 --> 00:08:13,510
+at zero. We're gonna loop through
+all the letters and then if the
+
+177
+00:08:13,510 --> 00:08:14,440
+letter is A, then
+
+178
+00:08:14,440 --> 00:08:18,200
+count equals count plus one. This
+is kind of a pattern in a loop where
+
+179
+00:08:18,200 --> 00:08:19,260
+we're noticing
+
+180
+00:08:19,260 --> 00:08:22,500
+something instead of like we did it
+earlier where we said found equals
+
+181
+00:08:22,500 --> 00:08:23,360
+true. Well, we're
+
+182
+00:08:23,360 --> 00:08:26,260
+gonna count 'em this time. So if we
+have one, we'll get one. If we have
+
+183
+00:08:26,260 --> 00:08:27,640
+zero, we get zero.
+
+184
+00:08:27,640 --> 00:08:32,230
+We don't know how many there are but
+there should be three because it's
+
+185
+00:08:32,230 --> 00:08:32,720
+gonna run three
+
+186
+00:08:32,720 --> 00:08:38,190
+times and there's three A's in
+banana. And so this is a conditional
+
+187
+00:08:38,190 --> 00:08:39,960
+within count. We've
+
+188
+00:08:39,960 --> 00:08:45,050
+seen counts, we've seen conditionals
+in loop in prior chapters. And so
+
+189
+00:08:45,050 --> 00:08:46,880
+again, I love the
+
+190
+00:08:46,880 --> 00:08:53,180
+in keyword in Python. It again reminds
+me of set notation in algebra if
+
+191
+00:08:53,180 --> 00:08:54,400
+you're a math
+
+192
+00:08:54,400 --> 00:08:57,410
+whiz. If you're not, don't worry
+about it or maybe you will be a math
+
+193
+00:08:57,410 --> 00:08:58,200
+whiz and you'll
+
+194
+00:08:58,200 --> 00:09:04,200
+say, "Whoa, this set notation
+reminds me a lot of the in keyword in
+
+195
+00:09:04,200 --> 00:09:10,040
+Python." So again,
+
+196
+00:09:10,040 --> 00:09:14,040
+it's for iteration variable letter.
+Again, don't get stuck with letter.
+
+197
+00:09:14,040 --> 00:09:14,800
+I just happen
+
+198
+00:09:14,800 --> 00:09:20,400
+to be using it here. In banana and
+that is for each character in the
+
+199
+00:09:20,400 --> 00:09:22,280
+string banana. Run
+
+200
+00:09:22,280 --> 00:09:26,230
+this loop once, changing the
+variable letter to be the particular
+
+201
+00:09:26,230 --> 00:09:27,560
+character that we're
+
+202
+00:09:27,560 --> 00:09:31,810
+pointing at. And so it's taking care.
+Four is taking care of a lot for
+
+203
+00:09:31,810 --> 00:09:32,760
+us, right? And
+
+204
+00:09:32,760 --> 00:09:36,670
+so this is sort of this really
+smart for loop. The for loop is both
+
+205
+00:09:36,670 --> 00:09:38,480
+deciding how many times
+
+206
+00:09:38,480 --> 00:09:43,090
+to run the loop, in this case six,
+and it's advancing the letter. So
+
+207
+00:09:43,090 --> 00:09:46,320
+advance, print. Decide
+
+208
+00:09:46,320 --> 00:09:49,540
+whether you're done, advance,
+print. Decide whether you're done,
+
+209
+00:09:49,540 --> 00:09:50,860
+advance, print. Decide
+
+210
+00:09:50,860 --> 00:09:53,580
+whether you're done, advance,
+print. Decide whether you're done,
+
+211
+00:09:53,580 --> 00:09:54,720
+advance, print. Decide
+
+212
+00:09:54,720 --> 00:09:57,670
+whether you're done, advance, print.
+Decide whether you're done, I am
+
+213
+00:09:57,670 --> 00:09:58,400
+now done because
+
+214
+00:09:58,400 --> 00:10:04,270
+I whoop, you know, we're done with
+that particular string. And so you
+
+215
+00:10:04,270 --> 00:10:06,960
+can think of the four as,
+
+216
+00:10:06,960 --> 00:10:10,990
+you know, magically doing all of
+this for you, of both deciding how
+
+217
+00:10:10,990 --> 00:10:11,960
+long to run the
+
+218
+00:10:11,960 --> 00:10:16,570
+loop, when you're done or not,
+and moving down through all the
+
+219
+00:10:16,570 --> 00:10:18,280
+successive letters in
+
+220
+00:10:18,280 --> 00:10:22,090
+the loop. So up next we'll do,
+talk a little bit about additional
+
+221
+00:10:22,090 --> 00:10:23,560
+things that we can do with strings.

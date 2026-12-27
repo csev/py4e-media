@@ -1,0 +1,1408 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.280
+So now we're gonna look at some more
+patterns of the different things
+
+00:00:03.280 --> 00:00:03.560
+we can
+
+00:00:03.560 --> 00:00:05.840
+do at the top of the loop, in the
+middle of the loop, and at the bottom
+
+00:00:05.840 --> 00:00:06.280
+of the loop.
+
+00:00:06.280 --> 00:00:09.020
+And the first one we're going to
+do is counting. Now we're going to
+
+00:00:09.020 --> 00:00:09.520
+take a look
+
+00:00:09.520 --> 00:00:13.550
+at the number of something, the
+number of things in our list. Now we
+
+00:00:13.550 --> 00:00:14.000
+could just
+
+00:00:14.000 --> 00:00:17.320
+inspect it and see six, but you
+will have four loops, like you're
+
+00:00:17.320 --> 00:00:18.040
+reading through a
+
+00:00:18.040 --> 00:00:22.540
+file or, you know, scanning through
+some data. And so the notion of
+
+00:00:22.540 --> 00:00:24.120
+counting, you
+
+00:00:24.120 --> 00:00:27.350
+have to assume that you don't really
+know, you know, dot dot dot dot
+
+00:00:27.350 --> 00:00:27.960
+dot, that
+
+00:00:27.960 --> 00:00:31.320
+there's going to be a lot more than
+just six. But for now we're just
+
+00:00:31.320 --> 00:00:31.600
+going to do
+
+00:00:31.600 --> 00:00:35.760
+six, and we're going to count how
+many things that we see in this loop.
+
+00:00:35.760 --> 00:00:35.880
+And the
+
+00:00:35.880 --> 00:00:40.840
+pattern is simple. You set a variable,
+zork, to zero at the beginning.
+
+00:00:40.840 --> 00:00:41.360
+We often
+
+00:00:41.360 --> 00:00:44.900
+call this variable count in mnemonic.
+And now we're going to run this
+
+00:00:44.900 --> 00:00:45.720
+loop six
+
+00:00:45.720 --> 00:00:49.210
+times, one, two, three, four, five,
+six, and each time through we're
+
+00:00:49.210 --> 00:00:49.680
+just going to
+
+00:00:49.680 --> 00:00:53.110
+add one to zork. So zork start at
+zero, then it goes one, two, three,
+
+00:00:53.110 --> 00:00:54.120
+four, five, six.
+
+00:00:54.120 --> 00:00:58.010
+And we're going to print it out. So,
+you know, we see the nine and zork
+
+00:00:58.010 --> 00:00:58.920
+is one. See
+
+00:00:58.920 --> 00:01:03.110
+41, zork is two. And then in it,
+zork is 16 when we see the 15, four
+
+00:01:03.110 --> 00:01:04.560
+stops, and we
+
+00:01:04.560 --> 00:01:08.980
+print out afterwards. And this then
+is, six is then the ultimate count
+
+00:01:08.980 --> 00:01:09.600
+that we
+
+00:01:09.600 --> 00:01:15.080
+got. So that's very, very simple.
+The pattern is that set it to zero at
+
+00:01:15.080 --> 00:01:15.480
+the
+
+00:01:15.480 --> 00:01:19.780
+beginning, add one to it, and if
+you run that enough times, then this
+
+00:01:19.780 --> 00:01:20.480
+is how many
+
+00:01:20.480 --> 00:01:24.200
+times that happened. And in a sense,
+it's how many times this
+
+00:01:24.200 --> 00:01:28.960
+line ran, right? Sometimes you put
+this in an if statement, etc., etc.,
+
+00:01:28.960 --> 00:01:31.880
+etc. Okay?
+
+00:01:31.880 --> 00:01:37.750
+Oops. Now, we can do the same thing
+to get a total. And the way the
+
+00:01:37.750 --> 00:01:38.520
+total works is
+
+00:01:38.520 --> 00:01:42.670
+you compute a running total of the
+number of the items that you've seen
+
+00:01:42.670 --> 00:01:42.880
+so
+
+00:01:42.880 --> 00:01:48.190
+far, and at the end the running total
+in effect becomes the total. Well,
+
+00:01:48.190 --> 00:01:51.410
+a better variable name for this would
+be like sum or total or something,
+
+00:01:51.410 --> 00:01:51.840
+but zork.
+
+00:01:51.840 --> 00:01:56.520
+I'll use zork again. So you set
+zork to zero and it starts up. The
+
+00:01:56.520 --> 00:01:56.920
+total we've
+
+00:01:56.920 --> 00:02:01.080
+seen so far is indeed zero. And then
+we're going to run this one, two,
+
+00:02:01.080 --> 00:02:01.400
+three,
+
+00:02:01.400 --> 00:02:05.440
+four, five, six times. And thing is
+going to be the iteration variable.
+
+00:02:05.440 --> 00:02:05.920
+It's going to
+
+00:02:05.920 --> 00:02:09.000
+take on the successive values. And
+each time through, we're just going
+
+00:02:09.000 --> 00:02:09.240
+to take
+
+00:02:09.240 --> 00:02:13.410
+our running total and add to it the
+thing we've seen. So we see nine
+
+00:02:13.410 --> 00:02:13.840
+and the
+
+00:02:13.840 --> 00:02:18.480
+running total is nine. We see 41
+and the running total becomes 50. We
+
+00:02:18.480 --> 00:02:19.280
+see 12, the
+
+00:02:19.280 --> 00:02:23.890
+running total becomes 62. We get
+a 3, it becomes 65, we get 74, the
+
+00:02:23.890 --> 00:02:24.040
+running
+
+00:02:24.040 --> 00:02:28.360
+total is 139. How many more, how many
+more are we going to see? We don't
+
+00:02:28.360 --> 00:02:28.480
+know,
+
+00:02:28.480 --> 00:02:31.920
+it could be a million, could be one.
+Oh, it's only one. We get a 15,
+
+00:02:31.920 --> 00:02:32.400
+our running
+
+00:02:32.400 --> 00:02:36.760
+total is 154. And what's true at any
+moment here is the running total is
+
+00:02:36.760 --> 00:02:41.680
+right above what we've seen so far.
+Now, when we're done, the for loop
+
+00:02:41.680 --> 00:02:42.320
+quits for
+
+00:02:42.320 --> 00:02:48.280
+us and afterwards 154 is indeed the
+total. So the running total while
+
+00:02:48.280 --> 00:02:48.440
+we're
+
+00:02:48.440 --> 00:02:52.240
+in the loop, at the end of the loop,
+after the end of the loop, we have
+
+00:02:52.240 --> 00:02:52.440
+the
+
+00:02:52.440 --> 00:02:57.160
+actual total. So it's not very
+difficult to convert this to the average
+
+00:02:57.160 --> 00:02:57.480
+because
+
+00:02:57.480 --> 00:03:00.880
+we calculated the count and we
+calculated the running total and now
+
+00:03:00.880 --> 00:03:06.200
+we're going to have the average by
+simply dividing those. Okay, so now
+
+00:03:06.200 --> 00:03:06.440
+this
+
+00:03:06.440 --> 00:03:11.240
+time I've used mnemonic variables.
+Don't get confused by this. Mnemonic
+
+00:03:11.240 --> 00:03:11.600
+variables
+
+00:03:11.600 --> 00:03:15.560
+are just friendly names I chose for
+you to read the code easier. I am
+
+00:03:15.560 --> 00:03:20.320
+not communicating to Python in any
+way by naming this count and sum, but
+
+00:03:20.320 --> 00:03:20.600
+count and
+
+00:03:20.600 --> 00:03:25.690
+sum is nice. Okay, so I set count
+to zero and sum to zero. Oh, go back
+
+00:03:25.690 --> 00:03:26.600
+up. I set
+
+00:03:26.600 --> 00:03:30.080
+count to zero and sum to zero at
+the beginning and the count is zero
+
+00:03:30.080 --> 00:03:30.360
+and the
+
+00:03:30.360 --> 00:03:33.680
+sum is zero. And then I'm going to
+run this loop six times, one, two,
+
+00:03:33.680 --> 00:03:34.280
+three, four,
+
+00:03:34.280 --> 00:03:40.090
+five, six, and each time value is
+the iteration variable. I count,
+
+00:03:40.090 --> 00:03:40.560
+every time I
+
+00:03:40.560 --> 00:03:44.330
+run the loop, I count equals count
+plus one, sum equals sum plus value,
+
+00:03:44.330 --> 00:03:44.640
+so I have
+
+00:03:44.640 --> 00:03:48.620
+a running count and a running total
+and they show up here, one, two,
+
+00:03:48.620 --> 00:03:49.040
+three, four,
+
+00:03:49.040 --> 00:03:52.210
+five, six, and then the running
+total. And then at some point the for
+
+00:03:52.210 --> 00:03:52.560
+loop, you know,
+
+00:03:52.560 --> 00:03:57.640
+we do the last one and the for loop
+jumps out and it divides six, 154
+
+00:03:57.640 --> 00:03:57.880
+is the
+
+00:03:57.880 --> 00:04:01.840
+count and running total and then
+divides the average sum over count.
+
+00:04:01.840 --> 00:04:02.960
+Okay, so
+
+00:04:02.960 --> 00:04:06.760
+that's just again a pattern of
+something in the beginning, something in
+
+00:04:06.760 --> 00:04:07.120
+the middle,
+
+00:04:07.120 --> 00:04:13.200
+something in the end. Another kind
+of thing we tend to do in loops is
+
+00:04:13.200 --> 00:04:14.000
+we look
+
+00:04:14.000 --> 00:04:18.000
+for things, we hunt for things
+and so this is where we have an if
+
+00:04:18.000 --> 00:04:18.840
+statement
+
+00:04:18.840 --> 00:04:22.180
+inside of a loop and of course I've
+created a silly simple thing. In
+
+00:04:22.180 --> 00:04:28.080
+this code I am looking for large
+values that are values that are greater
+
+00:04:28.080 --> 00:04:28.680
+than 20 and
+
+00:04:28.680 --> 00:04:32.040
+again don't think of this as just
+six numbers but I'm looking for all
+
+00:04:32.040 --> 00:04:32.280
+the
+
+00:04:32.280 --> 00:04:35.750
+values and I'm going to print them
+out. So, you know, it says before,
+
+00:04:35.750 --> 00:04:36.600
+it's going to run
+
+00:04:36.600 --> 00:04:40.910
+this nine, well if nine is greater
+than 20 it's false so it goes back
+
+00:04:40.910 --> 00:04:43.760
+up, 41, true, so it
+
+00:04:43.760 --> 00:04:50.080
+prints out 41 then goes back up, 12,
+false, goes back up, three, false,
+
+00:04:50.080 --> 00:04:51.760
+goes back up, 74,
+
+00:04:51.760 --> 00:04:55.920
+true, so it runs this, so out comes
+that little print statement, goes
+
+00:04:55.920 --> 00:04:56.680
+back up and
+
+00:04:56.680 --> 00:05:00.720
+then 15 is the last one and that's
+false, it goes back up and the for
+
+00:05:00.720 --> 00:05:01.200
+says we're
+
+00:05:01.200 --> 00:05:06.530
+done and then we do afterwards and
+so this is just the notion of having
+
+00:05:06.530 --> 00:05:07.600
+an if
+
+00:05:07.600 --> 00:05:14.160
+statement inside of a for loop where
+we're sort of picking or choosing
+
+00:05:14.160 --> 00:05:14.400
+or
+
+00:05:14.400 --> 00:05:18.840
+selecting or looking for something
+in a large set of things that we're
+
+00:05:18.840 --> 00:05:19.600
+looping
+
+00:05:19.600 --> 00:05:25.480
+through. We can also say I want to
+know if a particular value is there
+
+00:05:25.480 --> 00:05:26.480
+and so
+
+00:05:26.480 --> 00:05:29.960
+we're going to use a Boolean variable
+and we've talked about integer
+
+00:05:29.960 --> 00:05:30.440
+variables
+
+00:05:30.440 --> 00:05:35.520
+like 1, 42 and then floating point
+variables like 98.6 and then string
+
+00:05:35.520 --> 00:05:40.457
+variables like hello world that have
+quotes in them. This is a for type,
+
+00:05:40.457 --> 00:05:40.800
+type,
+
+00:05:40.800 --> 00:05:45.710
+a kind of variable. It's called a
+Boolean variable and it only has two
+
+00:05:45.710 --> 00:05:46.400
+values. It
+
+00:05:46.400 --> 00:05:52.760
+has true and false. Matter of fact,
+these if statements, they return
+
+00:05:52.760 --> 00:05:53.600
+Boolean values,
+
+00:05:53.600 --> 00:05:58.360
+value equal equal three, that is
+returning a true or a false based on
+
+00:05:58.360 --> 00:06:03.370
+the value of value. There's a mnemonic
+confusion there, right, what I'm
+
+00:06:03.370 --> 00:06:03.720
+using.
+
+00:06:03.720 --> 00:06:07.320
+So I'm going to make a variable
+called found and that's a decent name
+
+00:06:07.320 --> 00:06:07.480
+for a
+
+00:06:07.480 --> 00:06:11.380
+variable so don't get hung up on
+that and I'm going to initially say
+
+00:06:11.380 --> 00:06:11.920
+found is
+
+00:06:11.920 --> 00:06:15.791
+going to indicate to me whether or
+not I found a three in my list and
+
+00:06:15.791 --> 00:06:15.960
+I'm
+
+00:06:15.960 --> 00:06:16.080
+going to
+
+00:06:16.080 --> 00:06:19.980
+start before the loop starts, let's
+say false because we haven't found
+
+00:06:19.980 --> 00:06:20.400
+anything
+
+00:06:20.400 --> 00:06:24.550
+yet so found equals false and so at
+the beginning of the loop, found is
+
+00:06:24.550 --> 00:06:24.800
+false.
+
+00:06:24.800 --> 00:06:28.020
+Before the loop starts, found is
+false and now we're going to run this
+
+00:06:28.020 --> 00:06:28.280
+loop a
+
+00:06:28.280 --> 00:06:35.320
+bunch of times. Nine, is that true?
+No, skip. 41, is that true? Skip.
+
+00:06:35.320 --> 00:06:37.200
+12, skip,
+
+00:06:37.200 --> 00:06:42.240
+right, so 9, 41, 12 and found has
+remained false because we haven't
+
+00:06:42.240 --> 00:06:42.840
+done anything to
+
+00:06:42.840 --> 00:06:47.240
+it but now in comes a three and this
+becomes true so it runs this code
+
+00:06:47.240 --> 00:06:47.480
+so
+
+00:06:47.480 --> 00:06:51.130
+found becomes true and then we print
+it and you'll notice that when we
+
+00:06:51.130 --> 00:06:51.320
+see a
+
+00:06:51.320 --> 00:06:56.410
+three we get true and then it runs
+again we get 74, it's still false,
+
+00:06:56.410 --> 00:06:57.200
+15, it's still
+
+00:06:57.200 --> 00:07:03.000
+false, run, run, run, quit and the
+residual afterwards is true and in
+
+00:07:03.000 --> 00:07:03.880
+fact if you
+
+00:07:03.880 --> 00:07:07.520
+didn't know any of this you don't
+print that out all you know is that
+
+00:07:07.520 --> 00:07:08.480
+afterwards
+
+00:07:08.480 --> 00:07:11.840
+we loop through all those things and
+we know that there was a three in
+
+00:07:11.840 --> 00:07:12.160
+there
+
+00:07:12.160 --> 00:07:17.410
+that's what we're doing so we searched
+all of them we checked for threes
+
+00:07:17.410 --> 00:07:22.800
+when we found a three and you can
+see basically that you know the found
+
+00:07:22.800 --> 00:07:26.580
+remains false until it flips to true
+but then there's nothing to set it
+
+00:07:26.580 --> 00:07:26.960
+back to
+
+00:07:26.960 --> 00:07:29.580
+false there's nothing in this loop
+that's going to set it back to false
+
+00:07:29.580 --> 00:07:29.880
+so
+
+00:07:29.880 --> 00:07:34.210
+once it sort of catches the three
+then it remains true for the rest of
+
+00:07:34.210 --> 00:07:34.760
+the loop
+
+00:07:34.760 --> 00:07:38.470
+and then it just finds its way out
+now if you want to think about it
+
+00:07:38.470 --> 00:07:43.450
+for a moment ask yourself how might
+we make this loop more efficient by
+
+00:07:43.450 --> 00:07:44.000
+putting a
+
+00:07:44.000 --> 00:07:49.910
+statement right in here think think
+about a way to once you found it
+
+00:07:49.910 --> 00:07:50.840
+and it's
+
+00:07:50.840 --> 00:07:56.040
+true there is sort of no reason to
+keep on going so what would you put
+
+00:07:56.040 --> 00:07:56.640
+there to
+
+00:07:56.640 --> 00:08:00.820
+perhaps make this loop to look for
+threes just to tell you whether or
+
+00:08:00.820 --> 00:08:01.080
+not
+
+00:08:01.080 --> 00:08:05.230
+there was at least one three in
+there how to make that more efficient
+
+00:08:05.230 --> 00:08:05.400
+just
+
+00:08:05.400 --> 00:08:12.980
+think about that okay so now let's
+look back at the largest value that
+
+00:08:12.980 --> 00:08:13.440
+we started
+
+00:08:13.440 --> 00:08:17.570
+out with right and so if you if you
+think about this let's kind of give
+
+00:08:17.570 --> 00:08:18.080
+it a
+
+00:08:18.080 --> 00:08:23.520
+sort of a rough rough look here
+largest so far is our kind of like a
+
+00:08:23.520 --> 00:08:23.880
+running
+
+00:08:23.880 --> 00:08:28.490
+total but it's our hypothesis is the
+best large number and we have this
+
+00:08:28.490 --> 00:08:28.680
+if
+
+00:08:28.680 --> 00:08:32.020
+statement that says if the number we
+just see right now is greater than
+
+00:08:32.020 --> 00:08:36.180
+the largest so far then capture it
+right take whatever number we saw and
+
+00:08:36.180 --> 00:08:36.560
+capture
+
+00:08:36.560 --> 00:08:41.360
+it so when we see nine it's better
+we capture we see a 41 it's better we
+
+00:08:41.360 --> 00:08:44.840
+capture it we don't capture this we
+don't capture this we capture the
+
+00:08:44.840 --> 00:08:45.800
+74 and
+
+00:08:45.800 --> 00:08:49.320
+we don't capture the 15 and that's
+how we do it so you could think of
+
+00:08:49.320 --> 00:08:49.800
+this as
+
+00:08:49.800 --> 00:08:55.880
+better when some when the number
+we're looking at is greater than our
+
+00:08:55.880 --> 00:08:56.280
+working
+
+00:08:56.280 --> 00:09:00.890
+hypothesis of the largest we grab
+it because it's better so this this
+
+00:09:00.890 --> 00:09:01.100
+line
+
+00:09:01.100 --> 00:09:09.200
+right here is the grab line grab
+it okay so then the question is how
+
+00:09:09.200 --> 00:09:09.560
+would you
+
+00:09:09.560 --> 00:09:15.360
+modify this code to teach it to find
+the smallest value in this list of
+
+00:09:15.360 --> 00:09:16.160
+numbers
+
+00:09:16.160 --> 00:09:20.790
+think of it as you have a starting
+number you have a sort of what's
+
+00:09:20.790 --> 00:09:21.440
+better
+
+00:09:21.440 --> 00:09:32.910
+in this grabbing notion how could
+you do that take a look okay so let's
+
+00:09:32.910 --> 00:09:33.120
+take a
+
+00:09:33.120 --> 00:09:37.680
+look so let's let's do a couple
+things like the if you look at this if
+
+00:09:37.680 --> 00:09:42.880
+statement that's better well it's
+better now if the number is less than
+
+00:09:42.880 --> 00:09:43.360
+so if
+
+00:09:43.360 --> 00:09:46.780
+that if then but then we should
+probably change this to be smallest so
+
+00:09:46.780 --> 00:09:51.920
+far smallest so far smallest so
+far smallest so far smallest so far
+
+00:09:51.920 --> 00:09:52.840
+smallest so far
+
+00:09:52.840 --> 00:09:57.870
+right matter of fact that's what this
+is we've changed the word largest
+
+00:09:57.870 --> 00:09:58.640
+so far to
+
+00:09:58.640 --> 00:10:04.570
+smallest so far and we've changed
+the greater than to a less than is
+
+00:10:04.570 --> 00:10:05.240
+that
+
+00:10:05.240 --> 00:10:10.480
+going to fix it give you a second
+to look at it pause if you need it's
+
+00:10:10.480 --> 00:10:11.000
+not
+
+00:10:11.000 --> 00:10:16.991
+going to fix it is that going to find
+our smallest number the answer is
+
+00:10:16.991 --> 00:10:17.160
+of
+
+00:10:17.160 --> 00:10:24.310
+course no it's not so if we run this
+code so we set the smallest so far
+
+00:10:24.310 --> 00:10:24.440
+to
+
+00:10:24.440 --> 00:10:29.620
+negative 1 and it starts out negative
+1 we run it and it's 9 is 9 less
+
+00:10:29.620 --> 00:10:30.120
+than
+
+00:10:30.120 --> 00:10:36.670
+negative 1 no it's not so after we
+see a 9 the small so far is negative
+
+00:10:36.670 --> 00:10:37.240
+1 now
+
+00:10:37.240 --> 00:10:45.330
+we're gonna run 41 is 41 less than
+negative 1 no it is not so small so
+
+00:10:45.330 --> 00:10:47.980
+far still negative 1 as a matter of
+fact it isn't the smallest so far
+
+00:10:47.980 --> 00:10:48.360
+anymore just
+
+00:10:48.360 --> 00:10:51.210
+because we named it smallest so far
+doesn't mean it is the smallest so
+
+00:10:51.210 --> 00:10:56.520
+far it didn't work out so well and
+so you see that none of these because
+
+00:10:56.520 --> 00:10:56.680
+they're
+
+00:10:56.680 --> 00:11:00.560
+never less than negative 1 do anything
+and we claim that afterwards the
+
+00:11:00.560 --> 00:11:05.040
+smallest we've seen so far is negative
+1 and that is because of course
+
+00:11:05.040 --> 00:11:06.000
+negative
+
+00:11:06.000 --> 00:11:10.400
+1 is smaller than any of the numbers
+that we saw so how could we fix
+
+00:11:10.400 --> 00:11:15.520
+this well if we started this small
+so far with some like arbitrary big
+
+00:11:15.520 --> 00:11:16.600
+number then
+
+00:11:16.600 --> 00:11:21.990
+it'd be better so if we made this a
+hundred whoops come back if we made
+
+00:11:21.990 --> 00:11:22.120
+this
+
+00:11:22.120 --> 00:11:25.920
+be like a hundred that'd be good
+because the first time through the 9
+
+00:11:25.920 --> 00:11:26.680
+would be
+
+00:11:26.680 --> 00:11:29.300
+less than a hundred so we would
+capture the 9 and then the rest of the
+
+00:11:29.300 --> 00:11:29.560
+loop
+
+00:11:29.560 --> 00:11:34.170
+would work just fine but then what
+if we didn't know that how big these
+
+00:11:34.170 --> 00:11:34.480
+numbers
+
+00:11:34.480 --> 00:11:37.650
+were as a matter of fact the largest
+so far wouldn't have worked if all
+
+00:11:37.650 --> 00:11:42.440
+the numbers were negative think
+about that we just assume they were
+
+00:11:42.440 --> 00:11:43.160
+positive and so
+
+00:11:43.160 --> 00:11:46.010
+we kind of wrote lazy code that
+assumed all numbers are positive that
+
+00:11:46.010 --> 00:11:46.480
+might not
+
+00:11:46.480 --> 00:11:49.300
+be a good assumption depending on
+the numbers that you're dealing with
+
+00:11:49.300 --> 00:11:54.060
+right so maybe a hundreds a good
+number to start with or maybe like a
+
+00:11:54.060 --> 00:11:55.040
+thousand or
+
+00:11:55.040 --> 00:12:00.350
+ten thousand or like some number
+with lots of zeros in it well how big
+
+00:12:00.350 --> 00:12:00.640
+should
+
+00:12:00.640 --> 00:12:04.720
+we make this and the answer is we're
+kind of solving this problem the
+
+00:12:04.720 --> 00:12:05.200
+wrong
+
+00:12:05.200 --> 00:12:13.630
+way and the thing we really want to
+do to solve the problem is to just
+
+00:12:13.630 --> 00:12:14.100
+accept
+
+00:12:14.100 --> 00:12:18.120
+the fact that if we're looking for
+the furt the smallest number so far
+
+00:12:18.120 --> 00:12:18.720
+that the
+
+00:12:18.720 --> 00:12:23.960
+right hypothesis is the first
+number and if we just knew what that
+
+00:12:23.960 --> 00:12:24.480
+first number
+
+00:12:24.480 --> 00:12:30.080
+was the 9 that would be that would
+because it's the first number we
+
+00:12:30.080 --> 00:12:31.040
+know that it's
+
+00:12:31.040 --> 00:12:33.790
+the both the largest so far and the
+smallest so far as soon as you see
+
+00:12:33.790 --> 00:12:37.530
+the first number but we don't know
+here before the loop starts what that
+
+00:12:37.530 --> 00:12:37.960
+first
+
+00:12:37.960 --> 00:12:41.420
+number is I mean you can look at it
+but assume this is just data that's
+
+00:12:41.420 --> 00:12:41.760
+coming
+
+00:12:41.760 --> 00:12:44.840
+from somewhere else and we don't
+know it until we start reading it so
+
+00:12:44.840 --> 00:12:45.320
+we have to
+
+00:12:45.320 --> 00:12:49.010
+construct a loop that deals with
+the fact that we want to capture the
+
+00:12:49.010 --> 00:12:49.440
+first
+
+00:12:49.440 --> 00:12:55.950
+value is our hypothesis for smallest
+so far so how do we do that let's
+
+00:12:55.950 --> 00:13:04.020
+take a look so what we do is we use
+yet another type so we have integer
+
+00:13:04.020 --> 00:13:04.840
+floating point
+
+00:13:04.840 --> 00:13:09.450
+string Boolean and now we have a
+thing called the none type none type
+
+00:13:09.450 --> 00:13:10.000
+is a
+
+00:13:10.000 --> 00:13:14.000
+special marker in that it only has
+one value Boolean has true and false
+
+00:13:14.000 --> 00:13:17.790
+you know floating point has an infinite
+number values and integer has an
+
+00:13:17.790 --> 00:13:18.360
+infinite
+
+00:13:18.360 --> 00:13:23.040
+number values but none type has
+one value none none is a constant
+
+00:13:23.040 --> 00:13:23.700
+capital none
+
+00:13:23.700 --> 00:13:30.020
+is a constant the difference is
+as we can check to see if we have
+
+00:13:30.020 --> 00:13:30.680
+stored none
+
+00:13:30.680 --> 00:13:36.683
+none is often used to indicate
+emptiness not non-existence because
+
+00:13:36.683 --> 00:13:37.320
+because
+
+00:13:37.320 --> 00:13:40.070
+smallest doesn't exist until we
+assign it but we're gonna assign it to
+
+00:13:40.070 --> 00:13:40.400
+like a
+
+00:13:40.400 --> 00:13:46.480
+mark a flag a marker some way to say
+oh this is not even a number it's
+
+00:13:46.480 --> 00:13:47.160
+nothing
+
+00:13:47.160 --> 00:13:50.670
+and so we're gonna win you can do
+this so that's like makes a variable
+
+00:13:50.670 --> 00:13:51.160
+called
+
+00:13:51.160 --> 00:13:56.040
+smallest and in it puts none it
+sticks it right it's not a string none
+
+00:13:56.040 --> 00:14:02.720
+it's like a special type okay so that
+actually captures the notion that
+
+00:14:02.720 --> 00:14:03.080
+before
+
+00:14:03.080 --> 00:14:07.690
+the loop starts the smallest number
+that we've seen so far is none we
+
+00:14:07.690 --> 00:14:08.160
+haven't
+
+00:14:08.160 --> 00:14:15.160
+seen any numbers okay so then we
+come in and we have an if statement
+
+00:14:15.160 --> 00:14:16.120
+and we have
+
+00:14:16.120 --> 00:14:21.630
+a new operator called is is is
+stronger than equal sign and so if
+
+00:14:21.630 --> 00:14:22.520
+smallest is
+
+00:14:22.520 --> 00:14:27.530
+none that becomes true it runs this
+case and so then what it does is it
+
+00:14:27.530 --> 00:14:27.940
+copies
+
+00:14:27.940 --> 00:14:31.840
+this first value which is nine into
+smallest and so we see a nine and
+
+00:14:31.840 --> 00:14:32.080
+the
+
+00:14:32.080 --> 00:14:36.690
+small so far is nine which is the
+first value and again we're assuming
+
+00:14:36.690 --> 00:14:37.120
+we don't
+
+00:14:37.120 --> 00:14:40.890
+know what the first value is before
+the loop starts so we use the first
+
+00:14:40.890 --> 00:14:41.520
+iteration
+
+00:14:41.520 --> 00:14:48.260
+through the loop as the moment where
+we capture that okay so smallest
+
+00:14:48.260 --> 00:14:49.400
+is is the
+
+00:14:49.400 --> 00:14:55.120
+value and then we print it we go
+back up and now it runs again with 41
+
+00:14:55.120 --> 00:14:56.560
+41 is not
+
+00:14:56.560 --> 00:15:00.980
+none none is there's only one thing
+that's none so it is not equal to
+
+00:15:00.980 --> 00:15:01.480
+none
+
+00:15:01.480 --> 00:15:06.160
+smallest is not equal to none or
+is not none so this is false so it
+
+00:15:06.160 --> 00:15:06.510
+skips
+
+00:15:06.510 --> 00:15:06.840
+over
+
+00:15:06.840 --> 00:15:11.240
+here then it asks the question is
+the value we're looking at 41 less
+
+00:15:11.240 --> 00:15:11.600
+than
+
+00:15:11.600 --> 00:15:16.220
+smallest well smallest is nine in
+this case and this is 41 so that's
+
+00:15:16.220 --> 00:15:16.800
+false so
+
+00:15:16.800 --> 00:15:21.880
+it skips that and goes on so we see
+41 we don't take it and then you
+
+00:15:21.880 --> 00:15:22.280
+can see
+
+00:15:22.280 --> 00:15:26.480
+that this will never become true
+again this is pretty much false for
+
+00:15:26.480 --> 00:15:32.600
+the rest of the iterations of the
+loop that's false for the rest of the
+
+00:15:32.600 --> 00:15:33.240
+iterations for
+
+00:15:33.240 --> 00:15:36.440
+the loop so it just is going to run
+down here and ask this question and
+
+00:15:36.440 --> 00:15:36.920
+at some
+
+00:15:36.920 --> 00:15:41.190
+point we see a three and we run
+this code we capture it we see 74 we
+
+00:15:41.190 --> 00:15:41.600
+don't
+
+00:15:41.600 --> 00:15:46.560
+capture it we see 15 we don't capture
+it so then the for loop skips out
+
+00:15:46.560 --> 00:15:47.400
+at the
+
+00:15:47.400 --> 00:15:51.550
+end we have the smallest and actually
+this would be a good technique
+
+00:15:51.550 --> 00:15:51.880
+for the
+
+00:15:51.880 --> 00:15:55.830
+largest as well because it really
+is just a technique to put a marker
+
+00:15:55.830 --> 00:15:56.160
+in this
+
+00:15:56.160 --> 00:16:02.090
+variable so that we snag that first
+number or first whatever as we read
+
+00:16:02.090 --> 00:16:08.650
+and parse through them so the is and
+is not operators are very useful in
+
+00:16:08.650 --> 00:16:10.200
+Python you
+
+00:16:10.200 --> 00:16:13.370
+can think of them as like the
+double equal sign they're asking a
+
+00:16:13.370 --> 00:16:15.840
+question and
+
+00:16:15.840 --> 00:16:19.160
+they're asking a question and they
+return a true or the you know blank
+
+00:16:19.160 --> 00:16:19.440
+is
+
+00:16:19.440 --> 00:16:25.520
+blank returns a true or a false it
+is stronger it double equal says are
+
+00:16:25.520 --> 00:16:25.640
+these
+
+00:16:25.640 --> 00:16:33.160
+tooth can these are these things
+equal in type and value so just as an
+
+00:16:33.160 --> 00:16:34.160
+example
+
+00:16:34.160 --> 00:16:45.880
+if I were to say is 0 equal to 0.0
+it would say yeah that's true but
+
+00:16:45.880 --> 00:16:46.240
+then if I
+
+00:16:46.240 --> 00:16:53.280
+says 0 is 0.0 that would be false
+so that's because these two are the
+
+00:16:53.280 --> 00:16:53.480
+same
+
+00:16:53.480 --> 00:16:59.250
+value wise and these two are not
+the same type wise so is is stronger
+
+00:16:59.250 --> 00:17:04.720
+than equals meaning that it demands
+equality in both the type of the
+
+00:17:04.720 --> 00:17:05.880
+variable and the
+
+00:17:05.880 --> 00:17:10.030
+value of the variable and no
+conversion is done and so that's just a
+
+00:17:10.030 --> 00:17:10.680
+very strong
+
+00:17:10.680 --> 00:17:15.180
+don't overuse is if you're dealing
+with numbers or even strings use
+
+00:17:15.180 --> 00:17:15.520
+double
+
+00:17:15.520 --> 00:17:21.100
+equals don't use is because sometimes
+it gets a little confusing so use
+
+00:17:21.100 --> 00:17:21.280
+is
+
+00:17:21.280 --> 00:17:27.190
+sparingly I tend to only use is on
+Boolean's and on none types I don't
+
+00:17:27.190 --> 00:17:27.480
+use
+
+00:17:27.480 --> 00:17:32.340
+is on integers and I don't use int
+use is on floats and I don't use is
+
+00:17:32.340 --> 00:17:32.600
+on
+
+00:17:32.600 --> 00:17:40.680
+strings just none or true false and
+also is not is also an operator so
+
+00:17:40.680 --> 00:17:41.000
+you just
+
+00:17:41.000 --> 00:17:47.160
+say blah blah blah is not none or
+blah blah blah is not false okay so
+
+00:17:47.160 --> 00:17:47.360
+we've
+
+00:17:47.360 --> 00:17:53.240
+been looping around and doing loops
+and loops of loops we looked at the
+
+00:17:53.240 --> 00:17:53.640
+that the
+
+00:17:53.640 --> 00:17:56.990
+indefinite loops the while loops
+that kind of run for a while the
+
+00:17:56.990 --> 00:17:58.160
+definite
+
+00:17:58.160 --> 00:18:01.600
+loop and we looked at break and
+continue as a way to either escape
+
+00:18:01.600 --> 00:18:02.480
+completely from
+
+00:18:02.480 --> 00:18:08.350
+the loop or go back up and discard
+the current iteration of the loop we
+
+00:18:08.350 --> 00:18:08.520
+looked
+
+00:18:08.520 --> 00:18:12.840
+at none we looked at Boolean variables
+with four loops definite loops
+
+00:18:12.840 --> 00:18:13.160
+where
+
+00:18:13.160 --> 00:18:16.630
+you've got some kind of a set or a
+list or a some kind of sequence that
+
+00:18:16.630 --> 00:18:19.840
+you're looping through and then the
+concept of loop idioms where you do
+
+00:18:19.840 --> 00:18:20.360
+something at
+
+00:18:20.360 --> 00:18:24.260
+the top something to each item and
+then some you you sort of get a
+
+00:18:24.260 --> 00:18:30.600
+benefit at the bottom and and so
+that gets us through iterations
+
+00:18:47.120 --> 00:18:49.120
+[MUSIC]

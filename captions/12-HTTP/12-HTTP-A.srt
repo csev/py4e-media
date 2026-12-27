@@ -1,264 +1,634 @@
 1
-00:00:00,000 --> 00:00:10,000
- Welcome to Networked Programs. This is Chapter 12. Now we're going to learn a little bit about how we talk to resources on the network using Python.
+00:00:00,000 --> 00:00:04,000
+Welcome to Networked Programs. This
+is Chapter 12. Now we're going to
 
 2
-00:00:10,000 --> 00:00:19,000
- Now, this is a really quick introduction to how the network really works. I have a whole book that I wrote, it's also translated into Spanish,
+00:00:04,000 --> 00:00:09,370
+learn a little bit about how we talk
+to resources on the network using
 
 3
-00:00:19,000 --> 00:00:25,000
- on how the network works, starting at the very lowest layer, packets and everything, right on up.
+00:00:09,370 --> 00:00:10,000
+Python.
 
 4
-00:00:25,000 --> 00:00:32,000
- And it's actually really easy to read, I wrote it for a high school audience. It's a short book and pretty easy to read.
+00:00:10,000 --> 00:00:14,300
+Now, this is a really quick
+introduction to how the network really
 
 5
-00:00:32,000 --> 00:00:40,000
- So if you read that book, you will understand that there is this layered architecture, the TCP architecture that sort of runs our network.
+00:00:14,300 --> 00:00:18,500
+works. I have a whole book that I
+wrote, it's also translated into
 
 6
-00:00:40,000 --> 00:00:45,000
- At the lowest layer, on one side here, this is your computer and this is a server computer.
+00:00:18,500 --> 00:00:19,000
+Spanish,
 
 7
-00:00:45,000 --> 00:00:54,000
- And if you sort of want a web page, it goes across the network, does this like 15 or 20 times, then it goes up into the server, reads the data,
+00:00:19,000 --> 00:00:22,990
+on how the network works, starting
+at the very lowest layer, packets
 
 8
-00:00:54,000 --> 00:01:02,000
- and then the data comes back, 15, 20 hops for the packets, and then it's shown to you as what you see.
+00:00:22,990 --> 00:00:25,000
+and everything, right on up.
 
 9
-00:01:02,000 --> 00:01:11,000
- And so that's how it works, and there's these layers that we're not going to talk about in this section, but I talk about in that book.
+00:00:25,000 --> 00:00:28,760
+And it's actually really easy to
+read, I wrote it for a high school
 
 10
-00:01:11,000 --> 00:01:23,000
- The layers of the link layer, which talk about how to get over one hop, the internet layer, which talks about how to construct, say, 15 or so hops to get packets back and forth.
+00:00:28,760 --> 00:00:32,000
+audience. It's a short book
+and pretty easy to read.
 
 11
-00:01:23,000 --> 00:01:26,000
- That's the sort of lower level bits.
+00:00:32,000 --> 00:00:35,540
+So if you read that book, you
+will understand that there is this
 
 12
-00:01:26,000 --> 00:01:34,000
- We're going to start at what we call the transport layer, and that's the layer where your computer sort of assumes that it can make a phone call to another computer,
+00:00:35,540 --> 00:00:39,400
+layered architecture, the TCP
+architecture that sort of runs our
 
 13
-00:01:34,000 --> 00:01:41,000
- another process running on a program on this computer, talks to a program on this computer, and then it kind of comes back.
+00:00:39,400 --> 00:00:40,000
+network.
 
 14
-00:01:41,000 --> 00:01:45,000
- Okay, and so we're going to leave this alone. We're going to ignore it.
+00:00:40,000 --> 00:00:43,800
+At the lowest layer, on one side
+here, this is your computer and this
 
 15
-00:01:45,000 --> 00:01:51,000
- We're going to assume that there's this nice, reliable pipe that's going from point A to point B, and what are we going to do with the pipe?
+00:00:43,800 --> 00:00:45,000
+is a server computer.
 
 16
-00:01:51,000 --> 00:01:54,000
- But if you're interested, take a look at the book.
+00:00:45,000 --> 00:00:48,920
+And if you sort of want a web page,
+it goes across the network, does
 
 17
-00:01:54,000 --> 00:02:05,000
- So we're going to start with a pipe, some kind of a connection. We have two processes, process, process, and we have some kind of a connection between them.
+00:00:48,920 --> 00:00:53,330
+this like 15 or 20 times, then it
+goes up into the server, reads the
 
 18
-00:02:05,000 --> 00:02:10,000
- And it is a connection that we can both use to talk and to listen.
+00:00:53,330 --> 00:00:54,000
+data,
 
 19
-00:02:10,000 --> 00:02:21,000
- In nerd terms, we call these things sockets, and that is one process running on one computer, another process running on one computer, another second computer connected through the internet somehow,
+00:00:54,000 --> 00:00:59,780
+and then the data comes back, 15, 20
+hops for the packets, and then it's
 
 20
-00:02:21,000 --> 00:02:28,000
- and one computer speaks into that socket, and it comes out, and the other computer returns something, and it comes.
+00:00:59,780 --> 00:01:02,000
+shown to you as what you see.
 
 21
-00:02:28,000 --> 00:02:36,000
- And so this is a bidirectional protocol of data, which is a series of, in effect, data phone calls between applications.
+00:01:02,000 --> 00:01:06,490
+And so that's how it works, and
+there's these layers that we're not
 
 22
-00:02:36,000 --> 00:02:44,000
- So the application might be on your side. This might be your browser, Chrome, Firefox, Internet Explorer.
+00:01:06,490 --> 00:01:11,000
+going to talk about in this section,
+but I talk about in that book.
 
 23
-00:02:44,000 --> 00:02:54,000
- On the other side, this is a web server. It might be Internet IIS, Internet something-something from Microsoft, or Apache, or Java Tomcat.
+00:01:11,000 --> 00:01:15,000
+The layers of the link layer, which
+talk about how to get over one hop,
 
 24
-00:02:54,000 --> 00:02:58,000
- There's another program, and you are making phone calls between these programs.
+00:01:15,000 --> 00:01:20,000
+the internet layer, which talks
+about how to construct, say, 15 or so
 
 25
-00:02:58,000 --> 00:03:07,000
- Now, in general, these servers here stay up all the time, and you sort of just can make a request when you feel like it in your program.
+00:01:20,000 --> 00:01:23,000
+hops to get packets back and forth.
 
 26
-00:03:07,000 --> 00:03:11,000
- But that's what we're going to do, and this is what we call a socket.
+00:01:23,000 --> 00:01:26,000
+That's the sort of lower level bits.
 
 27
-00:03:11,000 --> 00:03:16,000
- So that little connection, that phone call, that data phone call, is what we call a socket.
+00:01:26,000 --> 00:01:28,560
+We're going to start at what we
+call the transport layer, and that's
 
 28
-00:03:16,000 --> 00:03:25,000
- Now, you have to decide which of the systems you're going to talk to, and then which of the services on those systems, or which process.
+00:01:28,560 --> 00:01:32,620
+the layer where your computer sort
+of assumes that it can make a phone
 
 29
-00:03:25,000 --> 00:03:30,000
- And so we have this concept called port numbers, and they're best thought of like extensions on phones.
+00:01:32,620 --> 00:01:34,000
+call to another computer,
 
 30
-00:03:30,000 --> 00:03:36,000
- So one organization has one phone number, and it says, "Please enter the extension of the party you'd like to talk to."
+00:01:34,000 --> 00:01:37,440
+another process running on a
+program on this computer, talks to a
 
 31
-00:03:36,000 --> 00:03:41,000
- Well, that's kind of what ports are. They're like, "Here is, I'm a server, and I'm connected to the Internet.
+00:01:37,440 --> 00:01:41,000
+program on this computer,
+and then it kind of comes back.
 
 32
-00:03:41,000 --> 00:03:45,000
- Please enter the extension of the process that you would like to talk to."
+00:01:41,000 --> 00:01:45,000
+Okay, and so we're going to leave
+this alone. We're going to ignore it.
 
 33
-00:03:45,000 --> 00:03:55,000
- And so, for example, there might be processes running on various computers, and so the email is known to hang out on port 25, or extension 25.
+00:01:45,000 --> 00:01:48,420
+We're going to assume that there's
+this nice, reliable pipe that's
 
 34
-00:03:55,000 --> 00:04:04,000
- Login, insecure login lives on port 23, insecure web lives on 80, insecure web lives on port 43, and there's a couple of different protocols.
+00:01:48,420 --> 00:01:50,790
+going from point A to point B,
+and what are we going to do with the
 
 35
-00:04:04,000 --> 00:04:14,000
- Say if you have your mail stored on Gmail, and you have a local mail client, say like Thunderbird or Apple Mail, that talks a protocol to pull that mail across.
+00:01:50,790 --> 00:01:54,000
+pipe? But if you're interested,
+take a look at the book.
 
 36
-00:04:14,000 --> 00:04:19,000
- And those live on various ports. So these ports are those extensions.
+00:01:54,000 --> 00:01:58,300
+So we're going to start with a pipe,
+some kind of a connection. We have
 
 37
-00:04:19,000 --> 00:04:26,000
- And by convention, we have standards that tell us what to roughly expect at those ports.
+00:01:58,300 --> 00:02:04,130
+two processes, process, process, and
+we have some kind of a connection
 
 38
-00:04:26,000 --> 00:04:33,000
- So when you're talking to port 80, you expect to talk to a web server, or an HTTP server.
+00:02:04,130 --> 00:02:05,000
+between them.
 
 39
-00:04:33,000 --> 00:04:38,000
- If you're talking on port 23, you expect to talk to a Telnet server, and on and on and on and on.
+00:02:05,000 --> 00:02:10,000
+And it is a connection that we can
+both use to talk and to listen.
 
 40
-00:04:38,000 --> 00:04:48,000
- So these are the extensions, the typical commonly used default extensions for various network application processes that are serving us data.
+00:02:10,000 --> 00:02:13,760
+In nerd terms, we call these things
+sockets, and that is one process
 
 41
-00:04:48,000 --> 00:04:53,000
- Now, sometimes you'll go to a URL, and you'll see in that URL there's a colon and a number.
+00:02:13,760 --> 00:02:17,320
+running on one computer, another
+process running on one computer,
 
 42
-00:04:53,000 --> 00:05:00,000
- That means it's a web server that's running on a port other than the official 80 or 443 port.
+00:02:17,320 --> 00:02:21,000
+another second computer connected
+through the internet somehow,
 
 43
-00:05:00,000 --> 00:05:09,000
- Now, in Python, we can talk to these sockets, right? We can just talk to them. And it's really easy, surprisingly easy.
+00:02:21,000 --> 00:02:24,840
+and one computer speaks into that
+socket, and it comes out, and the
 
 44
-00:05:09,000 --> 00:05:19,000
- We have to import socket, because that's a library. It comes with Python, but you can't use it in your program until you say it.
+00:02:24,840 --> 00:02:28,000
+other computer returns something,
+and it comes.
 
 45
-00:05:19,000 --> 00:05:25,000
- And then basically in the socket library, you call socket function. That's what that syntax is saying.
+00:02:28,000 --> 00:02:32,410
+And so this is a bidirectional
+protocol of data, which is a series of,
 
 46
-00:05:25,000 --> 00:05:33,000
- You're making a socket. Now, the key to a socket, it's sort of like an unopened file handle. It's half of a file handle.
+00:02:32,410 --> 00:02:36,000
+in effect, data phone
+calls between applications.
 
 47
-00:05:33,000 --> 00:05:38,000
- It's an outward looking thing that's not yet connected. These parameters, you're just going to type them in.
+00:02:36,000 --> 00:02:40,920
+So the application might be on your
+side. This might be your browser,
 
 48
-00:05:38,000 --> 00:05:42,000
- This says we're going to make a socket that goes across the internet, and it's a stream socket,
+00:02:40,920 --> 00:02:44,000
+Chrome, Firefox, Internet Explorer.
 
 49
-00:05:42,000 --> 00:05:48,000
- which means that it's a series of characters that come one after another, rather than a series of blocks of text.
+00:02:44,000 --> 00:02:48,340
+On the other side, this is a web
+server. It might be Internet IIS,
 
 50
-00:05:48,000 --> 00:05:51,000
- There's another kind that's harder to deal with, but we're going to do this.
+00:02:48,340 --> 00:02:54,000
+Internet something-something from
+Microsoft, or Apache, or Java Tomcat.
 
 51
-00:05:51,000 --> 00:05:57,000
- So this, don't worry about this line. Just know that this creates a socket, but does not associate it.
+00:02:54,000 --> 00:02:57,320
+There's another program, and you
+are making phone calls between these
 
 52
-00:05:57,000 --> 00:06:03,000
- The very next line, we get back a socket object that I'm storing in the variable mysock.
+00:02:57,320 --> 00:02:58,000
+programs.
 
 53
-00:06:03,000 --> 00:06:08,000
- And then when you want to make a connection across the internet to the far end, you say,
+00:02:58,000 --> 00:03:02,630
+Now, in general, these servers here
+stay up all the time, and you sort
 
 54
-00:06:08,000 --> 00:06:18,000
- "Oh, hey, dear socket, extend yourself across the internet. Make the phone call to this host, data.pr4e.org, and on that port 80."
+00:03:02,630 --> 00:03:07,000
+of just can make a request when
+you feel like it in your program.
 
 55
-00:06:18,000 --> 00:06:23,000
- So that's making the phone call. This is like the phone number, and this is like the phone extension.
+00:03:07,000 --> 00:03:11,000
+But that's what we're going to do,
+and this is what we call a socket.
 
 56
-00:06:23,000 --> 00:06:30,000
- We haven't sent any data yet. We have simply rung the phone of a process, hopefully living on port 80.
+00:03:11,000 --> 00:03:14,760
+So that little connection, that
+phone call, that data phone call, is
 
 57
-00:06:30,000 --> 00:06:35,000
- If it's there, great. This might blow up. This one here won't blow up, but this line here could blow up.
+00:03:14,760 --> 00:03:16,000
+what we call a socket.
 
 58
-00:06:35,000 --> 00:06:40,000
- If there's nothing sitting on that process, it would come back and say, "Oh, you try to call, you got no answer."
+00:03:16,000 --> 00:03:21,000
+Now, you have to decide which of
+the systems you're going to talk to,
 
 59
-00:06:40,000 --> 00:06:46,000
- That's a legitimate thing to happen. Maybe you don't have a network connection, or maybe that service is down on that server,
+00:03:21,000 --> 00:03:25,000
+and then which of the services on
+those systems, or which process.
 
 60
-00:06:46,000 --> 00:06:50,000
- or the whole server is down.
+00:03:25,000 --> 00:03:28,100
+And so we have this concept called
+port numbers, and they're best
 
 61
-00:06:50,000 --> 00:07:00,000
- It's kind of amazing that we're sitting here in Python, and in three lines we have probably a half a million engineers
+00:03:28,100 --> 00:03:30,000
+thought of like
+extensions on phones.
 
 62
-00:07:00,000 --> 00:07:04,000
- who built this thing called the internet, all these protocols, and all this software,
+00:03:30,000 --> 00:03:33,760
+So one organization has one phone
+number, and it says, "Please enter
 
 63
-00:07:04,000 --> 00:07:08,000
- and we just made use of it in three lines of Python.
+00:03:33,760 --> 00:03:36,000
+the extension of the party
+you'd like to talk to."
 
 64
-00:07:08,000 --> 00:07:15,000
- In a case, this is one of the reasons that people absolutely love Python. Absolutely love Python.
+00:03:36,000 --> 00:03:39,150
+Well, that's kind of what ports are.
+They're like, "Here is, I'm a
 
 65
-00:07:15,000 --> 00:07:20,000
- Now that we have a socket, we have to ask ourselves what kind of data are we going to send,
+00:03:39,150 --> 00:03:41,000
+server, and I'm connected
+to the Internet.
 
 66
-00:07:20,000 --> 00:07:25,000
- and then what kind of data are we going to expect to receive across that socket.
+00:03:41,000 --> 00:03:44,570
+Please enter the extension of the
+process that you would like to talk
 
+67
+00:03:44,570 --> 00:03:49,250
+to." And so, for example, there
+might be processes running on various
+
+68
+00:03:49,250 --> 00:03:53,500
+computers, and so the email is
+known to hang out on port 25, or
+
+69
+00:03:53,500 --> 00:03:55,000
+extension 25.
+
+70
+00:03:55,000 --> 00:03:59,690
+Login, insecure login lives on
+port 23, insecure web lives on 80,
+
+71
+00:03:59,690 --> 00:04:03,370
+insecure web lives on port 43,
+and there's a couple of different
+
+72
+00:04:03,370 --> 00:04:04,000
+protocols.
+
+73
+00:04:04,000 --> 00:04:08,400
+Say if you have your mail stored
+on Gmail, and you have a local mail
+
+74
+00:04:08,400 --> 00:04:12,170
+client, say like Thunderbird or
+Apple Mail, that talks a protocol to
+
+75
+00:04:12,170 --> 00:04:14,000
+pull that mail across.
+
+76
+00:04:14,000 --> 00:04:19,000
+And those live on various ports.
+So these ports are those extensions.
+
+77
+00:04:19,000 --> 00:04:24,000
+And by convention, we have standards
+that tell us what to roughly
+
+78
+00:04:24,000 --> 00:04:26,000
+expect at those ports.
+
+79
+00:04:26,000 --> 00:04:31,430
+So when you're talking to port 80,
+you expect to talk to a web server,
+
+80
+00:04:31,430 --> 00:04:33,000
+or an HTTP server.
+
+81
+00:04:33,000 --> 00:04:36,480
+If you're talking on port 23, you
+expect to talk to a Telnet server,
+
+82
+00:04:36,480 --> 00:04:38,000
+and on and on and on and on.
+
+83
+00:04:38,000 --> 00:04:42,320
+So these are the extensions,
+the typical commonly used default
+
+84
+00:04:42,320 --> 00:04:47,200
+extensions for various network
+application processes that are serving
+
+85
+00:04:47,200 --> 00:04:48,000
+us data.
+
+86
+00:04:48,000 --> 00:04:51,760
+Now, sometimes you'll go to a URL,
+and you'll see in that URL there's a
+
+87
+00:04:51,760 --> 00:04:53,000
+colon and a number.
+
+88
+00:04:53,000 --> 00:04:57,400
+That means it's a web server that's
+running on a port other than the
+
+89
+00:04:57,400 --> 00:05:00,000
+official 80 or 443 port.
+
+90
+00:05:00,000 --> 00:05:05,000
+Now, in Python, we can talk to these
+sockets, right? We can just talk
+
+91
+00:05:05,000 --> 00:05:09,000
+to them. And it's really easy,
+surprisingly easy.
+
+92
+00:05:09,000 --> 00:05:13,720
+We have to import socket, because
+that's a library. It comes with
+
+93
+00:05:13,720 --> 00:05:19,000
+Python, but you can't use it in
+your program until you say it.
+
+94
+00:05:19,000 --> 00:05:23,000
+And then basically in the socket
+library, you call socket function.
+
+95
+00:05:23,000 --> 00:05:25,000
+That's what that syntax is saying.
+
+96
+00:05:25,000 --> 00:05:30,060
+You're making a socket. Now, the key
+to a socket, it's sort of like an
+
+97
+00:05:30,060 --> 00:05:33,000
+unopened file handle.
+It's half of a file handle.
+
+98
+00:05:33,000 --> 00:05:36,210
+It's an outward looking thing
+that's not yet connected. These
+
+99
+00:05:36,210 --> 00:05:38,000
+parameters, you're just
+going to type them in.
+
+100
+00:05:38,000 --> 00:05:41,000
+This says we're going to make a
+socket that goes across the internet,
+
+101
+00:05:41,000 --> 00:05:42,000
+and it's a stream socket,
+
+102
+00:05:42,000 --> 00:05:45,340
+which means that it's a series
+of characters that come one after
+
+103
+00:05:45,340 --> 00:05:48,000
+another, rather than a
+series of blocks of text.
+
+104
+00:05:48,000 --> 00:05:50,650
+There's another kind that's harder
+to deal with, but we're going to do
+
+105
+00:05:50,650 --> 00:05:51,000
+this.
+
+106
+00:05:51,000 --> 00:05:54,780
+So this, don't worry about this
+line. Just know that this creates a
+
+107
+00:05:54,780 --> 00:05:57,000
+socket, but does not associate it.
+
+108
+00:05:57,000 --> 00:06:01,760
+The very next line, we get back a
+socket object that I'm storing in the
+
+109
+00:06:01,760 --> 00:06:03,000
+variable mysock.
+
+110
+00:06:03,000 --> 00:06:07,320
+And then when you want to make a
+connection across the internet to the
+
+111
+00:06:07,320 --> 00:06:08,000
+far end, you say,
+
+112
+00:06:08,000 --> 00:06:12,430
+"Oh, hey, dear socket, extend
+yourself across the internet. Make the
+
+113
+00:06:12,430 --> 00:06:18,000
+phone call to this host,
+data.pr4e.org, and on that port 80."
+
+114
+00:06:18,000 --> 00:06:21,240
+So that's making the phone call.
+This is like the phone number, and
+
+115
+00:06:21,240 --> 00:06:23,000
+this is like the phone extension.
+
+116
+00:06:23,000 --> 00:06:27,200
+We haven't sent any data yet.
+We have simply rung the phone of a
+
+117
+00:06:27,200 --> 00:06:30,000
+process, hopefully
+living on port 80.
+
+118
+00:06:30,000 --> 00:06:33,990
+If it's there, great. This might
+blow up. This one here won't blow up,
+
+119
+00:06:33,990 --> 00:06:35,000
+but this line here could blow up.
+
+120
+00:06:35,000 --> 00:06:38,000
+If there's nothing sitting on that
+process, it would come back and say,
+
+121
+00:06:38,000 --> 00:06:40,000
+"Oh, you try to call,
+you got no answer."
+
+122
+00:06:40,000 --> 00:06:43,390
+That's a legitimate thing to happen.
+Maybe you don't have a network
+
+123
+00:06:43,390 --> 00:06:46,000
+connection, or maybe that
+service is down on that server,
+
+124
+00:06:46,000 --> 00:06:50,000
+or the whole server is down.
+
+125
+00:06:50,000 --> 00:06:55,660
+It's kind of amazing that we're
+sitting here in Python, and in three
+
+126
+00:06:55,660 --> 00:07:00,000
+lines we have probably a
+half a million engineers
+
+127
+00:07:00,000 --> 00:07:03,190
+who built this thing called the
+internet, all these protocols, and all
+
+128
+00:07:03,190 --> 00:07:08,000
+this software, and we just made
+use of it in three lines of Python.
+
+129
+00:07:08,000 --> 00:07:11,400
+In a case, this is one of the
+reasons that people absolutely love
+
+130
+00:07:11,400 --> 00:07:15,000
+Python. Absolutely love Python.
+
+131
+00:07:15,000 --> 00:07:19,000
+Now that we have a socket, we have
+to ask ourselves what kind of data
+
+132
+00:07:19,000 --> 00:07:20,000
+are we going to send,
+
+133
+00:07:20,000 --> 00:07:23,930
+and then what kind of data are we
+going to expect to receive across
+
+134
+00:07:23,930 --> 00:07:25,000
+that socket.

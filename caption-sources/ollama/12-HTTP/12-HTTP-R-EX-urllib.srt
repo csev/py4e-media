@@ -1,0 +1,321 @@
+1
+00:00:00,000 --> 00:00:02,920
+(soft piano music)
+
+2
+00:00:02,920 --> 00:00:10,800
+- Welcome to Python for Everybody.
+
+3
+00:00:10,800 --> 00:00:13,900
+We are going to be
+talking about some code.
+
+4
+00:00:13,900 --> 00:00:16,400
+If you wanna download all the code,
+it's right here.
+
+5
+00:00:16,400 --> 00:00:18,540
+It's all single big zip file.
+
+6
+00:00:18,540 --> 00:00:21,940
+And of all the sample code,
+the one I'm gonna talk about
+
+7
+00:00:21,940 --> 00:00:24,060
+is urllib1.py.
+
+8
+00:00:24,060 --> 00:00:26,680
+It is not very exciting.
+
+9
+00:00:26,680 --> 00:00:28,300
+It's short.
+
+10
+00:00:28,300 --> 00:00:32,320
+And that's what's kinda
+nice about Python code.
+
+11
+00:00:32,320 --> 00:00:35,000
+And it's really,
+if we go and take a look at the code
+
+12
+00:00:35,000 --> 00:00:38,080
+we played with just previously,
+which is socket,
+
+13
+00:00:38,080 --> 00:00:40,960
+the idea here is urllib
+is something that Python
+
+14
+00:00:40,960 --> 00:00:44,480
+has produced for us to
+make socket communications
+
+15
+00:00:44,480 --> 00:00:47,020
+and HTTP communications
+a lot better.
+
+16
+00:00:47,020 --> 00:00:50,800
+So socket, this is making
+socket calls underneath it,
+
+17
+00:00:50,800 --> 00:00:53,700
+but there's a library that
+makes this quite simple.
+
+18
+00:00:53,700 --> 00:00:56,420
+And so we have to do some imports.
+
+19
+00:00:56,420 --> 00:00:58,660
+Instead of importing socket,
+we'll import these,
+
+20
+00:00:58,660 --> 00:01:00,040
+we're going to create a handle.
+
+21
+00:01:00,040 --> 00:01:03,580
+You will have a request URL
+open and just pass in a string.
+
+22
+00:01:03,580 --> 00:01:06,480
+So we're not encoding this,
+we're not sending a get command,
+
+23
+00:01:06,480 --> 00:01:09,080
+all the stuff we did in the
+previous sockets example
+
+24
+00:01:09,080 --> 00:01:12,140
+is gone, and then we can
+just put this as a for loop.
+
+25
+00:01:12,140 --> 00:01:15,020
+And so we're not using this
+lower level read and write code,
+
+26
+00:01:15,020 --> 00:01:16,240
+we're just using a for loop.
+
+27
+00:01:16,240 --> 00:01:20,700
+And so that literally is gonna
+read the text line by line.
+
+28
+00:01:20,700 --> 00:01:23,260
+And the line does come
+back as an array of bytes,
+
+29
+00:01:23,260 --> 00:01:25,980
+so we have to do a decode,
+but then we got a string,
+
+30
+00:01:25,980 --> 00:01:27,320
+and then we can do a strip on it.
+
+31
+00:01:27,320 --> 00:01:29,820
+So this is like a super simple...
+
+32
+00:01:29,820 --> 00:01:33,200
+Super simple.
+
+33
+00:01:33,200 --> 00:01:36,860
+So there we go.
+
+34
+00:01:36,860 --> 00:01:39,440
+Now the interesting thing is
+you also don't see the headers,
+
+35
+00:01:39,440 --> 00:01:41,080
+we just read the contents.
+
+36
+00:01:41,080 --> 00:01:42,920
+Now it turns out in urllib,
+
+37
+00:01:42,920 --> 00:01:45,860
+and we'll see this in later
+more complex application,
+
+38
+00:01:45,860 --> 00:01:47,900
+you can get the headers if you want,
+
+39
+00:01:47,900 --> 00:01:50,260
+you can get various other things.
+
+40
+00:01:50,260 --> 00:01:53,500
+So that's urllib,
+a simple urllib tool.
+
+41
+00:01:56,980 --> 00:02:00,140
+Now we can also use this in urllinks.py
+
+42
+00:02:00,140 --> 00:02:04,940
+to show you something
+quite interesting,
+
+43
+00:02:04,940 --> 00:02:08,400
+and that is if you look
+at this from right here,
+
+44
+00:02:08,400 --> 00:02:11,360
+other than the decode,
+this is exactly the code we wrote
+
+45
+00:02:11,360 --> 00:02:13,940
+to compute the words, right?
+
+46
+00:02:13,940 --> 00:02:16,720
+So other than this line.decode,
+
+47
+00:02:16,720 --> 00:02:19,380
+this is just a open something up,
+
+48
+00:02:19,380 --> 00:02:21,380
+in this case we're gonna open a url,
+
+49
+00:02:21,380 --> 00:02:22,600
+we're gonna create a dictionary,
+
+50
+00:02:22,600 --> 00:02:25,060
+we're gonna loop through each
+of the lines in that thing,
+
+51
+00:02:25,060 --> 00:02:26,860
+we're gonna decode them
+and then split them.
+
+52
+00:02:26,860 --> 00:02:28,360
+So once you do line.decode,
+
+53
+00:02:28,360 --> 00:02:31,420
+this is now a legitimate
+internal Python string,
+
+54
+00:02:31,420 --> 00:02:33,620
+we split it,
+we run through the words,
+
+55
+00:02:33,620 --> 00:02:34,900
+and run the counts.
+
+56
+00:02:34,900 --> 00:02:38,600
+And so this is exactly like
+code that we did before
+
+57
+00:02:38,600 --> 00:02:39,940
+to run counts.
+
+58
+00:02:39,940 --> 00:02:42,200
+And so, Python 3 urllinks.py.
+
+59
+00:02:42,200 --> 00:02:50,300
+And so that gives us a dictionary,
+
+60
+00:02:50,300 --> 00:02:51,920
+which is the word frequency.
+
+61
+00:02:51,920 --> 00:02:54,900
+And we could do all kinds
+of crazy stuff in here,
+
+62
+00:02:54,900 --> 00:02:57,580
+you know, with sorting and
+all the kinds of things.
+
+63
+00:02:57,580 --> 00:03:00,320
+The important thing is once
+you've done this and this,
+
+64
+00:03:00,320 --> 00:03:02,700
+the code, other than the
+need to decode these lines
+
+65
+00:03:02,700 --> 00:03:05,040
+when you first get them,
+
+66
+00:03:05,040 --> 00:03:09,100
+it really works just like makes the url lib
+
+67
+00:03:09,100 --> 00:03:13,260
+makes urls function inside
+Python very much like files.
+
+68
+00:03:13,260 --> 00:03:17,560
+So these are short and to
+the point and very simple,
+
+69
+00:03:17,560 --> 00:03:21,300
+and I hope that they
+were useful to you.
+
+70
+00:03:21,300 --> 00:03:23,800
+(piano music)
+
+71
+00:03:24,900 --> 00:03:27,900
+(sandpaper rustling)

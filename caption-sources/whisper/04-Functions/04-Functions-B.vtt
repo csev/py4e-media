@@ -1,0 +1,826 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.160
+So, welcome back, we're going to
+continue and start talking about
+
+00:00:03.160 --> 00:00:06.000
+building our own functions.
+
+00:00:06.000 --> 00:00:11.200
+So, again, we use the def keyword
+to define a function and then later
+
+00:00:11.200 --> 00:00:13.000
+we're going to invoke this.
+
+00:00:13.000 --> 00:00:16.160
+And there's a bit to it, we are
+defining the name of the function, in
+
+00:00:16.160 --> 00:00:18.000
+effect we're extending Python
+
+00:00:18.000 --> 00:00:21.470
+and creating new predefined things
+that we can use, except it's our
+
+00:00:21.470 --> 00:00:22.000
+code.
+
+00:00:22.000 --> 00:00:25.540
+It starts with a def keyword, has
+some optional arguments which we'll
+
+00:00:25.540 --> 00:00:26.000
+see in a bit,
+
+00:00:26.000 --> 00:00:28.980
+that's what the parenthesis is,
+and then the name, and the function
+
+00:00:28.980 --> 00:00:32.000
+names follow the same
+rules as variable names.
+
+00:00:32.000 --> 00:00:35.300
+And then you have an indented block,
+whatever code you want to do, and
+
+00:00:35.300 --> 00:00:37.000
+then you have a deindented block
+
+00:00:37.000 --> 00:00:40.000
+and that sort of
+defines the essence.
+
+00:00:40.000 --> 00:00:45.000
+The key thing here is
+this is not calling.
+
+00:00:45.000 --> 00:00:49.320
+It's not invoking, it's not executing,
+it's remembering, it's storing,
+
+00:00:49.320 --> 00:00:51.000
+it's figuring things out.
+
+00:00:51.000 --> 00:00:55.050
+So, here is the output of a program
+that defines a function but then
+
+00:00:55.050 --> 00:00:58.000
+doesn't use it, so this is
+a sort of broken function.
+
+00:00:58.000 --> 00:01:01.000
+So, here we go, we start x equals
+five print, you don't have to def,
+
+00:01:01.000 --> 00:01:03.000
+you have all the defs
+at the beginning,
+
+00:01:03.000 --> 00:01:07.400
+the def runs whenever, so, you know,
+out comes hello, and then we
+
+00:01:07.400 --> 00:01:09.000
+define a function and this says,
+
+00:01:09.000 --> 00:01:12.240
+oh, oh, you want to make a new thing
+here, so I'll make a new thing, it's
+
+00:01:12.240 --> 00:01:14.000
+kind of like a variable in a sense,
+
+00:01:14.000 --> 00:01:17.470
+and then it copies this stuff, copies
+it up there and says, later you
+
+00:01:17.470 --> 00:01:19.000
+probably are going
+to want to use this,
+
+00:01:19.000 --> 00:01:22.000
+so I'm going to remember it,
+so it doesn't do anything there.
+
+00:01:22.000 --> 00:01:27.930
+No output comes out, then it says
+print yo, and out comes yo, and then
+
+00:01:27.930 --> 00:01:29.000
+it adds two to x,
+
+00:01:29.000 --> 00:01:32.360
+so x is now seven, and then it prints
+x, and there's no seven, there's
+
+00:01:32.360 --> 00:01:37.000
+seven. These print statements
+never ran, they never ran.
+
+00:01:37.000 --> 00:01:41.455
+Why? Because we did not invoke
+them down here, we defined them but
+
+00:01:41.455 --> 00:01:41.860
+didn't
+
+00:01:41.860 --> 00:01:43.000
+invoke them.
+
+00:01:43.000 --> 00:01:46.610
+So, let's take a look at how you
+invoke a function, right, you define
+
+00:01:46.610 --> 00:01:48.000
+it and then you use it.
+
+00:01:48.000 --> 00:01:51.230
+Sometimes you define it once and
+use it once, but more commonly you
+
+00:01:51.230 --> 00:01:54.000
+define it once and use
+more than one time.
+
+00:01:54.000 --> 00:01:58.328
+Again, the store and reuse pattern,
+the def is the store and the
+
+00:01:58.328 --> 00:01:58.870
+invoking
+
+00:01:58.870 --> 00:02:00.000
+is the reuse.
+
+00:02:00.000 --> 00:02:03.490
+So, here's just a slightly different
+version of that last program, and
+
+00:02:03.490 --> 00:02:07.000
+so now it's going to
+actually invoke it.
+
+00:02:07.000 --> 00:02:11.990
+So, x equals five, print hello, def,
+so out comes hello, this produces,
+
+00:02:11.990 --> 00:02:15.000
+the def produces no output, right,
+
+00:02:15.000 --> 00:02:19.620
+but because there's a deindent here,
+that is the entire blob of the
+
+00:02:19.620 --> 00:02:22.000
+code that is part of print lyrics,
+
+00:02:22.000 --> 00:02:26.990
+so it prints out yo, and now we're
+going to invoke, this is the call,
+
+00:02:26.990 --> 00:02:28.000
+we're going to call the function.
+
+00:02:28.000 --> 00:02:35.300
+Now the function goes up, let's clear
+this, so we're down to here, now
+
+00:02:35.300 --> 00:02:38.000
+this like suspends at this place,
+
+00:02:38.000 --> 00:02:42.750
+it's like remember to come back to
+here when we're done, go up, run
+
+00:02:42.750 --> 00:02:46.000
+this code, and then come back,
+and then continue on.
+
+00:02:46.000 --> 00:02:49.430
+So, it like leaves like a breadcrumb
+of where it's supposed to come
+
+00:02:49.430 --> 00:02:51.000
+back to, and then it runs,
+
+00:02:51.000 --> 00:02:55.980
+and then the print lyrics of course
+produces the two lines of output,
+
+00:02:55.980 --> 00:02:59.000
+and yeah, that should
+probably not have,
+
+00:02:59.000 --> 00:03:02.800
+they should be up there, and then
+x equals x plus two, which makes it
+
+00:03:02.800 --> 00:03:05.000
+seven, and then prints out seven.
+
+00:03:05.000 --> 00:03:11.000
+Okay, so this is the invoking,
+invoke or call the function.
+
+00:03:11.000 --> 00:03:16.000
+Okay, you defined it,
+and then later you called it.
+
+00:03:16.000 --> 00:03:20.790
+Now, in addition to just call and
+return and invoking, we can pass
+
+00:03:20.790 --> 00:03:22.000
+parameters in,
+
+00:03:22.000 --> 00:03:26.000
+and the example of the parameter is
+in the max function we have to say,
+
+00:03:26.000 --> 00:03:30.000
+this is the thing I want you to find
+the maximum of, the largest thing,
+
+00:03:30.000 --> 00:03:34.080
+and part of it is in the whole store
+and reuse pattern, we have a few
+
+00:03:34.080 --> 00:03:35.000
+lines of code,
+
+00:03:35.000 --> 00:03:38.650
+but sometimes we want to do ever
+so slightly different things in the
+
+00:03:38.650 --> 00:03:40.000
+different invocations,
+
+00:03:40.000 --> 00:03:46.450
+and so we use the arguments to subtly
+adjust, like finding the maximum
+
+00:03:46.450 --> 00:03:48.000
+is a general thing,
+
+00:03:48.000 --> 00:03:51.610
+but what thing to find the maximum
+of, that makes a function that's
+
+00:03:51.610 --> 00:03:56.000
+much more useful and reusable
+in a lot more situations.
+
+00:03:56.000 --> 00:03:59.350
+So arguments are the thing we
+passed in, and we define for our
+
+00:03:59.350 --> 00:04:02.000
+functions that we're going to build,
+
+00:04:02.000 --> 00:04:07.210
+we, on the def statement, so we say
+def, greet, name a function, and
+
+00:04:07.210 --> 00:04:11.000
+then this is the arguments,
+the things that are coming in.
+
+00:04:11.000 --> 00:04:16.470
+Now, this lang variable, in a sense,
+only exists during the life of the
+
+00:04:16.470 --> 00:04:17.000
+function,
+
+00:04:17.000 --> 00:04:20.990
+and it represents sort of a placeholder,
+it's not a real variable in
+
+00:04:20.990 --> 00:04:22.000
+the same sense,
+
+00:04:22.000 --> 00:04:26.320
+it's a placeholder that refers to
+how you touch that first parameter
+
+00:04:26.320 --> 00:04:29.000
+that's sitting in there, okay?
+
+00:04:29.000 --> 00:04:34.490
+And so lang, so lang is our first
+parameter, whatever it is, we don't
+
+00:04:34.490 --> 00:04:37.000
+need to see this part
+down here right now,
+
+00:04:37.000 --> 00:04:40.270
+all we know is we're going to make
+a function, and we're going to take
+
+00:04:40.270 --> 00:04:41.000
+a parameter,
+
+00:04:41.000 --> 00:04:46.330
+and this lang is the placeholder
+that tells us what that parameter is,
+
+00:04:46.330 --> 00:04:47.000
+okay?
+
+00:04:47.000 --> 00:04:51.230
+So within the function, we're going
+to check to see if the language is
+
+00:04:51.230 --> 00:04:52.000
+Spanish, if we are print hello,
+
+00:04:52.000 --> 00:04:57.000
+else if the language is French, print
+bonjour, otherwise, print hello.
+
+00:04:57.000 --> 00:05:02.000
+We have a very highly simplified
+language translation system here.
+
+00:05:02.000 --> 00:05:09.290
+So the def, of course, does nothing,
+except remembers that and defines
+
+00:05:09.290 --> 00:05:12.000
+the concept greet.
+
+00:05:12.000 --> 00:05:14.820
+So that comes down, and now we're
+going to call it, and that says go
+
+00:05:14.820 --> 00:05:17.000
+look up the thing that
+I defined called greet.
+
+00:05:17.000 --> 00:05:20.160
+If you don't put this in, greet is
+going to give you a trace back, but
+
+00:05:20.160 --> 00:05:22.000
+because you extended
+and named it greet.
+
+00:05:22.000 --> 00:05:27.960
+So it runs in, it starts, suspends
+the code here, starts up here, but
+
+00:05:27.960 --> 00:05:32.000
+then lang is now an alias to en.
+
+00:05:32.000 --> 00:05:41.110
+So now we can run if that is es,
+oh else if, oh, I'm getting it all
+
+00:05:41.110 --> 00:05:43.000
+wrong now.
+
+00:05:43.000 --> 00:05:47.000
+All right, so en comes in as lang,
+we're coming in the code.
+
+00:05:47.000 --> 00:05:52.960
+If it's not es, it's not fr, else,
+it prints hello, and then it comes
+
+00:05:52.960 --> 00:05:55.000
+back to the next line.
+
+00:05:55.000 --> 00:05:59.680
+And then we call it again, and this
+time es is lang, and so it runs
+
+00:05:59.680 --> 00:06:02.000
+this code and prints hola.
+
+00:06:02.000 --> 00:06:08.000
+And then next time it calls with
+this, and then prints bonjour.
+
+00:06:08.000 --> 00:06:09.000
+You get the idea.
+
+00:06:09.000 --> 00:06:15.000
+So this is a placeholder so that
+on the successive calls or invokes,
+
+00:06:15.000 --> 00:06:18.000
+invocation of the function,
+
+00:06:18.000 --> 00:06:22.000
+we can get at whatever the programmer
+put in as that first parameter.
+
+00:06:22.000 --> 00:06:26.050
+And so we are saying in this
+definition, we are ready to receive a
+
+00:06:26.050 --> 00:06:27.000
+first parameter.
+
+00:06:27.000 --> 00:06:31.000
+Please call us with a parameter,
+and then we will be able to do
+
+00:06:31.000 --> 00:06:32.000
+something slightly different
+
+00:06:32.000 --> 00:06:33.000
+for the different values.
+
+00:06:33.000 --> 00:06:36.560
+So this is a reusable bit of
+function that prints hello in three
+
+00:06:36.560 --> 00:06:38.000
+different languages,
+
+00:06:38.000 --> 00:06:42.895
+and then we tell it what language
+at the moment that we're actually
+
+00:06:42.895 --> 00:06:43.480
+invoking
+
+00:06:43.480 --> 00:06:47.000
+it. So that's putting
+stuff into the function.
+
+00:06:47.000 --> 00:06:51.000
+Now getting stuff back out
+is the concept of returning.
+
+00:06:51.000 --> 00:06:57.590
+In the return statement, the
+return statement is an executable
+
+00:06:57.590 --> 00:07:00.000
+statement that does
+two basic things.
+
+00:07:00.000 --> 00:07:04.000
+The first thing that
+it does is it finishes.
+
+00:07:04.000 --> 00:07:07.000
+Now this is a one-line function,
+so that's kind of redundant.
+
+00:07:07.000 --> 00:07:12.050
+But when Python goes into the return
+statement, it doesn't continue on
+
+00:07:12.050 --> 00:07:15.000
+to the next line. It just returns.
+
+00:07:15.000 --> 00:07:18.000
+That is the end of the invocation
+of that particular function.
+
+00:07:18.000 --> 00:07:21.000
+But even more importantly,
+it takes as its parameter.
+
+00:07:21.000 --> 00:07:25.000
+You can say return without a parameter,
+and it will stop the execution
+
+00:07:25.000 --> 00:07:26.000
+of the function,
+
+00:07:26.000 --> 00:07:28.000
+kind of like a break
+does for a loop.
+
+00:07:28.000 --> 00:07:30.000
+It's kind of a break for a loop.
+
+00:07:30.000 --> 00:07:33.000
+Get out. We're done.
+Don't run that next line. Get out.
+
+00:07:33.000 --> 00:07:37.720
+But it also allows the specification
+of what you want as the residual
+
+00:07:37.720 --> 00:07:39.000
+value in an expression.
+
+00:07:39.000 --> 00:07:42.000
+So we're doing a print,
+and then we're saying greet.
+
+00:07:42.000 --> 00:07:46.520
+And what's going to show up here is
+whatever this function does in its
+
+00:07:46.520 --> 00:07:48.000
+return statement.
+
+00:07:48.000 --> 00:07:50.000
+And so that prints hello.
+
+00:07:50.000 --> 00:07:53.000
+We call it again,
+and it prints hello again.
+
+00:07:53.000 --> 00:08:03.000
+And so basically the return statement,
+I call this the residual value.
+
+00:08:03.000 --> 00:08:06.870
+It's like what shows up here when
+the function is all done, and it's
+
+00:08:06.870 --> 00:08:09.000
+the string hello.
+
+00:08:09.000 --> 00:08:13.320
+We call the functions that return
+values fruitful because they produce
+
+00:08:13.320 --> 00:08:17.000
+something. But you don't have to.
+You can just say return.
+
+00:08:17.000 --> 00:08:19.000
+Or you don't even have to
+have a return statement.
+
+00:08:19.000 --> 00:08:21.540
+It goes to the last line of the
+function, and it does a return
+
+00:08:21.540 --> 00:08:23.000
+automatically at the last
+line of the function.
+
+00:08:23.000 --> 00:08:27.000
+So here's a little bit of a rewrite
+of our little language program.
+
+00:08:27.000 --> 00:08:29.000
+We are going to create
+a greeting program.
+
+00:08:29.000 --> 00:08:32.000
+We're going to take the
+language as the first parameter.
+
+00:08:32.000 --> 00:08:34.540
+And instead of just doing a print
+statement, which is what we did
+
+00:08:34.540 --> 00:08:35.000
+before,
+
+00:08:35.000 --> 00:08:39.520
+it's now more like a function because
+it takes some input and produces
+
+00:08:39.520 --> 00:08:43.000
+some output as a return
+rather than just printing.
+
+00:08:43.000 --> 00:08:46.000
+It's a little tacky for
+a function to print.
+
+00:08:46.000 --> 00:08:51.000
+And so here we return hola, bonjour,
+and hello based on the right thing.
+
+00:08:51.000 --> 00:08:54.000
+So now we say print greet en.
+
+00:08:54.000 --> 00:08:56.000
+So it runs the code
+once, lang is en.
+
+00:08:56.000 --> 00:09:00.000
+And then it runs this code,
+and the residual value is hello.
+
+00:09:00.000 --> 00:09:02.000
+So it says hello, Glenn.
+
+00:09:02.000 --> 00:09:08.000
+And similarly, when it runs this
+code, it passes es in as lang.
+
+00:09:08.000 --> 00:09:10.000
+It runs through,
+and it runs this statement.
+
+00:09:10.000 --> 00:09:12.940
+If there was more statements, it
+still wouldn't run them as soon as
+
+00:09:12.940 --> 00:09:14.000
+this return runs.
+
+00:09:14.000 --> 00:09:21.000
+That says that this bit
+right here is now hola.
+
+00:09:21.000 --> 00:09:22.000
+So hola, Sally.
+
+00:09:22.000 --> 00:09:25.610
+And the same with French. Goes in,
+runs again, out comes the return
+
+00:09:25.610 --> 00:09:28.000
+statement, and then
+bonjour, Michael.
+
+00:09:28.000 --> 00:09:33.000
+So you see how we can control as
+we're writing the application.
+
+00:09:33.000 --> 00:09:36.690
+We can control as we're writing the
+function what the residual value
+
+00:09:36.690 --> 00:09:40.000
+that we want to see in whatever
+expression is calling us.
+
+00:09:40.000 --> 00:09:44.000
+Sometimes we have returns,
+and sometimes we don't have returns.
+
+00:09:44.000 --> 00:09:51.350
+So if you think of the max code
+that we talked about before, we can
+
+00:09:51.350 --> 00:09:54.000
+kind of see that somewhere inside
+that max code there's a return.
+
+00:09:54.000 --> 00:09:57.000
+And that's how it
+communicates the w back to us.
+
+00:09:57.000 --> 00:10:00.000
+So we pass in his argument,
+hello, world.
+
+00:10:00.000 --> 00:10:03.230
+It comes in as a parameter, and
+it's going to loop through this imp
+
+00:10:03.230 --> 00:10:06.000
+somewhere. It's going to
+loop over and over into imp.
+
+00:10:06.000 --> 00:10:08.780
+And then at some point, it's going
+to figure something out and tell us
+
+00:10:08.780 --> 00:10:12.000
+what it wants to send back
+to us is a return statement.
+
+00:10:12.000 --> 00:10:18.000
+And so the w comes back
+and gets assigned into big.
+
+00:10:18.000 --> 00:10:22.000
+You can have more than one parameter,
+and they're just in order.
+
+00:10:22.000 --> 00:10:24.000
+The first one and the second one,
+three and five.
+
+00:10:24.000 --> 00:10:28.000
+So three becomes a,
+and five becomes b, and away we go.
+
+00:10:28.000 --> 00:10:35.000
+So we just use this to add two numbers,
+and so three plus five is eight.
+
+00:10:35.000 --> 00:10:38.000
+So you get as many as you like,
+and the order matters.
+
+00:10:38.000 --> 00:10:41.160
+And if you do things like you tell
+it you want parameters and you don't
+
+00:10:41.160 --> 00:10:44.570
+give it to them, then that will
+become a trace back, and it will blow
+
+00:10:44.570 --> 00:10:48.000
+up. You can also talk about
+optional parameters later.
+
+00:10:48.000 --> 00:10:52.720
+So you don't have to have return
+values, and that means that you simply
+
+00:10:52.720 --> 00:10:55.000
+don't call return with a value.
+
+00:10:55.000 --> 00:11:00.970
+And return is always implicitly
+happening as the last line of the
+
+00:11:00.970 --> 00:11:02.000
+function.
+
+00:11:02.000 --> 00:11:08.000
+So that's kind of the basics
+of how functions operate.
+
+00:11:08.000 --> 00:11:12.000
+But I don't want you to get too
+excited about writing functions.
+
+00:11:12.000 --> 00:11:15.010
+Some programming classes are like,
+got to write a function, got to
+
+00:11:15.010 --> 00:11:20.000
+write a function. Functions, to be
+clear, are a very powerful mechanism.
+
+00:11:20.000 --> 00:11:26.080
+And as we write programs, 150, 200,
+200 lines of code, 1,000 lines of
+
+00:11:26.080 --> 00:11:30.080
+code, 10,000 lines of code,
+the concept of a function is really
+
+00:11:30.080 --> 00:11:33.000
+important. We would go crazy
+if we didn't have functions.
+
+00:11:33.000 --> 00:11:37.060
+But if you're only writing 20 lines
+of code, forcing yourself to write
+
+00:11:37.060 --> 00:11:39.000
+a function is kind of pointless.
+
+00:11:39.000 --> 00:11:45.000
+So don't worry about maybe
+the lack of urge to use this.
+
+00:11:45.000 --> 00:11:47.930
+We are calling lots of predefined
+functions, and we will for the next
+
+00:11:47.930 --> 00:11:49.000
+couple of lectures.
+
+00:11:49.000 --> 00:11:51.870
+There will be a time when you go
+like, oh, I'm sick and tired of
+
+00:11:51.870 --> 00:11:53.000
+repeating myself.
+
+00:11:53.000 --> 00:11:56.000
+Oh, yeah, time to write a function.
+
+00:11:56.000 --> 00:11:59.000
+So that's why we don't
+push functions prematurely.
+
+00:11:59.000 --> 00:12:02.870
+We just want you to know what they
+are, use them, and at some moment
+
+00:12:02.870 --> 00:12:05.000
+you'll be like, oh,
+I want to define one.
+
+00:12:05.000 --> 00:12:07.970
+But don't worry about it might take
+a while before you really want to
+
+00:12:07.970 --> 00:12:09.000
+define a function.
+
+00:12:09.000 --> 00:12:13.000
+So that kind of summarizes
+our lecture on functions.
+
+00:12:13.000 --> 00:12:16.000
+And up next,
+we're going to do iterations.

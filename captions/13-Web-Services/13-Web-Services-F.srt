@@ -1,371 +1,755 @@
 1
-00:00:00,000 --> 00:00:06,400
- So now that we're solving our problem using a series of cooperating applications communicating across the network,
+00:00:00,000 --> 00:00:03,800
+So now that we're solving our
+problem using a series of cooperating
 
 2
-00:00:06,400 --> 00:00:11,600
- we're going to talk a little bit more detail about the notion of what we call web services.
+00:00:03,800 --> 00:00:06,380
+applications communicating
+across the network,
 
 3
-00:00:11,600 --> 00:00:17,900
- And in this we're going to take a different perspective. Instead of building our application and breaking it into pieces,
+00:00:06,380 --> 00:00:10,070
+we're going to talk a little bit
+more detail about the notion of what
 
 4
-00:00:17,900 --> 00:00:23,940
- we're going to have an application that's going to really consume an API from somebody else. So there is some other
+00:00:10,070 --> 00:00:11,600
+we call web services.
 
 5
-00:00:23,940 --> 00:00:27,120
- provider of this API that's not us.
+00:00:11,600 --> 00:00:15,270
+And in this we're going to take a
+different perspective. Instead of
 
 6
-00:00:27,840 --> 00:00:33,000
- And so that if you're going to talk to somebody's data like Google or Amazon or
+00:00:15,270 --> 00:00:17,880
+building our application
+and breaking it into pieces,
 
 7
-00:00:33,000 --> 00:00:38,040
- Twitter, they're going to say you have to use our API. So what's that?
+00:00:17,880 --> 00:00:21,160
+we're going to have an application
+that's going to really consume an
 
 8
-00:00:38,040 --> 00:00:43,800
- So an API is a contract that says look if you do this and this and this and this we're going to give you data
+00:00:21,160 --> 00:00:23,940
+API from somebody else.
+So there is some other
 
 9
-00:00:43,800 --> 00:00:49,360
- this way. And they set the rules, they tell you what the URLs are, they'll tell you if it's XML or JSON,
+00:00:23,940 --> 00:00:27,120
+provider of this API that's not us.
 
 10
-00:00:49,360 --> 00:00:55,400
- and this is called the application program interface. And it's something you read and you understand.
+00:00:27,820 --> 00:00:32,420
+And so that if you're going to talk
+to somebody's data like Google or
 
 11
-00:00:55,400 --> 00:01:01,280
- And so you go look at the documentation. This is the documentation for the Google Maps API.
+00:00:32,420 --> 00:00:33,000
+Amazon or
 
 12
-00:01:01,280 --> 00:01:04,480
- So it turns out that Google knows a lot about maps.
+00:00:33,000 --> 00:00:38,020
+Twitter, they're going to say you
+have to use our API. So what's that?
 
 13
-00:01:04,480 --> 00:01:11,160
- It knows a lot of data, it knows how to search maps, and it actually provides some of those features to you that your
+00:00:38,020 --> 00:00:42,030
+So an API is a contract that says
+look, if you do this and this and
 
 14
-00:01:11,160 --> 00:01:15,800
- application can take advantage of. I took advantage of this at one point by
+00:00:42,030 --> 00:00:42,840
+this and this,
 
 15
-00:01:15,800 --> 00:01:20,320
- asking all the students in one section of one of my online courses where they were from.
+00:00:42,840 --> 00:00:45,780
+we're going to give you data this
+way. And they set the rules, they
 
 16
-00:01:20,600 --> 00:01:25,600
- And I just let them type in where it was. And then I said well, I don't know how to code any of that.
+00:00:45,780 --> 00:00:47,480
+tell you what the URLs are,
 
 17
-00:01:25,600 --> 00:01:31,560
- So I use this API doing what's called geocoding to look all those places up and get precise
+00:00:47,480 --> 00:00:51,000
+they'll tell you if it's XML
+or JSON, and this is called the
 
 18
-00:01:31,560 --> 00:01:38,820
- latitudes and longitudes for the ones Google could figure out. And that saved me a lot of work. Now these are expensive resources,
+00:00:51,000 --> 00:00:52,340
+application program interface.
 
 19
-00:01:38,820 --> 00:01:45,440
- but I could be patient and make use of these resources, which as long as you use them not too much,
+00:00:52,340 --> 00:00:57,150
+And it's something you read and you
+understand. And so you go look at
 
 20
-00:01:45,440 --> 00:01:50,040
- they can be free. We'll talk a little bit more about rate limiting and what's free and what's not in a bit.
+00:00:57,150 --> 00:00:58,560
+the documentation.
 
 21
-00:01:50,040 --> 00:01:55,340
- But you start by reading documentation. It says do this, hit this URL, hit that URL.
+00:00:58,560 --> 00:01:01,280
+This is the documentation
+for the Google Maps API.
 
 22
-00:01:55,340 --> 00:01:58,160
- So if you read that documentation,
+00:01:01,280 --> 00:01:05,310
+So it turns out that Google knows
+a lot about maps. It knows a lot of
 
 23
-00:01:58,160 --> 00:02:04,280
- you will find that there is a URL that you can hit. And they tell you where to go.
+00:01:05,310 --> 00:01:05,600
+data,
 
 24
-00:02:04,280 --> 00:02:11,280
- And then you go to this URL, you add a question mark, and then you say address equals, and then anti-arbor plus,
+00:01:05,600 --> 00:01:09,900
+it knows how to search maps, and
+it actually provides some of those
 
 25
-00:02:11,280 --> 00:02:16,440
- and there's all these rules. These are called URL encoding rules when you have key values on URLs.
+00:01:09,900 --> 00:01:12,760
+features to you that your
+application can take advantage of.
 
 26
-00:02:16,760 --> 00:02:23,200
-The plus means space and percent 2C means comma. So these are called URL encoded.
+00:01:12,760 --> 00:01:15,800
+I took advantage of
+this at one point by
 
 27
-00:02:23,200 --> 00:02:30,760
- Don't worry too much about that because we're going to have a magic library like we always do in Python that takes care of this.
+00:01:16,480 --> 00:01:19,590
+asking all the students in one
+section of one of my online courses
 
 28
-00:02:30,760 --> 00:02:36,160
- And so if you were to hit this URL, you type it in the exact right way in your browser,
+00:01:19,590 --> 00:01:22,700
+where they were from. And I just
+let them type in where it was.
 
 29
-00:02:36,160 --> 00:02:40,160
- you will get back a JSON document. It's an object that has key value pairs,
+00:01:22,700 --> 00:01:25,640
+And then I said, well, I don't
+know how to code any of that.
 
 30
-00:02:40,160 --> 00:02:45,200
- the first value is the status, then it has these results, and it's a list, and you dive down,
+00:01:25,640 --> 00:01:30,160
+So I used this API doing what's
+called geocoding to look all those
 
 31
-00:02:45,200 --> 00:02:50,420
- and eventually you can kind of find the latitude and longitude of the thing that you are looking for.
+00:01:30,160 --> 00:01:31,600
+places up and get precise
 
 32
-00:02:50,420 --> 00:02:54,040
- And so the idea is can we write a program that can read this?
+00:01:31,600 --> 00:01:34,900
+latitudes and longitudes for the ones
+Google could figure out. And that
 
 33
-00:02:54,040 --> 00:03:00,840
- And so here's our little program that reads this. And a lot of this is sort of comfortable.
+00:01:34,900 --> 00:01:36,240
+saved me a lot of work.
 
 34
-00:03:00,840 --> 00:03:02,840
- You've already seen some of this.
+00:01:36,240 --> 00:01:41,010
+Now these are expensive resources,
+but I could be patient and make use
 
 35
-00:03:02,840 --> 00:03:05,040
- You import urllib.
+00:01:41,010 --> 00:01:42,440
+of these resources,
 
 36
-00:03:05,040 --> 00:03:10,600
- We have to parse them JSON. We grab the URL, and then we're going to write a little while loop
+00:01:42,440 --> 00:01:46,280
+which as long as you use them
+not too much, they can be free.
 
 37
-00:03:10,600 --> 00:03:14,520
- that's going to ask for a location, and we can type that location in.
+00:01:46,600 --> 00:01:49,080
+We'll talk a little bit more about
+rate limiting and what's free and
 
 38
-00:03:15,040 --> 00:03:20,480
- And we've got to concatenate with this URL, the location equals,
+00:01:49,080 --> 00:01:50,040
+what's not in a bit.
 
 39
-00:03:20,480 --> 00:03:24,640
-and there is a bit of code, a library that called parse url encode,
+00:01:50,040 --> 00:01:54,400
+But you start by reading documentation.
+It says do this, hit this URL,
 
 40
-00:03:24,640 --> 00:03:30,640
- that takes the key and the value, so the address equals, and then whatever this text is that we read in
+00:01:54,400 --> 00:01:58,200
+hit that URL.
+So if you read that documentation,
 
 41
-00:03:30,640 --> 00:03:35,840
- from the user, that goes in here, and it does that URL encoding with the pluses and the percent 2c,
+00:01:58,200 --> 00:02:03,010
+you will find that there is a URL
+that you can hit. And they tell you
 
 42
-00:03:35,840 --> 00:03:41,920
-and all that stuff is taken care of, and that is our URL that we're going to pass to urlopen.
+00:02:03,010 --> 00:02:04,280
+where to go, and
 
 43
-00:03:41,920 --> 00:03:46,080
- So we print out that we're going to retrieve it, it prints this out, and if you look at this,
+00:02:04,280 --> 00:02:08,450
+then you go to this URL, you add
+a question mark, and then you say
 
 44
-00:03:46,080 --> 00:03:50,320
- it's too long, it has all that fancy stuff on it, and then we read it.
+00:02:08,450 --> 00:02:10,222
+address equals, and then an hour
+plus, and there's all these rules.
 
 45
-00:03:50,320 --> 00:03:54,880
-I mean we open it with urlopen, and then we read it and decode it.
+00:02:10,222 --> 00:02:11,280
+These are called URL
+encoding rules when
 
 46
-00:03:54,880 --> 00:04:02,160
- So these two things hit this URL, decode it, and then we retrieved 1669 characters,
+00:02:11,280 --> 00:02:16,400
+you have key values on the URL.
 
 47
-00:04:02,160 --> 00:04:07,280
- because it's just a, in this case, because we've decoded it, data is a string now,
+00:02:16,800 --> 00:02:21,940
+The plus means space and percent to
+C means comma. So these are called
 
 48
-00:04:07,280 --> 00:04:10,160
- that's read as bytes and data is a string.
+00:02:21,940 --> 00:02:23,240
+URL encoded.
 
 49
-00:04:11,040 --> 00:04:17,200
- So we read that many characters, 1669 characters, and then we're going to take this data and we're
+00:02:23,240 --> 00:02:27,030
+Don't worry too much about that
+because we're gonna have a magic
 
 50
-00:04:17,200 --> 00:04:23,840
- going to parse it with JSON, and we might get bad data here, it might blow up, but it might work,
+00:02:27,030 --> 00:02:30,800
+library like we always do in
+Python that takes care of this.
 
 51
-00:04:23,840 --> 00:04:28,960
- and so in this case it works, we have an error that basically says if we got a bad thing,
+00:02:30,800 --> 00:02:34,970
+And so if you were to hit this URL,
+you type it in the exact right way
 
 52
-00:04:28,960 --> 00:04:33,760
- we're going to blow up, but in this case it doesn't blow up, and so now we're going to sort of dig
+00:02:34,970 --> 00:02:36,200
+in your browser,
 
 53
-00:04:33,760 --> 00:04:43,600
- through, and if you go back, let me just go back, so the results sub-zero geometry, let's show you
+00:02:36,200 --> 00:02:39,690
+you will get back a JSON document.
+It's an object that has key value
 
 54
-00:04:43,600 --> 00:04:51,120
- how that works, so results is the first key, so this is a dictionary with a key of results,
+00:02:39,690 --> 00:02:40,200
+pairs,
 
 55
-00:04:51,120 --> 00:04:56,960
- but then it has a list, this list starts here and goes there, and there's, I'm only going to show part
+00:02:40,360 --> 00:02:43,640
+the first value is the status, then
+it has these results, and it's a
 
 56
-00:04:56,960 --> 00:05:01,840
- of it, but there's many things here, so the zero item is this, this is the sub-zero,
+00:02:43,640 --> 00:02:46,640
+list, and you dive down and
+eventually you can kind of find the
 
 57
-00:05:02,800 --> 00:05:07,920
- and then geometry within that sub-zero item, so if we look at that, it is
+00:02:46,640 --> 00:02:47,120
+latitude and
 
 58
-00:05:07,920 --> 00:05:18,720
- the outer dictionary, the first item in the list, sub-geometry, so that grabs one part, that grabs
+00:02:47,120 --> 00:02:52,170
+longitude of the thing that you are
+looking for. And so the idea is can
 
 59
-00:05:18,720 --> 00:05:26,960
- this part right here, and then we're going to go into location and lat, and those are just keys
+00:02:52,170 --> 00:02:54,040
+we write a program
+that can read this?
 
 60
-00:05:26,960 --> 00:05:33,360
- within keys, a dictionary within a dictionary, and so you see it says sub-location, sub-lat,
+00:02:54,040 --> 00:02:58,400
+And so here's our little program
+that reads this. And a lot of this is
 
 61
-00:05:33,360 --> 00:05:40,080
- and so that is literally going to pull out of that complex structure, that will pull the latitude out,
+00:02:58,400 --> 00:03:02,360
+sort of comfortable.
+You've already seen some of this.
 
 62
-00:05:40,080 --> 00:05:45,840
- and then in the next line, pull the longitude out, so we can pull the latitude and longitude out,
+00:03:02,360 --> 00:03:05,040
+You import urllib.
 
 63
-00:05:45,840 --> 00:05:51,760
- and then we print it out, we can go into results sub-zero formatted address, and that goes into
+00:03:05,040 --> 00:03:09,010
+We have to parse them JSON, we grab
+the URL, and then we're going to
 
 64
-00:05:51,760 --> 00:05:58,400
- results zero formatted address, and that pulls this little bit out. Now it takes a little while
+00:03:09,010 --> 00:03:10,600
+write a little while loop
 
 65
-00:05:58,400 --> 00:06:02,880
- to write this stuff, and you have to put a lot of debug, and you don't necessarily figure out
+00:03:10,600 --> 00:03:14,900
+that's going to ask for a location,
+and we can type that location in,
 
 66
-00:06:02,880 --> 00:06:07,760
- this complex bit here at the end, but you know, you print it, you don't get what you want, you say,
+00:03:14,900 --> 00:03:16,360
+and we've got to
 
 67
-00:06:07,760 --> 00:06:12,160
- oh wait a sec, that was an array, so I got to add a little sub-zero there to get the first one out
+00:03:16,360 --> 00:03:21,570
+concatenate with this URL, the
+location equals, and there is a bit of
 
 68
-00:06:12,160 --> 00:06:17,520
- of the array, but eventually you figure it out, and it's not all that difficult, it's the first
+00:03:21,570 --> 00:03:24,360
+code, a library that
+called parse URL and code,
 
 69
-00:06:17,520 --> 00:06:20,880
- time, the first few times you do it, you're like, what am I doing, but after a while you realize,
+00:03:24,360 --> 00:03:26,400
+that takes the key and the value,
 
 70
-00:06:20,880 --> 00:06:26,240
- oh, I'm just sort of tearing this apart and digging deeper and deeper into this data structure,
+00:03:26,400 --> 00:03:30,700
+so the address equals, and then
+whatever this text is that we read in
 
 71
-00:06:26,240 --> 00:06:32,000
- which I just retrieved over the internet from Google, and I learned something good from that.
+00:03:30,700 --> 00:03:33,800
+from the user that goes in here,
+and it does that URL encoding
 
 72
-00:06:32,000 --> 00:06:37,680
- Now we're going to talk about API rate limiting and security. The key thing is, is that the Google
+00:03:33,800 --> 00:03:37,330
+with the pluses and the percent to
+C, and all that stuff is taken care
 
 73
-00:06:37,680 --> 00:06:42,640
- API and the Google data is super valuable, and you could build a website that did nothing,
+00:03:37,330 --> 00:03:39,760
+of, and that is our URL
+that we're going to pass
 
 74
-00:06:42,640 --> 00:06:46,400
- but sort of like, asked the person for something, and then showed them that place,
+00:03:39,760 --> 00:03:44,140
+to URL open. So we print out that
+we're going to retrieve it, prints
 
 75
-00:06:46,400 --> 00:06:51,280
- and make it be a map searcher, and you added so little value, and Google did all the hard work,
+00:03:44,140 --> 00:03:45,960
+this out, and if you look at this,
 
 76
-00:06:51,280 --> 00:06:56,800
- and so they protect these somewhat. Sometimes they'll say you can only do 50 of these a day,
+00:03:45,960 --> 00:03:50,080
+it's too long, it has all that fancy
+stuff on it, and then we read it.
 
 77
-00:06:56,800 --> 00:07:01,840
- or 500 a day, or whatever, that's called rate limiting, and sometimes they say you've got to
+00:03:50,080 --> 00:03:55,020
+I mean we open it with URL open, and
+then we read it and decode it. So
 
 78
-00:07:01,840 --> 00:07:06,240
- log in, you've got to create an account and get a key with us, and then present your key, so that
+00:03:55,020 --> 00:03:57,000
+these two things hit this URL,
 
 79
-00:07:06,240 --> 00:07:10,800
- means that your account only gets so many, and they keep track of who's using their service,
+00:03:57,000 --> 00:03:59,960
+decode it, and then we retrieved
 
 80
-00:07:10,800 --> 00:07:15,040
- and how much they're using it, Google gives you even sort of a dashboard that tells you
+00:04:00,840 --> 00:04:04,929
+1669 characters, because it's just
+a, in this case, because we've
 
 81
-00:07:15,040 --> 00:07:23,760
- some of this stuff, it's kind of nice, and so, and the other thing is that sometimes an API is free,
+00:04:04,929 --> 00:04:06,920
+decoded it, data is a string now,
 
 82
-00:07:23,760 --> 00:07:28,080
- and then it becomes popular, and they decide they're going to put a key on it, or a rate limit on it,
+00:04:06,920 --> 00:04:09,680
+that's read as bytes
+and data is a string.
 
 83
-00:07:28,080 --> 00:07:33,760
- so you got to kind of play this game with them, and the rules kind of change as things progress,
+00:04:09,680 --> 00:04:12,240
+So we read
 
 84
-00:07:33,760 --> 00:07:41,360
- so that geocoding API that we're talking about has, at one point in time, 2,500 requests a day,
+00:04:12,240 --> 00:04:16,300
+that many characters, 1669 characters,
+and then we're going to take
 
 85
-00:07:42,000 --> 00:07:47,840
- you can get more requests if you get a key. So, this whole web services section, we've done
+00:04:16,300 --> 00:04:19,000
+this data, and we're going
+to parse it with JSON, and
 
 86
-00:07:47,840 --> 00:07:53,440
- quite a bit of stuff, right? We've looked at how, instead of reading HTML or flat text,
+00:04:19,000 --> 00:04:23,940
+we might get bad data here, it might
+blow up, but it might work, and so
 
 87
-00:07:53,440 --> 00:08:00,160
- we are creating structured data according to contracts, whether it be XML or JSON,
+00:04:23,940 --> 00:04:25,040
+in this case it works.
 
 88
-00:08:00,160 --> 00:08:04,640
- we can retrieve and parse that information in a deterministic way, we talked about
+00:04:25,040 --> 00:04:29,430
+We have an error that basically says
+if we got a bad thing, we're going
 
 89
-00:08:04,640 --> 00:08:09,680
- schemas that define the contracts, so that you know if the data you're getting is wrong,
+00:04:29,430 --> 00:04:29,800
+to blow up,
 
 90
-00:08:09,680 --> 00:08:15,200
- you can know who to blame, cuz the schema gets violated, and we've played with APIs,
+00:04:29,800 --> 00:04:33,410
+but in this case it doesn't blow up,
+and so now we're going to sort of
 
 91
-00:08:15,200 --> 00:08:19,360
- where you're talking to someone else who's defining what the rules are, and how to read
+00:04:33,410 --> 00:04:34,440
+dig through, and
 
 92
-00:08:19,360 --> 00:08:25,040
- their documentation, and even if they have an API key, or need to sign URLs,
+00:04:34,440 --> 00:04:40,200
+if you go back, let's,
+let me just go back, so the
 
 93
-00:08:25,040 --> 00:08:40,080
- showed a little bit about how to do that.
+00:04:40,200 --> 00:04:46,160
+results sub zero geometry, let's show
+you how that works. So results is
+
+94
+00:04:46,160 --> 00:04:47,800
+the first key,
+
+95
+00:04:47,800 --> 00:04:52,320
+so this is a dictionary with a key
+of results, but then it has a list,
+
+96
+00:04:52,320 --> 00:04:54,640
+this list starts here
+and goes there, and
+
+97
+00:04:54,640 --> 00:04:58,170
+there's, I'm only going to show
+part of it, but there's many things
+
+98
+00:04:58,170 --> 00:05:02,160
+here. So the zero item is this,
+this is the sub zero, and
+
+99
+00:05:02,160 --> 00:05:07,560
+then geometry within that sub zero
+item, so if we look at that, it is
+
+100
+00:05:07,560 --> 00:05:14,940
+the outer dictionary, the first item
+in the list, sub geometry, so that
+
+101
+00:05:14,940 --> 00:05:16,600
+grabs one part,
+
+102
+00:05:16,600 --> 00:05:19,640
+that grabs
+
+103
+00:05:19,640 --> 00:05:22,680
+this part right here, and
+
+104
+00:05:23,400 --> 00:05:26,900
+then we're going to go into location
+and lat, and those are just keys
+
+105
+00:05:26,900 --> 00:05:31,000
+within keys, a dictionary within a
+dictionary, and so you see it says
+
+106
+00:05:31,000 --> 00:05:35,720
+sublocation sub lat, and so that is
+literally going to pull out of that
+
+107
+00:05:35,720 --> 00:05:36,920
+complex structure,
+
+108
+00:05:36,920 --> 00:05:41,730
+that will pull the latitude out,
+and then in the next line pull the
+
+109
+00:05:41,730 --> 00:05:43,600
+longitude out, so we can pull
+
+110
+00:05:43,600 --> 00:05:47,140
+the latitude and longitude out,
+and then we print it out. We can go
+
+111
+00:05:47,140 --> 00:05:51,120
+into results sub zero formatted
+address, and that goes into
+
+112
+00:05:51,880 --> 00:05:53,880
+results zero
+
+113
+00:05:53,880 --> 00:05:57,990
+formatted address, and that pulls
+this little bit out. Now it takes a
+
+114
+00:05:57,990 --> 00:06:00,120
+little while to write this stuff,
+and you have to put a lot
+
+115
+00:06:00,120 --> 00:06:03,990
+of debug, and you don't necessarily
+figure out this complex bit here at
+
+116
+00:06:03,990 --> 00:06:04,680
+the end,
+
+117
+00:06:04,680 --> 00:06:07,960
+but you know, you print it, you
+don't get what you want, you say oh
+
+118
+00:06:07,960 --> 00:06:09,200
+wait a sec, that was an array,
+
+119
+00:06:09,200 --> 00:06:12,050
+so I've got to add a little sub zero
+there to get the first one out of
+
+120
+00:06:12,050 --> 00:06:12,660
+the array,
+
+121
+00:06:12,660 --> 00:06:16,360
+but eventually you figure it out,
+and it's not all that difficult,
+
+122
+00:06:16,360 --> 00:06:19,680
+it's the first time, first few times
+you do it, like what am I doing,
+
+123
+00:06:19,680 --> 00:06:20,880
+but after a while you realize,
+
+124
+00:06:20,880 --> 00:06:24,320
+oh, I'm just sort of tearing this
+apart and digging deeper and deeper
+
+125
+00:06:24,320 --> 00:06:26,360
+into this data structure,
+
+126
+00:06:26,360 --> 00:06:30,150
+which I just retrieved over the
+internet from Google, and I learned
+
+127
+00:06:30,150 --> 00:06:33,440
+something good from that.
+Now we're going to talk about API
+
+128
+00:06:33,440 --> 00:06:35,280
+rate limiting and security.
+
+129
+00:06:35,280 --> 00:06:39,920
+The key thing is is that the Google
+API and the Google data is super
+
+130
+00:06:39,920 --> 00:06:42,720
+valuable, and you could build
+a website that did nothing,
+
+131
+00:06:42,720 --> 00:06:46,010
+but sort of like asked the person
+for something and then showed them
+
+132
+00:06:46,010 --> 00:06:47,800
+that place and make
+them be a map searcher,
+
+133
+00:06:47,800 --> 00:06:51,970
+and you added so little value and
+Google did all the hard work, and so
+
+134
+00:06:51,970 --> 00:06:54,060
+they protect these somewhat.
+
+135
+00:06:54,060 --> 00:06:58,360
+Sometimes they'll say you can only
+do 50 of these a day or 500 a day or
+
+136
+00:06:58,360 --> 00:06:59,880
+whatever, that's
+called rate limiting,
+
+137
+00:06:59,880 --> 00:07:03,010
+and sometimes they say you've got
+to log in, you've got to create an
+
+138
+00:07:03,010 --> 00:07:05,880
+account and get a key with
+us and then present your key,
+
+139
+00:07:05,880 --> 00:07:09,250
+so that means that your account only
+gets so many, and they keep track
+
+140
+00:07:09,250 --> 00:07:12,080
+of who's using their service
+and how much they're using it,
+
+141
+00:07:12,080 --> 00:07:15,360
+Google gives you even sort of a
+dashboard that tells you some of this
+
+142
+00:07:15,360 --> 00:07:16,400
+stuff, it's kind of nice,
+
+143
+00:07:17,560 --> 00:07:23,560
+and so the other thing is that
+sometimes an API is free and then it
+
+144
+00:07:23,560 --> 00:07:26,920
+becomes popular and they decide
+they're going to put a key on it
+
+145
+00:07:26,920 --> 00:07:30,230
+or a rate limit on it, so you've
+got to kind of play this game with
+
+146
+00:07:30,230 --> 00:07:33,400
+them and the rules kind of
+change as things progress,
+
+147
+00:07:33,400 --> 00:07:38,950
+so that geocoding API that we're
+talking about has at one point in time
+
+148
+00:07:38,950 --> 00:07:44,360
+2,500 requests a day, you can get
+more requests if you get a key.
+
+149
+00:07:44,360 --> 00:07:49,160
+So this whole web services section,
+we've done quite a bit of stuff,
+
+150
+00:07:49,160 --> 00:07:53,640
+right, we've looked at how instead
+of reading HTML or flat text,
+
+151
+00:07:53,640 --> 00:07:59,030
+we are creating structured data
+according to contracts, whether it be
+
+152
+00:07:59,030 --> 00:08:02,531
+XML or JSON, we can retrieve
+and parse that information in a
+
+153
+00:08:02,531 --> 00:08:03,640
+deterministic way,
+
+154
+00:08:03,640 --> 00:08:07,690
+we talked about schemas that define
+the contracts so that you know if
+
+155
+00:08:07,690 --> 00:08:11,290
+the data you're getting is wrong,
+you can know who to blame because the
+
+156
+00:08:11,290 --> 00:08:12,280
+schema gets violated,
+
+157
+00:08:12,280 --> 00:08:16,380
+and we've played with APIs where
+you're talking to someone else who's
+
+158
+00:08:16,380 --> 00:08:20,440
+defining what the rules are and
+how to read their documentation,
+
+159
+00:08:20,440 --> 00:08:25,170
+and even if they have an API key or
+need to sign URLs, showed a little
+
+160
+00:08:25,170 --> 00:08:27,080
+bit about how to do that.
+
+161
+00:08:42,280 --> 00:08:44,860
+(upbeat music)

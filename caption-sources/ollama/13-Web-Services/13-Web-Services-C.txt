@@ -1,0 +1,260 @@
+So now we're going to talk a little bit about XML Schema. XML Schema is
+a language that allows you
+to decide on whether or not a particular XML document meets a contract
+and arrangement so you
+have two pieces of software exchanging data using XML and what if one
+of them if they're all working
+nobody really worries too much about it but if all of a sudden one
+breaks you change one side and
+another one breaks whose fault was it right was it the side that got
+changed or the other side and so
+you could argue so what you like to do is before you set up these
+arrangements between these
+applications set up a contract in a way they're kind of like the RFCs
+are except that their scope
+is between pairs of applications and so that is it itself is XML and it
+basically what we do is we
+take an XML document and an XML schema contract and then we either say
+that's good or that that
+is bad and that's called validation a piece of software that validates
+XML when given a schema
+is called a validator and so an XML document here we have our little
+XML document we're passing it
+to the validator and then we have a schema contract which is a itself
+XML it's kind of
+a particular kind of XML that excess colon complex type that's just a
+tag colon is a legitimate
+character for the name of a tag name equals person that's just an
+attribute and so XML schema is a
+particular format of XML that a lot that that renders an opinion about
+what XML is supposed
+to look like so there's a number of different XML schema languages the
+one we're going to look at
+as one that's kind of came a little bit later that's very common called
+XSD which is the
+World Wide Web Consortium's schema specification often you'll find
+files that have suffixes of
+dot XSD that actually contain the XML just like we're going to show you
+so if you recall there
+are simple elements which have text children and then there are complex
+elements where other other
+nodes are children of other nodes and so we can say this and so here we
+have a little bit of XML
+in the XML schema that makes sense with that so what we're saying is
+the outer tag of this legitimate
+XML is supposed to be a complex tag with a name of person and so there
+we go that looks good good
+good then there is a sequence and then there is a simple element a name
+of last name looks good
+and it's a string that looks good another tag that's a unit of type of
+a named age that's of
+type integer that's good and then a thing that's called date born and
+then there it looks like a
+date so we check all these things and we can basically say yep you know
+that is a good XML
+document according to this schema and you don't have to write this
+generally but there is software
+that reads these two things and comes back with a true or a false and
+not even have some detail as
+to what went wrong with this particular schema here's some more that
+you can do with a schema
+we can do things like you know have a complex type we have a sequence
+here we have a string full name
+and a string child name but we have this min occurs and max occurs so
+min occurs is the minimum
+number of times it can occur and maximum is the maximum so min occurs
+equals one max occurs equals
+one means it's required and so this is required and we don't have two
+of them two of them would
+be an error one of them is fine so that's good here the child name is
+min occurs zero max occurs
+10 so we have four here and so that's good too and so that is another
+kind of xml schema constraint
+that you can have here's a few other data types that we can do we've
+done the string we've done
+the date the date looks like this dates are four digit year two digit
+month two digit a day with
+dashes now there's lots of different ways to represent dates but the
+nice thing about this
+and you don't you have to put the zeros in so zero nine for september
+it means that these are
+sortable as strings so that if you do all your dates this way they're
+sortable as strings so
+you could argue what is prettier but for computers we don't worry about
+that we're arguing about
+what's the most functional and then the date time is that same date
+format with zeros followed by
+the letter t letter t and then followed by hours minutes seconds zero
+filled right so nine o'clock
+is um zero nine and then the time zone which we'll talk about a second
+in the next slide
+you can have decimal numbers and you can have integer numbers as well
+and so we are able to
+sort of render an opinion as to what is good and what is bad in the
+resulting xml so dates are kind
+of interesting there's again we have lots of different formats of dates
+you know nine ten you
+know nine slash ten slash two thousand and two right um you know that's
+that's a format of date
+but that's that's one there's another another format of the date which
+is you know 12 december
+two zero whatever and so this is how people show dates computers don't
+want to have all
+those different dates and don't want to figure those out they have
+libraries that produce dates
+and make them look pretty and for particular locales but computers
+really want dates that
+work best for them so we just say okay we're going to have this year
+month day time and then zero fill
+hours minutes seconds h m s and then time zone now computers even
+prefer a time zone if you i don't
+know if you've used something like your google calendar and you take a
+flight or take a train
+trip and you have a different time zone everything switches and that's
+because google calendar is not
+really storing the time zone that you're it's not storing the dates
+relative in your current time
+zone it's storing them in what we call universal time or greenwich mean
+time zulu time is another
+word for that and z means this time that is the time in you know london
+england greenwich mean time
+and so the thing is is that that means if this data moves between time
+zones or crosses the
+international dateline or standard data like standard savings time or
+anything like that
+none of that changes and so so we have this internal date and time
+that's
+very common in
+situations where computers are exchanging data that then gets shown
+with a time zone converted to
+the time zone or the local format that's the right way to do that and
+there's a standard for
+how dates and times are supposed to look so here's another little
+example of uh some some stuff let's
+see what we got now if you see this little question mark xml that's not
+a problem that just is a way
+of sort of putting a header on the whole document that says it's an xml
+document telling it that's
+a utf-8 document um and that that's not really a tag that's sort of
+like a marker on the file
+so that you can put that there but it doesn't harm the xml the outer
+tag is this tag right here
+excess colon schema and then um what else we got we got an address
+we've got a string string
+string string string we've seen all those um here we have country and
+we're going to have a
+restriction that basically says this is a simple string but we're going
+to make it so that you have
+to list one of these four as the country code and so here we are down
+here and that's uk and
+that's uk and so that is a valid xml another couple of examples here uh
+let's see a string
+string string string string max occurs unbounded that means infinite
+number there's no limit on
+the number you can do that min occurs of zero excess positive integer
+we've we've seen integer
+but you can also say it's got to be a positive integer a decimal we've
+seen that and then usql
+is required is just another statement that you can make i'm not trying
+to get you to the point
+where you can do xml schema just get you a sense of the kinds of
+statements that we can speak about
+when we're talking about what is and is not legitimate xml so let's
+talk a little bit about
+how we might talk xml inside python and so like most things that are in
+this extended part of
+python we have to import something and so this is the name of a library
+xml e tree element tree
+and then as et this ends up being a shortcut so we don't have to type
+these long things and so et
+is the same as typing that it's almost like a macro now normally this
+xml
+is going to come
+somewhere from the network but i'm just going to put this in a string
+i'm
+using a triple quoted
+string and so that means that this triple quoted string starts here and
+ends here and all these
+new lines that are here are actually part of the string so this is kind
+of like i opened a file and
+read the whole thing in but just to keep this totally self-contained i'm
+putting it in a string
+so the xml would come from some server on the other side of the network
+we would get this xml
+so that's that's how it would normally work okay so this is the xml
+right there and we parse a
+string of data and we call et from string so we're passing in the less
+than's the new lines the
+greater than's all of this stuff we're passing in and this could have
+syntax errors in it so
+this might blow up if this had a syntax error like we forgot the little
+slash or something there
+was a syntax error but this doesn't have a syntax error so then what we
+do is we get back an object
+i just happen to call it tree because it kind of is like that tree
+version of the xml that is an
+object that we can then query to pull data out of it so we say tree dot
+find and look for a tag name
+name so that finds the tag name name is this it's it's everything it's
+the tag and the text if we
+want the text we add dot text and then that dot text that dot text that
+actually refines it to
+only the word chuck and similarly if we do tree dot find email that
+tree dot find email that finds
+the email tag which is this tag it has a child attribute and you can
+get any of the attributes
+you say dot get there's only one text child but there are many
+attribute children and so you have
+to tell it which one you want and so this said this this here this bit
+right here all of that
+will reserve will resolve down to that string yes that's what you're
+going to get there yes
+and so you you kind of build up these little finds and call methods
+this is not a clearly
+a full introduction to element tree but you get the idea that you sort
+of dive down in with these
+methods the call methods the call methods to get little pieces out and
+parse all of that
+here is a different example in this one again we're using triple quoted
+string we always have a
+single tag on the outside and then i have a complex type of users and
+in it there are two
+user objects so this is kind of like a list right so this is more than
+one of these things so this
+user can occur more than one time and again we take this we pass that
+into from string and get
+back an object that represents the name stuff does not necessarily have
+to be the same as this outer
+tag just a variable this could just as be easily x if i wanted so now
+what i'm going to say is hey
+hey stuff i want to find the tag the path users slash user i want to
+find all tags that match
+users slash user so that's going to give me a list of two tags one tag
+two tags in a list tag
+tag oops so two tags now i can print out how many i get that'll be two
+in this case because
+i got two tags and then i can actually iterate through the list all
+right so i can i can iterate
+through the list so this item is going to iterate first to this tag and
+that tag now it's like it's
+like in the previous example we can look for the name tag within there
+and pull the text out so we
+pull that text out find the name tag find the name tag and then within
+that find the text and we can
+find the id tag and pull the text of that out so that pulls out this 001
+and i've scribbled too much
+and then we can item which is this is item is that whole tag dot get x
+so that gets the attribute
+that gets the two that two comes down here okay and then item goes to
+the next one because item
+is looping through so item iterates down to that one and pulls out the
+name dot text the id dot
+text and the attribute dot x and pulls all those pieces out so this is
+the basic pattern you saw
+one where you just you're tearing into a single um a single thing and
+here you're tearing into something
+that is expected to occur more than one time and so that's a quick
+summary of how you talk to xml
+in python up next we're going to talk about the other serialization
+format javascript object notation
+so

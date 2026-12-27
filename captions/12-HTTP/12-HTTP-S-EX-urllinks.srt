@@ -1,735 +1,747 @@
 1
-00:00:00,000 --> 00:00:02,500
- (piano music)
+00:00:00,000 --> 00:00:10,700
+Hello everybody, welcome to Python
+for Everybody. We're gonna do a
 
 2
-00:00:02,500 --> 00:00:10,380
- - Hello everybody, welcome to Python for Everybody.
+00:00:10,700 --> 00:00:12,120
+little bit of sample code.
 
 3
-00:00:10,380 --> 00:00:12,220
- We're going to do a little bit of sample code.
+00:00:12,120 --> 00:00:15,180
+If you're interested in getting the
+sample code, you can download this
 
 4
-00:00:12,220 --> 00:00:14,280
- If you're interested in getting the sample code,
+00:00:15,180 --> 00:00:19,560
+zip here at
+pythonforeverybody.com/materials.php
 
 5
-00:00:14,280 --> 00:00:15,860
- you can download this zip here at
+00:00:19,560 --> 00:00:24,350
+and you will download and you will
+get all the files and all the files
 
 6
-00:00:15,860 --> 00:00:19,500
- pythonforeverybody.com, materials.php.
+00:00:24,350 --> 00:00:24,880
+that I'm looking
 
 7
-00:00:19,500 --> 00:00:23,760
- And you will download and you will get all the files.
+00:00:24,880 --> 00:00:30,647
+at here and so the one I'm gonna
+play with today is the file called
 
 8
-00:00:23,760 --> 00:00:26,140
- And all the files that I'm looking at here.
+00:00:30,647 --> 00:00:31,680
+urllinks.py.
 
 9
-00:00:26,140 --> 00:00:28,560
- And so, the one I'm going to play with today
+00:00:31,680 --> 00:00:36,370
+So the first thing you gotta do
+before urllinks.py works is you have
 
 10
-00:00:28,560 --> 00:00:31,600
- is a file called urllinks.py.
+00:00:36,370 --> 00:00:38,400
+got to install BeautifulSoup
 
 11
-00:00:31,600 --> 00:00:35,880
- So, the first thing you got to do before urllinks.py works
+00:00:38,400 --> 00:00:42,030
+and I've got some simple instructions
+at the beginning of the file and
 
 12
-00:00:35,880 --> 00:00:38,600
- is you have got to install Beautiful Soup.
+00:00:42,030 --> 00:00:42,960
+so one way to do
 
 13
-00:00:38,600 --> 00:00:40,040
- And I've got some simple instructions
+00:00:42,960 --> 00:00:48,120
+it is install it using Python
+install process to install this
 
 14
-00:00:40,040 --> 00:00:41,800
- at the beginning of the file.
+00:00:48,120 --> 00:00:49,220
+BeautifulSoup
 
 15
-00:00:41,800 --> 00:00:44,600
- And so, one way to do it is install it using
+00:00:49,220 --> 00:00:50,440
+for all Python
 
 16
-00:00:44,600 --> 00:00:49,560
- Python install process to install this Beautiful Soup
+00:00:50,440 --> 00:00:53,590
+applications and if you are the owner
+of your computer and you're gonna
 
 17
-00:00:49,560 --> 00:00:51,720
- for all Python applications.
+00:00:53,590 --> 00:00:54,520
+use BeautifulSoup
 
 18
-00:00:51,720 --> 00:00:53,560
- And if you are the owner of your computer
+00:00:54,520 --> 00:00:58,980
+a lot, it's a fine idea to do that
+but I wanna show you in a simpler
 
 19
-00:00:53,560 --> 00:00:55,040
- and you're going to use Beautiful Soup a lot,
+00:00:58,980 --> 00:01:00,620
+way that if you don't
 
 20
-00:00:55,040 --> 00:00:56,940
- it's a fine idea to do that.
+00:01:00,620 --> 00:01:05,440
+own your own computer and you just
+wanna make it so that BeautifulSoup
 
 21
-00:00:56,940 --> 00:00:59,800
- But I want to show you a simpler way
+00:01:05,440 --> 00:01:06,800
+works, you can download
 
 22
-00:00:59,800 --> 00:01:01,880
- that if you don't own your own computer
+00:01:06,800 --> 00:01:14,070
+this file, this file right here,
+BeautifulSoup 4.zip, unzip it and put
 
 23
-00:01:01,880 --> 00:01:05,140
- and you just want to make it so that Beautiful Soup works,
+00:01:14,070 --> 00:01:16,040
+it in the same folder
 
 24
-00:01:05,140 --> 00:01:10,660
- you can download this file, this file right here.
+00:01:16,040 --> 00:01:21,100
+as here and so if you look in this
+folder, I have a subfolder called bs4
 
 25
-00:01:10,660 --> 00:01:13,400
- Beautiful Soup, four dot zip.
+00:01:21,100 --> 00:01:22,320
+and that's the
 
 26
-00:01:13,400 --> 00:01:16,900
- Unzip it and put it in the same folder as here.
+00:01:22,320 --> 00:01:25,040
+unzipped version of this
+and it has these things.
 
 27
-00:01:16,900 --> 00:01:19,120
- And so, if you look in this folder,
+00:01:25,040 --> 00:01:28,870
+I didn't write this code so I'm
+sorry if the name is bad but this is
 
 28
-00:01:19,120 --> 00:01:21,600
- I have a subfolder called bs4.
+00:01:28,870 --> 00:01:30,080
+the code to bs4 and
 
 29
-00:01:21,600 --> 00:01:24,280
- And that's the unzipped version of this.
+00:01:30,080 --> 00:01:39,560
+this is what's in bs4.zip and it's
+in the same folder as urllinks.py
 
 30
-00:01:24,280 --> 00:01:25,100
- And it has these things.
+00:01:39,560 --> 00:01:40,120
+and so what happens
 
 31
-00:01:25,100 --> 00:01:26,080
- I didn't write this code,
+00:01:40,120 --> 00:01:44,350
+is when you do this from bs4 import
+BeautifulSoup, that either can go
 
 32
-00:01:26,080 --> 00:01:27,640
- so I'm sorry if the name is bad.
+00:01:44,350 --> 00:01:45,760
+to sort of this global
 
 33
-00:01:27,640 --> 00:01:29,920
- But this is the code to bs4.
+00:01:45,760 --> 00:01:50,190
+magic place that Python installs
+stuff and pulls in the BeautifulSoup
 
 34
-00:01:29,920 --> 00:01:32,320
- And this is what's in bs4.zip.
+00:01:50,190 --> 00:01:51,240
+object or it can
 
 35
-00:01:32,320 --> 00:01:35,280
- And it's in the same folder as
+00:01:51,240 --> 00:01:56,940
+go to the folder bs4 and pull it in
+and so that's how that works so you
 
 36
-00:01:35,280 --> 00:01:39,460
- url_links.py.
+00:01:56,940 --> 00:01:58,240
+have to do one
 
 37
-00:01:39,460 --> 00:01:41,320
- And so, what happens is when you do this
+00:01:58,240 --> 00:02:01,930
+of these two things, I prefer to
+keep it simple, download and unzip
 
 38
-00:01:41,320 --> 00:01:43,680
-from bs4 import BeautifulSoup,
+00:02:01,930 --> 00:02:03,200
+this file and put it in
 
 39
-00:01:43,680 --> 00:01:46,540
- that either can go to sort of this global magic place
+00:02:03,200 --> 00:02:08,620
+the same folder as this
+code and away you go.
 
 40
-00:01:46,540 --> 00:01:48,180
- that Python installs stuff
+00:02:08,620 --> 00:02:11,970
+So from the previous example, we're
+gonna use urllib of course and then
 
 41
-00:01:48,180 --> 00:01:50,560
- and pulls in the Beautiful Soup object.
+00:02:11,970 --> 00:02:12,600
+we're going
 
 42
-00:01:50,560 --> 00:01:54,440
- Or it can go to the folder bs4 and pull it in.
+00:02:12,600 --> 00:02:15,430
+to pull in the BeautifulSoup from
+the BeautifulSoup4 library, we're
 
 43
-00:01:54,440 --> 00:01:57,360
- Okay, and so, that's how that works.
+00:02:15,430 --> 00:02:16,640
+gonna get the BeautifulSoup
 
 44
-00:01:57,360 --> 00:01:59,840
- So you have to do one of these two things.
+00:02:16,640 --> 00:02:17,640
+object.
 
 45
-00:01:59,840 --> 00:02:02,960
- I prefer to keep it simple, download and unzip this file
+00:02:17,640 --> 00:02:21,200
+If you do this with SSL, if these
+websites we're gonna play with have
 
 46
-00:02:02,960 --> 00:02:06,600
- and put it in the same folder as this code
+00:02:21,200 --> 00:02:22,240
+SSL, you pretty
 
 47
-00:02:06,600 --> 00:02:08,580
- and away you go.
+00:02:22,240 --> 00:02:26,960
+much have to do this little hack and
+these three lines, don't worry too
 
 48
-00:02:08,580 --> 00:02:09,920
- So from the previous example,
+00:02:26,960 --> 00:02:28,060
+much about it,
 
 49
-00:02:09,920 --> 00:02:11,960
- we're going to use url_lib, of course.
+00:02:28,060 --> 00:02:32,040
+the whole idea, you can do Google on
+Stack Overflow and figure this out
 
 50
-00:02:11,960 --> 00:02:13,960
- And then we're going to pull in the Beautiful Soup,
+00:02:32,040 --> 00:02:32,800
+but this is the
 
 51
-00:02:13,960 --> 00:02:15,800
- from the Beautiful Soup for library,
+00:02:32,800 --> 00:02:38,110
+way that you ignore errors when you
+have SSL certificate errors and so
 
 52
-00:02:15,800 --> 00:02:17,280
- we're going to get the Beautiful Soup object.
+00:02:38,110 --> 00:02:39,600
+we have to add this
 
 53
-00:02:17,280 --> 00:02:19,480
- Now, if you do this with SSL,
+00:02:39,600 --> 00:02:43,920
+parameter context=ctx which is this
+variable that we create so this
 
 54
-00:02:19,480 --> 00:02:22,000
- if these websites we're going to play with have SSL,
+00:02:43,920 --> 00:02:45,160
+part and this part
 
 55
-00:02:22,000 --> 00:02:25,220
- you pretty much have to do this little hack.
+00:02:45,160 --> 00:02:49,470
+sort of just do them, if you don't
+you can take them out actually but
 
 56
-00:02:25,220 --> 00:02:28,040
- And these three lines, don't worry too much about it,
+00:02:49,470 --> 00:02:50,960
+otherwise you won't
 
 57
-00:02:28,040 --> 00:02:30,960
- the whole idea, you can do Google on Stack Overflow
+00:02:50,960 --> 00:02:54,950
+be able to do HTTPS sites so let's
+take a look at what we're doing
 
 58
-00:02:30,960 --> 00:02:32,360
- and figure this out.
+00:02:54,950 --> 00:02:56,140
+other than dealing
 
 59
-00:02:32,360 --> 00:02:34,240
- But this is the way that you ignore errors
+00:02:56,140 --> 00:02:58,120
+with the HTTPS problem.
 
 60
-00:02:34,240 --> 00:02:37,320
- when you have SSL certificate errors.
+00:02:58,120 --> 00:03:05,980
+Gonna ask the user for url, we are
+going to retrieve all the HTML, we're
 
 61
-00:02:37,320 --> 00:02:41,600
- And so we have to add this parameter context equals ctx,
+00:03:05,980 --> 00:03:06,880
+gonna do a url
 
 62
-00:02:41,600 --> 00:02:43,400
- which is this variable that we create.
+00:03:06,880 --> 00:03:10,330
+open just like we did before, now
+this would return us something we
 
 63
-00:02:43,400 --> 00:02:47,420
- So this part and this part, sort of just do them.
+00:03:10,330 --> 00:03:11,420
+could loop through
 
 64
-00:02:47,420 --> 00:02:50,140
- If you don't, you can take them out, actually.
+00:03:11,420 --> 00:03:14,720
+line by line with a for loop but
+instead we're gonna say hey read the
 
 65
-00:02:50,140 --> 00:02:52,720
- But otherwise, you won't be able to do HTTPS sites.
+00:03:14,720 --> 00:03:15,640
+whole thing and that
 
 66
-00:02:52,720 --> 00:02:54,780
- So let's take a look at what we're doing,
+00:03:15,640 --> 00:03:21,990
+basically returns us the entire
+document at that webpage in a single
 
 67
-00:02:54,780 --> 00:02:58,360
- other than dealing with the HTTPS problem.
+00:03:21,990 --> 00:03:23,860
+big string with new
 
 68
-00:02:58,360 --> 00:03:02,260
- Gonna ask the user for a url.
+00:03:23,860 --> 00:03:28,070
+lines at the end of each line and
+this is not a Unicode but it's
 
 69
-00:03:02,260 --> 00:03:05,340
- We are going to retrieve all the HTML.
+00:03:28,070 --> 00:03:30,040
+probably a UTF-8 string
 
 70
-00:03:05,340 --> 00:03:09,520
- We're going to do a url open, just like we did before.
+00:03:30,040 --> 00:03:33,310
+but it turns out BeautifulSoup knows
+how to deal with UTF-8 and it also
 
 71
-00:03:09,520 --> 00:03:11,500
- Now this would return us something we could loop
+00:03:33,310 --> 00:03:34,200
+knows how to deal
 
 72
-00:03:11,500 --> 00:03:13,360
- through line by line with a for loop.
+00:03:34,200 --> 00:03:38,180
+with Unicode strings so what we're
+saying is BeautifulSoup read through
 
 73
-00:03:13,360 --> 00:03:15,700
- But instead, we're going to say, hey, read the whole thing.
+00:03:38,180 --> 00:03:38,920
+and deal with
 
 74
-00:03:15,700 --> 00:03:20,040
- And that basically returns us the entire document
+00:03:38,920 --> 00:03:50,473
+all the nasty bits right so HTML
+is like very very flexible so
 
 75
-00:03:20,040 --> 00:03:23,740
- at that webpage in a single big string
+00:03:50,473 --> 00:03:54,280
+drchuck.com/page1htm and
 
 76
-00:03:23,740 --> 00:03:25,840
- with new lines at the end of each line.
+00:03:54,280 --> 00:03:59,040
+so if we take a look at the source
+of this, view page source, make this
 
 77
-00:03:25,840 --> 00:03:30,220
- And this is not a Unicode, but it's probably a UTF-8 string.
+00:03:59,040 --> 00:04:00,440
+bigger, you know
 
 78
-00:03:30,220 --> 00:03:32,460
- But it turns out, Beautiful Soup knows how to deal
+00:04:00,440 --> 00:04:03,460
+you might be able to do regular
+expressions but it does things like
 
 79
-00:03:32,460 --> 00:03:34,340
- with UTF-8 and it also knows how to deal
+00:04:03,460 --> 00:04:04,400
+break stuff across
 
 80
-00:03:34,340 --> 00:03:35,720
- with Unicode strings.
+00:04:04,400 --> 00:04:07,790
+lines there could be a line break
+here, there could be all kinds of
 
 81
-00:03:35,720 --> 00:03:37,740
- So what we're saying is Beautiful Soup,
+00:04:07,790 --> 00:04:08,800
+things right and so
 
 82
-00:03:37,740 --> 00:03:41,460
- read through and deal with all the nasty bits, right?
+00:04:08,800 --> 00:04:13,980
+writing, you know regular expressions
+or splits or whatever is really
 
 83
-00:03:41,460 --> 00:03:44,380
- So HTML is like very, very flexible.
+00:04:13,980 --> 00:04:15,940
+hard for HTML and so
 
 84
-00:03:48,280 --> 00:03:50,600
- Drchuck.com/page1html.
+00:04:15,940 --> 00:04:22,250
+what we do is we, someone has written
+this, it's called BeautifulSoup
 
 85
-00:03:50,600 --> 00:03:56,280
- And so if we take a look at the source of this,
+00:04:22,250 --> 00:04:25,160
+and it's basically,
 
 86
-00:03:56,280 --> 00:03:59,760
- view page source, make this bigger.
+00:04:25,160 --> 00:04:30,890
+this is the code and it's based on
+a joke from a children's story, it
 
 87
-00:03:59,760 --> 00:04:02,340
- You know, you might be able to do regular expressions,
+00:04:30,890 --> 00:04:32,680
+basically someone
 
 88
-00:04:02,340 --> 00:04:05,080
- but it does things like break stuff across lines.
+00:04:32,680 --> 00:04:35,030
+has just went through and figured
+all the bad things that could
 
 89
-00:04:05,080 --> 00:04:06,680
- There could be a line break here.
+00:04:35,030 --> 00:04:35,880
+possibly happen when
 
 90
-00:04:06,680 --> 00:04:08,680
- There could be all kinds of things, right?
+00:04:35,880 --> 00:04:39,750
+you're reading and parsing HTML so
+either you use it or you will slowly
 
 91
-00:04:08,680 --> 00:04:12,780
- And so writing regular expressions or splits or whatever
+00:04:39,750 --> 00:04:40,840
+but surely derive
 
 92
-00:04:12,780 --> 00:04:15,120
- is really hard for HTML.
+00:04:40,840 --> 00:04:46,320
+all the things that it doesn't work
+and so when we look at this line
 
 93
-00:04:15,120 --> 00:04:17,720
- And so what we do is someone has written this.
+00:04:46,320 --> 00:04:47,720
+right here this
 
 94
-00:04:17,720 --> 00:04:20,720
- This would be called Beautiful Soup.
+00:04:47,720 --> 00:04:51,970
+line at a high level is saying we're
+giving you ugly nasty HTML that
 
 95
-00:04:20,720 --> 00:04:26,160
- And it's basically, this is the code,
+00:04:51,970 --> 00:04:53,320
+could make no sense
 
 96
-00:04:26,160 --> 00:04:30,240
- and it's based on a joke from a children's story.
+00:04:53,320 --> 00:04:58,040
+whatsoever please read it and have
+all the brains that you have and all
 
 97
-00:04:30,240 --> 00:04:33,640
- It basically, someone has just went through
+00:04:58,040 --> 00:04:59,200
+the weird stuff
 
 98
-00:04:33,640 --> 00:04:34,760
- and figured out all the bad things
+00:04:59,200 --> 00:05:02,390
+figure that out for us and give us
+back an object, I happen to call it
 
 99
-00:04:34,760 --> 00:04:36,360
- that could possibly happen when you're reading
+00:05:02,390 --> 00:05:03,360
+soup, you don't
 
 100
-00:04:36,360 --> 00:04:38,400
- and parsing HTML.
+00:05:03,360 --> 00:05:07,470
+have to call it soup, an object and
+that is a proxy for that HTML but
 
 101
-00:04:38,400 --> 00:04:40,520
- So either you use it or you will slowly but surely
+00:05:07,470 --> 00:05:08,640
+this soup object
 
 102
-00:04:40,520 --> 00:04:44,120
- derive all the things that it doesn't work.
+00:05:08,640 --> 00:05:12,860
+is clean and so what we can do is
+we can sort of retrieve all the
 
 103
-00:04:44,120 --> 00:04:47,680
- And so when we look at this line right here,
+00:05:12,860 --> 00:05:14,380
+anchor tags so we can
 
 104
-00:04:47,680 --> 00:04:50,200
- this line at a high level is saying,
+00:05:14,380 --> 00:05:18,560
+talk to this object and say ask it
+give me the anchor tags, what's an
 
 105
-00:04:50,200 --> 00:04:52,240
- "We're giving you ugly, nasty HTML
+00:05:18,560 --> 00:05:19,520
+anchor tag? Well
 
 106
-00:04:52,240 --> 00:04:54,600
- "that could make no sense whatsoever.
+00:05:19,520 --> 00:05:23,230
+if we take a look at this source
+the anchor tag is the a through the
 
 107
-00:04:54,600 --> 00:04:57,800
- "Please read it and have all the brains that you have
+00:05:23,230 --> 00:05:24,360
+slash a that is the
 
 108
-00:04:57,800 --> 00:04:59,320
- "and all the weird stuff.
+00:05:24,360 --> 00:05:28,960
+tag it is the tag, it is attributes
+that are on the tag, it is the text
 
 109
-00:04:59,320 --> 00:05:02,280
- "Figure that out for us and give us back an object."
+00:05:28,960 --> 00:05:30,080
+within the tag
 
 110
-00:05:02,280 --> 00:05:04,680
- I happen to call it soup, you don't have to call it soup.
+00:05:30,080 --> 00:05:34,340
+and everything and so that's what
+we're gonna get. Now I called it tags
 
 111
-00:05:04,680 --> 00:05:07,320
- An object, and that is a proxy for that HTML,
+00:05:34,340 --> 00:05:35,080
+plural not because
 
 112
-00:05:07,320 --> 00:05:10,000
- but this soup object is clean.
+00:05:35,080 --> 00:05:37,920
+plural matters at all but because
+we're gonna get a list of tags
 
 113
-00:05:10,000 --> 00:05:12,200
- And so what we can do is we can sort of retrieve
+00:05:37,920 --> 00:05:39,160
+because even though this
 
 114
-00:05:12,200 --> 00:05:15,520
- all the anchor tags, so we can talk to this object
+00:05:39,160 --> 00:05:50,310
+webpage has lots and lots of tags
+if we look at say drchuck.com and
 
 115
-00:05:15,520 --> 00:05:18,160
- and ask it, "Give me the anchor tags."
+00:05:50,310 --> 00:05:51,360
+view source well that's
 
 116
-00:05:18,160 --> 00:05:19,440
- What's an anchor tag?
+00:05:51,360 --> 00:06:00,560
+kind of small view page source and
+we go look for anchor tags we got 45
 
 117
-00:05:19,440 --> 00:05:21,000
- Well, if we take a look at this source,
+00:06:00,560 --> 00:06:02,660
+of them and they
 
 118
-00:05:21,000 --> 00:05:23,920
- the anchor tag is the a through the slash a.
+00:06:02,660 --> 00:06:07,360
+all kind of have weird stuff in them
+so this line will give us back a
 
 119
-00:05:23,920 --> 00:05:24,920
- That is the tag.
+00:06:07,360 --> 00:06:08,880
+list of tags it will
 
 120
-00:05:24,920 --> 00:05:28,240
- It is the tag, it is attributes that are on the tag,
+00:06:08,880 --> 00:06:13,850
+give us all the tags in this
+document so it goes the tag goes from
 
 121
-00:05:28,240 --> 00:05:30,840
- it is the text within the tag, and everything.
+00:06:13,850 --> 00:06:15,360
+there to there and
 
 122
-00:05:30,840 --> 00:05:32,280
- And so that's what we're going to get.
+00:06:15,360 --> 00:06:17,350
+then what we're gonna do is gonna
+write a loop to loop through all the
 
 123
-00:05:32,280 --> 00:05:34,640
- Now, I called it tags plural,
+00:06:17,350 --> 00:06:17,880
+tags so that's
 
 124
-00:05:34,640 --> 00:05:36,720
- not because plural matters at all,
+00:06:17,880 --> 00:06:21,420
+basically hopping like it's hopping
+through the document sort of like
 
 125
-00:05:36,720 --> 00:05:38,360
- but because we're going to get a list of tags,
+00:06:21,420 --> 00:06:22,280
+this that's what
 
 126
-00:05:38,360 --> 00:05:42,640
- because even though this webpage has lots and lots of tags,
+00:06:22,280 --> 00:06:28,540
+it's doing hop hop hop hop hop hop
+and it's pulling out the text of the
 
 127
-00:05:42,640 --> 00:05:45,480
- if we look at, say, drchuck.com,
+00:06:28,540 --> 00:06:30,200
+hreth attribute
 
 128
-00:05:45,480 --> 00:05:53,360
- and view source, whoa, that's kind of small,
+00:06:30,200 --> 00:06:34,900
+so it's gonna pull out this bit
+right here whoops oh darn that was so
 
 129
-00:05:53,360 --> 00:05:55,360
- view page source, right?
+00:06:34,900 --> 00:06:36,440
+cool because that's
 
 130
-00:05:55,360 --> 00:06:01,000
- And we go look for a anchor tags, we got 45 of them,
+00:06:36,440 --> 00:06:40,850
+a flaw look at that this is my own
+page there is no closing quote here
 
 131
-00:06:01,000 --> 00:06:05,080
- and they all kind of have weird stuff in them, right?
+00:06:40,850 --> 00:06:42,240
+but it's gonna work
 
 132
-00:06:05,080 --> 00:06:08,760
- So this line will give us back a list of tags.
+00:06:42,240 --> 00:06:45,790
+because HTML soup is like oh I know
+what to do about that I can deal
 
 133
-00:06:08,760 --> 00:06:11,600
- It will give us all the tags in this document.
+00:06:45,790 --> 00:06:46,960
+with that so let's
 
 134
-00:06:11,600 --> 00:06:15,280
- So it goes, the tag goes from there to there.
+00:06:46,960 --> 00:06:49,410
+check to see if that one works because
+that's like a mistake but that's
 
 135
-00:06:15,280 --> 00:06:16,600
- And then what we're going to do is we're going to write a loop
+00:06:49,410 --> 00:06:50,120
+one of the things
 
 136
-00:06:16,600 --> 00:06:19,480
- to loop through all the tags, so that's basically hopping,
+00:06:50,120 --> 00:06:52,920
+we like about beautiful soup so we're
+gonna read through and then we're
 
 137
-00:06:19,480 --> 00:06:21,160
- like it's hopping through the document,
+00:06:52,920 --> 00:06:53,640
+gonna pull out
 
 138
-00:06:21,160 --> 00:06:23,240
- sort of like this, that's what it's doing.
+00:06:53,640 --> 00:06:59,620
+all the hrefs so this is probably
+thousands of lines of code that you
 
 139
-00:06:23,240 --> 00:06:26,920
- Hop, hop, hop, hop, hop, hop.
+00:06:59,620 --> 00:07:01,280
+really don't want
 
 140
-00:06:26,920 --> 00:06:30,280
-And it's pulling out the text of the href attribute,
+00:07:01,280 --> 00:07:09,140
+to run so python3 urllinks.py and so
+let's start with a simple one http
 
 141
-00:06:30,280 --> 00:06:33,440
- so it's going to pull out this bit right here.
+00:07:09,140 --> 00:07:10,680
+colon slash slash
 
 142
-00:06:33,440 --> 00:06:36,160
- Whoops, oh darn, that was so cool,
+00:07:10,680 --> 00:07:19,710
+www.drchuck.com and it reads it oh
+that's the no that's that's actually
 
 143
-00:06:36,160 --> 00:06:38,040
- because that's a flaw, look at that.
+00:07:19,710 --> 00:07:21,240
+the hard one
 
 144
-00:06:38,040 --> 00:06:39,400
- This is my own page.
+00:07:21,240 --> 00:07:24,650
+because we got a whole bunch let's
+see if sugi see the sugi one worked
 
 145
-00:06:39,400 --> 00:06:41,280
- There is no closing quote here,
+00:07:24,650 --> 00:07:25,480
+it found that
 
 146
-00:06:41,280 --> 00:06:43,880
- but it's going to work because HTML Soup is like,
+00:07:25,480 --> 00:07:31,740
+one it's right after sakai project.org
+where is that is there another
 
 147
-00:06:43,880 --> 00:06:46,760
- oh, I know what to do about that, I can deal with that.
+00:07:31,740 --> 00:07:33,480
+sugi oh no it didn't
 
 148
-00:06:46,760 --> 00:06:48,160
- So let's check to see if that one works,
+00:07:33,480 --> 00:07:37,010
+find that one that's kind of funky
+look it found it wrong but that's
 
 149
-00:06:48,160 --> 00:06:49,560
- because that's like a mistake.
+00:07:37,010 --> 00:07:37,840
+okay so you see
 
 150
-00:06:49,560 --> 00:06:51,960
- But that's one of the things we like about Beautiful Soup.
+00:07:37,840 --> 00:07:47,240
+it found all these and did a lot
+of nice stuff for us if we do it
 
 151
-00:06:51,960 --> 00:06:52,880
- So we're going to read through,
+00:07:47,240 --> 00:07:51,360
+python3 urllinks.py and
 
 152
-00:06:52,880 --> 00:06:54,600
- and then we're going to pull out all the hrefs.
+00:07:51,360 --> 00:08:02,050
+do the easy one http colon slash slash
+www.dr-chuck.com page one dot htm
 
 153
-00:06:54,600 --> 00:06:57,200
- So, (laughs)
+00:08:02,050 --> 00:08:05,520
+we will only see one and there
 
 154
-00:06:57,200 --> 00:06:59,860
- this is probably thousands of lines of code
+00:08:05,520 --> 00:08:13,920
+we go now the the ssl is if you
+are looking at a page that has ssl
 
 155
-00:06:59,860 --> 00:07:01,760
- that you really don't want to run.
+00:08:13,920 --> 00:08:16,080
+python urllinks2 so
 
 156
-00:07:01,760 --> 00:07:06,760
-So python3 urllinks.py.
+00:08:16,080 --> 00:08:25,570
+I'll go to like https colon
+www.si.umich.edu and that will get a bunch
 
 157
-00:07:07,080 --> 00:07:12,080
- And so let's start with a simple one, http://www.drchuck.com.
+00:08:25,570 --> 00:08:27,520
+of links so you'll
 
 158
-00:07:12,080 --> 00:07:17,340
- And it reads it.
+00:08:27,520 --> 00:08:32,440
+see if it wasn't for that so all
+kinds of stuff coming back and if it
 
 159
-00:07:17,340 --> 00:07:21,360
- Oh, that's the, no, that's actually the hard one,
+00:08:32,440 --> 00:08:33,620
+wasn't for this
 
 160
-00:07:21,360 --> 00:07:22,200
- because we got a whole bunch.
+00:08:33,620 --> 00:08:37,600
+bit right here and this bit right
+here this https wouldn't have worked
 
 161
-00:07:22,200 --> 00:07:24,800
- Let's see if Sugi, see, the Sugi one worked.
+00:08:37,600 --> 00:08:38,400
+and it's not that
 
 162
-00:07:24,800 --> 00:07:26,100
- It found that one.
+00:08:38,400 --> 00:08:43,270
+that website had a bad url it has
+it has a certificate that's not in
 
 163
-00:07:26,100 --> 00:07:29,880
- It's right after SakaiProject.org, where is that?
+00:08:43,270 --> 00:08:44,800
+python's official
 
 164
-00:07:29,880 --> 00:07:31,120
- Is there another Sugi?
+00:08:44,800 --> 00:08:53,820
+list and so that the url is okay so
+that gives you a quick summary of
 
 165
-00:07:31,120 --> 00:07:34,900
- Oh, no, it didn't find that one, that's kind of funky.
+00:08:53,820 --> 00:08:55,680
+using the beautiful
 
 166
-00:07:34,900 --> 00:07:37,400
- Look, it found it wrong, but that's okay.
-
-167
-00:07:37,400 --> 00:07:39,280
- So you see, it found all these
-
-168
-00:07:39,280 --> 00:07:41,720
- and did a lot of nice stuff for us.
-
-169
-00:07:41,720 --> 00:07:46,720
-If we do it, python3 urllinks.py and do the easy one,
-
-170
-00:07:46,720 --> 00:07:57,360
-http://www.dr-chuck.com/page1.htm, we will only see one.
-
-171
-00:08:05,280 --> 00:08:06,560
- And there we go.
-
-172
-00:08:06,560 --> 00:08:11,560
- Now, the SSL is if you are looking at a page that has SSL,
-
-173
-00:08:11,560 --> 00:08:18,560
-python3 urllinks2, so I'll go to like https://www.si.umich.edu,
-
-174
-00:08:18,560 --> 00:08:28,900
- and that will get a bunch of links, and so you'll see.
-
-175
-00:08:28,900 --> 00:08:32,680
- If it wasn't for that, so all kinds of stuff coming back.
-
-176
-00:08:32,680 --> 00:08:34,780
- And if it wasn't for this bit right here,
-
-177
-00:08:34,780 --> 00:08:37,840
- and this bit right here, this HTTPS wouldn't have worked.
-
-178
-00:08:37,840 --> 00:08:40,680
- And it's not that that website had a bad URL,
-
-179
-00:08:40,680 --> 00:08:45,680
- it has a certificate that's not in Python's official list.
-
-180
-00:08:45,680 --> 00:08:48,140
- And so the URL is okay.
-
-181
-00:08:48,140 --> 00:08:53,440
- So that gives you a quick summary
-
-182
-00:08:53,440 --> 00:08:57,780
- of using the beautiful soup library in Python
-
-183
-00:08:57,780 --> 00:09:00,240
- along with the urllib.
-
-184
-00:09:00,240 --> 00:09:05,240
- (soft music)
+00:08:55,680 --> 00:09:19,240
+soup library in python
+along with the urllib

@@ -1,0 +1,208 @@
+[MUSIC]
+Hello everybody, welcome to Python for Everybody.
+We're doing a bit of code walkthrough.
+If you wanna follow along, you can download the zip file for
+the code from our website.
+We are in the process of retrieving data from this Gmane
+server, one that I've made a copy of, and we have so far
+spidered it all, ended up with 600 megabytes of spidered information.
+We have ran a rather complex cleanup process that you
+probably don't need to fully understand.
+You can look at it for patterns, but in general,
+the cleanup process will be very sensitive to the data.
+And then we have this index.sqlite,
+which is 260 megabytes right now.
+And we're going to now do the fun, easy bits here,
+where we're gonna run little queries that just pull data out.
+And so these are much simpler.
+So part of what I wrote when I was doing this is I wanted to do
+some simple, basic calculations on the data to make sure,
+I really was sort of looking for anomalies, right?
+What was working, what wasn't working.
+So I wrote a series of really simple things like this gbasic.
+The gbasic code, just give me some basic data, right?
+So I wrote things down and I counted things.
+And so do I need urllibrequest in this one?
+I don't think so.
+Let's fix that bug. It's not there.
+No reason to put any of that stuff in there.
+So it reads that index.sqlite, which is our cleaned up data.
+It reads through and makes a dictionary.
+This pattern you're gonna see a lot where I'm gonna make a
+dictionary of ID to senders.
+Save myself repeatedly looking at things.
+I'm gonna grab the subjects.
+I've cached them all.
+I could have done this all with SQL, but
+I just wanted to do things faster.
+And now I'm gonna go through each of these messages and
+make a dictionary of them, gonna put a lot of stuff in memory.
+And then I'm going to do some counts.
+I'm gonna see who is sent the most, right?
+The organizations.
+And so now I've gotta go through all the messages.
+I am not actually, so you'll notice that I'm not selecting
+the body or the headers here.
+I am just getting sender ID, subject ID.
+I probably could have done this with a join.
+It would have been cleaner. You can do that.
+You can make that change.
+Do that with a join so it's cleaner.
+And so I'm going through all the messages except not the body.
+So this is gonna be really quick.
+And I'm pulling out the sender's ID.
+I'm breaking the sender into pieces.
+See, my data's clean now.
+I cleaned it all up in the previous processes.
+And if I don't have two pieces, I continue and I get the domain name.
+So I have the person.
+I'm doing a basic dictionary histogram for the people and the domains.
+And then I'm going to sort them, right?
+With a sorted, and we're gonna grab the key.
+We're gonna sort it by the how many there are, reverse.
+And then print out the top few of the organizations and
+the top few of the people, okay?
+So we'll just run that code, python g basic.py.
+Let's type, dump out the top ten.
+So we loaded 59,000 messages, 29,000 subjects, and
+1,800 senders and figured out the top ten people and the top ten
+organizations.
+And you can write various things like that that just sort of
+scream through your data and it's good to get sanity checking on your
+data, okay?
+So that's g basic.
+Now I wanna do gword.py, cuz that's kinda fun.
+Gword.py, I don't need urlib.
+Why do I keep putting urlib in all these things?
+So we'll get rid of that.
+So this is really simple because I'm just gonna go for the words in the
+subject line.
+And so I go through index.sqlite, I read in all of the subjects.
+And I make a dictionary of those, and then I go and find all the
+subjects. This, and then I'm doing this code right here.
+I'm pulling out the subject based on the message.
+And I'm doing this so that when the subjects are used more than once,
+I count the words more than once.
+This stirmaketrans, I talked about that in an earlier chapter.
+This basically throws away a punctuation in numbers so
+that when I make my words, I don't end up with words that are like
+dashes.
+It compresses them down.
+Then I strip it, I convert everything to lowercase.
+This is basically just to keep too many words from showing up.
+Then I do a split, and then I've got accounts, a dictionary.
+So this is a no punctuation, no numbers dictionary count.
+And then I just take the, and do a dictionary.
+And then I sort them in reverse order, and then I figure out what the
+highest and
+lowest is by running through a, I could have probably done this
+with a max and a min if I felt like it.
+And so now I have the highest and the lowest.
+Yeah, I should have done a max and a min on that one.
+Why did I do that? But oh well.
+And now I've got to spread out the size.
+And so I'm going to produce this file gword.js, which is needed by the
+visualization,
+because it's going to use d3.js, a word visualizer, and gword.js.
+I have to tell it how big the text is, and so
+I'm doing some text normalization, took me a little experimentation.
+So if I run this now, and I say python gword.js.
+And I say python3 gword.js, which is a lot better, not python.
+Okay, so now I can go look at the gword.js, wherever that is, gword.js,
+yep. And so this is basically, it normalized all the frequencies.
+And made it font size, these are font sizes now, okay?
+And so this is just the data that's needed by this gword.jm,
+which uses this d3 visualization word cloud code.
+So this pulls in all my data, and then this is just some JavaScript that
+draws the picture on the page, okay?
+And so the easy part now is to just open gword.htm in a browser.
+It just so happens on a Mac, I can do this.
+And so that gives me a word cloud based on that data.
+It kind of randomizes it, it shows different stuff.
+But it's using this data to generate how big those things are.
+And then using a bit of randomness and simulated annealing to lay it
+out. That's not stuff that we actually have to worry about, okay?
+So that's how we get to the point where we're seeing a word cloud from
+this. Now, we're gonna do another visualization.
+And this time we're gonna do a line visualization.
+And we're gonna create a thing called gline.js and
+produce with another HTML file, we're gonna use d3 and produce that
+output. So let's say goodbye here, goodbye, goodbye, goodbye, goodbye.
+So gline.py, get rid of that file.
+So again, I'm gonna preload all of the senders in this case.
+And again, I could have done this with a join,
+probably should have done this with a join.
+I'm going to preload all the messages, the sender ID, subject ID, etc.
+I'll load those up.
+And now I'm going to read through, I'm gonna have the sending
+organizations and
+the senders, and I'm going to split the senders.
+And I'm gonna have the sending organizations.
+And then I'm gonna do a simple dictionary as I accumulate the sending
+organizations by splitting the person's name into at signs.
+And then based on the organization, I accumulate it.
+And then I sort them, and I pull out the top ten organizations, print
+those out.
+And now I'm going to produce, break this down into months.
+And I'll show you what this looks like in a second.
+Let's go to the gline.js.
+So the month looks like this, okay?
+So the month looks like that.
+So that's the first seven characters of the date.
+So if we look at the date, date looks like that.
+And the month is the first seven characters.
+And this is the data that I've got to give it.
+We'll clean that up in a second.
+That data will look better in a moment.
+Go back to gline.py.
+And so this is, the key is a tuple, which is the month.
+And which organization it is that did it.
+And it's only in the top ten organizations.
+And then we're gonna do a, We're
+going to basically do a dictionary where the key is a tuple.
+And then we're gonna sort it, sort by key in this case, not by value.
+That's in the months, we're gonna sort that.
+And then we're going to write all this data out into gline.js.
+So let's go ahead and run this.
+And again, this is just the data that has to be written in a way
+that the JavaScript can understand it.
+Python, gline, python3, gline.py.
+Okay, so top ten organizations.
+So now let's take a look at that JavaScript.
+So this is what it looks like.
+So it just so happens that you gotta tell it the data points.
+These are the lines.
+So this is the year, the line for
+University of Michigan, gmail.com, swinsburg.com.
+So this first column is that line points and the next line points.
+So all this code was to get the data in such a way
+that I could produce this JavaScript file.
+Because if I look at gline.htm, I need that data in that particular
+format.
+And I've got all this stuff, I make a line chart, and I draw it with
+this data.
+That data, I had to go read all the documentation on how to figure this
+stuff out, right, and that's the data that I'm going to use.
+And I had to figure this out, and I had to transform it and make it
+pretty. It took me quite a while to get this to work.
+And this is not a JavaScript class, nor a how to visualize in D3.
+But basically, we pulled all that stuff in, and here's the gline that
+came from the JavaScript, and then it makes an arrayed data table.
+And then that data table is what gline draws.
+So with no further ado, let's open gline.htm to show that data.
+So there you go.
+That's the Sakai developer participation from 2005 through 2015,
+based on which organizations did the most commits in Sakai.
+And so I know that I haven't done all this code full justice.
+There's a lot of code here.
+The fun is just to kind of run it and see it, and then when the time
+comes,
+to come back and see the techniques that are used when you're trying to
+build your own visualization pipeline.
+So I hope that you found this useful.
+This is a lot of code, hard to explain in 15, 20 minutes.
+But I hope you take some time and look it over, and
+I hope you found all these videos.
+This is kind of the last walkthrough video for chapter 16 of the book.
+And so I hope that I will see you on the net.
+[MUSIC]

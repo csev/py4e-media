@@ -1,0 +1,983 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.920
+Hello and welcome to Python for
+Everybody. We're doing some sample code.
+
+00:00:11.920 --> 00:00:12.320
+You can get
+
+00:00:12.320 --> 00:00:18.160
+a hold of the sample code zip if you
+want to follow along. And so we're
+
+00:00:18.160 --> 00:00:18.840
+picking up in
+
+00:00:18.840 --> 00:00:23.740
+the middle here where we are running
+a simple spider that's retrieving
+
+00:00:23.740 --> 00:00:24.840
+data and putting
+
+00:00:24.840 --> 00:00:31.240
+it into running this spider.py file.
+And it's cruising around and doing
+
+00:00:31.240 --> 00:00:32.760
+things. And the
+
+00:00:32.760 --> 00:00:37.930
+beauty of any of these spider processes
+is I can stop any time and just
+
+00:00:37.930 --> 00:00:39.160
+hit Ctrl+C. And
+
+00:00:39.160 --> 00:00:45.750
+so we take a look at the spider.sqlite
+file and retrieve it. And it
+
+00:00:45.750 --> 00:00:46.320
+looks like we've got
+
+00:00:46.320 --> 00:00:53.950
+302 pages. I don't know how many we
+got retrieved. 70. OK, there we go.
+
+00:00:53.950 --> 00:00:56.600
+We've got about 100.
+
+00:00:56.600 --> 00:01:03.640
+Oh wait, I'm looking for the wrong
+thing. Null, null, null, null, null.
+
+00:01:03.640 --> 00:01:04.520
+Yeah, we've
+
+00:01:04.520 --> 00:01:09.510
+got about 107 pages. So what we're
+going to do now with 107 pages is we
+
+00:01:09.510 --> 00:01:12.360
+are going to run
+
+00:01:12.360 --> 00:01:19.120
+the PageRank algorithm. So let's
+take a look at that code. So the idea
+
+00:01:19.120 --> 00:01:21.600
+of PageRank, we're
+
+00:01:21.600 --> 00:01:26.318
+going to run this PageRank algorithm.
+The sp_reset just resets the
+
+00:01:26.318 --> 00:01:26.890
+PageRank
+
+00:01:26.890 --> 00:01:27.800
+and sp_rank
+
+00:01:27.800 --> 00:01:32.690
+runs as many iterations of PageRank.
+So the basic idea is that if you
+
+00:01:32.690 --> 00:01:33.880
+were to look at
+
+00:01:33.880 --> 00:01:40.590
+the links here, we think of page
+1 pointing to page 2 gives some of
+
+00:01:40.590 --> 00:01:42.800
+page 1's love to page
+
+00:01:42.800 --> 00:01:49.860
+2. Page 4 has some value that it
+gives to page 1. You go on and page 2
+
+00:01:49.860 --> 00:01:51.160
+gives love to
+
+00:01:51.160 --> 00:01:56.740
+page 46. Over and over and over again.
+But the problem is that how good
+
+00:01:56.740 --> 00:01:57.600
+is page 1 and
+
+00:01:57.600 --> 00:02:04.220
+how much positive karma does it give
+to page 2? And so what happens is
+
+00:02:04.220 --> 00:02:06.000
+we start by giving
+
+00:02:06.000 --> 00:02:11.760
+every page a rank of 1. We say,
+look, everybody starts out equal. But
+
+00:02:11.760 --> 00:02:13.220
+then what we do is we
+
+00:02:13.220 --> 00:02:18.090
+divide up in one iteration of the
+PageRank algorithm, we divide up the
+
+00:02:18.090 --> 00:02:19.080
+goodness of a
+
+00:02:19.080 --> 00:02:25.330
+page across its outbound links
+and then accumulate that and that
+
+00:02:25.330 --> 00:02:27.520
+becomes the next rank. OK, so
+
+00:02:27.520 --> 00:02:35.840
+let's take a look at the code
+for the PageRank algorithm.
+
+00:02:35.840 --> 00:02:38.370
+So this is pretty simple. It only
+imports SQLite 3 because it's really
+
+00:02:38.370 --> 00:02:39.320
+doing everything
+
+00:02:39.320 --> 00:02:43.370
+in the database, right? It's going
+to be updating these columns right
+
+00:02:43.370 --> 00:02:45.720
+here in the database.
+
+00:02:45.720 --> 00:02:53.140
+And so we're going to do some things
+here to speed this up. This rank
+
+00:02:53.140 --> 00:02:54.040
+runs, if you're
+
+00:02:54.040 --> 00:02:57.500
+thinking of Google, this rank
+runs slowly and it's going to run
+
+00:02:57.500 --> 00:02:58.760
+continuously to keep
+
+00:02:58.760 --> 00:03:02.940
+updating these things. So the first
+thing I do is I read in all of the
+
+00:03:02.940 --> 00:03:04.200
+from IDs from
+
+00:03:04.200 --> 00:03:11.280
+the links, select distinct, throws
+out any duplicates. And so I have
+
+00:03:11.280 --> 00:03:13.040
+all the from IDs,
+
+00:03:13.040 --> 00:03:18.250
+which are all the pages that have
+links to other pages because all the
+
+00:03:18.250 --> 00:03:20.280
+pages are in pages,
+
+00:03:20.280 --> 00:03:25.550
+but in links to have a from ID, you
+have to also have a to ID. And so
+
+00:03:25.550 --> 00:03:26.600
+we're also going
+
+00:03:26.600 --> 00:03:31.460
+to look at the pages that receive
+PageRank and we're kind of precaching
+
+00:03:31.460 --> 00:03:32.600
+this stuff. And
+
+00:03:32.600 --> 00:03:36.080
+so we're going to do a select
+distinct of from ID and to ID and loop
+
+00:03:36.080 --> 00:03:37.220
+through that group
+
+00:03:37.220 --> 00:03:44.030
+of things. And we're making a links
+list here and so we're saying if
+
+00:03:44.030 --> 00:03:44.920
+the from ID is the
+
+00:03:44.920 --> 00:03:50.140
+same as to ID, we're not interested.
+If the from ID is not already in
+
+00:03:50.140 --> 00:03:51.120
+my from IDs that
+
+00:03:51.120 --> 00:03:55.100
+I've got, I'm going to skip it.
+If the to ID is not in the from ID,
+
+00:03:55.100 --> 00:03:56.020
+meaning that this
+
+00:03:56.020 --> 00:04:00.270
+is a to ID that's not also, we're
+not, I don't, we don't want links
+
+00:04:00.270 --> 00:04:02.320
+that point off to nowhere
+
+00:04:02.320 --> 00:04:05.870
+or point to pages that we haven't
+retrieved yet. And that's what this
+
+00:04:05.870 --> 00:04:06.880
+is saying. So this
+
+00:04:06.880 --> 00:04:11.020
+is really going to give us, it's a
+filter on the from IDs and the to
+
+00:04:11.020 --> 00:04:12.320
+IDs from the links
+
+00:04:12.320 --> 00:04:16.300
+table so that it only are the links
+that point to another page we've
+
+00:04:16.300 --> 00:04:17.800
+already retrieved. And
+
+00:04:17.800 --> 00:04:22.190
+then we're going to keep track of
+the entire superset of two IDs, the
+
+00:04:22.190 --> 00:04:23.600
+destination IDs.
+
+00:04:23.600 --> 00:04:26.020
+And I'm just putting these all in
+lists so that I don't have to hit the
+
+00:04:26.020 --> 00:04:27.840
+database so hard.
+
+00:04:27.840 --> 00:04:31.370
+Okay, so this is getting what's called
+the strongly connected component,
+
+00:04:31.370 --> 00:04:32.040
+meaning that
+
+00:04:32.040 --> 00:04:36.290
+any of these IDs, there is a path
+from every ID to every other ID
+
+00:04:36.290 --> 00:04:38.120
+eventually. So that's
+
+00:04:38.120 --> 00:04:42.810
+called the strongly connected component
+in graph theory. Then what we're
+
+00:04:42.810 --> 00:04:43.080
+going to do
+
+00:04:43.080 --> 00:04:51.460
+is we're going to grab the, we're
+going to select new rank from pages
+
+00:04:51.460 --> 00:04:52.880
+where, for all
+
+00:04:52.880 --> 00:04:59.130
+the from IDs, right? And so we're
+going to have a dictionary that's
+
+00:04:59.130 --> 00:05:00.320
+based on the ID,
+
+00:05:00.320 --> 00:05:05.310
+the primary key, that's what node
+is, equals the rank. And so if we
+
+00:05:05.310 --> 00:05:07.320
+look at our database,
+
+00:05:07.320 --> 00:05:11.430
+that means that for the part of
+the strongly connected component in
+
+00:05:11.430 --> 00:05:12.540
+links, we're going
+
+00:05:12.540 --> 00:05:19.500
+to grab this number and stick it into
+a dictionary based on the primary
+
+00:05:19.500 --> 00:05:21.740
+key of this, based on
+
+00:05:21.740 --> 00:05:24.800
+the primary key, this number right
+here. So we're going to have a
+
+00:05:24.800 --> 00:05:25.960
+dictionary that's this
+
+00:05:25.960 --> 00:05:30.150
+mapped to that. Again, we want to do
+this as fast as possible. Now we're
+
+00:05:30.150 --> 00:05:30.840
+only doing
+
+00:05:30.840 --> 00:05:35.990
+one iteration at the beginning, so
+it asks how many times you want to
+
+00:05:35.990 --> 00:05:37.600
+run it, okay? And
+
+00:05:37.600 --> 00:05:41.670
+so we just make an integer of that,
+we check to see if there's any
+
+00:05:41.670 --> 00:05:43.080
+values in there, if
+
+00:05:43.080 --> 00:05:48.150
+there are no values, we are bad. And
+now we're going to go i equals one
+
+00:05:48.150 --> 00:05:49.280
+to range many, this
+
+00:05:49.280 --> 00:05:53.220
+is going to be one to one, so it
+might run however many times. And then
+
+00:05:53.220 --> 00:05:53.480
+what it's going
+
+00:05:53.480 --> 00:05:58.640
+to do is it's going to compute the
+new page ranks, and so what it's
+
+00:05:58.640 --> 00:06:00.240
+really going to do
+
+00:06:00.240 --> 00:06:04.780
+is it's going to take the page rank,
+the previous ranks, and loop
+
+00:06:04.780 --> 00:06:10.560
+through them, and this is,
+
+00:06:10.560 --> 00:06:17.960
+the previous ranks is the mapping of
+primary key to old page rank, okay?
+
+00:06:17.960 --> 00:06:20.080
+And for each node,
+
+00:06:20.080 --> 00:06:23.010
+we're going to have total equals
+total plus old rank, and then we're
+
+00:06:23.010 --> 00:06:23.760
+going to set the
+
+00:06:23.760 --> 00:06:31.800
+next ranks to be zero, okay? And
+then what we're going to do is figure
+
+00:06:31.800 --> 00:06:32.280
+out the number
+
+00:06:32.280 --> 00:06:37.020
+of outbound links for each page rank
+item, so node and old rank in the
+
+00:06:37.020 --> 00:06:38.560
+list of the previous
+
+00:06:38.560 --> 00:06:44.810
+ranks. These are the IDs we're
+going to give it to, and so for this
+
+00:06:44.810 --> 00:06:46.160
+particular node, we're
+
+00:06:46.160 --> 00:06:52.410
+going to have the outbound links,
+and we're going to go through the
+
+00:06:52.410 --> 00:06:54.360
+links, and not link
+
+00:06:54.360 --> 00:06:58.020
+to itself, although we made sure that
+doesn't happen, we make sure that
+
+00:06:58.020 --> 00:06:59.120
+this, but then we're
+
+00:06:59.120 --> 00:07:05.360
+going to make a list called give
+IDs, which are the IDs that node is
+
+00:07:05.360 --> 00:07:06.720
+going to share its
+
+00:07:06.720 --> 00:07:10.070
+goodness. And now what we're going
+to do is we're going to say how much
+
+00:07:10.070 --> 00:07:10.760
+goodness are we
+
+00:07:10.760 --> 00:07:15.170
+going to flow outbound based on our
+previous rank of this particular
+
+00:07:15.170 --> 00:07:16.640
+node, and the number
+
+00:07:16.640 --> 00:07:22.910
+of outbound links we have. So that's
+how much we're going to give in
+
+00:07:22.910 --> 00:07:25.200
+our outbound links.
+
+00:07:25.200 --> 00:07:28.810
+And then what we're doing is all the
+IDs we're giving it to, we started
+
+00:07:28.810 --> 00:07:29.900
+with the next ranks
+
+00:07:29.900 --> 00:07:34.300
+being zero for these folks, these
+are the receiving end, and we're
+
+00:07:34.300 --> 00:07:35.420
+going to add the
+
+00:07:35.420 --> 00:07:40.990
+amount of page rank to each one.
+So whatever this is, so we'll go
+
+00:07:40.990 --> 00:07:43.440
+through all of the links,
+
+00:07:43.440 --> 00:07:48.170
+give out fractional bits of our
+current goodness, and it's accumulated
+
+00:07:48.170 --> 00:07:50.300
+in each one, and so eventually
+
+00:07:50.300 --> 00:07:56.550
+all the incoming links will have been,
+have granted each new link value,
+
+00:07:56.550 --> 00:07:57.420
+okay? Now I'm
+
+00:07:57.420 --> 00:08:02.390
+just going to run through and
+calculate the new total, and this is,
+
+00:08:02.390 --> 00:08:04.020
+this evaporation,
+
+00:08:04.020 --> 00:08:10.870
+the idea is that you can't, it has
+to do with the page rank algorithm
+
+00:08:10.870 --> 00:08:12.960
+that there are dysfunctional
+
+00:08:12.960 --> 00:08:17.190
+shapes in which page rank can be
+trapped, and this evaporation is
+
+00:08:17.190 --> 00:08:18.460
+taking a fraction
+
+00:08:18.460 --> 00:08:23.560
+away from everyone and giving it
+back to everybody else. And so we add
+
+00:08:23.560 --> 00:08:27.360
+this evaporative factor.
+
+00:08:27.360 --> 00:08:32.000
+And then we're going to do some
+computations just to show some stuff,
+
+00:08:32.000 --> 00:08:33.160
+and that is we're
+
+00:08:33.160 --> 00:08:37.800
+calculating the difference, the
+average difference between the page
+
+00:08:37.800 --> 00:08:39.480
+ranks, and you'll see this
+
+00:08:39.480 --> 00:08:43.850
+when I start running it, and that
+is telling us, this is going to tell
+
+00:08:43.850 --> 00:08:45.040
+us the stability
+
+00:08:45.040 --> 00:08:49.370
+of the page rank. So from one
+iteration to the next, the more it
+
+00:08:49.370 --> 00:08:51.300
+changes, the least stable
+
+00:08:51.300 --> 00:08:55.280
+it is, and you'll see in a sec that
+these things stabilize. And then we
+
+00:08:55.280 --> 00:08:55.600
+say, what's
+
+00:08:55.600 --> 00:08:59.660
+the average difference in the page
+ranks per node, which is what this
+
+00:08:59.660 --> 00:09:00.760
+is, and that's what
+
+00:09:00.760 --> 00:09:04.320
+we're going to print, and now we're
+going to take the new ranks and
+
+00:09:04.320 --> 00:09:05.840
+make them the old
+
+00:09:05.840 --> 00:09:10.360
+ranks, and then run the loop again.
+So I'm not actually updating the
+
+00:09:10.360 --> 00:09:11.440
+database each time
+
+00:09:11.440 --> 00:09:15.640
+through the page rank iteration,
+but then at the very end, I am going
+
+00:09:15.640 --> 00:09:16.680
+to do the update
+
+00:09:16.680 --> 00:09:21.600
+for all of these things and update
+all of the rankings with a new rank.
+
+00:09:21.600 --> 00:09:21.920
+So I'm doing
+
+00:09:21.920 --> 00:09:26.347
+an in-memory calculation so that
+this runs, this loop here runs
+
+00:09:26.347 --> 00:09:27.120
+screamingly
+
+00:09:27.120 --> 00:09:27.960
+fast, even
+
+00:09:27.960 --> 00:09:31.940
+if I want to do like this loop a
+hundred times or a thousand times, it's
+
+00:09:31.940 --> 00:09:32.840
+really all just
+
+00:09:32.840 --> 00:09:37.870
+in-memory data structures. Okay, so
+it's probably easier just for me to
+
+00:09:37.870 --> 00:09:38.620
+show you this, it'll
+
+00:09:38.620 --> 00:09:51.160
+be very, the code runs quite simply.
+Python three sprank, rank.py, and
+
+00:09:51.160 --> 00:09:55.000
+so I'm only going
+
+00:09:55.000 --> 00:09:58.420
+to run it for one iteration, and
+that means that it's going to, this
+
+00:09:58.420 --> 00:09:59.320
+loop here is just
+
+00:09:59.320 --> 00:10:06.840
+going to run one time, and so it's
+going to start with the page ranks
+
+00:10:06.840 --> 00:10:08.560
+of the new rank
+
+00:10:08.560 --> 00:10:13.010
+of one, and it's going to just run
+one iteration and put the rank there,
+
+00:10:13.010 --> 00:10:14.520
+okay, and then update
+
+00:10:14.520 --> 00:10:19.320
+this as well. So let's go ahead and
+run that once for one iteration.
+
+00:10:19.320 --> 00:10:22.060
+Okay, and so it ran
+
+00:10:22.060 --> 00:10:28.300
+one iteration, and the average change
+between the previous rank and the
+
+00:10:28.300 --> 00:10:29.660
+new rank is one.
+
+00:10:29.660 --> 00:10:33.160
+So it's actually quite crazy, so I'm
+going to refresh here, and you'll
+
+00:10:33.160 --> 00:10:34.200
+see that the old
+
+00:10:34.200 --> 00:10:39.900
+rank was one, and the new rank went
+way down, way down, way down, way
+
+00:10:39.900 --> 00:10:41.640
+down, down a little
+
+00:10:41.640 --> 00:10:47.890
+bit, down, down, some, up a whole
+bunch, down, down, up, so you see
+
+00:10:47.890 --> 00:10:49.600
+that they went down and
+
+00:10:49.600 --> 00:10:53.680
+up. Now the sum of all of these
+numbers is going to be the same, right,
+
+00:10:53.680 --> 00:10:54.320
+because all it
+
+00:10:54.320 --> 00:10:59.720
+did was like float it out and
+recalculated it, and so that's what
+
+00:10:59.720 --> 00:11:01.880
+happens with page rank,
+
+00:11:01.880 --> 00:11:05.870
+and so what will happen is if I run
+one more page rank iteration, this
+
+00:11:05.870 --> 00:11:07.080
+number will, these
+
+00:11:07.080 --> 00:11:10.600
+numbers will be used to compute the
+new new rank, and then these will
+
+00:11:10.600 --> 00:11:11.560
+be calculated to
+
+00:11:11.560 --> 00:11:15.060
+the old rank, and so you'll see that
+these will get, they will change
+
+00:11:15.060 --> 00:11:15.980
+again, so I'll
+
+00:11:15.980 --> 00:11:23.120
+just run it one more time. So I'm
+going to run one iteration, and then
+
+00:11:23.120 --> 00:11:24.680
+we'll hit refresh,
+
+00:11:24.680 --> 00:11:28.380
+so you see all these numbers got
+copied over, but now there's a new
+
+00:11:28.380 --> 00:11:29.760
+rank that's computed
+
+00:11:29.760 --> 00:11:33.750
+based on these guys, and so they're
+getting, this one went up, this was
+
+00:11:33.750 --> 00:11:35.220
+.13, that's gone
+
+00:11:35.220 --> 00:11:39.370
+up a little bit, this one's gone up
+some more, this one's gone up, this
+
+00:11:39.370 --> 00:11:41.180
+one went down, right,
+
+00:11:41.180 --> 00:11:45.180
+so this one went down from six to
+eight, and you can see that the
+
+00:11:45.180 --> 00:11:46.720
+difference is now the
+
+00:11:46.720 --> 00:11:50.900
+average difference between this
+number and this number across all of
+
+00:11:50.900 --> 00:11:52.060
+them went from one
+
+00:11:52.060 --> 00:11:57.740
+point something to .41, and you'll
+see that with these very few pages,
+
+00:11:57.740 --> 00:11:58.840
+this page rank
+
+00:11:58.840 --> 00:12:04.320
+converges really quickly, okay?
+So let's run it again, and I'll just
+
+00:12:04.320 --> 00:12:05.240
+run 10, and you will
+
+00:12:05.240 --> 00:12:11.900
+watch how this converges, okay? So
+there you go, it converges. So, and
+
+00:12:11.900 --> 00:12:12.440
+you're seeing now
+
+00:12:12.440 --> 00:12:17.250
+after like 12 iterations that the
+difference between the old rank and
+
+00:12:17.250 --> 00:12:21.680
+the new rank, well,
+
+00:12:21.680 --> 00:12:25.810
+that's because it's that old rank,
+I'll run one more iteration so that
+
+00:12:25.810 --> 00:12:26.760
+you can see. So
+
+00:12:26.760 --> 00:12:32.040
+this old rank is less than .005, so
+now you can see that these numbers
+
+00:12:32.040 --> 00:12:34.040
+are sort of stabilizing.
+
+00:12:34.040 --> 00:12:38.630
+This is the average, that .005 number
+is the average difference between
+
+00:12:38.630 --> 00:12:39.840
+these two things.
+
+00:12:39.840 --> 00:12:46.090
+Now, if we're going to pretend to
+be Google for a moment, we can say
+
+00:12:46.090 --> 00:12:48.360
+python3 spider.py,
+
+00:12:48.360 --> 00:12:55.410
+so in, so let's just do 10 more pages.
+Now what's gonna happen here is
+
+00:12:55.410 --> 00:12:56.280
+these new pages
+
+00:12:56.280 --> 00:13:03.610
+are gonna have page ranks of one,
+okay? So let's get out, so if I do a
+
+00:13:03.610 --> 00:13:05.200
+refresh now and
+
+00:13:05.200 --> 00:13:10.927
+I look at new rank, so there's
+these guys that have high rank, what
+
+00:13:10.927 --> 00:13:11.440
+you'll
+
+00:13:11.440 --> 00:13:12.360
+see, I hope,
+
+00:13:12.360 --> 00:13:16.190
+if we, yeah, okay, so you see new
+pages, right? These are the new ones
+
+00:13:16.190 --> 00:13:17.880
+that we just retrieved.
+
+00:13:17.880 --> 00:13:21.000
+I don't know if they're linked or
+not, and they all got one, so some
+
+00:13:21.000 --> 00:13:21.860
+old pages are way
+
+00:13:21.860 --> 00:13:27.360
+up, 14, some pages, if we go downwards,
+are way down, right? So these
+
+00:13:27.360 --> 00:13:28.200
+are like useless
+
+00:13:28.200 --> 00:13:31.760
+pages. They point to somewhere, but
+nobody points to them. That's what
+
+00:13:31.760 --> 00:13:32.360
+happens with these
+
+00:13:32.360 --> 00:13:38.430
+page ranks, okay? So what happens
+is the new records get this .1, and
+
+00:13:38.430 --> 00:13:39.960
+so if I run the ranking
+
+00:13:39.960 --> 00:13:45.200
+code again, and I run, let's just
+run five iterations, you'll see that
+
+00:13:45.200 --> 00:13:46.600
+the average delta
+
+00:13:46.600 --> 00:13:50.610
+goes up just briefly as it sort of
+assimilates these new pages, and
+
+00:13:50.610 --> 00:13:52.080
+then it goes right back
+
+00:13:52.080 --> 00:13:55.070
+down again, and so that's what's
+happening with Google. It's sort of
+
+00:13:55.070 --> 00:13:56.040
+running the spider
+
+00:13:56.040 --> 00:13:59.100
+to get more pages, then running the
+page rank, which gets disturbed a
+
+00:13:59.100 --> 00:14:00.120
+little bit, but then
+
+00:14:00.120 --> 00:14:02.870
+it reconverges very rapidly, and
+of course, they've got billions of
+
+00:14:02.870 --> 00:14:03.800
+pages, and we've got
+
+00:14:03.800 --> 00:14:08.770
+hundreds of pages, but you get the
+idea, okay? And so I can run page
+
+00:14:08.770 --> 00:14:11.280
+rank like 100 times,
+
+00:14:11.280 --> 00:14:16.610
+and after a while, it just sort of
+hardly is changing, so that's 2.7 to
+
+00:14:16.610 --> 00:14:18.400
+the -10th power.
+
+00:14:18.400 --> 00:14:23.410
+So now, you know, let me run it one
+more time to update the stuff, and
+
+00:14:23.410 --> 00:14:24.960
+if I refresh this,
+
+00:14:24.960 --> 00:14:29.530
+you're gonna see, look at how stable
+these numbers are, 14, nine, four,
+
+00:14:29.530 --> 00:14:30.520
+three, five,
+
+00:14:30.520 --> 00:14:37.360
+nine, one, five, six, seven. The
+difference is there in the seventh one.
+
+00:14:37.360 --> 00:14:37.660
+So that's why
+
+00:14:37.660 --> 00:14:40.800
+this whole page rank is really cool.
+It seems like it's really chaotic
+
+00:14:40.800 --> 00:14:41.800
+when it first starts
+
+00:14:41.800 --> 00:14:52.400
+out, and away you go. Okay? So that
+was just this. SP rank, right? SP
+
+00:14:52.400 --> 00:14:54.680
+rank, and SP reset,
+
+00:14:54.680 --> 00:14:58.870
+we can look at that code, I won't
+bother running it. It just sets the
+
+00:14:58.870 --> 00:15:00.520
+old rank to one. That's
+
+00:15:00.520 --> 00:15:04.520
+it. That's as much code as you've
+got. It just restarts it and lets it
+
+00:15:04.520 --> 00:15:05.320
+rerun. So I'm
+
+00:15:05.320 --> 00:15:10.270
+gonna stop now, and I'm going to
+start a new video, where I talk about
+
+00:15:10.270 --> 00:15:11.680
+this phase here,
+
+00:15:35.320 --> 00:15:36.620
+(upbeat music)

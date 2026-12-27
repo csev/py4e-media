@@ -1,0 +1,86 @@
+Hello and welcome to Python for Everybody. We're doing some code
+walkthroughs.
+If you want to follow along, we've got a sample code zip that you can
+download and take a look at all the code.
+What we are in the middle of is we're in the middle of the PageRank
+code, and we just got done running the PageRank, and so we have spidered
+the code, we've run PageRank a bunch of times.
+Spreset allows us to restart the PageRank algorithm if we want, but
+we're
+not going to play with that. We're just going to play with spdump and
+spjson and do the visualization, which is the fun part.
+I'll go into spdump. This is simple code, because it's really just
+running a SQL query and then printing stuff out. We connect to our
+database, create a cursor, and then just do a select count.
+We're going to just show the number of links. We're going to order by
+the number of inbound links descending, so we see the most linked
+things, and we'll see the top 50 of that.
+This is just a sample. You'll tend to write little helpers like this
+that make your life easier just to show you the kinds of things that
+you want.
+Spdump.py. You just kind of test to make sure. It's like, "Oh, this
+looks right to me." Here is the number of inbound links. That's my blog
+that has the most inbound links, followed by my uncategorized, whatever
+that is. These are the number of inbound links within my own blog
+somehow.
+This is not looking at the whole internet at all. There we go. That's
+spdump. Pretty straightforward. Now we're going to go through the
+visualization process.
+This is going to look at all that data and produce a JavaScript file.
+It's going to write a JavaScript file that will then be fed into my
+visualization using D3.
+spjson is going to do a big, long join. It joins the links with the
+thing, and where HTML is not null and error is not null, ordered by the
+number of inbound links. We're looking at the things that have the
+highest number of inbound links.
+We're going to read all this stuff. We're going to read through all
+those rows and pull out the page rank for each one. We are looking for
+the highest and lowest rank because these numbers can vary quite widely.
+They go all the way from 0.000 to 20 or 30. It asks how many do you
+want to do, so it only does the top, like 20 or something, and you'll
+see why we need that in the visualization.
+We're going to write out a file. We'll see what the format of this is.
+It's just a JavaScript file. We're basically normalizing the rank. We're
+subtracting the minimum rank because we're going to turn this into line
+weight, the thickness of the line.
+We're normalizing the rank to be the thickness of the line and the size
+of the ball. You'll see all this. This is really just writing some
+JavaScript with the little strings and stuff like that.
+Then we're going to finish the JavaScript. Then we're going to write
+all the links out. These are the balls that you'll see. This is showing
+what this is drawing all the lines. This is again normalizing things
+for thickness and printing these things out.
+I don't want to go through this in tremendous detail, so I'll do
+python spjson.py.
+Let's do the top 20 nodes. If I take a look at this file, spider.js,
+you can see that it's some objects that basically put the page rank in,
+which ID it is, and that's a way for me to be able to link back and
+forth.
+Weight is how big the little circle is, and then I have the links. I
+only asked for the top 20, and then this is the thickness of the line,
+where the line starts, where the line ends.
+This is read by this HTML file, and it's going to read somewhere, this
+force.js file, and my own spider.js code. This is some JavaScript. The
+force.js is the visualization code, and this is D3, the visualization
+library.
+I'm using this D3.js, which is a really great visualization library,
+and this is just drawing the circles, and making the circles colors,
+and making the circles bigger and smaller, and then connecting all the
+lines in between it.
+This is just there, this data feeds that thing, and so when we're all
+done, you simply say open, you don't have to do anything,
+open force.html.
+All this beautiful JavaScript stuff is like, oh wow, that's really cool,
+because you can move these things around.
+Whoa, you can see the circles are bigger. If you hover over it for a
+while, it shows you the big ones. You can see these things, and it's
+kind of cool. I gave you all this force.js and force.html, and so that
+kind of visualizes the page rank.
+You could use this to visualize quite a bit of stuff. It'll take you a
+while to pull down enough data from a real website, but after you pull
+down 400 or 500 pages, if you have some time, then the visualization is
+quite interesting, but you can see why we had to pull down several
+hundred pages just to get this much page rank information.
+Okay, so that gives you a sense of how to run the page rank code in
+Python for Everybody, so thanks for listening.
+(gentle music)

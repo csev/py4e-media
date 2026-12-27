@@ -1,0 +1,704 @@
+1
+00:00:00,000 --> 00:00:03,580
+Hello, and welcome
+to our final chapter,
+
+2
+00:00:03,580 --> 00:00:05,260
+Retrieving and Visualizing Data.
+
+3
+00:00:05,260 --> 00:00:08,160
+In this chapter,
+we are going to basically
+
+4
+00:00:08,160 --> 00:00:12,320
+bring this all together,
+databases, web services,
+
+5
+00:00:12,320 --> 00:00:17,480
+code, loops, logic,
+and we're going to solve a problem
+
+6
+00:00:17,480 --> 00:00:20,880
+that is a multi-step data analysis.
+
+7
+00:00:20,880 --> 00:00:23,480
+We're going to find some
+data on the internet,
+
+8
+00:00:23,480 --> 00:00:26,740
+might be HTML,
+might be an API or whatever,
+
+9
+00:00:26,740 --> 00:00:29,920
+and we're going to write
+a relatively slow process
+
+10
+00:00:29,920 --> 00:00:32,120
+that's going to pull data slowly,
+
+11
+00:00:32,120 --> 00:00:33,760
+'cause these are all rate-limited.
+
+12
+00:00:33,760 --> 00:00:37,240
+This is a slow and
+restartable process.
+
+13
+00:00:37,240 --> 00:00:39,020
+So you can be a start this,
+and what we're going to do
+
+14
+00:00:39,020 --> 00:00:41,200
+is we're going to have a
+database that's going to hold
+
+15
+00:00:41,200 --> 00:00:43,960
+the data that we're pulling,
+and so this might take
+
+16
+00:00:43,960 --> 00:00:47,480
+several days, actually,
+if you really have to do it,
+
+17
+00:00:47,480 --> 00:00:49,520
+and then you'll build up
+your data in your database,
+
+18
+00:00:49,520 --> 00:00:52,520
+and then what you tend to
+do is you tend to produce
+
+19
+00:00:52,520 --> 00:00:55,100
+two databases,
+one is kind of a raw database
+
+20
+00:00:55,100 --> 00:01:00,100
+that, you know,
+all of its data columns are aimed at
+
+21
+00:01:00,100 --> 00:01:03,240
+helping you figure out what
+you've got to retrieve yet,
+
+22
+00:01:03,240 --> 00:01:04,640
+and what you haven't retrieved yet,
+
+23
+00:01:04,640 --> 00:01:07,880
+so that's kind of a crawling,
+spidering process,
+
+24
+00:01:07,880 --> 00:01:11,560
+and then you find that the
+data is kind of nasty and ugly,
+
+25
+00:01:11,560 --> 00:01:14,520
+and you find that before you're
+going to do any analysis,
+
+26
+00:01:14,520 --> 00:01:16,480
+you probably want to
+clean and process it,
+
+27
+00:01:16,480 --> 00:01:18,500
+so in a lot of these,
+you're going to go from
+
+28
+00:01:18,500 --> 00:01:21,060
+a raw database to a clean one,
+
+29
+00:01:21,060 --> 00:01:22,880
+and this is going
+to be really large,
+
+30
+00:01:22,880 --> 00:01:25,100
+and this is going
+to be really small,
+
+31
+00:01:25,100 --> 00:01:28,200
+and you're going to do this
+sort of once but slowly,
+
+32
+00:01:28,200 --> 00:01:30,160
+and you'll do this as
+many times as you need,
+
+33
+00:01:30,160 --> 00:01:32,680
+changing this program,
+cleaning the data up
+
+34
+00:01:32,680 --> 00:01:34,240
+over and over and over again,
+
+35
+00:01:34,240 --> 00:01:36,000
+and then you'll end up
+with really clean data,
+
+36
+00:01:36,000 --> 00:01:38,680
+and it's relatively small,
+and you might run programs
+
+37
+00:01:38,680 --> 00:01:40,920
+that'll loop through this
+to do visualizations,
+
+38
+00:01:40,920 --> 00:01:43,360
+or analysis,
+or some things, or whatever,
+
+39
+00:01:43,360 --> 00:01:46,100
+and so you'll actually
+sort of use this database
+
+40
+00:01:46,100 --> 00:01:50,120
+as a source of information, okay?
+
+41
+00:01:50,120 --> 00:01:54,240
+So that's the basic pattern of
+what we're going to work with.
+
+42
+00:01:54,240 --> 00:01:56,880
+Now, this is what I call
+personal data mining,
+
+43
+00:01:56,880 --> 00:01:58,960
+and if you're going
+to do this seriously,
+
+44
+00:01:58,960 --> 00:02:01,680
+Python is used in lots of
+data mining activities,
+
+45
+00:02:01,680 --> 00:02:03,200
+but if you're going to
+do data mining seriously
+
+46
+00:02:03,200 --> 00:02:04,840
+with really, really large data sets,
+
+47
+00:02:04,840 --> 00:02:08,600
+we're doing small to
+medium-sized data sets,
+
+48
+00:02:08,600 --> 00:02:11,560
+as you might do sort of for
+individual personal research
+
+49
+00:02:11,560 --> 00:02:13,280
+versus like an
+organizational research
+
+50
+00:02:13,280 --> 00:02:15,840
+where you're processing
+the logs of a web server
+
+51
+00:02:15,840 --> 00:02:17,120
+or something like that,
+
+52
+00:02:17,120 --> 00:02:19,520
+and there's lots and lots
+of wonderful technology,
+
+53
+00:02:19,520 --> 00:02:22,000
+and what's really cool
+is this technology
+
+54
+00:02:22,000 --> 00:02:23,320
+just keeps getting better and better
+
+55
+00:02:23,320 --> 00:02:26,360
+because the whole data mining,
+data analysis,
+
+56
+00:02:26,360 --> 00:02:27,960
+natural language processing field
+
+57
+00:02:27,960 --> 00:02:31,160
+is just so hot right now,
+it's so awesome.
+
+58
+00:02:31,160 --> 00:02:32,480
+We're going to keep it simple
+
+59
+00:02:32,480 --> 00:02:35,000
+and do stuff for ourselves for now,
+
+60
+00:02:35,000 --> 00:02:38,700
+and I gave you a
+bunch of sample code
+
+61
+00:02:38,700 --> 00:02:40,480
+that's going to make it
+so that you can adapt
+
+62
+00:02:40,480 --> 00:02:42,360
+this sample code to
+solve the problems
+
+63
+00:02:42,360 --> 00:02:43,980
+that you need to solve.
+
+64
+00:02:43,980 --> 00:02:46,720
+So like I said, this is more
+of a programming exercise.
+
+65
+00:02:46,720 --> 00:02:48,480
+Data mining might be
+a lot more complex.
+
+66
+00:02:48,480 --> 00:02:50,160
+If you're doing simple research,
+
+67
+00:02:50,160 --> 00:02:53,280
+this might actually model
+what you do pretty well.
+
+68
+00:02:53,280 --> 00:02:54,800
+So the first thing
+that we're going to do
+
+69
+00:02:54,800 --> 00:02:59,800
+is what's called use the
+Google's JSON API for geocoding,
+
+70
+00:02:59,800 --> 00:03:02,080
+and there are two versions of this.
+
+71
+00:03:02,080 --> 00:03:03,920
+One version requires a key,
+
+72
+00:03:03,920 --> 00:03:07,080
+and one version
+doesn't require a key.
+
+73
+00:03:07,080 --> 00:03:09,440
+Google used to make all
+this data available for free
+
+74
+00:03:09,440 --> 00:03:10,840
+but with just a rate limit,
+
+75
+00:03:10,840 --> 00:03:14,120
+but now they're making,
+increasingly requiring a key,
+
+76
+00:03:14,120 --> 00:03:17,800
+so I give you code in this zip
+file that kind of does both
+
+77
+00:03:17,800 --> 00:03:19,600
+if you really want it to
+do something in production
+
+78
+00:03:19,600 --> 00:03:23,000
+of taking user entered
+places and names
+
+79
+00:03:23,000 --> 00:03:25,240
+and getting precise latitude
+longitude coordinates
+
+80
+00:03:25,240 --> 00:03:28,120
+so you can produce a nice
+little Google map like this.
+
+81
+00:03:28,120 --> 00:03:33,560
+But since Google has
+made a rate-limited API,
+
+82
+00:03:33,560 --> 00:03:37,040
+I've actually pre-spidered
+a copy of the Google data
+
+83
+00:03:37,040 --> 00:03:39,040
+and I have my own sort
+of fake Google API,
+
+84
+00:03:39,040 --> 00:03:41,400
+and so you can do your assignments
+
+85
+00:03:41,400 --> 00:03:44,280
+and test all your code
+using my fake API,
+
+86
+00:03:44,280 --> 00:03:47,560
+which has no rate limits
+and has no problems,
+
+87
+00:03:47,560 --> 00:03:50,080
+but it's only a limited
+set of the data.
+
+88
+00:03:50,080 --> 00:03:52,600
+And so this is the basic process,
+
+89
+00:03:52,600 --> 00:03:54,880
+and it's one of those things
+
+90
+00:03:54,880 --> 00:03:58,440
+that it follows that basic
+personal data modeling,
+
+91
+00:03:58,440 --> 00:04:00,200
+personal data mining pattern.
+
+92
+00:04:00,200 --> 00:04:02,960
+And so here's this API,
+which is either Google or me,
+
+93
+00:04:02,960 --> 00:04:04,880
+I've got my own Dr.
+Chuck version of this,
+
+94
+00:04:04,880 --> 00:04:06,720
+drchuck.net version of this,
+
+95
+00:04:06,720 --> 00:04:10,720
+and there is an input
+queue of the location.
+
+96
+00:04:10,720 --> 00:04:13,480
+So this is the user data where
+they just put in the name
+
+97
+00:04:13,480 --> 00:04:14,640
+of where they think they live,
+
+98
+00:04:14,640 --> 00:04:17,480
+University of Tubigin or something,
+
+99
+00:04:17,480 --> 00:04:20,120
+and so this is the
+queue of the things
+
+100
+00:04:20,120 --> 00:04:21,680
+that are to be retrieved.
+
+101
+00:04:21,680 --> 00:04:24,800
+And in my case, when I built
+this map for the first time,
+
+102
+00:04:24,800 --> 00:04:29,240
+there was like 15,000,
+and it took me days to get this,
+
+103
+00:04:29,240 --> 00:04:30,640
+and so it would stop.
+
+104
+00:04:30,640 --> 00:04:34,840
+And so what I would do is
+I would read the first one
+
+105
+00:04:34,840 --> 00:04:36,440
+into this geoload.py,
+
+106
+00:04:36,440 --> 00:04:38,360
+check to see if I already
+had it in my database.
+
+107
+00:04:38,360 --> 00:04:39,640
+If I didn't already
+have the database,
+
+108
+00:04:39,640 --> 00:04:41,960
+I would go into the API,
+pull the data down,
+
+109
+00:04:41,960 --> 00:04:43,320
+and I would put it in the database,
+
+110
+00:04:43,320 --> 00:04:45,880
+and then I would go to the next one,
+the next one, the next one.
+
+111
+00:04:45,880 --> 00:04:49,040
+And so I might get
+1,000 in my database,
+
+112
+00:04:49,040 --> 00:04:51,880
+and then it blows up or I'm
+told I can't go any further.
+
+113
+00:04:51,880 --> 00:04:53,840
+So I wait 24 hours, I start it up,
+
+114
+00:04:53,840 --> 00:04:55,360
+and it reads the
+first 1,000 and says,
+
+115
+00:04:55,360 --> 00:04:56,960
+"Oh, they're all in
+the database already,"
+
+116
+00:04:56,960 --> 00:04:59,760
+and then it starts at 1,000 and one,
+
+117
+00:04:59,760 --> 00:05:01,280
+and then it adds that and adds that,
+
+118
+00:05:01,280 --> 00:05:02,480
+and then until it stops.
+
+119
+00:05:02,480 --> 00:05:05,440
+And so it took me several
+days of processing
+
+120
+00:05:05,440 --> 00:05:06,680
+to get this data right.
+
+121
+00:05:06,680 --> 00:05:09,680
+Now, I didn't have a
+separate cleaning process
+
+122
+00:05:09,680 --> 00:05:11,200
+'cause this data is pretty simple.
+
+123
+00:05:11,200 --> 00:05:13,720
+I was pulling out the JSON,
+
+124
+00:05:13,720 --> 00:05:15,640
+the latitude and the
+longitude, et cetera,
+
+125
+00:05:15,640 --> 00:05:18,560
+and so I didn't have to
+do two separate processes
+
+126
+00:05:18,560 --> 00:05:19,560
+to clean this data up.
+
+127
+00:05:19,560 --> 00:05:22,160
+It was clean enough
+right as I pulled it
+
+128
+00:05:22,160 --> 00:05:24,120
+'cause I was talking to an API.
+
+129
+00:05:24,120 --> 00:05:25,200
+If you're talking to the HTML,
+
+130
+00:05:25,200 --> 00:05:27,320
+sometimes it gets nasty and ugly.
+
+131
+00:05:27,320 --> 00:05:31,240
+And so then I wrote this program
+that just reads through it.
+
+132
+00:05:31,240 --> 00:05:33,720
+It just does a select and
+reads through the stuff,
+
+133
+00:05:33,720 --> 00:05:36,480
+and it prints out some
+summary information
+
+134
+00:05:36,480 --> 00:05:37,760
+and tells you what to do.
+
+135
+00:05:37,760 --> 00:05:40,520
+It also prints out,
+and you'll see this pattern,
+
+136
+00:05:40,520 --> 00:05:45,280
+'cause I'm visualizing
+using browsers, HTML,
+
+137
+00:05:45,280 --> 00:05:47,680
+and this happens to be
+using the Google Maps API.
+
+138
+00:05:47,680 --> 00:05:51,160
+And putting all the data in
+a little JavaScript file,
+
+139
+00:05:51,160 --> 00:05:53,800
+so these end up being assignment
+statements in JavaScript.
+
+140
+00:05:53,800 --> 00:05:55,480
+You can take a look at that file.
+
+141
+00:05:55,480 --> 00:05:59,120
+And all the data shows up
+as assignment statements
+
+142
+00:05:59,120 --> 00:06:01,320
+in the JavaScript,
+and then when this HTML loads,
+
+143
+00:06:01,320 --> 00:06:03,880
+it reads this file and
+puts up all those pins
+
+144
+00:06:03,880 --> 00:06:08,880
+as long as you have access to
+the in-browser JavaScript API.
+
+145
+00:06:08,880 --> 00:06:12,080
+So the next thing we're
+gonna talk about is PageRank,
+
+146
+00:06:12,080 --> 00:06:14,800
+which is spidering now HTML.
+
+147
+00:06:14,800 --> 00:06:18,080
+We talked a lot about this,
+spider HTML. Get some links.
+
+148
+00:06:18,080 --> 00:06:21,520
+And so up next, we're gonna
+actually build a real database,
+
+149
+00:06:21,520 --> 00:06:24,640
+full-featured search
+engine using PageRank.
+
+150
+00:06:24,640 --> 00:06:28,720
+(gentle music)

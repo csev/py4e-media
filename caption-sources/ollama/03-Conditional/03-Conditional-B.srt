@@ -1,0 +1,1170 @@
+1
+00:00:00,000 --> 00:00:03,560
+So, welcome back. Let's talk a little
+bit more about some more complex
+
+2
+00:00:03,560 --> 00:00:07,207
+conditional statements that sort of
+build on this concept of "if" and
+
+3
+00:00:07,207 --> 00:00:08,000
+"if-then-else".
+
+4
+00:00:08,000 --> 00:00:13,000
+The first thing we're going to
+look at is the multi-way branch.
+
+5
+00:00:13,000 --> 00:00:15,900
+And so the idea is it's kind of
+like the "if-then-else" where you're
+
+6
+00:00:15,900 --> 00:00:19,620
+going to pick one of two, but now
+we can pick one of three, or one of
+
+7
+00:00:19,620 --> 00:00:21,000
+four, or one of five.
+
+8
+00:00:21,000 --> 00:00:25,450
+And it introduces a new concept called the ELIF. The ELIF is another
+
+9
+00:00:25,450 --> 00:00:28,000
+reserved word inside Python.
+
+10
+00:00:28,000 --> 00:00:31,410
+And the way it works is, it's probably
+best to look at this here, where
+
+11
+00:00:31,410 --> 00:00:35,250
+it checks the first one, and if it's
+a "true", then it runs that, and
+
+12
+00:00:35,250 --> 00:00:36,000
+then it's done.
+
+13
+00:00:36,000 --> 00:00:39,660
+It doesn't check them all. It's
+not like it sees that there are two
+
+14
+00:00:39,660 --> 00:00:41,000
+logical conditions.
+
+15
+00:00:41,000 --> 00:00:45,500
+It actually checks them, the first
+one, and how you order these matters,
+
+16
+00:00:45,500 --> 00:00:47,000
+as we'll see in a bit.
+
+17
+00:00:47,000 --> 00:00:53,180
+And so if the first one is true,
+it runs. If the first one is false,
+
+18
+00:00:53,180 --> 00:00:56,000
+and the second one is true,
+it runs this one, and it's done.
+
+19
+00:00:56,000 --> 00:01:00,830
+And if neither of them are true, it
+falls through, and there's an "else"
+
+20
+00:01:00,830 --> 00:01:04,000
+clause that is otherwise,
+and it runs that.
+
+21
+00:01:04,000 --> 00:01:08,010
+So basically, it's either going to
+run one and then skip the other two,
+
+22
+00:01:08,010 --> 00:01:14,000
+or it is going to skip one,
+skip two, and then run this one.
+
+23
+00:01:14,000 --> 00:01:17,660
+But it only runs, in this case, one
+of them. But the important thing is
+
+24
+00:01:17,660 --> 00:01:20,000
+it checks these questions in order.
+
+25
+00:01:20,000 --> 00:01:27,190
+It doesn't check the second question
+until it finds it the first. It
+
+26
+00:01:27,190 --> 00:01:28,720
+doesn't check the second question
+until it knows the first question is
+
+27
+00:01:28,720 --> 00:01:29,000
+false.
+
+28
+00:01:29,000 --> 00:01:32,170
+So if the first question is true,
+you're done. You're done, and you're
+
+29
+00:01:32,170 --> 00:01:35,000
+done with this. You're done with
+the whole block at that point.
+
+30
+00:01:35,000 --> 00:01:43,000
+So only one of these three is
+going to execute in that block.
+
+31
+00:01:43,000 --> 00:01:47,900
+So here's sort of some examples of
+this. If we, for example, have x=0,
+
+32
+00:01:47,900 --> 00:01:52,000
+it's going to come down here,
+x is less than true, that's true,
+
+33
+00:01:52,000 --> 00:01:56,010
+so it runs this code, and then it
+skips, skips, skips, down to that.
+
+34
+00:01:56,010 --> 00:02:00,000
+And so it's like this, runs that
+code, and then skips to the end.
+
+35
+00:02:00,000 --> 00:02:06,000
+On the other hand, if it's 5, then
+this is false, and it skips that,
+
+36
+00:02:06,000 --> 00:02:11,020
+and it checks this, this is true, it
+runs this code, and then it's done,
+
+37
+00:02:11,020 --> 00:02:12,000
+skips to the end.
+
+38
+00:02:12,000 --> 00:02:20,000
+It's like false, true, run, end. And
+then if x is like 20, for example,
+
+39
+00:02:20,000 --> 00:02:26,000
+it runs, it runs, false, false, run
+the else clause, and you're done.
+
+40
+00:02:26,000 --> 00:02:31,370
+So skip, skip, oh, else, run that
+code, and you're done. So in this
+
+41
+00:02:31,370 --> 00:02:34,000
+case, we ran that, and we didn't
+run that, and we didn't run that.
+
+42
+00:02:34,000 --> 00:02:37,890
+Again, one of them is going to run,
+they're checked in order, these
+
+43
+00:02:37,890 --> 00:02:41,000
+questions are checked in order,
+not out of order.
+
+44
+00:02:41,000 --> 00:02:44,740
+It doesn't look ahead, it just checks
+in the order that you wrote it,
+
+45
+00:02:44,740 --> 00:02:47,000
+you're the one that
+wrote that order.
+
+46
+00:02:47,000 --> 00:02:54,250
+And so there's a couple of variations
+on this multi-way. You can have
+
+47
+00:02:54,250 --> 00:02:58,000
+no else, you can have
+no else as in this case,
+
+48
+00:02:58,000 --> 00:03:02,910
+and this just means that it might
+not run any of them. In this case, x
+
+49
+00:03:02,910 --> 00:03:06,000
+is 5, so it's not less than 2,
+but then it runs this one.
+
+50
+00:03:06,000 --> 00:03:12,220
+But if x was like 50, for example,
+if x was 50, then this would be
+
+51
+00:03:12,220 --> 00:03:15,000
+false, then it would skip,
+and this would still be false,
+
+52
+00:03:15,000 --> 00:03:18,480
+and it would skip, and neither of
+these two would run. So if you don't
+
+53
+00:03:18,480 --> 00:03:20,000
+have an else, you're not guaranteed
+that one of them is going to run,
+
+54
+00:03:20,000 --> 00:03:23,890
+because else is like the catch-all.
+If the other ones are all false,
+
+55
+00:03:23,890 --> 00:03:26,000
+then the else is the one that runs.
+
+56
+00:03:26,000 --> 00:03:30,080
+Similarly, you can have many ELIFs, but this is where it's really
+
+57
+00:03:30,080 --> 00:03:34,470
+important for you to make sure you
+know what order they're being taken
+
+58
+00:03:34,470 --> 00:03:35,000
+in.
+
+59
+00:03:35,000 --> 00:03:43,080
+So if this is true, it runs, it goes
+all the way to the bottom. If it's
+
+60
+00:03:43,080 --> 00:03:50,000
+false, false, false, true,
+it runs this one and it's done.
+
+61
+00:03:50,000 --> 00:03:56,620
+If, on the other hand, it looks at
+it as false, if it runs false, false,
+
+62
+00:03:56,620 --> 00:04:02,000
+false, false, they're all false,
+then it runs the else.
+
+63
+00:04:02,000 --> 00:04:05,550
+This one has an else, this one didn't
+have an else. They don't have to
+
+64
+00:04:05,550 --> 00:04:08,000
+have them. The key is you can have more than one of these ELIFs.
+
+65
+00:04:08,000 --> 00:04:13,150
+So I've got a couple little things
+I'll let you pause right now and
+
+66
+00:04:13,150 --> 00:04:14,000
+look at.
+
+67
+00:04:14,000 --> 00:04:20,310
+The question is, are there, looking
+at the three lines or four lines of
+
+68
+00:04:20,310 --> 00:04:23,000
+code, x equals something,
+
+69
+00:04:23,000 --> 00:04:27,390
+are there lines of code that will
+never execute regardless of the value
+
+70
+00:04:27,390 --> 00:04:28,000
+for x?
+
+71
+00:04:28,000 --> 00:04:34,270
+And I'll let you pause and think
+about it, and then I'll explain it to
+
+72
+00:04:34,270 --> 00:04:35,000
+you.
+
+73
+00:04:35,000 --> 00:04:38,000
+Okay, hopefully you paused and
+thought about it as long as you liked,
+
+74
+00:04:38,000 --> 00:04:41,000
+so let me now explain it to you.
+
+75
+00:04:41,000 --> 00:04:44,760
+So we come in here, and if x is less
+than or equal to 2, it's going to
+
+76
+00:04:44,760 --> 00:04:48,250
+run this first thing, and if x is
+greater than or equal to 2, it's
+
+77
+00:04:48,250 --> 00:04:49,000
+going to run this,
+
+78
+00:04:49,000 --> 00:04:51,000
+and if neither of those are true,
+then it's going to run this.
+
+79
+00:04:51,000 --> 00:04:55,500
+Well, the weird thing is, all numbers
+are either less than 2 or greater
+
+80
+00:04:55,500 --> 00:04:57,000
+than or equal to 2.
+
+81
+00:04:57,000 --> 00:05:01,010
+I carefully constructed this to the
+point where it would never run this
+
+82
+00:05:01,010 --> 00:05:02,000
+line of code.
+
+83
+00:05:02,000 --> 00:05:05,850
+It is either going to run this one
+or run that one, but it's not going
+
+84
+00:05:05,850 --> 00:05:07,000
+to ever run this one.
+
+85
+00:05:07,000 --> 00:05:10,000
+So that one's kind of like a weird
+dysfunctional one that I constructed.
+
+86
+00:05:10,000 --> 00:05:14,010
+This other one is a little different.
+If x is less than 2, we do this.
+
+87
+00:05:14,010 --> 00:05:16,000
+If x is less than 20, we do that.
+
+88
+00:05:16,000 --> 00:05:19,390
+If x is less than 10, we do that,
+and if none of those are true, we do
+
+89
+00:05:19,390 --> 00:05:23,000
+that. Well, the problem here
+is between these two lines.
+
+90
+00:05:23,000 --> 00:05:26,740
+The problem is, if something's less
+than 10, like 6, for example, it's
+
+91
+00:05:26,740 --> 00:05:28,000
+also less than 20.
+
+92
+00:05:28,000 --> 00:05:32,510
+So even though there might be values
+for which this is true, those also
+
+93
+00:05:32,510 --> 00:05:34,000
+are going to have this true.
+
+94
+00:05:34,000 --> 00:05:37,660
+So for something like 6, it's going
+to run here, and it's not even
+
+95
+00:05:37,660 --> 00:05:39,000
+going to look at this.
+
+96
+00:05:39,000 --> 00:05:41,000
+That's the point.
+It doesn't even look at this.
+
+97
+00:05:41,000 --> 00:05:44,260
+And so that's--I mean, I could have
+made this more sensible if I had
+
+98
+00:05:44,260 --> 00:05:46,000
+moved this little block
+of code up to there.
+
+99
+00:05:46,000 --> 00:05:51,150
+So this is where the order in which
+you choose your questions, the way
+
+100
+00:05:51,150 --> 00:05:53,000
+you put these ELIFs together, matters,
+
+101
+00:05:53,000 --> 00:05:57,000
+because it doesn't look at all of
+them. It only looks as long as it can.
+
+102
+00:05:57,000 --> 00:06:00,190
+As long as it sees falses, then it
+keeps on going to the next one, but
+
+103
+00:06:00,190 --> 00:06:04,000
+as soon as it doesn't see a false,
+it doesn't continue.
+
+104
+00:06:04,000 --> 00:06:07,660
+So the last conditional structure
+we'll talk about is the try and
+
+105
+00:06:07,660 --> 00:06:09,000
+except structure.
+
+106
+00:06:09,000 --> 00:06:12,860
+If you know any other languages like
+C++ or Java or JavaScript, you're
+
+107
+00:06:12,860 --> 00:06:16,000
+like, "Whoa,
+that's kind of an advanced concept."
+
+108
+00:06:16,000 --> 00:06:22,690
+But it turns out in Python, because
+of Python's propensity to throw
+
+109
+00:06:22,690 --> 00:06:27,000
+tracebacks in situations where
+you kind of would like to recover,
+
+110
+00:06:27,000 --> 00:06:30,660
+it turns out you kind of have to
+use it a little more and a little
+
+111
+00:06:30,660 --> 00:06:33,000
+earlier in your programming skill.
+
+112
+00:06:33,000 --> 00:06:36,660
+So the problem is, what if there is
+a line of code and you absolutely
+
+113
+00:06:36,660 --> 00:06:38,000
+know it's going to make a traceback?
+
+114
+00:06:38,000 --> 00:06:42,700
+It's going to blow up. But you don't
+want to blow up. I mean, I don't
+
+115
+00:06:42,700 --> 00:06:44,000
+want to have code blow up.
+
+116
+00:06:44,000 --> 00:06:47,000
+If you're using my autograder and
+you see a traceback in my autograder,
+
+117
+00:06:47,000 --> 00:06:49,000
+that's kind of like I
+consider that a failure.
+
+118
+00:06:49,000 --> 00:06:52,880
+I could put an error like, "Hey, you
+entered blank data," or "You didn't
+
+119
+00:06:52,880 --> 00:06:54,000
+enter a number."
+
+120
+00:06:54,000 --> 00:06:57,000
+But a traceback, that just seems
+like I'm too lazy as a programmer.
+
+121
+00:06:57,000 --> 00:07:01,240
+So we as programmers are supposed
+to anticipate parts of our code that
+
+122
+00:07:01,240 --> 00:07:05,000
+are going to blow up, potentially,
+based on perhaps the user's input,
+
+123
+00:07:05,000 --> 00:07:08,550
+and then do something about it. And that's what the try and except are
+
+124
+00:07:08,550 --> 00:07:09,000
+for.
+
+125
+00:07:09,000 --> 00:07:13,100
+If you take this little dangerous
+piece of code that might break and
+
+126
+00:07:13,100 --> 00:07:16,000
+might blow up,
+and you surround it with a try,
+
+127
+00:07:16,000 --> 00:07:20,320
+and it says, "This might blow up,
+and if it fails, run this code down
+
+128
+00:07:20,320 --> 00:07:21,000
+here."
+
+129
+00:07:21,000 --> 00:07:24,420
+So that's the try, and if you get an exception, the except is kind of
+
+130
+00:07:24,420 --> 00:07:26,000
+like if you get an exception.
+
+131
+00:07:26,000 --> 00:07:30,720
+And the problem is, is if you are
+running code, here's a little bit of
+
+132
+00:07:30,720 --> 00:07:31,000
+code,
+
+133
+00:07:31,000 --> 00:07:35,700
+we put hello Bob in, and we convert
+it to an integer, and we know from
+
+134
+00:07:35,700 --> 00:07:39,000
+past experience that this blows up.
+
+135
+00:07:39,000 --> 00:07:41,440
+You can't take hello Bob and convert
+it to an integer, it's just going
+
+136
+00:07:41,440 --> 00:07:42,000
+to blow up.
+
+137
+00:07:42,000 --> 00:07:46,040
+The problem is, and here we are, it
+says, "Oh, you blew up on line two,
+
+138
+00:07:46,040 --> 00:07:50,000
+that's great, and I'm not very
+happy with hello Bob," and whatever.
+
+139
+00:07:50,000 --> 00:07:58,070
+But the important thing is your
+program stops. These other lines, they
+
+140
+00:07:58,070 --> 00:08:00,000
+don't exist.
+
+141
+00:08:00,000 --> 00:08:04,460
+It doesn't go any further. Remember,
+the traceback is Python is really
+
+142
+00:08:04,460 --> 00:08:07,000
+confused, and I don't
+know what to do next,
+
+143
+00:08:07,000 --> 00:08:11,240
+so Python is just going to be
+conservative and stop. So Python stops,
+
+144
+00:08:11,240 --> 00:08:13,000
+and your program stops.
+
+145
+00:08:13,000 --> 00:08:16,170
+No matter how much error checking
+you put down here, it doesn't matter,
+
+146
+00:08:16,170 --> 00:08:18,000
+because it's gone. It's all gone.
+
+147
+00:08:18,000 --> 00:08:21,390
+And like I said, we take this kind
+of personally, because the code that
+
+148
+00:08:21,390 --> 00:08:26,720
+you write is like you being put
+into the computer, giving it
+
+149
+00:08:26,720 --> 00:08:27,000
+instructions.
+
+150
+00:08:27,000 --> 00:08:31,300
+And if the code blows up, well, that
+sort of wipes you out. You're not
+
+151
+00:08:31,300 --> 00:08:34,000
+in the game anymore.
+You're not able to do anything.
+
+152
+00:08:34,000 --> 00:08:37,270
+So we want to be able to, especially
+in these situations where we can
+
+153
+00:08:37,270 --> 00:08:41,000
+anticipate that an error that
+might happen in the normal course
+
+154
+00:08:41,000 --> 00:08:44,840
+or your program's execution might
+be something that you want to
+
+155
+00:08:44,840 --> 00:08:48,000
+compensate for, and that's what the try and except does.
+
+156
+00:08:48,000 --> 00:08:53,000
+So here's a bit of code for the try and except, and we just have two
+
+157
+00:08:53,000 --> 00:08:55,000
+little bits of straight line code.
+
+158
+00:08:55,000 --> 00:08:57,620
+And so we put a string in here that's
+hello Bob, and then we're going
+
+159
+00:08:57,620 --> 00:09:00,000
+to convert it to an integer.
+This is the dangerous code.
+
+160
+00:09:00,000 --> 00:09:04,000
+This code, in this case, with hello
+Bob, is going to do a traceback.
+
+161
+00:09:04,000 --> 00:09:08,050
+And so we say try, and then we indent
+the dangerous code, and then we
+
+162
+00:09:08,050 --> 00:09:10,000
+add this little except bit.
+
+163
+00:09:10,000 --> 00:09:13,440
+If it works, the except is ignored. If this blows up, it runs the
+
+164
+00:09:13,440 --> 00:09:14,000
+except.
+
+165
+00:09:14,000 --> 00:09:18,270
+So in this code, it's going to come
+in. It's going to try this. This is
+
+166
+00:09:18,270 --> 00:09:19,000
+going to blow up.
+
+167
+00:09:19,000 --> 00:09:21,970
+But instead of giving a traceback,
+it's going to say, oh, I've got an
+
+168
+00:09:21,970 --> 00:09:23,000
+available except.
+
+169
+00:09:23,000 --> 00:09:26,000
+I'm going to run this except code, and then I'm going to continue on.
+
+170
+00:09:26,000 --> 00:09:29,170
+And so that prints out first
+negative 1, so because we set this
+
+171
+00:09:29,170 --> 00:09:31,000
+variable ister to negative 1,
+
+172
+00:09:31,000 --> 00:09:34,000
+like a little flag telling
+us that something went wrong.
+
+173
+00:09:34,000 --> 00:09:39,890
+And then we keep on going, and now
+we have put in 1, 2, 3, the digits 1,
+
+174
+00:09:39,890 --> 00:09:42,000
+2, 3, and now it's going to work.
+
+175
+00:09:42,000 --> 00:09:45,390
+But we still have it in a try block,
+and then this one works. It does
+
+176
+00:09:45,390 --> 00:09:48,000
+not blow up, and then it ignores the except block.
+
+177
+00:09:48,000 --> 00:09:51,550
+So the except block is only triggered when something goes wrong in the
+
+178
+00:09:51,550 --> 00:09:54,000
+code. It is ignored if
+something doesn't go wrong.
+
+179
+00:09:54,000 --> 00:09:57,300
+So it's like you bought an insurance
+policy on this line of code, and
+
+180
+00:09:57,300 --> 00:09:59,000
+when things go wrong,
+
+181
+00:09:59,000 --> 00:10:03,540
+your except block springs into action and does whatever it is that you
+
+182
+00:10:03,540 --> 00:10:06,000
+want it to do in the
+case of an error.
+
+183
+00:10:06,000 --> 00:10:09,710
+So that's a pretty useful thing.
+You've got to be a little bit careful
+
+184
+00:10:09,710 --> 00:10:11,000
+that you don't overuse it,
+
+185
+00:10:11,000 --> 00:10:15,480
+because if you put more than one
+line inside the try part and one of
+
+186
+00:10:15,480 --> 00:10:17,000
+the lines blows up,
+
+187
+00:10:17,000 --> 00:10:19,000
+it doesn't come back
+to the try block.
+
+188
+00:10:19,000 --> 00:10:23,360
+And so in this one here, we have
+kind of a simple, silly one where we
+
+189
+00:10:23,360 --> 00:10:24,000
+set the string,
+
+190
+00:10:24,000 --> 00:10:26,510
+we're worried about some stuff. Well,
+the print statement's never going
+
+191
+00:10:26,510 --> 00:10:30,000
+to blow up, so it's a bad idea to put it in try except anyways.
+
+192
+00:10:30,000 --> 00:10:33,550
+Then we do this conversion, and
+that's the dangerous part, and in this
+
+193
+00:10:33,550 --> 00:10:35,000
+one it's going to blow up.
+
+194
+00:10:35,000 --> 00:10:38,770
+And so then it's going to go to the except block and then run the
+
+195
+00:10:38,770 --> 00:10:41,000
+except block and then continue.
+
+196
+00:10:41,000 --> 00:10:45,310
+What it does not do, what it doesn't
+do is somehow go back and finish
+
+197
+00:10:45,310 --> 00:10:46,000
+this.
+
+198
+00:10:46,000 --> 00:10:50,010
+So these lines are gone. So if you
+look at it like this, this works,
+
+199
+00:10:50,010 --> 00:10:52,000
+the try starts, hello,
+
+200
+00:10:52,000 --> 00:10:55,890
+this blows up, it goes to the except, it runs the except, and it
+
+201
+00:10:55,890 --> 00:10:57,000
+continues on.
+
+202
+00:10:57,000 --> 00:11:02,950
+Never runs that code. So it's not
+like you took out an insurance on the
+
+203
+00:11:02,950 --> 00:11:04,000
+whole block.
+
+204
+00:11:04,000 --> 00:11:06,900
+Any of those lines can blow up in
+the block, but whichever line blows
+
+205
+00:11:06,900 --> 00:11:11,000
+up, that is the last line
+that's executing in that block.
+
+206
+00:11:11,000 --> 00:11:17,000
+So you tend to want, in this
+particular example, you would probably,
+
+207
+00:11:17,000 --> 00:11:19,420
+the print statement would go out
+there and this print statement would
+
+208
+00:11:19,420 --> 00:11:20,000
+come down here,
+
+209
+00:11:20,000 --> 00:11:24,170
+and you would only put in your try
+block the single line of code that
+
+210
+00:11:24,170 --> 00:11:25,000
+you think might blow up,
+
+211
+00:11:25,000 --> 00:11:28,000
+because you kind of know print
+statements aren't going to blow up.
+
+212
+00:11:28,000 --> 00:11:33,210
+So this is an example that's a more
+common real world example where the
+
+213
+00:11:33,210 --> 00:11:35,000
+user is going to type some data.
+
+214
+00:11:35,000 --> 00:11:38,000
+And that's users that
+get us in trouble.
+
+215
+00:11:38,000 --> 00:11:41,560
+So our program starts by asking the
+user enter a number, and we know
+
+216
+00:11:41,560 --> 00:11:43,000
+that this could be dangerous.
+
+217
+00:11:43,000 --> 00:11:48,450
+So we're going to put the conversion
+from string to integer in a try
+
+218
+00:11:48,450 --> 00:11:49,000
+block,
+
+219
+00:11:49,000 --> 00:11:52,692
+and we're going to set negative one
+if that's a failure, and then if
+
+220
+00:11:52,692 --> 00:11:52,910
+it's
+
+221
+00:11:52,910 --> 00:11:54,000
+greater than zero,
+
+222
+00:11:54,000 --> 00:11:57,000
+we'll say nice work, and if it's
+less than zero, not a number.
+
+223
+00:11:57,000 --> 00:12:01,490
+So first time we run this program,
+out comes enter a number, we type in
+
+224
+00:12:01,490 --> 00:12:03,000
+42, which is a string,
+
+225
+00:12:03,000 --> 00:12:09,180
+that 42 goes back into roster, runs
+in here, this runs, it's fine, that
+
+226
+00:12:09,180 --> 00:12:10,000
+becomes a 42 number,
+
+227
+00:12:10,000 --> 00:12:13,690
+so we skip the except block, and ival is greater than zero, we print
+
+228
+00:12:13,690 --> 00:12:16,000
+out nice work, and we skip the else.
+
+229
+00:12:16,000 --> 00:12:19,000
+So it says nice work.
+
+230
+00:12:19,000 --> 00:12:25,400
+On the other hand, if we run it again,
+this time, the input says enter
+
+231
+00:12:25,400 --> 00:12:26,000
+a number,
+
+232
+00:12:26,000 --> 00:12:31,000
+and we're silly, we enter the word
+42, but in words, 40, F-O-U-R-T-Y,
+
+233
+00:12:31,000 --> 00:12:34,660
+so that's a string, and that goes
+into roster, and then the execution
+
+234
+00:12:34,660 --> 00:12:35,000
+continues,
+
+235
+00:12:35,000 --> 00:12:39,830
+we run in here, and now this is going
+to blow up, that's going to blow
+
+236
+00:12:39,830 --> 00:12:40,000
+up.
+
+237
+00:12:40,000 --> 00:12:44,000
+Normally, we would see a traceback
+right there, there'd be a traceback,
+
+238
+00:12:44,000 --> 00:12:47,170
+but we're not going to because we
+put this calculation in a try and
+
+239
+00:12:47,170 --> 00:12:48,000
+except block.
+
+240
+00:12:48,000 --> 00:12:50,720
+It's going to immediately run the except block, set ival to negative
+
+241
+00:12:50,720 --> 00:12:52,000
+one, continue on with the program,
+
+242
+00:12:52,000 --> 00:12:55,750
+see you are not blown up at this
+point, and if ival is greater than
+
+243
+00:12:55,750 --> 00:12:57,000
+zero, well, it's negative one,
+
+244
+00:12:57,000 --> 00:13:00,000
+so we're going to hit the else
+clause, and print out not a number.
+
+245
+00:13:00,000 --> 00:13:05,150
+So we've done error detection,
+the user set something that caused a
+
+246
+00:13:05,150 --> 00:13:06,000
+line of our code to kind of blow up,
+
+247
+00:13:06,000 --> 00:13:10,010
+but we put that line in a try and except block, and so we caught it,
+
+248
+00:13:10,010 --> 00:13:14,000
+and so we dealt with that fact.
+
+249
+00:13:14,000 --> 00:13:17,680
+So in summary in this, we talked
+about if statements, we talked about
+
+250
+00:13:17,680 --> 00:13:18,000
+else,
+
+251
+00:13:18,000 --> 00:13:22,990
+we talked about try and except, how important indentation is to mark
+
+252
+00:13:22,990 --> 00:13:26,000
+blocks where they begin in the end,
+
+253
+00:13:26,000 --> 00:13:31,760
+and an else if, and try except. So up next, we're going to talk about
+
+254
+00:13:31,760 --> 00:13:33,000
+loops and iteration.

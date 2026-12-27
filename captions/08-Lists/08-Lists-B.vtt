@@ -1,238 +1,837 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
- Okay, so we've taken a look at loops, and now we're going to just take a little, a bit of a look at some of the operations that you can do with loops.
+00:00:00.000 --> 00:00:02.100
+Okay, so we've taken
+a look at loops,
 
-00:00:08.000 --> 00:00:16.000
- Python has this, as we'll soon learn, object-oriented approach to its operators, and the plus can add strings, and it can add numbers.
+00:00:02.100 --> 00:00:04.160
+and now we're gonna
+just take a little,
 
-00:00:16.000 --> 00:00:19.000
- Floating point numbers, integer numbers, strings, et cetera.
+00:00:04.160 --> 00:00:05.900
+a bit of a look at
+some of the operations
 
-00:00:19.000 --> 00:00:28.000
- And so the plus similarly works this way with lists. The plus looks to its left and looks to its right and says, "What am I adding?"
+00:00:05.900 --> 00:00:08.060
+that you can do with loops.
 
-00:00:28.000 --> 00:00:33.000
- And in the case that I'm adding the list one, two, three, and the list four, five, six, it concatenates them together.
+00:00:08.060 --> 00:00:10.000
+Python has this,
+as we'll soon learn,
 
-00:00:33.000 --> 00:00:37.000
- And this way it sort of functions like a string, and so we get one, two, three, four, five, six.
+00:00:10.000 --> 00:00:12.600
+object-oriented approach
+to its operators,
 
-00:00:37.000 --> 00:00:40.000
- It just concatenates this list to another list.
+00:00:12.600 --> 00:00:15.960
+and the plus can add strings,
+and it can add numbers.
 
-00:00:40.000 --> 00:00:44.000
- And it doesn't change A or B, just like in any kind of assignment statement.
+00:00:15.960 --> 00:00:19.120
+Floating point numbers,
+integer numbers, strings, et cetera.
 
-00:00:44.000 --> 00:00:52.000
- Calculations on the right side don't change the variables, and they produce a new variable and then assign that into C.
+00:00:19.120 --> 00:00:23.640
+And so the plus similarly
+works this way with lists.
 
-00:00:52.000 --> 00:01:00.000
- You can also use list slicing, and it's easy to remember. If you remember how strings work, lists work exactly the same way.
+00:00:23.640 --> 00:00:26.100
+The plus looks to its left
+and looks to its right
 
-00:01:00.000 --> 00:01:06.000
- So of course it's a little tricky. The first number is the starting position. They start at zero.
+00:00:26.100 --> 00:00:27.840
+and says, "What am I adding?"
 
-00:01:06.000 --> 00:01:14.000
- So one is right there, so it's the zero position, the one position. Start at one, right, but go up two, but not including three.
+00:00:27.840 --> 00:00:29.880
+And in the case that I'm adding
+the list one, two, three,
 
-00:01:14.000 --> 00:01:22.000
- There's one, two, three. So this goes up two, but not including three, and that's why we get 41.12 out of that.
+00:00:29.880 --> 00:00:31.620
+and the list four, five, six,
 
-00:01:22.000 --> 00:01:26.000
- So up two, but not including. I'll just say that over and over and over again.
+00:00:31.620 --> 00:00:32.940
+it concatenates them together.
 
-00:01:26.000 --> 00:01:34.000
- If we do, you can leave the first part out. You can leave the first part out here, and you can say, "Oh, up two, but not including four."
+00:00:32.940 --> 00:00:35.360
+And this way it sort of
+functions like a string,
 
-00:01:34.000 --> 00:01:40.000
- So that starts at the beginning, goes up two, but not including four, and so that's how we get that piece right there.
+00:00:35.360 --> 00:00:37.120
+and so we get one, two,
+three, four, five, six.
 
-00:01:40.000 --> 00:01:49.000
- We can say start at the position three, zero, one, two, three. Start at position three, and go to the end.
+00:00:37.120 --> 00:00:40.600
+It just concatenate list
+this list to another list.
 
-00:01:49.000 --> 00:01:56.000
- Now the fact that the number three is in here is sort of irrelevant. Three to the end is those three numbers.
+00:00:40.600 --> 00:00:42.160
+And it doesn't change A or B,
 
-00:01:56.000 --> 00:02:02.000
- And then you can do the whole list with slicing as well. Again, these pretty much are the exact same examples I used when I was doing strings.
+00:00:42.160 --> 00:00:44.920
+just like in any kind
+of assignment statement,
 
-00:02:02.000 --> 00:02:04.000
- They're pretty much the same.
+00:00:44.920 --> 00:00:47.880
+calculations on the right side
+don't change the variables,
 
-00:02:07.000 --> 00:02:11.000
- There's a number of different methods, and you can look up all the documentation in the list.
+00:00:47.880 --> 00:00:49.080
+and they produce a new variable,
 
-00:02:11.000 --> 00:02:17.000
- I often just use the dir command to remind myself of them. Append will look at.
+00:00:49.080 --> 00:00:51.280
+and then assign that into C.
 
-00:02:17.000 --> 00:02:24.000
- Count looks for certain values in the list. Extend adds things to the end of the list. Index looks things up in the list.
+00:00:51.280 --> 00:00:55.040
+You can also use list slicing,
 
-00:02:24.000 --> 00:02:30.000
- Insert allows the list to sort of be expanded in the middle. Pop pulls things off the top.
+00:00:55.040 --> 00:00:57.080
+and it's easy to remember.
 
-00:02:30.000 --> 00:02:39.000
- Remove removes an item in the middle. Reverse flips the order of them and puts them sorted order based on the values.
+00:00:57.080 --> 00:00:58.440
+If you remember how strings work,
 
-00:02:39.000 --> 00:02:41.000
- So let's look at a couple of these.
+00:00:58.440 --> 00:01:00.860
+the list works exactly the same way.
 
-00:02:41.000 --> 00:02:52.000
- So if we build a list from scratch, we have a way to ask for an empty list. There are a couple different ways to ask for an empty list.
+00:01:00.860 --> 00:01:03.520
+So of course it's a little tricky.
 
-00:02:52.000 --> 00:02:59.000
- We could use just two square brackets next to each other, but this is a form we call the constructor form where we say, hey Python, make a list.
+00:01:03.520 --> 00:01:05.200
+The first number is
+the starting position.
 
-00:02:59.000 --> 00:03:10.000
- In this case, the word list is like a reserved word to Python. It's really a reserved class, but say list parenthesis says, make me an empty list.
+00:01:05.200 --> 00:01:06.320
+They start at zero.
 
-00:03:10.000 --> 00:03:18.000
- And then assign that list into stuff. So stuff is now, it's a list object. It's of type list, but it has nothing in it.
+00:01:06.320 --> 00:01:08.360
+So one is right there.
 
-00:03:18.000 --> 00:03:22.000
- And then we can call the append method, stuff.append, and stick book in.
+00:01:08.360 --> 00:01:10.300
+So it's the zero position,
+the one position.
 
-00:03:22.000 --> 00:03:30.000
- And then we say, oh, and that knows how long, the stuff knows how long it is, where the end is, and how to add something to it, and then add a 99 to it.
+00:01:10.300 --> 00:01:12.360
+Start at one, right?
 
-00:03:30.000 --> 00:03:42.000
- And we print it out, and we got book a 99, reminding ourselves that lists, while they're often the same types of variables, same types of values in the various positions in the list, it doesn't always have to be that way.
+00:01:12.360 --> 00:01:14.400
+But go up two,
+but not including three.
 
-00:03:42.000 --> 00:03:50.000
- Then we say, oh, we'll stuff that append cookie. You can keep on going. And then we end up with three things and the cookie.
+00:01:14.400 --> 00:01:17.440
+There's one, two, three.
 
-00:03:50.000 --> 00:04:01.000
- We have an in operator. It works pretty much like the in operator in a string. Is nine in my list? And that's pretty simple, and the answer, of course, is yes, nine is in my list.
+00:01:17.440 --> 00:01:20.080
+So this goes up two,
+but not including three.
 
-00:04:01.000 --> 00:04:10.000
- Is 15 in my list? Looking through, no, it's not. 15 is not in my list. And then there's the not in operator. Think of that as kind of like one operator.
+00:01:20.080 --> 00:01:22.600
+And that's why we get 41,
+12 out of that.
 
-00:04:10.000 --> 00:04:20.000
- Is 20 not in the list? And the answer is since it's not there is true. And so that's a way to just, you know, it's kind of like starts with or end for strings, same kind of stuff.
+00:01:22.600 --> 00:01:24.160
+So up two, but not including.
 
-00:04:20.000 --> 00:04:32.000
- Lists are in order, and they're sortable, and so this is something that we take good advantage of. A lot of what computers want to do is sort stuff, you know, look all these things up, append them, and then get them sorted.
+00:01:24.160 --> 00:01:27.000
+I'll just say that over
+and over and over again.
 
-00:04:32.000 --> 00:04:44.000
- And so there is this method inside of list. That's just the sort method. So here we, you know, put three values in zero, one, two positions, zero, one, and two, Joseph, Glenn, and Sally.
+00:01:27.000 --> 00:01:30.240
+So if we do,
+you can leave the first part out.
 
-00:04:44.000 --> 00:04:55.000
- And then we tell the list to sort itself, and then we print it out. Now this is actually sort of the list in place, which is different than upper and lower, because if you remember, strings are not mutable, but lists are mutable.
+00:01:30.240 --> 00:01:31.840
+You can leave the
+first part out here,
 
-00:04:55.000 --> 00:05:04.000
- And so you say, hey, just sort yourself, okay? And so just sort yourself, and then it sorts it, and then it's in alphabetic order, Glenn, Joseph, and Sally.
+00:01:31.840 --> 00:01:34.280
+and you can say, oh, up two,
+but not including four.
 
-00:05:04.000 --> 00:05:11.000
- I happen to be clever. I only put strings in there, and I put my upper case and lower case in a very consistent pattern, but the list is changed.
+00:01:34.280 --> 00:01:35.520
+So that starts at the beginning,
 
-00:05:11.000 --> 00:05:21.000
- And if I look at list sub one, that is the second item, which is Joseph, that prints out right down there.
+00:01:35.520 --> 00:01:37.800
+goes up two, but not including four.
 
-00:05:21.000 --> 00:05:32.000
- There's a whole bunch of built-in functions to help manipulate list. The other things I was showing was method, sort is a method that's part of list, but there are other functions that take list as their arguments.
+00:01:37.800 --> 00:01:40.440
+And so that's how we get
+that piece right there.
 
-00:05:32.000 --> 00:05:41.000
-We already talked about the len function, tells you how many items there are. There is pretty obvious max, it says go through and find the largest.
+00:01:40.440 --> 00:01:44.600
+We can say, start at the position
+three, zero, one, two, three.
 
-00:05:41.000 --> 00:05:47.000
- Min, go through and find the smallest. Sum goes through, adds them all up.
+00:01:44.600 --> 00:01:49.880
+Start at position three,
+and go to the end.
 
-00:05:47.000 --> 00:05:53.000
- And we can say let's do average by taking the sum of all of them and dividing it by the length.
+00:01:49.880 --> 00:01:51.280
+Now the fact that the
+number three is in here
 
-00:05:53.000 --> 00:06:02.000
- And you might think to yourself, oh wow, I wish we'd have known this a few chapters back when we were having to write all those loops to do max, min, sum, largest, smallest, etc.
+00:01:51.280 --> 00:01:53.360
+is sort of irrelevant.
 
-00:06:02.000 --> 00:06:08.000
- You can kind of think in your mind that inside each one of these functions is a loop that does pretty much what you did in those chapters.
+00:01:53.360 --> 00:01:56.560
+Three to the end is
+those three numbers.
 
-00:06:08.000 --> 00:06:14.000
- And part of the reason we did that back then, even though these things were here, was they're kind of easy loops to understand.
+00:01:56.560 --> 00:01:58.960
+And then you can do the whole
+list with slicing as well.
 
-00:06:14.000 --> 00:06:26.000
- And so those are there. And basically there allows two different ways of building loops to do the maximum and minimum.
+00:01:58.960 --> 00:02:00.800
+Again, these pretty much
+are the exact same examples
 
-00:06:26.000 --> 00:06:40.000
- Now it's not necessarily all that much easier to do something using these because you either can do them the old way or you can make a list and then use these functions.
+00:02:00.800 --> 00:02:03.080
+I used when I was doing strings.
 
-00:06:40.000 --> 00:06:46.000
- But let's take a look and I'll just say that these two bits of code are doing the exact same thing.
+00:02:03.080 --> 00:02:05.500
+They're pretty much the same.
 
-00:06:46.000 --> 00:06:52.000
- And what they are is they're implementing a program that's going to repeatedly ask for numbers until we type the word done.
+00:02:05.500 --> 00:02:09.560
+There's a number of
+different methods,
 
-00:06:52.000 --> 00:06:55.000
- And then it's going to compute the average and tell us what they are.
+00:02:09.560 --> 00:02:11.840
+and you can look up all
+the documentation in list.
 
-00:06:55.000 --> 00:07:02.000
- And so using sort of the stuff from the loop chapter, we start with a total variable and account variable, set them to zero.
+00:02:11.840 --> 00:02:15.800
+I often just use the dir command
+to remind myself of them.
 
-00:07:02.000 --> 00:07:09.000
- And then we read a number, we check for done to break out, but then we convert it to a floating point value.
+00:02:15.800 --> 00:02:17.200
+Append will look at.
 
-00:07:09.000 --> 00:07:12.000
- And then we say total equals total plus value and count equals count plus one.
+00:02:17.200 --> 00:02:20.040
+Count looks for certain
+values in the list.
 
-00:07:12.000 --> 00:07:17.000
- And so this is going to run over and over and over again, however many times we're going to do this.
+00:02:20.040 --> 00:02:22.200
+Extend adds things to
+the end of the list.
 
-00:07:17.000 --> 00:07:26.000
- And then it's going to pop out and when it's done, it's going to have this value of total, the running total will become the overall total divided by count and it'll print the average out.
+00:02:22.200 --> 00:02:24.320
+Index looks things up in the list.
 
-00:07:26.000 --> 00:07:32.000
- And so that's kind of how we would have done this before we knew how to do this with lists.
+00:02:24.320 --> 00:02:28.000
+Insert allows the list to sort
+of be expanded in the middle.
 
-00:07:32.000 --> 00:07:35.000
- Now let's take a look at the other one.
+00:02:28.000 --> 00:02:30.040
+Pop pulls things off the top.
 
-00:07:35.000 --> 00:07:44.000
- In the other one, we say let's make an empty list. Remember this is that constructor syntax that says to Python make me an empty list and assign the empty list.
+00:02:30.040 --> 00:02:32.400
+Remove removes an
+item in the middle.
 
-00:07:44.000 --> 00:07:49.000
- It has nothing in it, right? But it is a list, has nothing in it, into the variable num list.
+00:02:32.400 --> 00:02:34.060
+Reverse flips the order of them,
 
-00:07:49.000 --> 00:07:54.000
- Now we're going to write another loop. We're going to, this part here is the same, these three lines.
+00:02:34.060 --> 00:02:38.220
+and sort puts them sorted
+order based on the values.
 
-00:07:54.000 --> 00:07:57.000
- Read the number, if it's done, quit and convert it to value.
+00:02:38.220 --> 00:02:42.320
+So let's look at a couple of these.
 
-00:07:57.000 --> 00:08:01.000
- But instead of doing the actual calculation right now, what we're going to do is just append it to the list.
+00:02:42.320 --> 00:02:48.640
+So if we build a list from scratch,
 
-00:08:01.000 --> 00:08:08.000
- So the list will start out empty, then the three will be in the list, then the nine will be in the list, then the five will be in the list.
+00:02:48.640 --> 00:02:50.320
+we have a way to ask
+for an empty list.
 
-00:08:08.000 --> 00:08:12.000
- So we're appending each time through the loop, we're appending into the list.
+00:02:50.320 --> 00:02:53.000
+There are a couple different
+ways to ask for an empty list.
 
-00:08:12.000 --> 00:08:18.000
- So we're just growing the list every time we read a value instead of actually computing something with the value that we've got.
+00:02:53.000 --> 00:02:55.700
+We could use just two square
+brackets next to each other,
 
-00:08:18.000 --> 00:08:23.000
- So in either case we get value and in one case we append it to the list.
+00:02:55.700 --> 00:02:57.800
+but this is a form we
+call the constructor form
 
-00:08:23.000 --> 00:08:34.000
- And then finally it finishes, the break happens, and then we just say, oh, hey, Python, sum up everything in the list, add these three numbers together, and then divide it by the length of all those things, and you'll have the average.
+00:02:57.800 --> 00:02:59.760
+where we say hey Python,
+make a list.
 
-00:08:34.000 --> 00:08:39.000
- And so these two things give us exactly the same output.
+00:02:59.760 --> 00:03:03.480
+In this case, the word list is
+like a reserved word to Python.
 
-00:08:39.000 --> 00:08:47.000
- Now there is one difference. If there was like one million or one billion numbers, they actually have to all be stored in the memory simultaneously.
+00:03:03.480 --> 00:03:08.440
+It's really a reserved class,
+but say list parenthesis
 
-00:08:47.000 --> 00:08:53.000
- Whereas here it's actually doing the calculation of the billion numbers and not using up so much memory.
+00:03:08.440 --> 00:03:10.040
+says make me an empty list,
 
-00:08:53.000 --> 00:08:58.000
- For most of the things that you're going to be doing, the difference in memory, there is a difference in memory.
+00:03:10.040 --> 00:03:12.440
+and then assign that
+list into stuff.
 
-00:08:58.000 --> 00:09:06.000
- This uses, this one here uses more memory, but I can't draw very well, more memory.
+00:03:12.440 --> 00:03:16.560
+So stuff is now, it's a list object,
+it's of type list,
 
-00:09:06.000 --> 00:09:10.000
- It uses more memory, but it doesn't really matter by the time it's all said and done.
+00:03:16.560 --> 00:03:18.480
+but it has nothing in it.
 
-00:09:10.000 --> 00:09:22.000
- And so for you, the difference between these things is not all that significant, but it's important to understand that they're just two techniques to accomplish the same thing with lists.
+00:03:18.480 --> 00:03:20.040
+And then we can call
+the append method,
+
+00:03:20.040 --> 00:03:22.620
+stuff.append, and stick book in.
+
+00:03:22.620 --> 00:03:26.420
+And then we say oh,
+and the stuff knows how long it is,
+
+00:03:26.420 --> 00:03:28.320
+where the end is,
+and how to add something to it,
+
+00:03:28.320 --> 00:03:30.740
+and then add a 99 to it,
+and we print it out,
+
+00:03:30.740 --> 00:03:32.040
+and we got book a 99.
+
+00:03:32.040 --> 00:03:34.360
+Reminding ourselves that lists,
+
+00:03:34.360 --> 00:03:37.000
+while they're often the
+same types of variables,
+
+00:03:37.000 --> 00:03:39.920
+same types of values in the
+various positions in the list,
+
+00:03:39.920 --> 00:03:42.240
+it doesn't always
+have to be that way.
+
+00:03:42.240 --> 00:03:44.320
+Then we say oh,
+we'll stuff that append cookie,
+
+00:03:44.320 --> 00:03:45.640
+you can keep on going,
+
+00:03:45.640 --> 00:03:50.460
+and then we end up with
+three things and the cookie.
+
+00:03:50.460 --> 00:03:52.760
+We have an in operator,
+
+00:03:52.760 --> 00:03:56.340
+it works pretty much like
+the in operator in a string,
+
+00:03:56.340 --> 00:03:57.900
+is nine in my list?
+
+00:03:57.900 --> 00:04:00.120
+And that's pretty simple,
+and the answer of course is yes,
+
+00:04:00.120 --> 00:04:01.500
+nine is in my list.
+
+00:04:01.500 --> 00:04:03.000
+Is 15 in my list?
+
+00:04:03.000 --> 00:04:06.280
+Looking through, no it's not,
+15 is not in my list.
+
+00:04:06.280 --> 00:04:08.120
+And then there's
+the not in operator,
+
+00:04:08.120 --> 00:04:10.200
+you can think of that as
+kind of like one operator.
+
+00:04:10.200 --> 00:04:11.940
+Is 20 not in the list?
+
+00:04:11.940 --> 00:04:14.200
+And the answer is since
+it's not there is true.
+
+00:04:14.200 --> 00:04:15.960
+And so that's a way to just,
+
+00:04:15.960 --> 00:04:18.960
+it's kind of like starts
+with or end for strings,
+
+00:04:18.960 --> 00:04:20.920
+it's the same kind of stuff.
+
+00:04:20.920 --> 00:04:23.440
+Lists are in order,
+and they're sortable,
+
+00:04:23.440 --> 00:04:27.200
+and so this is something that
+we take good advantage of.
+
+00:04:27.200 --> 00:04:29.440
+A lot of what computers
+want to do is sort stuff,
+
+00:04:29.440 --> 00:04:31.380
+look all these things up,
+append them,
+
+00:04:31.380 --> 00:04:33.080
+and then get them sorted.
+
+00:04:33.080 --> 00:04:37.540
+And so there is this
+method inside of list,
+
+00:04:37.540 --> 00:04:38.680
+that's just the sort method.
+
+00:04:38.680 --> 00:04:42.240
+So here we put three values in zero,
+one, two positions,
+
+00:04:42.240 --> 00:04:44.520
+zero, one, and two,
+Joseph, Glenn, and Sally.
+
+00:04:44.520 --> 00:04:46.320
+And then we tell the
+list to sort itself,
+
+00:04:46.320 --> 00:04:47.640
+and then we print it out.
+
+00:04:47.640 --> 00:04:49.600
+This is actually sort
+of the list in place,
+
+00:04:49.600 --> 00:04:51.640
+which is different
+than upper and lower,
+
+00:04:51.640 --> 00:04:54.420
+'cause if you remember,
+strings are not mutable,
+
+00:04:54.420 --> 00:04:56.520
+but lists are mutable,
+and so you say,
+
+00:04:56.520 --> 00:04:58.660
+hey, just sort yourself.
+
+00:04:58.660 --> 00:05:01.280
+Okay, and so just sort yourself,
+and then it sorts it,
+
+00:05:01.280 --> 00:05:04.400
+and then it's in alphabetic order,
+Glenn, Joseph, and Sally.
+
+00:05:04.400 --> 00:05:07.120
+I happen to be clever,
+I only put strings in there,
+
+00:05:07.120 --> 00:05:08.640
+and I put my upper
+case and lower case
+
+00:05:08.640 --> 00:05:10.200
+in a very consistent pattern.
+
+00:05:10.200 --> 00:05:13.300
+But the list is changed,
+and if I look at list sub one,
+
+00:05:13.300 --> 00:05:16.320
+that is the second item,
+which is Joseph,
+
+00:05:16.320 --> 00:05:19.240
+and it prints out right down there.
+
+00:05:19.240 --> 00:05:23.200
+There's a whole bunch
+of built-in functions
+
+00:05:23.200 --> 00:05:24.580
+to help manipulate list.
+
+00:05:24.580 --> 00:05:27.820
+The other things I was
+showing was sort is a method
+
+00:05:27.820 --> 00:05:29.760
+that's part of list,
+but there are other functions
+
+00:05:29.760 --> 00:05:32.880
+that take list as their arguments.
+
+00:05:32.880 --> 00:05:34.820
+We already talked about
+the lend function,
+
+00:05:34.820 --> 00:05:36.580
+tells you how many items there are.
+
+00:05:36.580 --> 00:05:39.560
+There is pretty obvious max,
+it says go through
+
+00:05:39.560 --> 00:05:41.280
+and find the largest.
+
+00:05:41.280 --> 00:05:44.060
+Min, go through and
+find the smallest.
+
+00:05:44.060 --> 00:05:47.320
+Sum goes through, adds 'em all up.
+
+00:05:47.320 --> 00:05:50.080
+And we can say let's do
+average by taking the sum
+
+00:05:50.080 --> 00:05:53.560
+of all of them and
+dividing it by the length.
+
+00:05:53.560 --> 00:05:55.740
+And you might think
+to yourself, oh wow,
+
+00:05:55.740 --> 00:05:57.660
+I wish we'd have known
+this a few chapters back
+
+00:05:57.660 --> 00:05:59.220
+when we were having to
+write all those loops
+
+00:05:59.220 --> 00:06:03.000
+to do max, min, sum,
+largest, smallest, et cetera.
+
+00:06:03.000 --> 00:06:04.120
+You can kind of think in your mind
+
+00:06:04.120 --> 00:06:05.560
+that inside each one
+of these functions
+
+00:06:05.560 --> 00:06:07.480
+is a loop that does
+pretty much what you did
+
+00:06:07.480 --> 00:06:09.880
+in those chapters,
+and part of the reason we did that
+
+00:06:09.880 --> 00:06:11.940
+back then, even though
+these things were here,
+
+00:06:11.940 --> 00:06:15.300
+they're kind of easy
+loops to understand.
+
+00:06:15.300 --> 00:06:17.300
+And so, those are there.
+
+00:06:17.300 --> 00:06:23.660
+And basically,
+it allows two different ways
+
+00:06:23.660 --> 00:06:25.980
+of building loops to do
+the maximum and minimum.
+
+00:06:25.980 --> 00:06:29.220
+Now, it's not necessarily
+all that much easier
+
+00:06:29.220 --> 00:06:32.720
+to do something using
+these because you either
+
+00:06:32.720 --> 00:06:38.640
+can do them the old way,
+or you can make a list
+
+00:06:38.640 --> 00:06:39.860
+and then use these functions.
+
+00:06:39.860 --> 00:06:42.180
+So, let's take a look,
+and I'll just say
+
+00:06:42.180 --> 00:06:45.760
+that these two bits of code
+are doing the exact same thing.
+
+00:06:45.760 --> 00:06:47.880
+And what they are is they're
+implementing a program
+
+00:06:47.880 --> 00:06:49.800
+that's gonna repeatedly
+ask for numbers
+
+00:06:49.800 --> 00:06:52.260
+until we type the word done,
+and then it's gonna
+
+00:06:52.260 --> 00:06:54.680
+compute the average and
+tell us what they are.
+
+00:06:54.680 --> 00:06:59.260
+And so, using sort of the
+stuff from the loop chapter,
+
+00:06:59.260 --> 00:07:01.320
+we start with a total
+variable and account variable,
+
+00:07:01.320 --> 00:07:04.640
+set them to zero,
+and then we read a number,
+
+00:07:04.640 --> 00:07:07.520
+we check for done to break out,
+but then we convert it
+
+00:07:07.520 --> 00:07:10.020
+into a floating point value,
+and then we say
+
+00:07:10.020 --> 00:07:12.560
+total equals total plus value
+and count equals count plus one.
+
+00:07:12.560 --> 00:07:15.120
+And so, this is gonna run
+over and over and over again,
+
+00:07:15.120 --> 00:07:17.040
+however many times
+we're gonna do this,
+
+00:07:17.040 --> 00:07:19.560
+and then it's gonna pop out,
+and when it's done,
+
+00:07:19.560 --> 00:07:21.240
+it's gonna have this value of total,
+
+00:07:21.240 --> 00:07:23.800
+the running total will
+become the overall total
+
+00:07:23.800 --> 00:07:26.900
+divided by count, and it'll
+print the average out, okay?
+
+00:07:26.900 --> 00:07:29.620
+And so, that's kind of how
+we would have done this
+
+00:07:29.620 --> 00:07:32.320
+before we knew how to
+do this with lists.
+
+00:07:32.320 --> 00:07:35.680
+Now, let's take a
+look at the other one.
+
+00:07:35.680 --> 00:07:38.500
+In the other one, we say,
+let's make an empty list.
+
+00:07:38.500 --> 00:07:40.540
+Remember, this is that
+constructor syntax
+
+00:07:40.540 --> 00:07:43.060
+that says to Python,
+make me an empty list,
+
+00:07:43.060 --> 00:07:45.080
+and assign the empty list.
+
+00:07:45.080 --> 00:07:47.620
+It has nothing in it,
+right, but it is a list,
+
+00:07:47.620 --> 00:07:50.100
+has nothing in it,
+into the variable numList.
+
+00:07:50.100 --> 00:07:51.960
+Now, we're gonna write another loop.
+
+00:07:51.960 --> 00:07:54.680
+This part here is the same,
+these three lines.
+
+00:07:54.680 --> 00:07:56.640
+Read the number, if it's done, quit,
+
+00:07:56.640 --> 00:07:57.920
+and convert it to value.
+
+00:07:57.920 --> 00:08:00.160
+But instead of doing the
+actual calculation right now,
+
+00:08:00.160 --> 00:08:02.000
+what we're gonna do is
+just append it to the list.
+
+00:08:02.000 --> 00:08:03.640
+So, the list will start out empty,
+
+00:08:03.640 --> 00:08:05.240
+then the three will be in the list,
+
+00:08:05.240 --> 00:08:06.500
+then the nine will be in the list,
+
+00:08:06.500 --> 00:08:08.060
+then the five will be in the list.
+
+00:08:08.060 --> 00:08:10.260
+So, we're appending each
+time through the loop,
+
+00:08:10.260 --> 00:08:11.940
+we're appending into the list.
+
+00:08:11.940 --> 00:08:15.480
+So, we're just growing the list
+every time we read a value,
+
+00:08:15.480 --> 00:08:17.000
+instead of actually
+computing something
+
+00:08:17.000 --> 00:08:18.460
+with the value that we've got.
+
+00:08:18.460 --> 00:08:20.720
+So, in either case, we get value,
+
+00:08:20.720 --> 00:08:23.600
+and in one case,
+we append it to the list.
+
+00:08:23.600 --> 00:08:25.920
+And then, finally,
+it finishes, the break happens,
+
+00:08:25.920 --> 00:08:27.820
+and then we just say,
+oh, hey, Python,
+
+00:08:27.820 --> 00:08:28.980
+sum up everything in the list,
+
+00:08:28.980 --> 00:08:30.320
+add these three numbers together,
+
+00:08:30.320 --> 00:08:33.160
+and then divide it by the
+length of all those things,
+
+00:08:33.160 --> 00:08:34.520
+and you'll have the average.
+
+00:08:34.520 --> 00:08:38.680
+And so, these two things give
+us exactly the same output.
+
+00:08:38.680 --> 00:08:41.060
+Now, there is one difference.
+
+00:08:41.060 --> 00:08:45.400
+If there was like one million
+or one billion numbers,
+
+00:08:45.400 --> 00:08:46.600
+they actually have to all be stored
+
+00:08:46.600 --> 00:08:48.000
+in the memory simultaneously,
+
+00:08:48.000 --> 00:08:50.980
+whereas here,
+it's actually doing the calculation
+
+00:08:50.980 --> 00:08:53.640
+of the billion numbers and
+not using up so much memory.
+
+00:08:53.640 --> 00:08:55.760
+For most of the things
+that you're gonna be doing,
+
+00:08:55.760 --> 00:08:58.200
+the difference in memory,
+there is a difference in memory.
+
+00:08:58.200 --> 00:09:02.060
+This uses, this one
+here uses more memory,
+
+00:09:02.060 --> 00:09:05.560
+but, I can't draw very well,
+more memory.
+
+00:09:05.560 --> 00:09:09.480
+It uses more memory,
+but it doesn't really matter
+
+00:09:09.480 --> 00:09:10.920
+by the time it's all said and done.
+
+00:09:10.920 --> 00:09:14.900
+And so, for you,
+the difference between these things
+
+00:09:14.900 --> 00:09:17.100
+is not all that significant,
+but it's important
+
+00:09:17.100 --> 00:09:19.200
+to understand that they're
+just two techniques
+
+00:09:19.200 --> 00:09:22.920
+to accomplish the
+same thing with lists.
+
+00:09:22.920 --> 00:09:25.340
+(jazz music)
+
+00:09:32.060 --> 00:09:35.140
+(gentle piano music)

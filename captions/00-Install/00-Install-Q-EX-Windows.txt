@@ -53,8 +53,7 @@ name of my file called hello.py. Okay, now I can run this and you'll
 see it's
 got this little running thing. It's got Python built right in, which is
 really
-cool. It can run it. And so it said hello world. I'm going to show you
-a
+cool. It can run it. And so it said hello world. I'm going to show you a
 different way to run it. I'm going to open my terminal. So this is my
 home
 directory. If you look, I saved this onto my OneDrive personal. So I'm
@@ -66,14 +65,14 @@ important part of
 always in computers is to know where you're at. And in Linux, I mean in
 Windows, and in Windows, you could say CD and it tells you where you're
 at. And I'm
-going to go into the py3 folder, which is the folder that I made, and I'm
-going to
+going to go into the py3 folder, which is the folder that I made, and
+I'm going to
 do a dir. There's hello.py. Now to run that, sometimes later in the
 course we'll
 have text files, etc. in the same folders, and it's important to know
 how to navigate
-into a folder and run your code. And then you type the command py hello.py,
-and it
+into a folder and run your code. And then you type the command py
+hello.py, and it
 runs there. And with Thonny, you can also just run it, and it runs as
 well. And so
 for simple things, you can just run it this way. If you were using a
@@ -83,10 +82,8 @@ doubt, you
 can always go into the PowerShell, the terminal, and you can CD into
 the right
 folder, and away you go. Okay? So I hope this was useful to you as you
-get
-yourself started on Python for everybody. And I just want to say
+get yourself started on Python for everybody. And I just want to say
 welcome to the
 course, and keep working at it, and you too will become eventually a
-master
-programmer. Cheers!
+master programmer. Cheers!
 [Music]

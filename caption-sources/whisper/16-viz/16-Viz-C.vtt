@@ -1,0 +1,477 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.980
+The last visualization application
+that we're going to take a look at
+
+00:00:02.980 --> 00:00:04.800
+is MailingList,
+and that's kind of ironic.
+
+00:00:04.800 --> 00:00:07.300
+We started with the MailingLists,
+and we're going to end with the
+
+00:00:07.300 --> 00:00:07.800
+MailingLists.
+
+00:00:07.800 --> 00:00:11.530
+The MailingLists, of course, are
+from my open source Sakai project,
+
+00:00:11.530 --> 00:00:14.000
+which I love and am very proud of.
+
+00:00:14.000 --> 00:00:17.420
+And so, what we're going to do is
+we're going to crawl the archive of a
+
+00:00:17.420 --> 00:00:18.100
+MailingList,
+
+00:00:18.100 --> 00:00:21.080
+and then we're going to do two
+visualizations. One is an activity
+
+00:00:21.080 --> 00:00:24.100
+visualization,
+and another is a word cloud.
+
+00:00:24.100 --> 00:00:28.080
+So, probably the more important thing
+is when I do the demonstration of
+
+00:00:28.080 --> 00:00:29.600
+how the software works.
+
+00:00:29.600 --> 00:00:33.600
+So, this is a large data set,
+so you got to be careful.
+
+00:00:33.600 --> 00:00:38.600
+This could spider gmain.org, which
+is a very free and friendly archive.
+
+00:00:38.600 --> 00:00:43.600
+This data originally came from
+gmain.org, but I've got a copy of it.
+
+00:00:43.600 --> 00:00:49.180
+And so, gmain.org is not rate limited,
+but if everyone who is watching
+
+00:00:49.180 --> 00:00:53.600
+this starts spidering gmain.org at
+the same time, you will crash it.
+
+00:00:53.600 --> 00:00:57.600
+It just doesn't have the horsepower
+to give you this data as fast.
+
+00:00:57.600 --> 00:01:00.600
+And so, I've got something that can
+give you the data super fast and
+
+00:01:00.600 --> 00:01:02.600
+has no rate limited on
+a really good server,
+
+00:01:02.600 --> 00:01:06.846
+and it's cached all around the
+world using a technology called
+
+00:01:06.846 --> 00:01:07.600
+CloudFlare.
+
+00:01:07.600 --> 00:01:11.500
+So, please, please, please, don't
+point this at gmain.org. Point this
+
+00:01:11.500 --> 00:01:12.600
+at the URL here,
+
+00:01:12.600 --> 00:01:17.280
+mvoxdrchuck.net, et cetera, et
+cetera, and then you can run this as
+
+00:01:17.280 --> 00:01:18.600
+fast as you like.
+
+00:01:18.600 --> 00:01:25.600
+Now, another thing to worry about
+is if you have a metered connection.
+
+00:01:25.600 --> 00:01:29.600
+So, don't do this on a cell phone
+connection because you'll pay
+
+00:01:29.600 --> 00:01:30.600
+thousands of dollars, perhaps.
+
+00:01:30.600 --> 00:01:34.600
+Make sure you run a no cost connection
+before you start running this
+
+00:01:34.600 --> 00:01:36.600
+because this is going to
+pull a lot of data down.
+
+00:01:36.600 --> 00:01:41.680
+If you just start this from scratch
+and you let it run, on a super fast
+
+00:01:41.680 --> 00:01:47.600
+connection, downloading the whole
+thing is probably about four hours.
+
+00:01:47.600 --> 00:01:53.600
+On my home connection, when I had
+like about a 10 megabit connection,
+
+00:01:53.600 --> 00:01:54.600
+it took several days.
+
+00:01:54.600 --> 00:01:59.700
+And so, just understand that in this
+one, it's both fun to deal with a
+
+00:01:59.700 --> 00:02:00.600
+ton of data
+
+00:02:00.600 --> 00:02:04.600
+and it's scary to deal with a
+ton of data. So, this one is big.
+
+00:02:04.600 --> 00:02:08.930
+This one is, you'll see the process
+in action because it'll run for a
+
+00:02:08.930 --> 00:02:12.600
+while. Everything,
+the things will take a long time.
+
+00:02:12.600 --> 00:02:17.600
+So, here's basically the flow of
+the data in this particular one.
+
+00:02:17.600 --> 00:02:21.600
+You are going to have the restartable
+spider that talks to the API,
+
+00:02:21.600 --> 00:02:26.600
+mboxdoctorchuck.net, which has a
+scalable copy of all this information.
+
+00:02:26.600 --> 00:02:31.600
+And again, it's going to
+do kind of a raw database.
+
+00:02:31.600 --> 00:02:34.600
+Not a very clean database.
+It's sort of a mess.
+
+00:02:34.600 --> 00:02:37.830
+It's just enough columns to keep
+track of whether or not we've got this
+
+00:02:37.830 --> 00:02:42.600
+page or not. And so, this has
+the ones we've retrieved so far.
+
+00:02:42.600 --> 00:02:46.510
+And so, what Gmail does is it
+sort of scans down to see where to
+
+00:02:46.510 --> 00:02:47.600
+retrieve next, gets that,
+
+00:02:47.600 --> 00:02:50.600
+and then starts scanning
+and then adding things here.
+
+00:02:50.600 --> 00:02:53.600
+So, it just adds it
+and then it blows up.
+
+00:02:53.600 --> 00:02:55.600
+And then it comes in again and says,
+"Okay, I'll start here."
+
+00:02:55.600 --> 00:02:58.600
+And then it starts retrieving stuff
+and fills this in, fills this in,
+
+00:02:58.600 --> 00:02:59.600
+fills this in.
+
+00:02:59.600 --> 00:03:02.360
+And sometimes you put like a delay
+in this so you don't overwhelm
+
+00:03:02.360 --> 00:03:04.600
+networks or don't overwhelm servers.
+
+00:03:04.600 --> 00:03:08.870
+But basically, this is pretty
+much a raw retrieval of the email
+
+00:03:08.870 --> 00:03:09.600
+messages.
+
+00:03:09.600 --> 00:03:12.970
+And this file can get rather large.
+This is the one that's greater than
+
+00:03:12.970 --> 00:03:18.600
+a gigabyte. Now, this data is actually
+really nasty. It's email data.
+
+00:03:18.600 --> 00:03:23.670
+The date format's changed. This is
+data that lasted from 2004 to like
+
+00:03:23.670 --> 00:03:27.600
+2012 or 13.
+
+00:03:27.600 --> 00:03:31.600
+And so, this data has got a
+lot of things wrong with it.
+
+00:03:31.600 --> 00:03:34.600
+It even has things where
+people's email addresses changed.
+
+00:03:34.600 --> 00:03:36.860
+And so, it has this mapping file.
+This comes along with it, this
+
+00:03:36.860 --> 00:03:39.600
+mapping file that says,
+
+00:03:39.600 --> 00:03:43.120
+"Here's this one person and here are
+the six email addresses that they
+
+00:03:43.120 --> 00:03:45.600
+used throughout the
+life of the project."
+
+00:03:45.600 --> 00:03:52.260
+And so, there is a relatively complex,
+and so this is, this part here
+
+00:03:52.260 --> 00:03:55.600
+is super slow, very slow.
+
+00:03:55.600 --> 00:04:00.210
+This part here is slow. But it'll
+take like, depending on how fast your
+
+00:04:00.210 --> 00:04:03.600
+computer is, somewhere between
+two minutes and ten minutes.
+
+00:04:03.600 --> 00:04:07.260
+This first part will take days,
+perhaps, depending on the speed of your
+
+00:04:07.260 --> 00:04:08.600
+network connection.
+
+00:04:08.600 --> 00:04:12.600
+And so, what Gmodel does is it reads
+through this, it actually recreates,
+
+00:04:12.600 --> 00:04:16.600
+it wipes this out and recreates
+index.sqlite every time it runs,
+
+00:04:16.600 --> 00:04:19.600
+so that you can change any number
+of things, you can respire things,
+
+00:04:19.600 --> 00:04:21.600
+you can do whatever.
+
+00:04:21.600 --> 00:04:24.600
+And often, the cleanup, this is
+one of those cleanup processes,
+
+00:04:24.600 --> 00:04:27.360
+and you have to tweak the cleanup
+process. You're like, "Look at your
+
+00:04:27.360 --> 00:04:27.600
+data."
+
+00:04:27.600 --> 00:04:30.600
+Like, "Oh, the cleanup missed something,
+so I've got to run it again."
+
+00:04:30.600 --> 00:04:33.600
+So, this produces index.sqlite
+every time it runs.
+
+00:04:33.600 --> 00:04:38.600
+So, this is like two to ten minutes.
+Gmodel is two to ten minutes.
+
+00:04:38.600 --> 00:04:42.970
+Like, maps, names, and when it's
+all said and done, this is a very
+
+00:04:42.970 --> 00:04:45.600
+small, highly normalized,
+
+00:04:45.600 --> 00:04:48.940
+it's a nice data model. This one
+here, the content.sqlite has an ugly
+
+00:04:48.940 --> 00:04:49.600
+data model.
+
+00:04:49.600 --> 00:04:53.950
+Index.sqlite has a pretty data model.
+It's got foreign keys, it's got
+
+00:04:53.950 --> 00:04:54.600
+all this stuff.
+
+00:04:54.600 --> 00:04:57.010
+And all those things we talked
+about in the database, where it's
+
+00:04:57.010 --> 00:04:57.600
+efficient.
+
+00:04:57.600 --> 00:05:01.600
+And so, in your mind, keep track of
+how fast it is to scan all the data
+
+00:05:01.600 --> 00:05:03.600
+in a database with a bad model.
+
+00:05:03.600 --> 00:05:06.955
+And then, watch when you run, like,
+gbasic, which is a scanner, or
+
+00:05:06.955 --> 00:05:07.260
+gline,
+
+00:05:07.260 --> 00:05:08.600
+which produces line data,
+
+00:05:08.600 --> 00:05:12.090
+or gword, and watch how fast they
+run. They run in, like, a couple of
+
+00:05:12.090 --> 00:05:13.600
+seconds, at the most.
+
+00:05:13.600 --> 00:05:15.600
+And this runs in two to ten minutes.
+
+00:05:15.600 --> 00:05:19.590
+And the difference is, is that's
+because the data is efficiently
+
+00:05:19.590 --> 00:05:21.600
+modeled in index.sqlite.
+
+00:05:21.600 --> 00:05:24.820
+So, you can take a look at that using
+SQLite browser and take a look at
+
+00:05:24.820 --> 00:05:25.600
+the data model.
+
+00:05:25.600 --> 00:05:27.760
+And you'll see it looks just like
+the stuff we talked about in the
+
+00:05:27.760 --> 00:05:31.600
+database chapter. It's got
+foreign keys and all those things.
+
+00:05:31.600 --> 00:05:33.600
+And so, that runs,
+and you've got this.
+
+00:05:33.600 --> 00:05:37.150
+And then, we do our visualizations
+and our analysis from this clean
+
+00:05:37.150 --> 00:05:38.600
+version of all the data.
+
+00:05:38.600 --> 00:05:41.600
+And so, gbasic just loops through
+and prints some stuff out.
+
+00:05:41.600 --> 00:05:43.600
+It's a great way to test things.
+
+00:05:43.600 --> 00:05:46.360
+It's a pretty easy to understand
+program, and you could take a look at
+
+00:05:46.360 --> 00:05:46.600
+it.
+
+00:05:46.600 --> 00:05:51.820
+gline does some bucketing and makes
+some histograms to produce a line
+
+00:05:51.820 --> 00:05:52.600
+graph.
+
+00:05:52.600 --> 00:05:55.970
+And then, gword does a different
+histogram. It does a histogram of word
+
+00:05:55.970 --> 00:05:56.600
+frequency,
+
+00:05:56.600 --> 00:06:00.600
+and then produces that as the word
+frequency ends up in gword.js.
+
+00:06:00.600 --> 00:06:06.770
+And then, we have two HTML files
+that use the d3.js visualization to
+
+00:06:06.770 --> 00:06:09.600
+produce a line and a word chart.
+
+00:06:09.600 --> 00:06:14.600
+And so, in another video,
+I will show you how this code works,
+
+00:06:14.600 --> 00:06:17.600
+which is probably more
+useful than this picture.
+
+00:06:17.600 --> 00:06:24.600
+But this is a whole bunch of good
+stuff in this particular application.
+
+00:06:24.600 --> 00:06:28.750
+And if you really understand everything
+in here, you can build a pretty
+
+00:06:28.750 --> 00:06:31.600
+sophisticated data retrieval
+and analysis pipeline.
+
+00:06:31.600 --> 00:06:34.600
+And so, that's it.
+
+00:06:34.600 --> 00:06:38.030
+I thank you for watching all these
+lectures, and I look forward to
+
+00:06:38.030 --> 00:06:39.600
+seeing you on the net.
+
+00:06:54.600 --> 00:06:57.600
+(light piano music)

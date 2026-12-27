@@ -1,0 +1,384 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.160
+Hello and welcome to another
+walkthrough for Python for Everybody. So
+
+00:00:07.160 --> 00:00:11.160
+in this, we're working on Chapter 3,
+Conditional Execution, and I'm
+
+00:00:11.160 --> 00:00:15.000
+going to show you how to
+work through Exercise 3.1.
+
+00:00:15.000 --> 00:00:19.800
+So here's Exercise 3.1. It's kind
+of a follow-on to the last one, 2.2,
+
+00:00:19.800 --> 00:00:21.000
+you'll see that.
+
+00:00:21.000 --> 00:00:27.570
+And it's going to be hours and rate,
+and we're going to read input and
+
+00:00:27.570 --> 00:00:30.000
+compute it with float.
+
+00:00:30.000 --> 00:00:34.780
+We're going to do time and a half
+for overtime, which means you pay the
+
+00:00:34.780 --> 00:00:39.480
+hourly rate for hours up to 40 and
+1.5 times the hourly rate for hours
+
+00:00:39.480 --> 00:00:41.000
+worked above 40.
+
+00:00:41.000 --> 00:00:46.180
+OK, and so I could write it here
+in the autograder, but I'm going to
+
+00:00:46.180 --> 00:00:51.000
+pop up the Python shell,
+and I am going to create a new file.
+
+00:00:51.000 --> 00:00:59.350
+Let's see, which one is this,
+Exercise 3.1. So I'm going to create a
+
+00:00:59.350 --> 00:01:06.000
+new file, ex03_01.py.
+
+00:01:06.000 --> 00:01:12.410
+Now, if you note, I have a fine
+little piece of code already written
+
+00:01:12.410 --> 00:01:18.000
+for Exercise 2.3 that
+I can reuse for 3.1.
+
+00:01:18.000 --> 00:01:24.000
+So let's go paste in the reading of
+the rates and the floating of it.
+
+00:01:24.000 --> 00:01:29.000
+And so I'm going to combine
+some of these lines.
+
+00:01:29.000 --> 00:01:34.020
+So I've got hours string equals
+input, enter hours. Well, what I'm
+
+00:01:34.020 --> 00:01:39.000
+going to do is I am going to call a
+function that is calling a function.
+
+00:01:39.000 --> 00:01:47.230
+That's a shortcut. So we're going
+to ask the user for the hours, and
+
+00:01:47.230 --> 00:01:50.000
+then we're going to get
+the input as a string.
+
+00:01:50.000 --> 00:01:55.190
+And then we're going to convert it
+to a float all in one statement. So
+
+00:01:55.190 --> 00:01:58.000
+we're calling float of input,
+enter hours.
+
+00:01:58.000 --> 00:02:02.000
+And we're going to do the same thing.
+There's still a string happening,
+
+00:02:02.000 --> 00:02:07.990
+but the difference is as soon as
+it's being prompted for, it's being
+
+00:02:07.990 --> 00:02:11.000
+converted to a float.
+
+00:02:11.000 --> 00:02:18.150
+So let's go ahead and run this. So
+$10 an hour, $5, $50. So that code
+
+00:02:18.150 --> 00:02:19.000
+works.
+
+00:02:19.000 --> 00:02:24.180
+So this, of course, is not good
+enough. This is like the assignment we
+
+00:02:24.180 --> 00:02:28.000
+did before. So if I take
+this back to the autograder,
+
+00:02:28.000 --> 00:02:30.910
+and just read for hours rate and
+compute pay by multiplying rate by
+
+00:02:30.910 --> 00:02:35.000
+hour and print it out,
+you see it's wrong.
+
+00:02:35.000 --> 00:02:38.700
+And it's like you'll notice that
+this sometimes says, wait a second,
+
+00:02:38.700 --> 00:02:41.000
+you're supposed to
+do an if statement.
+
+00:02:41.000 --> 00:02:44.400
+And yeah, the autograder noticed
+that you didn't use an if statement,
+
+00:02:44.400 --> 00:02:47.000
+and this purpose of this
+is to use an if statement.
+
+00:02:47.000 --> 00:02:56.220
+So let's go back to Python shell.
+And we're going to say if pay, if
+
+00:02:56.220 --> 00:03:04.000
+hours, sorry,
+less than or equal to 40.
+
+00:03:04.000 --> 00:03:09.000
+Well, let's do this. Let's do this.
+Let's say pay is rate times hours.
+
+00:03:09.000 --> 00:03:20.000
+And if hours is greater than 40,
+then we have to do overtime.
+
+00:03:20.000 --> 00:03:23.530
+We're going to take this print
+statement and put this down here. But if
+
+00:03:23.530 --> 00:03:29.000
+we go back and look at the
+assignment, it just wants the number.
+
+00:03:29.000 --> 00:03:33.810
+So we're going to take the pay colon
+out. Again, why? Just because you're
+
+00:03:33.810 --> 00:03:35.000
+supposed to look closely.
+
+00:03:35.000 --> 00:03:40.660
+So we're going to save this. So now
+we have an if statement. So we can
+
+00:03:40.660 --> 00:03:43.000
+compute the extra.
+
+00:03:43.000 --> 00:03:57.000
+So extra is the amount of hours
+above 40, which is hours minus 40.0
+
+00:03:57.000 --> 00:03:59.000
+times 0.5.
+
+00:03:59.000 --> 00:04:03.770
+Now, if they've got 45 hours, they've
+been paid their base rate, and
+
+00:04:03.770 --> 00:04:06.000
+this is their bonus extra rate.
+
+00:04:06.000 --> 00:04:16.580
+And now we're going to say pay equals
+pay plus extra. Whoa. There's a
+
+00:04:16.580 --> 00:04:17.000
+bracket in there.
+
+00:04:17.000 --> 00:04:27.830
+Pay plus extra. And let's just for
+now print pay comma extra to see
+
+00:04:27.830 --> 00:04:31.000
+what's going on.
+
+00:04:31.000 --> 00:04:37.810
+Get rid of that comment. OK, so we
+read and convert hours to a float,
+
+00:04:37.810 --> 00:04:44.360
+the rate to a float as we read it,
+and then pay for all the hours below
+
+00:04:44.360 --> 00:04:47.000
+40 or above 40.
+
+00:04:47.000 --> 00:04:56.580
+And so then let's let's run this.
+What hours are we supposed to use?
+
+00:04:56.580 --> 00:05:02.760
+Forty five and ten point five. Forty
+five, ten point five, four seventy
+
+00:05:02.760 --> 00:05:11.000
+five and two dollars
+and fifty cents.
+
+00:05:11.000 --> 00:05:20.440
+Oh, this is wrong. It turns out that
+that is. We have to multiply this
+
+00:05:20.440 --> 00:05:21.000
+by pay.
+
+00:05:21.000 --> 00:05:26.020
+See that two point five is the wrong
+number. That is half the number of
+
+00:05:26.020 --> 00:05:27.000
+hours.
+
+00:05:27.000 --> 00:05:34.670
+So we need to say pay times zero
+point five. So that's half your pay,
+
+00:05:34.670 --> 00:05:36.000
+not just a dollar.
+
+00:05:36.000 --> 00:05:40.450
+That was a dollar for every hour
+above. So let's run that one. That was
+
+00:05:40.450 --> 00:05:41.000
+bad.
+
+00:05:41.000 --> 00:05:48.150
+So enter hours forty five and a
+rate ten point five. And that didn't
+
+00:05:48.150 --> 00:05:55.910
+work very good. Oh, no, it's not
+pay. Look, it's not pay. Pay is way
+
+00:05:55.910 --> 00:06:03.000
+too much. It is rate. I'm making
+all kinds of mistakes here.
+
+00:06:03.000 --> 00:06:06.000
+So this is why you should know
+what the program is supposed to do.
+
+00:06:06.000 --> 00:06:13.000
+So if we have forty five hours and
+ten dollars and fifty cents per hour
+
+00:06:13.000 --> 00:06:16.000
+for ninety eight seventy five.
+
+00:06:16.000 --> 00:06:20.000
+And that looks like the right output,
+the right input, the right output.
+
+00:06:20.000 --> 00:06:21.000
+So we're in pretty good shape.
+
+00:06:21.000 --> 00:06:24.590
+And twenty six, twenty five is the
+extra that you got. But we're not
+
+00:06:24.590 --> 00:06:26.000
+supposed to print that out.
+
+00:06:26.000 --> 00:06:33.340
+We are only supposed to. Number of
+hours forty five, ten point five. So
+
+00:06:33.340 --> 00:06:38.000
+I think this is going
+to pass the autograder.
+
+00:06:38.000 --> 00:06:42.000
+Let's take that out.
+
+00:06:42.000 --> 00:06:45.000
+And let's run it.
+
+00:06:45.000 --> 00:06:48.000
+And yay, we passed the autograder.
+
+00:06:48.000 --> 00:06:58.000
+So that's one solution to this.
+Another way might be to do this to say
+
+00:06:58.000 --> 00:07:06.000
+if hours less than
+or equal to forty.
+
+00:07:06.000 --> 00:07:24.000
+Pay is right times hours else.
+Pay equals rate times hours plus.
+
+00:07:24.000 --> 00:07:28.210
+Now, we know that rate would be
+multiplied. The rate times hours would
+
+00:07:28.210 --> 00:07:29.000
+happen first.
+
+00:07:29.000 --> 00:07:34.000
+But we're going to do parentheses to
+make sure we know what we're doing.
+
+00:07:34.000 --> 00:07:38.000
+So we have this to make sure that
+this this extra stuff is here.
+
+00:07:38.000 --> 00:07:43.000
+So that would be our normal pay. We
+don't need to do that extra anymore.
+
+00:07:43.000 --> 00:07:46.200
+So this is another way to do it.
+If it's less than forty, it's just
+
+00:07:46.200 --> 00:07:47.000
+rate times hours.
+
+00:07:47.000 --> 00:07:52.960
+If not, it's rate times hours plus
+hours above forty hours above forty
+
+00:07:52.960 --> 00:07:56.000
+times rate times zero point five.
+
+00:07:56.000 --> 00:08:01.790
+So we got good data here and forty
+five hours and ten point five and
+
+00:08:01.790 --> 00:08:05.000
+four ninety eight seventy five.
+
+00:08:05.000 --> 00:08:09.120
+So that's right, too. So let's just
+copy that over and run it in the
+
+00:08:09.120 --> 00:08:11.000
+autograder to make sure.
+
+00:08:11.000 --> 00:08:16.000
+And we are good.
+Grade one point all sent to server.
+
+00:08:16.000 --> 00:08:23.700
+So I hope that you you found this
+conditional execution exercise three
+
+00:08:23.700 --> 00:08:26.000
+point one useful. Cheers.

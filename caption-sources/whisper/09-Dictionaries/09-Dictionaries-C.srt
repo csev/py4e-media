@@ -1,0 +1,1066 @@
+1
+00:00:00,000 --> 00:00:03,600
+So now what we're going to do is we're
+going to switch from just looping
+
+2
+00:00:03,600 --> 00:00:04,560
+through strings,
+
+3
+00:00:04,560 --> 00:00:07,680
+instead loop through files. It's
+going to take a little bit of work
+
+4
+00:00:07,680 --> 00:00:08,480
+because we have to open the
+
+5
+00:00:08,480 --> 00:00:11,980
+file and we'll bring a lot of things
+together at this point. So here
+
+6
+00:00:11,980 --> 00:00:13,600
+would be another task and that
+
+7
+00:00:13,600 --> 00:00:18,490
+is here's a bunch of text from the
+book and you can just split this
+
+8
+00:00:18,490 --> 00:00:20,560
+into words and count and find
+
+9
+00:00:20,560 --> 00:00:25,620
+out what the most common word is
+and how many times it occurs. So go
+
+10
+00:00:25,620 --> 00:00:26,880
+ahead and try to do this
+
+11
+00:00:26,880 --> 00:00:30,270
+for a second. Feel free to pause.
+Actually don't bother pausing. This
+
+12
+00:00:30,270 --> 00:00:31,440
+is too hard. We should write
+
+13
+00:00:31,440 --> 00:00:35,170
+a program for this. It's not easy.
+Humans don't like this. It makes you
+
+14
+00:00:35,170 --> 00:00:35,920
+concentrate.
+
+15
+00:00:35,920 --> 00:00:41,440
+And so here is a counting pattern
+where we're going to take a line and
+
+16
+00:00:41,440 --> 00:00:42,240
+then later we'll read
+
+17
+00:00:42,240 --> 00:00:47,940
+this in a file. And so this is just
+an adaptation improvement of the
+
+18
+00:00:47,940 --> 00:00:49,360
+previous thing. So we're going
+
+19
+00:00:49,360 --> 00:00:52,440
+to start with an empty dictionary.
+We're going to ask for a line of
+
+20
+00:00:52,440 --> 00:00:53,600
+text and read it in and then
+
+21
+00:00:53,600 --> 00:00:56,530
+we're going to use split. So remember
+the list of words? Well what we're
+
+22
+00:00:56,530 --> 00:00:57,840
+going to get here is a
+
+23
+00:00:57,840 --> 00:01:01,640
+list of words. We'll print it out
+and we'll run this counting. This is
+
+24
+00:01:01,640 --> 00:01:04,080
+the little loop for every
+
+25
+00:01:04,080 --> 00:01:08,730
+word in whatever this was. We're
+going to do this idiom of either
+
+26
+00:01:08,730 --> 00:01:10,880
+adding a new entry or adding one
+
+27
+00:01:10,880 --> 00:01:14,220
+to an existing entry and then printing
+that out. So let's take a look
+
+28
+00:01:14,220 --> 00:01:16,400
+at what we get there. So if
+
+29
+00:01:16,400 --> 00:01:21,000
+we run this, we can give it some
+text and I've got this. This would be
+
+30
+00:01:21,000 --> 00:01:22,400
+all one line and then it
+
+31
+00:01:22,400 --> 00:01:25,900
+splits it into words and you see that
+these words here are split, split,
+
+32
+00:01:25,900 --> 00:01:27,600
+split, split. I mean that's
+
+33
+00:01:27,600 --> 00:01:32,280
+strings and splits. Remember strings
+and lists and split. And so now
+
+34
+00:01:32,280 --> 00:01:33,760
+the counting is going to go
+
+35
+00:01:33,760 --> 00:01:38,030
+through this list. The clown ran
+after the. And it's going to build a
+
+36
+00:01:38,030 --> 00:01:40,320
+histogram. The clown, you know,
+
+37
+00:01:40,320 --> 00:01:44,920
+one, clown, the, up, up, up. All these
+things are going to go up, right?
+
+38
+00:01:44,920 --> 00:01:46,480
+That's this histogram. And
+
+39
+00:01:46,480 --> 00:01:50,030
+then when it's all said and done,
+we end up with the histogram. And so
+
+40
+00:01:50,030 --> 00:01:51,440
+counts is the dictionary
+
+41
+00:01:51,440 --> 00:01:55,040
+that ends up with a histogram and
+we can, so by inspection, see, oh,
+
+42
+00:01:55,040 --> 00:01:57,360
+the is the most common word
+
+43
+00:01:57,360 --> 00:02:00,960
+and there are seven of those, right?
+So if we sort of take a look at
+
+44
+00:02:00,960 --> 00:02:02,000
+this, we start out,
+
+45
+00:02:02,000 --> 00:02:06,240
+we make a dictionary, we read in a
+line of text, the text goes in, we,
+
+46
+00:02:06,240 --> 00:02:09,360
+and then we split that and
+
+47
+00:02:09,360 --> 00:02:12,410
+we print the words out. So these
+are the words, right? Then we have a
+
+48
+00:02:12,410 --> 00:02:13,520
+for loop that's going to
+
+49
+00:02:13,520 --> 00:02:16,940
+loop through all those things and
+then produce a dictionary. And when
+
+50
+00:02:16,940 --> 00:02:18,800
+we print the dictionary out,
+
+51
+00:02:18,800 --> 00:02:23,490
+that's what we're going to get. And
+the is seven, okay? So that's one
+
+52
+00:02:23,490 --> 00:02:26,080
+line of text. That's how you
+
+53
+00:02:26,080 --> 00:02:29,320
+walk across the words in a line of
+text after you've split the line
+
+54
+00:02:29,320 --> 00:02:30,560
+into separate words.
+
+55
+00:02:30,560 --> 00:02:33,716
+So now we're going to look at
+ways that you can loop through
+
+56
+00:02:33,716 --> 00:02:34,400
+dictionaries.
+
+57
+00:02:34,400 --> 00:02:35,520
+We just produced a loop
+
+58
+00:02:35,520 --> 00:02:38,400
+that can build a dictionary,
+but now we're going to look at a
+
+59
+00:02:38,400 --> 00:02:40,080
+dictionary. And so we'll start with
+
+60
+00:02:40,080 --> 00:02:42,960
+a very, very simple example and
+then we'll work to a slightly more
+
+61
+00:02:42,960 --> 00:02:44,320
+complex example. So here's a
+
+62
+00:02:44,320 --> 00:02:49,710
+dictionary, just a constant, Chuck
+is one, Fred's 42 and Jan's 100. And
+
+63
+00:02:49,710 --> 00:02:51,200
+so we're going to use a
+
+64
+00:02:51,200 --> 00:02:54,290
+definite loop with the four, four
+key and counts. Now it doesn't have
+
+65
+00:02:54,290 --> 00:02:56,560
+to be main key, but key is a
+
+66
+00:02:56,560 --> 00:03:01,160
+good name because these are keys
+and values, K, V, K, V, keys and
+
+67
+00:03:01,160 --> 00:03:03,280
+values. I just mentally think of
+
+68
+00:03:03,280 --> 00:03:07,900
+this as keys and values and keys and
+values. So this iteration variable
+
+69
+00:03:07,900 --> 00:03:09,760
+is going to walk the keys.
+
+70
+00:03:09,760 --> 00:03:13,490
+It's not going to walk the values.
+It's going to walk the keys. Chuck,
+
+71
+00:03:13,490 --> 00:03:16,400
+Fred, Jan. And so you can,
+
+72
+00:03:16,400 --> 00:03:19,680
+in the loop, you can get the key and
+so that's what prints out the Jan,
+
+73
+00:03:19,680 --> 00:03:20,720
+Chuck, Fred, but then you
+
+74
+00:03:20,720 --> 00:03:23,600
+can also get the corresponding
+count for each one of these by just
+
+75
+00:03:23,600 --> 00:03:26,640
+pulling it out of the array.
+
+76
+00:03:26,640 --> 00:03:29,720
+I mean pulling it out of the dictionary,
+right? And so we can pull out
+
+77
+00:03:29,720 --> 00:03:30,880
+the corresponding value
+
+78
+00:03:30,880 --> 00:03:34,610
+and so we print out Jan 100, Chuck
+one, Fred two and that runs this
+
+79
+00:03:34,610 --> 00:03:36,880
+loop three times. So if you just
+
+80
+00:03:36,880 --> 00:03:39,640
+use the in and you give a dictionary
+here, remember all the different
+
+81
+00:03:39,640 --> 00:03:40,880
+things we've been able to put
+
+82
+00:03:40,880 --> 00:03:45,330
+there on the end of a for loop and
+dictionary is another thing we can
+
+83
+00:03:45,330 --> 00:03:46,960
+put on and we get a list of
+
+84
+00:03:46,960 --> 00:03:53,240
+keys. Now there's a couple of methods
+that allow us to get the keys and
+
+85
+00:03:53,240 --> 00:03:54,800
+so we have, you know, we
+
+86
+00:03:54,800 --> 00:03:58,300
+can say turn this into a list and we
+get a list of the keys. So this is
+
+87
+00:03:58,300 --> 00:03:59,520
+a dictionary, the same
+
+88
+00:03:59,520 --> 00:04:02,660
+dictionary. We get a list of the
+keys. You can also get a list of the
+
+89
+00:04:02,660 --> 00:04:04,560
+keys by using the keys method.
+
+90
+00:04:04,560 --> 00:04:08,110
+So let's take this dictionary jjj
+and give me all the keys which gives
+
+91
+00:04:08,110 --> 00:04:09,280
+me a list which is kind of
+
+92
+00:04:09,280 --> 00:04:13,010
+the same thing and then we can ask
+for the values and they give me just
+
+93
+00:04:13,010 --> 00:04:14,480
+then the values extracted
+
+94
+00:04:14,480 --> 00:04:18,620
+out of this dictionary and then
+there is a third thing that we can do
+
+95
+00:04:18,620 --> 00:04:21,360
+and that is list of ask for
+
+96
+00:04:21,360 --> 00:04:27,270
+the items and we can say give me
+the items and that gives us a list.
+
+97
+00:04:27,270 --> 00:04:29,600
+This is our first really kind of
+
+98
+00:04:30,720 --> 00:04:36,040
+composite combined data structure
+where it is a list, a three item list,
+
+99
+00:04:36,040 --> 00:04:38,400
+zero, one, two
+
+100
+00:04:38,400 --> 00:04:42,480
+and inside that there is what are
+called two tuples. Jan maps to 100,
+
+101
+00:04:42,480 --> 00:04:43,600
+Chuck maps to one,
+
+102
+00:04:43,600 --> 00:04:47,420
+Fred maps to 42. Coming up next we're
+going to have a whole chapter on
+
+103
+00:04:47,420 --> 00:04:48,720
+that and so just take a
+
+104
+00:04:48,720 --> 00:04:53,040
+look at that for the moment and
+we will come back to that in some
+
+105
+00:04:53,040 --> 00:04:56,960
+detail later. This whole items idea
+
+106
+00:04:56,960 --> 00:05:00,460
+that gives us back a list of key
+value pairs because it's not just a
+
+107
+00:05:00,460 --> 00:05:01,520
+list of keys or a list
+
+108
+00:05:01,520 --> 00:05:05,260
+of values it's actually a list of
+key value pairs allows us to write in
+
+109
+00:05:05,260 --> 00:05:06,640
+Python a very clever and
+
+110
+00:05:06,640 --> 00:05:12,350
+elegant loop. What we can do is
+actually this items gives us back each
+
+111
+00:05:12,350 --> 00:05:14,320
+item in the list has
+
+112
+00:05:14,320 --> 00:05:18,310
+a key and a value and we can actually
+take two iteration variables for
+
+113
+00:05:18,310 --> 00:05:19,600
+AA comma BBB this is two
+
+114
+00:05:19,600 --> 00:05:22,480
+iteration variables and if you're
+coming from another programming
+
+115
+00:05:22,480 --> 00:05:23,680
+language this is super cool
+
+116
+00:05:23,680 --> 00:05:26,810
+and it's a Python only feature I've
+never seen another language that's
+
+117
+00:05:26,810 --> 00:05:28,480
+capable of doing something
+
+118
+00:05:28,480 --> 00:05:32,360
+this simple and that elegantly.
+So what this basically does it says
+
+119
+00:05:32,360 --> 00:05:32,650
+we're
+
+120
+00:05:32,650 --> 00:05:33,680
+going to simultaneously
+
+121
+00:05:33,680 --> 00:05:36,880
+advance these two iteration variables
+so this is going to be the key
+
+122
+00:05:36,880 --> 00:05:38,240
+and the value the K and the V
+
+123
+00:05:38,240 --> 00:05:41,830
+key and the value is going to be
+Chuck one then then they're both going
+
+124
+00:05:41,830 --> 00:05:45,760
+to advance Fred 42 Jan 100
+
+125
+00:05:45,760 --> 00:05:48,320
+and so that means in this simple
+loop if we just print them out we're
+
+126
+00:05:48,320 --> 00:05:49,520
+going to get the key value
+
+127
+00:05:49,520 --> 00:05:53,580
+pairs of course in the order
+and so it's sort of AAA and BBB
+
+128
+00:05:53,580 --> 00:05:56,720
+simultaneously walk
+down these key value
+
+129
+00:05:56,720 --> 00:06:00,940
+pairs and so that's really pretty
+and it makes for a very succinct loop
+
+130
+00:06:00,940 --> 00:06:02,400
+it's the syntax is a little
+
+131
+00:06:02,400 --> 00:06:05,640
+sort of disquieting when you first
+see it but it's a super elegant
+
+132
+00:06:05,640 --> 00:06:07,120
+thing and you just have to say
+
+133
+00:06:07,120 --> 00:06:11,590
+items if you if you don't say items
+you just get the keys if you say
+
+134
+00:06:11,590 --> 00:06:13,040
+items you get the key value
+
+135
+00:06:13,040 --> 00:06:15,990
+pairs and you have to have two
+iteration variables if you don't have
+
+136
+00:06:15,990 --> 00:06:17,600
+two iteration variables and use
+
+137
+00:06:17,600 --> 00:06:20,360
+items it'll complain and say what
+are you doing i'm giving you two
+
+138
+00:06:20,360 --> 00:06:21,680
+things and you don't have two
+
+139
+00:06:21,680 --> 00:06:25,820
+variables to receive them so two
+iteration variables and items are
+
+140
+00:06:25,820 --> 00:06:27,040
+basically related
+
+141
+00:06:27,040 --> 00:06:33,760
+now we're going to take a look
+and this is code that i showed you
+
+142
+00:06:33,760 --> 00:06:35,200
+perhaps many weeks ago
+
+143
+00:06:35,200 --> 00:06:38,770
+about i said this is a little story
+about how to read a file and count
+
+144
+00:06:38,770 --> 00:06:40,240
+all the words in the file
+
+145
+00:06:40,240 --> 00:06:44,640
+and now we're back to it and at this
+point you should understand every
+
+146
+00:06:44,640 --> 00:06:45,600
+single character of this
+
+147
+00:06:45,600 --> 00:06:49,800
+program every single concept of the
+program you should literally stare
+
+148
+00:06:49,800 --> 00:06:51,200
+at this and look at it
+
+149
+00:06:51,200 --> 00:06:55,800
+code it play with it until you
+absolutely understand it so let's take a
+
+150
+00:06:55,800 --> 00:06:58,400
+look again i showed
+
+151
+00:06:58,400 --> 00:07:02,470
+you this weeks ago so we're going
+to ask for a file name then we're
+
+152
+00:07:02,470 --> 00:07:04,240
+going to open the file name
+
+153
+00:07:04,240 --> 00:07:07,590
+then we're going to make an empty
+dictionary again this is all stuff
+
+154
+00:07:07,590 --> 00:07:08,560
+you've done before
+
+155
+00:07:08,560 --> 00:07:11,020
+and then we're going to have an
+iteration variable that's going to go
+
+156
+00:07:11,020 --> 00:07:12,240
+through the lines in the file
+
+157
+00:07:13,440 --> 00:07:18,120
+right so line is going to go line
+line line then we are going to split
+
+158
+00:07:18,120 --> 00:07:20,080
+that line each line into
+
+159
+00:07:20,080 --> 00:07:25,670
+words chop chop chop chop so that's
+words is the list of the words in
+
+160
+00:07:25,670 --> 00:07:27,360
+one line we're inside of a
+
+161
+00:07:27,360 --> 00:07:30,580
+loop that's going to go through all
+the lines and then what we're going
+
+162
+00:07:30,580 --> 00:07:31,840
+to do is we're going to write
+
+163
+00:07:31,840 --> 00:07:36,440
+the have the word iteration iterate
+through each word in the line and
+
+164
+00:07:36,440 --> 00:07:37,840
+then we're going to do is
+
+165
+00:07:37,840 --> 00:07:41,920
+take each word in the line and we're
+going to do this histogram right
+
+166
+00:07:41,920 --> 00:07:43,600
+so we're going to this this
+
+167
+00:07:43,600 --> 00:07:46,500
+is going to run not only just for
+every line but for every word in
+
+168
+00:07:46,500 --> 00:07:48,240
+every line so we have a nested
+
+169
+00:07:48,240 --> 00:07:51,370
+loop for every line then we split
+it and then we go across the line so
+
+170
+00:07:51,370 --> 00:07:52,800
+it's almost like a typewriter
+
+171
+00:07:52,800 --> 00:08:01,890
+we're going to go and that's what
+we're doing so it's like the outer
+
+172
+00:08:01,890 --> 00:08:05,520
+loop is going down down down
+
+173
+00:08:05,520 --> 00:08:08,880
+the lines and the inner loop is
+going across across across the words
+
+174
+00:08:08,880 --> 00:08:10,880
+and eventually we are going to see
+
+175
+00:08:10,880 --> 00:08:14,690
+in this middle in this last line every
+single word in the file and we're
+
+176
+00:08:14,690 --> 00:08:16,400
+going to do the counts get
+
+177
+00:08:16,400 --> 00:08:20,860
+word plus one which is our magic
+histogram making line that if you don't
+
+178
+00:08:20,860 --> 00:08:22,320
+remember what that is go
+
+179
+00:08:22,320 --> 00:08:25,320
+back a couple of slides i just
+talked about it at this point in the
+
+180
+00:08:25,320 --> 00:08:26,720
+code and it's important to be
+
+181
+00:08:26,720 --> 00:08:29,720
+able to draw these lines at this
+point in the code you have the
+
+182
+00:08:29,720 --> 00:08:31,520
+histogram and it's in the variable
+
+183
+00:08:31,520 --> 00:08:36,840
+counts now we want to find the largest
+one now we have written list we
+
+184
+00:08:36,840 --> 00:08:38,720
+have written loops that can
+
+185
+00:08:38,720 --> 00:08:42,890
+find the largest in a list but now
+we want to find the largest value in
+
+186
+00:08:42,890 --> 00:08:44,480
+the key value pairs of a
+
+187
+00:08:44,480 --> 00:08:48,040
+dictionary so we're going to we're
+going to start with the we're going
+
+188
+00:08:48,040 --> 00:08:49,360
+to know what the largest
+
+189
+00:08:49,360 --> 00:08:52,950
+count is and the largest word of the
+has that count we're going to set
+
+190
+00:08:52,950 --> 00:08:54,080
+them both to none because
+
+191
+00:08:54,080 --> 00:08:56,690
+we're going to prime our loop we have
+to prime our loop and we're going
+
+192
+00:08:56,690 --> 00:08:57,600
+to say to none and so
+
+193
+00:08:57,600 --> 00:09:00,620
+then we're going to write one of
+these cool things that saves for word
+
+194
+00:09:00,620 --> 00:09:02,000
+come account so word and count
+
+195
+00:09:02,000 --> 00:09:04,990
+are going to go through the key
+value pairs because we've got items
+
+196
+00:09:04,990 --> 00:09:06,000
+here so it's going to
+
+197
+00:09:06,000 --> 00:09:09,500
+go through the key value pairs loop
+through each key value whatever it
+
+198
+00:09:09,500 --> 00:09:11,040
+was there could be a million
+
+199
+00:09:11,040 --> 00:09:14,010
+words in here we're going to go
+through every one and what we're going
+
+200
+00:09:14,010 --> 00:09:15,520
+to do is we're going to make
+
+201
+00:09:15,520 --> 00:09:20,120
+sure that key big count is the current
+largest count we've seen so far
+
+202
+00:09:20,120 --> 00:09:22,480
+and if it's none well
+
+203
+00:09:22,480 --> 00:09:26,220
+then we haven't seen anything or the
+current the count we just read is
+
+204
+00:09:26,220 --> 00:09:27,760
+greater than the big count
+
+205
+00:09:27,760 --> 00:09:31,660
+so far we are going to jump in and
+this is sort of like oh this is a
+
+206
+00:09:31,660 --> 00:09:33,600
+new new personal best count
+
+207
+00:09:33,600 --> 00:09:37,330
+for this particular data set and so
+we're going to remember the word in
+
+208
+00:09:37,330 --> 00:09:38,320
+big word and we're going to
+
+209
+00:09:38,320 --> 00:09:42,390
+remember the count in big count
+so this is just a max loop it's a
+
+210
+00:09:42,390 --> 00:09:44,560
+maximum loop with the extra thing
+
+211
+00:09:44,560 --> 00:09:49,160
+that we're recording in addition to
+what count is the largest what the
+
+212
+00:09:49,160 --> 00:09:50,880
+word that was associated
+
+213
+00:09:50,880 --> 00:09:53,430
+with that count recording it so
+again this is a starting part of the
+
+214
+00:09:53,430 --> 00:09:54,560
+loop we're going to do some
+
+215
+00:09:54,560 --> 00:09:58,290
+work and then we exit the bottom
+of this big word is going to be the
+
+216
+00:09:58,290 --> 00:10:00,160
+word that is the most common and
+
+217
+00:10:00,160 --> 00:10:04,840
+big count is the number of times
+and so if we run a file we say oh in
+
+218
+00:10:04,840 --> 00:10:06,800
+that file two is the most common
+
+219
+00:10:06,800 --> 00:10:11,400
+word and it's 16 times if we run
+the clown file well the is the most
+
+220
+00:10:11,400 --> 00:10:13,120
+common word in seven and so
+
+221
+00:10:13,120 --> 00:10:18,210
+this now is can and this could have
+a very large file and give you the
+
+222
+00:10:18,210 --> 00:10:20,240
+most common word and so that
+
+223
+00:10:20,240 --> 00:10:26,350
+is sort of a really good application
+of dictionaries so dictionaries
+
+224
+00:10:26,350 --> 00:10:28,560
+are the most powerful well
+
+225
+00:10:28,560 --> 00:10:33,880
+of the they're the most powerful
+collection we've seen so far it is
+
+226
+00:10:33,880 --> 00:10:35,600
+good to see both lists and
+
+227
+00:10:35,600 --> 00:10:39,850
+dictionaries to understand what
+question collections are they are
+
+228
+00:10:39,850 --> 00:10:41,600
+things inside of python that can
+
+229
+00:10:41,600 --> 00:10:44,680
+handle more than one item inside
+of it and we'll learn about another
+
+230
+00:10:44,680 --> 00:10:46,160
+collection about tuples in a
+
+231
+00:10:46,160 --> 00:10:51,300
+second just understand the get
+method because that leads to very
+
+232
+00:10:51,300 --> 00:10:53,680
+compact code understanding
+
+233
+00:10:53,680 --> 00:10:56,900
+their various ways to iterate through
+dictionaries and so we've learned
+
+234
+00:10:56,900 --> 00:10:58,080
+a lot but in the next
+
+235
+00:10:58,080 --> 00:11:02,400
+section we will learn even more
+and put these together and do some
+
+236
+00:11:02,400 --> 00:11:03,440
+sorting and do some other
+
+237
+00:11:03,440 --> 00:11:22,880
+stuff and really start to see the
+real power of dictionaries you

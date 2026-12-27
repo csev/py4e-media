@@ -1,0 +1,833 @@
+1
+00:00:00,000 --> 00:00:03,040
+Okay, so now that we've gotten
+through the definitions,
+
+2
+00:00:03,040 --> 00:00:05,460
+let's work into some sample code.
+
+3
+00:00:05,460 --> 00:00:08,560
+But hey, look at this,
+we've got ourselves a cookie cutter
+
+4
+00:00:08,560 --> 00:00:09,860
+and some cookies.
+
+5
+00:00:09,860 --> 00:00:14,080
+So remember that a
+class is a template,
+
+6
+00:00:14,080 --> 00:00:15,760
+it's not the actual thing.
+
+7
+00:00:15,760 --> 00:00:19,920
+An object is an instance of a class.
+
+8
+00:00:19,920 --> 00:00:22,700
+So you have to take the
+class and do something
+
+9
+00:00:22,700 --> 00:00:24,160
+to make the object.
+
+10
+00:00:24,160 --> 00:00:26,640
+And actually you can see
+here's some other classes.
+
+11
+00:00:26,640 --> 00:00:28,800
+There's clearly a sort
+of a snowflake class
+
+12
+00:00:28,800 --> 00:00:30,820
+and a gingerbread man class.
+
+13
+00:00:30,820 --> 00:00:32,760
+That's an object, object, object.
+
+14
+00:00:32,760 --> 00:00:35,940
+Somewhere out here there
+is a snowflake class
+
+15
+00:00:35,940 --> 00:00:40,220
+and a gingerbread class,
+but we've got a snowman object
+
+16
+00:00:40,220 --> 00:00:42,640
+and a snowman object
+and a snowman class.
+
+17
+00:00:42,640 --> 00:00:44,800
+So class is the template.
+
+18
+00:00:44,800 --> 00:00:49,540
+Object is the instance.
+
+19
+00:00:49,540 --> 00:00:50,840
+So here's a bit of Python code.
+
+20
+00:00:50,840 --> 00:00:53,640
+So let's take a look
+at what we got here.
+
+21
+00:00:53,640 --> 00:00:56,360
+Class is a new reserved word,
+kind of like def.
+
+22
+00:00:56,360 --> 00:00:57,720
+We have the name of the class.
+
+23
+00:00:57,720 --> 00:00:59,400
+That is a name that we choose.
+
+24
+00:00:59,400 --> 00:01:01,980
+That's the name by which
+we'll refer to this class
+
+25
+00:01:01,980 --> 00:01:04,120
+for the rest of this program.
+
+26
+00:01:04,120 --> 00:01:06,060
+And it has a colon at the end of it
+
+27
+00:01:06,060 --> 00:01:08,200
+and which means it
+starts an indented block
+
+28
+00:01:08,200 --> 00:01:10,400
+which ends when we deindent.
+
+29
+00:01:10,400 --> 00:01:12,460
+Inside the class there
+are generally two things.
+
+30
+00:01:12,460 --> 00:01:14,120
+There is some data and
+this just looks like
+
+31
+00:01:14,120 --> 00:01:17,200
+an assignment statement in
+the class, x equals zero.
+
+32
+00:01:17,200 --> 00:01:18,560
+And then there is a def.
+
+33
+00:01:18,560 --> 00:01:20,840
+Def, this looks just like a function
+
+34
+00:01:20,840 --> 00:01:23,760
+and then it starts with a def,
+has a colon, indents.
+
+35
+00:01:23,760 --> 00:01:26,040
+So that function
+finishes right there.
+
+36
+00:01:26,040 --> 00:01:28,200
+The difference is this is a method
+
+37
+00:01:28,200 --> 00:01:30,360
+because it lives inside of a class.
+
+38
+00:01:30,360 --> 00:01:32,800
+And so there is no
+function called party.
+
+39
+00:01:32,800 --> 00:01:37,220
+There's a function called party
+within party animal class.
+
+40
+00:01:37,220 --> 00:01:39,640
+And we'll talk in a second
+about this self thing.
+
+41
+00:01:39,640 --> 00:01:41,560
+It is the way that inside this code
+
+42
+00:01:41,560 --> 00:01:44,480
+we refer back to that variable.
+
+43
+00:01:44,480 --> 00:01:46,640
+So this is not actually
+executing any code.
+
+44
+00:01:46,640 --> 00:01:48,800
+It's sort of remembering
+the template,
+
+45
+00:01:48,800 --> 00:01:51,440
+defining the class party animal.
+
+46
+00:01:51,440 --> 00:01:53,560
+This is what we call constructing.
+
+47
+00:01:53,560 --> 00:01:56,600
+We're constructing,
+using the party animal template
+
+48
+00:01:56,600 --> 00:01:59,240
+or class, we are
+making a party animal.
+
+49
+00:01:59,240 --> 00:02:03,360
+And then once we make that,
+we stick it in the variable an.
+
+50
+00:02:03,360 --> 00:02:06,240
+And then we're going to
+call this party animal,
+
+51
+00:02:06,240 --> 00:02:09,840
+this party method,
+three times one, two, three.
+
+52
+00:02:09,840 --> 00:02:12,360
+Now this self thing,
+and we'll take a look at the self,
+
+53
+00:02:12,360 --> 00:02:16,040
+the self ends up
+being an alias of an.
+
+54
+00:02:16,040 --> 00:02:17,680
+And so you can look at this syntax.
+
+55
+00:02:17,680 --> 00:02:20,240
+It's just kind of an
+equivalent of this syntax.
+
+56
+00:02:20,240 --> 00:02:22,240
+It's calling the party method
+
+57
+00:02:22,240 --> 00:02:24,240
+within the party animal class
+
+58
+00:02:24,240 --> 00:02:27,560
+and passing the instance
+in as the first parameter.
+
+59
+00:02:27,560 --> 00:02:31,480
+And so self ends up
+being an alias of an
+
+60
+00:02:31,480 --> 00:02:33,000
+each time these are called.
+
+61
+00:02:33,000 --> 00:02:37,080
+This syntax is a short
+version of that syntax.
+
+62
+00:02:37,080 --> 00:02:39,240
+So if we watch how this executes,
+
+63
+00:02:39,240 --> 00:02:43,280
+it starts up here,
+it just defines it,
+
+64
+00:02:43,280 --> 00:02:45,880
+and then we construct it.
+
+65
+00:02:45,880 --> 00:02:48,920
+And that's what basically
+constructing it,
+
+66
+00:02:48,920 --> 00:02:51,440
+we know how to construct it
+because we look at the class
+
+67
+00:02:51,440 --> 00:02:54,320
+and we make a variable x,
+we make some code party,
+
+68
+00:02:54,320 --> 00:02:55,760
+and then we construct that.
+
+69
+00:02:55,760 --> 00:02:57,160
+That's what the party animal does.
+
+70
+00:02:57,160 --> 00:02:59,600
+And then we assign that into an.
+
+71
+00:02:59,600 --> 00:03:03,080
+And so an is now pointing at that.
+
+72
+00:03:03,080 --> 00:03:05,600
+Then when we call the party method,
+
+73
+00:03:05,600 --> 00:03:10,480
+that basically takes
+this an and passes it in
+
+74
+00:03:10,480 --> 00:03:13,520
+as the first parameter,
+which is used as self.
+
+75
+00:03:13,520 --> 00:03:16,800
+And so self.x,
+which is what we're doing
+
+76
+00:03:16,800 --> 00:03:19,440
+in this line right here,
+self.x is a variable.
+
+77
+00:03:19,440 --> 00:03:21,440
+So x starts out as zero.
+
+78
+00:03:21,440 --> 00:03:25,840
+X starts out as zero because
+when it was constructed,
+
+79
+00:03:25,840 --> 00:03:27,080
+it was set to zero.
+
+80
+00:03:27,080 --> 00:03:29,960
+So we're in here,
+an is an alias of self.
+
+81
+00:03:29,960 --> 00:03:32,520
+And now it looks up self.x,
+which is zero,
+
+82
+00:03:32,520 --> 00:03:35,000
+adds one to it,
+and so this becomes one.
+
+83
+00:03:35,000 --> 00:03:37,960
+And then we print
+so far, so far one.
+
+84
+00:03:37,960 --> 00:03:39,520
+And then the code
+returns and it goes down
+
+85
+00:03:39,520 --> 00:03:40,920
+and does it again.
+
+86
+00:03:40,920 --> 00:03:44,200
+And x becomes two,
+prints out so far two,
+
+87
+00:03:44,200 --> 00:03:47,800
+comes back down, and does the
+last time, calls it again.
+
+88
+00:03:47,800 --> 00:03:50,880
+Self.x is two,
+add one to it and stick it back in.
+
+89
+00:03:50,880 --> 00:03:53,840
+So this becomes three,
+and we print out three.
+
+90
+00:03:53,840 --> 00:03:55,600
+And then the program finishes.
+
+91
+00:03:55,600 --> 00:03:59,440
+And so you can think of this
+as constructing the object
+
+92
+00:03:59,440 --> 00:04:03,360
+and then associating it
+with this an variable.
+
+93
+00:04:03,360 --> 00:04:07,080
+Now, we've created this object.
+
+94
+00:04:07,080 --> 00:04:09,520
+We can play around with things
+we've played around before
+
+95
+00:04:09,520 --> 00:04:10,520
+with Durantype.
+
+96
+00:04:10,520 --> 00:04:14,520
+We use Durantype to kind
+of inspect variables
+
+97
+00:04:14,520 --> 00:04:17,320
+and types and objects.
+
+98
+00:04:17,320 --> 00:04:20,400
+So we've been using
+objects all along.
+
+99
+00:04:20,400 --> 00:04:23,400
+This code here says, hey,
+make me an empty list.
+
+100
+00:04:23,400 --> 00:04:25,760
+Well, it turns out
+that what we're saying
+
+101
+00:04:25,760 --> 00:04:30,000
+is there is already a list
+class inside of Python
+
+102
+00:04:30,000 --> 00:04:32,360
+and we're constructing
+an empty list.
+
+103
+00:04:32,360 --> 00:04:34,640
+And when we get back
+this empty list,
+
+104
+00:04:34,640 --> 00:04:37,000
+we're assigning that into x.
+
+105
+00:04:37,000 --> 00:04:41,200
+So x, in a sense,
+contains or points to an empty list.
+
+106
+00:04:41,200 --> 00:04:43,200
+So then we say, hey, what is in x?
+
+107
+00:04:43,200 --> 00:04:44,440
+What kind of thing is x?
+
+108
+00:04:44,440 --> 00:04:45,760
+Well, it's a list.
+
+109
+00:04:45,760 --> 00:04:47,640
+This is a thing, it's a list type.
+
+110
+00:04:47,640 --> 00:04:50,080
+Let's have a list of things in them.
+
+111
+00:04:50,080 --> 00:04:53,240
+And use append and all the
+things we've been doing before.
+
+112
+00:04:53,240 --> 00:04:54,360
+They're just objects.
+
+113
+00:04:54,360 --> 00:04:56,680
+And then the dir,
+if you remember the dir,
+
+114
+00:04:56,680 --> 00:04:59,000
+the dir is the capabilities.
+
+115
+00:04:59,000 --> 00:05:00,920
+And there's all these
+internal capabilities
+
+116
+00:05:00,920 --> 00:05:04,040
+that do things like implement
+the bracket operator, et cetera,
+
+117
+00:05:04,040 --> 00:05:05,600
+those double underscore ones.
+
+118
+00:05:05,600 --> 00:05:07,640
+We can ignore them,
+although you can even look them up
+
+119
+00:05:07,640 --> 00:05:09,640
+and figure out what they
+mean if you feel like it.
+
+120
+00:05:09,640 --> 00:05:13,200
+But the methods that we tend
+to call are in this class.
+
+121
+00:05:13,200 --> 00:05:18,200
+And so things like x.sort,
+I've always told you,
+
+122
+00:05:18,200 --> 00:05:21,280
+that is the sort method
+within the x thing.
+
+123
+00:05:21,280 --> 00:05:23,520
+And the dot operator is the operator
+
+124
+00:05:23,520 --> 00:05:26,240
+that we use to look something
+up within an object.
+
+125
+00:05:26,240 --> 00:05:29,200
+And so you've been using
+the syntax all along.
+
+126
+00:05:29,200 --> 00:05:32,760
+x.sort, dictionary.items,
+all of those
+
+127
+00:05:32,760 --> 00:05:37,200
+are methods within the
+corresponding class.
+
+128
+00:05:37,200 --> 00:05:38,960
+If we take a look
+at this line of code
+
+129
+00:05:38,960 --> 00:05:41,680
+that we've been doing for a
+very long time, which says,
+
+130
+00:05:41,680 --> 00:05:44,280
+oh, stick hello there into y.
+
+131
+00:05:44,280 --> 00:05:47,680
+If I reword that as more
+OO or object-oriented,
+
+132
+00:05:47,680 --> 00:05:50,000
+what this single quote does says,
+
+133
+00:05:50,000 --> 00:05:54,600
+make me a string object
+and put some text in it.
+
+134
+00:05:54,600 --> 00:05:57,280
+And then when that is
+done being constructed,
+
+135
+00:05:57,280 --> 00:05:59,760
+stick that into y.
+
+136
+00:05:59,760 --> 00:06:03,880
+And so y now points
+to a string object
+
+137
+00:06:03,880 --> 00:06:06,560
+that's been pre-initialized
+to the string hello there.
+
+138
+00:06:06,560 --> 00:06:09,440
+Now that's a long way of saying
+hello there ends up in y.
+
+139
+00:06:09,440 --> 00:06:12,320
+But in OO terms,
+we can talk about that.
+
+140
+00:06:12,320 --> 00:06:14,640
+If we do a dir of that,
+we see a whole bunch
+
+141
+00:06:14,640 --> 00:06:18,440
+of internal methods,
+which have double underscores.
+
+142
+00:06:18,440 --> 00:06:20,720
+And then we see all kinds of
+methods that we've been using.
+
+143
+00:06:20,720 --> 00:06:23,120
+We've been using methods like upper.
+
+144
+00:06:23,120 --> 00:06:25,480
+We've been using methods like find.
+
+145
+00:06:25,480 --> 00:06:30,480
+We've been using methods
+like rstrip, right?
+
+146
+00:06:30,480 --> 00:06:32,000
+We've been using these methods.
+
+147
+00:06:32,000 --> 00:06:37,000
+So we're going to like y.rstrip,
+parenthesis.
+
+148
+00:06:37,200 --> 00:06:40,720
+Again, that's a method,
+that's an object.
+
+149
+00:06:40,720 --> 00:06:42,080
+Not a class, it's an object.
+
+150
+00:06:42,080 --> 00:06:44,560
+And that is the object
+lookup operator.
+
+151
+00:06:44,560 --> 00:06:50,000
+Now if we do the same thing
+to code that we've built,
+
+152
+00:06:50,000 --> 00:06:51,300
+or a class that we've built.
+
+153
+00:06:51,300 --> 00:06:54,040
+So now we have a party animal class.
+
+154
+00:06:54,040 --> 00:06:56,680
+Remember this up to
+here is just definition.
+
+155
+00:06:56,680 --> 00:06:59,580
+Now we construct it
+and we store it in an.
+
+156
+00:06:59,580 --> 00:07:01,440
+So an is a variable that contains
+
+157
+00:07:01,440 --> 00:07:03,840
+an object of type party animal.
+
+158
+00:07:03,840 --> 00:07:07,240
+We ask it what type it is
+and it prints out here.
+
+159
+00:07:07,240 --> 00:07:09,520
+It says this is a class.
+
+160
+00:07:09,520 --> 00:07:11,720
+And it's main
+underscore party animal.
+
+161
+00:07:11,720 --> 00:07:14,600
+And this whole thing here
+is the underscore main.
+
+162
+00:07:14,600 --> 00:07:16,280
+It's scoped underscore main.
+
+163
+00:07:16,280 --> 00:07:19,040
+But you can see that you
+have made a new type.
+
+164
+00:07:19,040 --> 00:07:21,920
+You built a type by
+using this class keyword.
+
+165
+00:07:21,920 --> 00:07:23,040
+And then we use the dir.
+
+166
+00:07:23,040 --> 00:07:25,380
+Remember dir looks for capabilities.
+
+167
+00:07:25,380 --> 00:07:30,380
+And again, you will see a whole
+bunch of underscore things.
+
+168
+00:07:30,380 --> 00:07:32,680
+They have meaning,
+you can look them up.
+
+169
+00:07:32,680 --> 00:07:34,240
+But eventually you'll
+see the two things
+
+170
+00:07:34,240 --> 00:07:35,240
+that you've put in it.
+
+171
+00:07:35,240 --> 00:07:38,320
+One is the method party,
+and the other is the attribute,
+
+172
+00:07:38,320 --> 00:07:39,800
+or field x.
+
+173
+00:07:39,800 --> 00:07:44,400
+And again, these are the things
+that you can say an dot x.
+
+174
+00:07:44,400 --> 00:07:47,020
+Or an dot party.
+
+175
+00:07:47,020 --> 00:07:50,760
+'Cause this dot is
+the object operator,
+
+176
+00:07:50,760 --> 00:07:52,840
+the object lookup
+operator that says,
+
+177
+00:07:52,840 --> 00:07:55,560
+look up in the object
+an the thing x.
+
+178
+00:07:55,560 --> 00:07:59,200
+Or look up in the object
+an the thing party. Okay?
+
+179
+00:08:01,640 --> 00:08:03,160
+So up next we'll talk a little bit
+
+180
+00:08:03,160 --> 00:08:05,960
+about how objects are
+created and destroyed.
+
+181
+00:08:05,960 --> 00:08:08,180
+We also call that object lifecycle.

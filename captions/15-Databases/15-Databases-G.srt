@@ -1,883 +1,1148 @@
 1
-00:00:00,000 --> 00:00:03,520
- So our last major topic is called many to many relationships.
+00:00:00,000 --> 00:00:03,560
+So our last major topic is called
+many to many relationships.
 
 2
-00:00:03,520 --> 00:00:08,300
- And up till now, everything that we've done is what's called a one to many relationship.
+00:00:03,560 --> 00:00:06,700
+And up till now, everything that
+we've done is what's called a one to
 
 3
-00:00:08,300 --> 00:00:12,480
- And that is there are many tracks associated with one album.
+00:00:06,700 --> 00:00:08,340
+many relationship.
 
 4
-00:00:12,480 --> 00:00:15,160
- There are many albums associated with one artist.
+00:00:08,340 --> 00:00:12,500
+And that is there are many
+tracks associated with one album.
 
 5
-00:00:15,160 --> 00:00:18,280
- There are many tracks associated with one genre.
+00:00:12,500 --> 00:00:15,180
+There are many albums
+associated with one artist.
 
 6
-00:00:18,280 --> 00:00:22,920
- And you can think of labeling and as you look at data models, they put little labels on
+00:00:15,180 --> 00:00:18,300
+There are many tracks
+associated with one genre.
 
 7
-00:00:22,920 --> 00:00:27,280
- each arrow that tell you which end of the arrow is the many and which end of the arrow
+00:00:18,300 --> 00:00:21,970
+And you can think of labeling and
+as you look at data models, they put
 
 8
-00:00:27,280 --> 00:00:28,680
- is the one.
+00:00:21,970 --> 00:00:22,940
+little labels on
 
 9
-00:00:28,680 --> 00:00:33,640
- And so in this case, the foreign key is pointing to there are many of these rows over here,
+00:00:22,940 --> 00:00:26,390
+each arrow that tell you which end
+of the arrow is the many and which
 
 10
-00:00:33,640 --> 00:00:36,300
- many rows that point to one row over here.
+00:00:26,390 --> 00:00:28,700
+end of the arrow is the one.
 
 11
-00:00:36,300 --> 00:00:38,440
- So it's a many to one relationship.
+00:00:28,700 --> 00:00:32,500
+And so in this case, the foreign
+key is pointing to there are many of
 
 12
-00:00:38,440 --> 00:00:43,080
- There are various ways, sometimes I'll put two arrows at this end and one arrow at that
+00:00:32,500 --> 00:00:33,600
+these rows over here,
 
 13
-00:00:43,080 --> 00:00:44,080
- end.
+00:00:33,600 --> 00:00:36,320
+many rows that point
+to one row over here.
 
 14
-00:00:44,080 --> 00:00:48,240
- But whatever it is, this kind of thing we've been showing is a many to one relationship.
+00:00:36,320 --> 00:00:38,480
+So it's a many to one relationship.
 
 15
-00:00:48,240 --> 00:00:50,800
- And that's probably the most common thing.
+00:00:38,480 --> 00:00:42,400
+There are various ways, sometimes
+I'll put two arrows at this end and
 
 16
-00:00:50,800 --> 00:00:57,700
- But there are times when you just can't model things with the one to many relationship.
+00:00:42,400 --> 00:00:44,080
+one arrow at that end.
 
 17
-00:00:57,700 --> 00:01:02,520
- So like if you have a mother and children, well, that's a many to one relationship and
+00:00:44,080 --> 00:00:47,230
+But whatever it is, this kind of
+thing we've been showing is a many to
 
 18
-00:01:02,520 --> 00:01:04,680
- it's just fine and that works fine.
+00:00:47,230 --> 00:00:48,260
+one relationship.
 
 19
-00:01:04,680 --> 00:01:11,360
- But sometimes you have a many to many relationship in that there might be many books.
+00:00:48,260 --> 00:00:50,800
+And that's probably
+the most common thing.
 
 20
-00:01:11,360 --> 00:01:14,720
- One book has many authors and each author has many books.
+00:00:50,800 --> 00:00:55,890
+But there are times when you just
+can't model things with the one to
 
 21
-00:01:14,720 --> 00:01:16,680
- And so you don't have like the one side.
+00:00:55,890 --> 00:00:57,720
+many relationship.
 
 22
-00:01:16,680 --> 00:01:18,280
- There's no one.
+00:00:57,720 --> 00:01:01,440
+So like if you have a mother and
+children, well, that's a many to one
 
 23
-00:01:18,280 --> 00:01:23,480
- And so you have to end up building a table that what we call, I call it a connector table.
+00:01:01,440 --> 00:01:02,520
+relationship.
 
 24
-00:01:23,480 --> 00:01:25,760
- They call it a junction table on Wikipedia.
+00:01:02,520 --> 00:01:03,900
+And it's just fine.
 
 25
-00:01:25,760 --> 00:01:30,240
- But we need a little table that allows us to break a many to many relationship into
+00:01:03,900 --> 00:01:04,900
+And that works fine.
 
 26
-00:01:30,240 --> 00:01:34,560
- an effect, two many to one relationships and a connector table.
+00:01:04,900 --> 00:01:09,840
+But sometimes you have a many to
+many relationship in that there might
 
 27
-00:01:34,560 --> 00:01:36,320
- And so this is a connector table.
+00:01:09,840 --> 00:01:11,620
+be many books, one book
 
 28
-00:01:36,320 --> 00:01:42,000
- So you could think of this as there are many, many links here, but we don't have a way to
+00:01:11,620 --> 00:01:14,720
+has many authors and each
+author has many books.
 
 29
-00:01:42,000 --> 00:01:45,120
- model the many over here to here.
+00:01:14,720 --> 00:01:18,300
+And so you don't have like
+the one side, there's no one.
 
 30
-00:01:45,120 --> 00:01:49,080
- And so what you do is you basically say, oh, there's a lot of these things.
+00:01:18,300 --> 00:01:22,220
+And so you have to end up building
+a table that what we call, I call it
 
 31
-00:01:49,080 --> 00:01:53,360
- There's many that go to the one, the many that go to the one, and then in here you sort
+00:01:22,220 --> 00:01:23,500
+a connector table,
 
 32
-00:01:53,360 --> 00:01:56,640
- of create that many-ness that you want to create.
+00:01:23,500 --> 00:01:25,760
+they call it a junction
+table on Wikipedia.
 
 33
-00:01:56,640 --> 00:01:59,960
- So it's probably just as easy to look at a sample of this.
+00:01:25,760 --> 00:01:29,100
+But we need a little table that
+allows us to break a many to many
 
 34
-00:01:59,960 --> 00:02:06,560
- So let's imagine a learning management system where you're taking a class and
+00:01:29,100 --> 00:01:30,240
+relationship into
 
 35
-00:02:06,560 --> 00:02:09,760
- there are some people that are teachers and some people that are students.
+00:01:30,240 --> 00:01:34,560
+an effect, two many to one
+relationships and a connector table.
 
 36
-00:02:09,760 --> 00:02:13,040
- And many students are members of many classes.
+00:01:34,560 --> 00:01:36,320
+And so this is a connector table.
 
 37
-00:02:13,040 --> 00:02:16,920
- A student can be part of many classes and a class has many students in it.
+00:01:36,320 --> 00:01:39,770
+So you could think of this as,
+you know, there are many, many links
 
 38
-00:02:16,920 --> 00:02:19,840
- So you can't really find the one end.
+00:01:39,770 --> 00:01:41,020
+here, but we don't have
 
 39
-00:02:19,840 --> 00:02:22,680
- And so what we do is we make a table called membership.
+00:01:41,020 --> 00:01:45,120
+a way to model the
+many over here to here.
 
 40
-00:02:22,680 --> 00:02:24,020
- And in that table of membership,
+00:01:45,120 --> 00:01:48,430
+And so what you do is you basically
+say, oh, there's a lot of these
 
 41
-00:02:24,020 --> 00:02:27,360
- we actually often don't put a primary key in at all.
+00:01:48,430 --> 00:01:49,060
+things.
 
 42
-00:02:27,360 --> 00:02:30,200
- We simply put in two foreign keys.
+00:01:49,060 --> 00:01:52,520
+There's many that go to the one, the
+many that go to the one, and then
 
 43
-00:02:30,200 --> 00:02:32,200
- And if we're going to put a uniqueness constraint,
+00:01:52,520 --> 00:01:56,680
+in here you sort of create that
+many-ness that you want to create.
 
 44
-00:02:32,200 --> 00:02:38,120
- we put a combination of the two foreign keys as the uniqueness constraint.
+00:01:56,680 --> 00:02:01,260
+So it's probably just as easy
+to look at a sample of this.
 
 45
-00:02:38,120 --> 00:02:42,680
- So we say there could be duplicate user IDs and duplicate course IDs, but
+00:02:01,260 --> 00:02:05,880
+So let's imagine a learning management
+system where you're taking a
 
 46
-00:02:42,680 --> 00:02:47,440
- there can only be user ID course ID combinations, that has to be unique.
+00:02:05,880 --> 00:02:06,680
+class and there are
 
 47
-00:02:47,440 --> 00:02:52,480
- So you can make unique be more than one column.
+00:02:06,680 --> 00:02:10,040
+some people that are teachers and
+some people that are students and
 
 48
-00:02:52,480 --> 00:02:56,440
- And so if you imagine a course table, and a user table, there's a user ID,
+00:02:10,040 --> 00:02:11,380
+many students are members
 
 49
-00:02:56,440 --> 00:02:59,400
- the name and email, and the course has a title and an ID.
+00:02:11,380 --> 00:02:12,960
+of many classes.
 
 50
-00:02:59,400 --> 00:03:03,620
- And then we have this little table that just is the connector table that shows
+00:02:12,960 --> 00:02:16,590
+A student can be part of many classes
+and a class has many students in
 
 51
-00:03:03,620 --> 00:03:07,480
- the points out, and so we can expand this membership.
+00:02:16,590 --> 00:02:19,880
+it. So you can't really
+find the one end.
 
 52
-00:03:07,480 --> 00:03:10,040
- So let's take a look at how that works.
+00:02:19,880 --> 00:02:22,720
+And so what we do is we make
+a table called membership.
 
 53
-00:03:10,040 --> 00:03:13,600
- So we're going to create some tables.
+00:02:22,720 --> 00:02:26,370
+And in that table of membership, we
+actually often don't put a primary
 
 54
-00:03:13,600 --> 00:03:22,240
- And these are very classic tables because these are the one end of it.
+00:02:26,370 --> 00:02:27,400
+key in at all.
 
 55
-00:03:22,240 --> 00:03:23,920
- So these are the one end of it.
+00:02:27,400 --> 00:02:30,680
+We simply put in two foreign keys.
 
 56
-00:03:23,920 --> 00:03:27,920
- So it has a primary key, a title, a logical key, email.
+00:02:30,680 --> 00:02:34,600
+And if we're going to put a uniqueness
+constraint, we put a combination
 
 57
-00:03:27,920 --> 00:03:30,200
- There's a primary key for course, and then there's text.
+00:02:34,600 --> 00:02:36,720
+of the two foreign keys
 
 58
-00:03:30,200 --> 00:03:33,160
- So we add this unique to kind of indicate that it's a logical key.
+00:02:36,720 --> 00:02:38,160
+as the uniqueness constraint.
 
 59
-00:03:33,160 --> 00:03:36,920
- We're not going to allow ourselves to put any duplicates in here.
+00:02:38,160 --> 00:02:42,370
+So we say there could be duplicate
+user IDs and duplicate course IDs,
 
 60
-00:03:36,920 --> 00:03:42,280
- Now the connector database here is a table member, and
+00:02:42,370 --> 00:02:46,560
+but there can only be, you know,
+user ID, course ID combinations.
 
 61
-00:03:42,280 --> 00:03:45,520
-it has two foreign keys, user ID and course ID.
+00:02:46,560 --> 00:02:47,560
+That has to be unique.
 
 62
-00:03:45,520 --> 00:03:47,400
- And you can model some data here.
+00:02:47,560 --> 00:02:52,520
+So you can make unique
+be more than one column.
 
 63
-00:03:47,400 --> 00:03:51,520
- So I'm going to model role, which is going to be zero equals student, and
+00:02:52,520 --> 00:02:56,120
+And so if you imagine a course table
+and a user table, there's a user
 
 64
-00:03:51,520 --> 00:03:52,720
- one equals instructor.
+00:02:56,120 --> 00:02:59,400
+ID, the name and email and the
+course has a title and an ID.
 
 65
-00:03:52,720 --> 00:03:55,920
- And then I'm going to indicate that the primary key, or
+00:02:59,400 --> 00:03:03,350
+And then we have this little table
+that just is the connector table
 
 66
-00:03:55,920 --> 00:04:00,880
- uniqueness constraint, is the combination of the user ID and a course ID.
+00:03:03,350 --> 00:03:04,720
+that shows the points
 
 67
-00:04:00,880 --> 00:04:06,840
- Now when we say the primary key, it both limits our ability to insert duplicates.
+00:03:04,720 --> 00:03:05,720
+out.
 
 68
-00:04:06,840 --> 00:04:10,440
- But it also allows the database to optimize its scanning because it knows
+00:03:05,720 --> 00:03:07,500
+And so we can expand
+this membership.
 
 69
-00:04:10,440 --> 00:04:12,800
- that that combination is always unique.
+00:03:07,500 --> 00:03:10,100
+So let's take a look
+at how that works.
 
 70
-00:04:12,800 --> 00:04:16,000
- And so it can organize its disk structure and
+00:03:10,100 --> 00:03:13,920
+So we're going to
+create some tables.
 
 71
-00:04:16,000 --> 00:04:20,320
- storage structure to understand how to look things up more efficiently.
+00:03:13,920 --> 00:03:22,280
+And these are very classic tables
+because these are the one end of it.
 
 72
-00:04:20,320 --> 00:04:23,400
- Knowing that once it's found a user ID, course ID combination,
+00:03:22,280 --> 00:03:23,940
+So these are the one end of it.
 
 73
-00:04:23,400 --> 00:04:25,680
- it doesn't have to look any farther because they're unique.
+00:03:23,940 --> 00:03:28,000
+So it has a primary key,
+a title, a logical key, email.
 
 74
-00:04:25,680 --> 00:04:29,480
- And so all of these contracts that we add speed things up,
+00:03:28,000 --> 00:03:30,280
+There's a primary key for
+course and then there's text.
 
 75
-00:04:29,480 --> 00:04:31,560
- save storage, and makes things more efficient.
+00:03:30,280 --> 00:03:33,200
+We add this unique to kind of
+indicate that it's a logical key.
 
 76
-00:04:31,560 --> 00:04:35,200
- But in ways we don't always know exactly how they happened.
+00:03:33,200 --> 00:03:36,940
+We're not going to allow ourselves
+to put any duplicates in here.
 
 77
-00:04:35,200 --> 00:04:39,520
- And so let's go ahead and make these, let's go ahead and make these guys.
+00:03:36,940 --> 00:03:42,620
+Now the connector database here
+is a table member and it has two
 
 78
-00:04:39,520 --> 00:04:42,560
- I think I will start with a new database.
+00:03:42,620 --> 00:03:43,680
+foreign keys, user ID
 
 79
-00:04:42,560 --> 00:04:47,840
- I'm going to call it LMS, for learning management system.
+00:03:43,680 --> 00:03:47,480
+and artist, course ID, and you
+can actually model some data here.
 
 80
-00:04:49,680 --> 00:04:52,320
- No, I don't really want to do that one.
+00:03:47,480 --> 00:03:51,280
+So I'm going to model role, which
+is going to be zero equals student
 
 81
-00:04:52,320 --> 00:04:57,320
- And so I'm going to not create the table, I'm going to do everything in SQL.
+00:03:51,280 --> 00:03:53,800
+and one equals instructor.
 
 82
-00:04:57,320 --> 00:04:59,600
- And so let me see if it's in my cheat sheet.
+00:03:53,800 --> 00:03:56,670
+And then I'm going to indicate
+that the primary key or uniqueness
 
 83
-00:04:59,600 --> 00:05:00,920
- No, that's not in my cheat sheet.
+00:03:56,670 --> 00:03:58,780
+constraint is the combination
 
 84
-00:05:00,920 --> 00:05:03,120
- So I have to fix the cheat sheet again for you.
+00:03:58,780 --> 00:04:00,880
+of the user ID and a course ID.
 
 85
-00:05:03,120 --> 00:05:06,360
- By the time you see the cheat sheet, all these things will be in there.
+00:04:00,880 --> 00:04:05,500
+Now when we say the primary key,
+it both limits our ability to insert
 
 86
-00:05:06,360 --> 00:05:09,840
- So I'm going to go in here and I'm going to grab create table user.
+00:04:05,500 --> 00:04:07,280
+duplicates, but it also
 
 87
-00:05:09,840 --> 00:05:14,760
- Actually, I'm going to grab them all, watch this.
+00:04:07,280 --> 00:04:11,210
+allows the database to optimize its
+scanning because it knows that that
 
 88
-00:05:16,760 --> 00:05:20,760
- Grab them all, highlight all these.
+00:04:11,210 --> 00:04:12,120
+combination is
 
 89
-00:05:20,760 --> 00:05:24,720
- Go over to SQLite browser, blast them all in.
+00:04:12,120 --> 00:04:16,790
+always unique and so it can organize
+its disk structure and storage
 
 90
-00:05:24,720 --> 00:05:28,440
- And then I'll put a semicolon at the end of each one of the statements.
+00:04:16,790 --> 00:04:18,640
+structure to understand
 
 91
-00:05:28,440 --> 00:05:32,480
- And I'm going to run them.
+00:04:18,640 --> 00:04:21,980
+how to look things up more efficiently,
+knowing that once it's found a
 
 92
-00:05:32,480 --> 00:05:37,360
- So did I look, does it look good?
+00:04:21,980 --> 00:04:22,920
+user ID, course ID
 
 93
-00:05:37,360 --> 00:05:39,680
- Yep, yep, yep.
+00:04:22,920 --> 00:04:25,680
+combination, it doesn't have to look
+any farther because they're unique.
 
 94
-00:05:39,680 --> 00:05:41,280
- So I got a course.
+00:04:25,680 --> 00:04:29,650
+And so all of these contracts that
+we add speed things up, save storage,
 
 95
-00:05:41,280 --> 00:05:44,120
- I got membership, two foreign keys, and I got user.
+00:04:29,650 --> 00:04:30,640
+and makes things
 
 96
-00:05:44,120 --> 00:05:45,000
- So that all looks good.
+00:04:30,640 --> 00:04:34,350
+more efficient, but in ways we
+don't always know exactly how they
 
 97
-00:05:46,440 --> 00:05:49,120
- Okay, so now we're going to have to insert some data in.
+00:04:34,350 --> 00:04:35,200
+happened.
 
 98
-00:05:49,120 --> 00:05:55,440
- And we're going to insert from the outside in.
+00:04:35,200 --> 00:04:39,880
+And so let's go ahead and make
+these, let's go ahead and make these
 
 99
-00:05:55,440 --> 00:05:57,280
- And so we're going to just put the name and email.
+00:04:39,880 --> 00:04:43,560
+guys. I think I will
+start with a new database.
 
 100
-00:05:57,280 --> 00:06:00,600
- The ID will be automatically assigned for the users.
+00:04:43,560 --> 00:04:49,580
+I'm going to call it LMS,
+for Learning Management System.
 
 101
-00:06:00,600 --> 00:06:02,280
- And we're going to do the same thing.
+00:04:49,580 --> 00:04:52,200
+No, I don't really
+want to do that one.
 
 102
-00:06:02,280 --> 00:06:05,520
- The ID and the courses will be automatically assigned.
+00:04:52,200 --> 00:04:56,820
+And so I'm going to not create the
+table, I'm going to do everything in
 
 103
-00:06:05,520 --> 00:06:10,720
- So let me just grab all this stuff, go into SQL.
+00:04:56,820 --> 00:04:59,560
+SQL. And so let me see if
+it's in my cheat sheet.
 
 104
-00:06:10,720 --> 00:06:13,200
- That has the semicolons at the end already for me.
+00:04:59,560 --> 00:05:00,840
+Nope, that's not in my cheat sheet.
 
 105
-00:06:13,200 --> 00:06:14,680
- Thank you very much.
+00:05:00,840 --> 00:05:03,080
+So I have to fix the
+cheat sheet again for you.
 
 106
-00:06:14,680 --> 00:06:18,800
- Now I'm going to run it, and if I take a look at my data,
+00:05:03,080 --> 00:05:06,280
+By the time you see the cheat sheet,
+all these things will be in there.
 
 107
-00:06:18,800 --> 00:06:21,720
- now I've got primary keys for the courses.
+00:05:06,280 --> 00:05:12,400
+So I'm going to go in here and I'm
+going to grab Create Table User.
 
 108
-00:06:21,720 --> 00:06:24,960
- And I've got primary keys for the users.
+00:05:12,400 --> 00:05:16,640
+Actually, I'm going to
+grab them all, watch this.
 
 109
-00:06:24,960 --> 00:06:27,240
- And I've got nothing in the membership table.
+00:05:16,640 --> 00:05:22,870
+Grab them all, highlight all these,
+go over to SQLite browser, blast
 
 110
-00:06:27,240 --> 00:06:31,040
- And I have to, I of course have to remember what these values are because
+00:05:22,870 --> 00:05:24,600
+them all in.
 
 111
-00:06:31,040 --> 00:06:34,400
- Jane is one and Ed is two and Sue is three, right?
+00:05:24,600 --> 00:05:31,720
+And then I'll put a semicolon at the
+end of each one of the statements.
 
 112
-00:06:34,400 --> 00:06:37,720
- And Python is one, SQL is two is three.
+00:05:31,720 --> 00:05:35,880
+And I'm going to run them.
 
 113
-00:06:37,720 --> 00:06:42,280
- And so when I go into membership, I've got two foreign keys here and a role.
+00:05:35,880 --> 00:05:38,480
+So did I look, does it look good?
 
 114
-00:06:42,280 --> 00:06:46,440
- And they just have to be for the course person combination.
+00:05:38,480 --> 00:05:41,280
+Yep, yep, yep, so I got a course.
 
 115
-00:06:46,440 --> 00:06:50,160
- And so it's a little tricky to figure all this stuff out.
+00:05:41,280 --> 00:05:44,120
+I got membership,
+two foreign keys, and I got user.
 
 116
-00:06:50,160 --> 00:06:51,920
- But again, these are just numbers.
+00:05:44,120 --> 00:05:47,240
+So that all looks good, okay?
 
 117
-00:06:51,920 --> 00:06:55,520
- And if you look at these numbers, user ID, course ID, role, well,
+00:05:47,240 --> 00:05:49,360
+So now we're going to have
+to insert some data in.
 
 118
-00:06:55,520 --> 00:06:57,520
- user ID one is in course one.
+00:05:49,360 --> 00:05:55,440
+And we're going to insert
+from the outside in.
 
 119
-00:06:57,520 --> 00:06:59,640
- User ID is in course as the teacher.
+00:05:55,440 --> 00:05:57,240
+And so we're going to just
+put the name and email.
 
 120
-00:06:59,640 --> 00:07:03,400
- User ID two is in course one as the student, etc., etc., etc.
+00:05:57,240 --> 00:06:00,600
+The ID will be automatically
+assigned for the users.
 
 121
-00:07:03,400 --> 00:07:06,840
- So I'm making these connections by just putting these little numbers in.
+00:06:00,600 --> 00:06:02,240
+And we're going to do
+the same thing, and
 
 122
-00:07:06,840 --> 00:07:12,040
- And once again, conveniently, I have all my semicolons perfectly in place.
+00:06:02,240 --> 00:06:05,480
+the ID and the courses will
+be automatically assigned.
 
 123
-00:07:12,040 --> 00:07:16,240
- So I go to SQL and then I run that.
+00:06:05,480 --> 00:06:10,720
+So let me just grab all this stuff,
+go into SQL.
 
 124
-00:07:16,240 --> 00:07:21,560
- And then I take and I look at my membership data and there it is.
+00:06:10,720 --> 00:06:14,680
+That has the semicolons at the end
+already for me, thank you very much.
 
 125
-00:07:21,560 --> 00:07:24,880
- So two foreign keys and a bit of data modeled at the connection.
+00:06:14,680 --> 00:06:15,520
+Now I'm going to run it.
 
 126
-00:07:24,880 --> 00:07:26,280
- That's the way we say that.
+00:06:15,520 --> 00:06:20,810
+And if I take a look at my data,
+now I've got primary keys for the
 
 127
-00:07:26,280 --> 00:07:28,200
- The role is modeled at the connection.
+00:06:20,810 --> 00:06:24,920
+courses. And I've got
+primary keys for the users.
 
 128
-00:07:28,200 --> 00:07:30,760
- So now we build all this stuff up,
+00:06:24,920 --> 00:06:27,200
+And I've got nothing in
+the membership table.
 
 129
-00:07:30,760 --> 00:07:34,840
- we can write some queries that take a look at this.
+00:06:27,200 --> 00:06:30,200
+And I have to, I of course have
+to remember what these values are
 
 130
-00:07:34,840 --> 00:07:38,760
- And so what we're going to do is we're going to look at who's in what course and
+00:06:30,200 --> 00:06:34,360
+because Jane is one and Ed is
+two and Sue is three, right?
 
 131
-00:07:38,760 --> 00:07:43,780
- what role are they, and we're going to sort this in a nice way.
+00:06:34,360 --> 00:06:37,720
+And Python is one,
+SQL is two, is three.
 
 132
-00:07:43,780 --> 00:07:47,360
- So let's just take a quick look at the code we're writing.
+00:06:37,720 --> 00:06:41,520
+And so when I go into membership,
+I've got two foreign keys here and a
 
 133
-00:07:47,360 --> 00:07:50,760
- We're going to do a select from three tables, the user name,
+00:06:41,520 --> 00:06:46,400
+role. And they just have to be
+for the course person combination.
 
 134
-00:07:50,760 --> 00:07:53,720
- the member role, the course title.
+00:06:46,400 --> 00:06:50,120
+And so it's a little tricky
+to figure all this stuff out.
 
 135
-00:07:53,720 --> 00:07:57,840
- So in effect, we're not showing any of the foreign keys or the primary keys.
+00:06:50,120 --> 00:06:51,920
+But again, these are just numbers.
 
 136
-00:07:57,840 --> 00:08:00,640
- We're going to go from the user table, join to the member table,
+00:06:51,920 --> 00:06:55,080
+And if you look at these numbers,
+user ID, course ID, role.
 
 137
-00:08:00,640 --> 00:08:02,000
- join to the course table.
+00:06:55,080 --> 00:06:57,520
+Well, user ID one is in course one.
 
 138
-00:08:02,000 --> 00:08:03,520
- This is pretty easy to write.
+00:06:57,520 --> 00:06:59,640
+User ID is in course as the teacher.
 
 139
-00:08:03,520 --> 00:08:05,720
- You know there are three tables you want to go across.
+00:06:59,640 --> 00:07:03,400
+User ID two is in course one as
+the student, etc., etc., etc.
 
 140
-00:08:05,720 --> 00:08:09,600
- The on clause is also very easy to write, right?
+00:07:03,400 --> 00:07:06,880
+So I'm making these connections by
+just putting these little numbers in.
 
 141
-00:08:09,600 --> 00:08:14,400
- The on clause models each of these connections where the member's user ID
+00:07:06,880 --> 00:07:11,350
+And once again, conveniently, I
+have all my semicolons perfectly in
 
 142
-00:08:14,400 --> 00:08:20,160
- is equal to the user's ID and
+00:07:11,350 --> 00:07:16,160
+place. So I go to SQL,
+and then I run that.
 
 143
-00:08:20,160 --> 00:08:24,280
- where the member's course ID is equal to the course ID.
+00:07:16,160 --> 00:07:21,560
+And then I take and I look at my
+membership data, and there it is.
 
 144
-00:08:24,280 --> 00:08:28,280
- So we're going to concatenate all three of these tables together, but
+00:07:21,560 --> 00:07:24,880
+So two foreign keys and a bit of
+data modeled at the connection.
 
 145
-00:08:28,280 --> 00:08:30,760
- we're only going to keep rows where it matters.
+00:07:24,880 --> 00:07:26,280
+That's the way we say that.
 
 146
-00:08:30,760 --> 00:08:35,880
- Now this role doesn't participate, but we're going to print that out.
+00:07:26,280 --> 00:07:28,200
+The role is modeled
+at the connection.
 
 147
-00:08:35,880 --> 00:08:39,760
- And we're going to order it by the course title first, and
+00:07:28,200 --> 00:07:30,760
+So now we build all this stuff up.
 
 148
-00:08:39,760 --> 00:08:43,560
- then the member role second, and the name third.
+00:07:30,760 --> 00:07:34,800
+We can write some queries
+that take a look at this.
 
 149
-00:08:43,560 --> 00:08:44,480
- And so let's run that.
+00:07:34,800 --> 00:07:38,510
+And so what we're gonna do is we're
+gonna look at who's in what course
 
 150
-00:08:44,480 --> 00:08:57,520
- So we've reconnected it.
+00:07:38,510 --> 00:07:43,800
+and what role are they, and we're
+going to sort this in a nice way.
 
 151
-00:08:57,520 --> 00:09:00,680
- So Ed's the teacher of the PHP class, Sue's the student of the PHP class.
+00:07:43,800 --> 00:07:47,360
+So let's just take a quick
+look at the code we're writing.
 
 152
-00:09:00,680 --> 00:09:03,080
- Jane is the teacher in the Python class.
+00:07:47,360 --> 00:07:50,760
+We're gonna do a select from
+three tables, the user name,
 
 153
-00:09:03,080 --> 00:09:06,120
- Ed's a student, and Sue is a student in the Python class.
+00:07:50,760 --> 00:07:53,720
+the member role, the course title.
 
 154
-00:09:06,120 --> 00:09:10,400
- Ed's the teacher in the SQL class, and Jane is the student in the SQL class.
+00:07:53,720 --> 00:07:57,270
+So in effect, we're not showing any
+of the foreign keys or the primary
 
 155
-00:09:10,400 --> 00:09:15,520
- And so we have many people, there are many students in many classes.
+00:07:57,270 --> 00:08:00,740
+keys. We're going to go from the
+user table, join to the member table,
 
 156
-00:09:15,520 --> 00:09:20,120
- And so we have modeled that, but we modeled that with this sort of table.
+00:08:00,740 --> 00:08:02,000
+join to the course table.
 
 157
-00:09:20,120 --> 00:09:23,800
- And if you look at a piece of software that I've written called SUGI, which is
+00:08:02,000 --> 00:08:03,520
+This is pretty easy to write.
 
 158
-00:09:23,800 --> 00:09:27,480
- a standalone learning management system that's built with learning tools,
+00:08:03,520 --> 00:08:05,720
+You know there are three
+tables you want to go across.
 
 159
-00:09:27,480 --> 00:09:33,800
- you will see in anything where membership where we have a user table.
+00:08:05,720 --> 00:08:09,640
+The on clause is also
+very easy to write, right?
 
 160
-00:09:33,800 --> 00:09:36,080
- We have a context, which is also the course table.
+00:08:09,640 --> 00:08:14,260
+The on clause models each of these
+connections where the member's user
 
 161
-00:09:36,080 --> 00:09:37,560
- And then we have a membership table.
+00:08:14,260 --> 00:08:20,160
+ID is equal to the user's ID and
 
 162
-00:09:37,560 --> 00:09:39,040
- And you look, here's these foreign keys.
+00:08:20,160 --> 00:08:24,280
+where the member's course ID
+is equal to the course ID.
 
 163
-00:09:39,040 --> 00:09:42,800
- It's kind of like that's the many side, that's the one side, many to one.
+00:08:24,280 --> 00:08:28,280
+So we're gonna concatenate all
+three of these tables together, but
 
 164
-00:09:42,800 --> 00:09:49,280
- And so this is now an effect of many to many between these two.
+00:08:28,280 --> 00:08:30,780
+we're going to only keep
+rows where it matters.
 
 165
-00:09:49,280 --> 00:09:54,400
- But then it's modeled as a series of many to one, many to one relationships.
+00:08:30,780 --> 00:08:35,880
+Now this role doesn't participate,
+but we're gonna print that out.
 
 166
-00:09:54,400 --> 00:09:58,720
- And you see this all the time in all kinds of things where membership or
+00:08:35,880 --> 00:08:39,760
+And we're gonna order it by
+the course title first, and
 
 167
-00:09:58,720 --> 00:10:02,440
- other kinds of things are necessary, many to one, many to many.
+00:08:39,760 --> 00:08:44,520
+then the member role second, and the
+name third, and so let's run that.
 
 168
-00:10:02,440 --> 00:10:07,680
- So, with all that, there's so much to learn.
+00:08:55,280 --> 00:08:57,520
+So we've reconnected it.
 
 169
-00:10:07,680 --> 00:10:10,560
- It's both easy and complex at the same time.
+00:08:57,520 --> 00:09:00,810
+So Ed's the teacher of the PHP
+class, Sue is the student in the PHP
 
 170
-00:10:10,560 --> 00:10:12,080
- It's easy when someone shows you how to do it.
+00:09:00,810 --> 00:09:03,880
+class, Jane is the teacher in the
+Python class, Ed's a student, and
 
 171
-00:10:12,080 --> 00:10:15,200
- But at some point, you will learn how to build database models.
+00:09:03,880 --> 00:09:06,080
+Sue is a student in
+the Python class.
 
 172
-00:10:15,200 --> 00:10:17,000
- And you realize, it wasn't so bad.
+00:09:06,080 --> 00:09:09,880
+Ed's the teacher in the SQL class,
+and Jane is the student in the SQL
 
 173
-00:10:17,000 --> 00:10:19,040
- It takes a while to get used to them.
+00:09:09,880 --> 00:09:10,352
+class. And so we have many people
+in, there are many students in many
 
 174
-00:10:19,040 --> 00:10:22,160
- This really just is a quick walk.
+00:09:10,352 --> 00:09:15,800
+classes there, and
 
 175
-00:10:22,160 --> 00:10:30,080
- The bottom line is, what we just did seems like it was, wow, that's nice.
+00:09:15,800 --> 00:09:20,080
+so we have modeled that, but we
+model that with this sort of table.
 
 176
-00:10:30,080 --> 00:10:31,200
- Do you really have to do that?
+00:09:20,080 --> 00:09:22,880
+And if you look at a piece of software
+that I've written called Tsugi,
 
 177
-00:10:31,200 --> 00:10:34,960
- And the answer is, if you're going to scale it all, you absolutely have to.
+00:09:22,880 --> 00:09:26,560
+which is a standalone learning
+management system that's built with
 
 178
-00:10:34,960 --> 00:10:38,320
- Because you simply can't read and write data sequentially.
+00:09:26,560 --> 00:09:27,460
+learning tools,
 
 179
-00:10:38,320 --> 00:10:42,720
- You can't read through, update one little piece of data in a file by reading all
+00:09:27,460 --> 00:09:33,760
+you will see in anything we're in
+membership where we have a user table,
 
 180
-00:10:42,720 --> 00:10:44,520
- the way through and then writing a new copy of the file.
+00:09:33,760 --> 00:09:36,400
+we have a context which is also the
+course table, and then we have a
 
 181
-00:10:44,520 --> 00:10:46,120
- That could take seconds.
+00:09:36,400 --> 00:09:37,520
+membership table.
 
 182
-00:10:46,120 --> 00:10:48,960
- And in a system like an online system,
+00:09:37,520 --> 00:09:39,000
+And you look,
+here's these foreign keys.
 
 183
-00:10:48,960 --> 00:10:51,400
- you get a hundredth of a second to do something like that.
+00:09:39,000 --> 00:09:42,760
+It's kinda like that's the many side,
+that's the one side, many to one.
 
 184
-00:10:51,400 --> 00:10:54,720
- And the databases make it so that happens in a thousandth of a second.
+00:09:42,760 --> 00:09:49,520
+And so this is now an effect of
+many to many between these two, but
 
 185
-00:10:54,720 --> 00:10:57,840
- So ultimately, you simply have to take advantage of this.
+00:09:49,520 --> 00:09:54,400
+then it's modeled as a series of many
+to one, many to one relationships.
 
 186
-00:10:57,840 --> 00:11:02,000
- You just can't, if you're going to modify data, you can read data from flat files.
+00:09:54,400 --> 00:09:58,720
+And you see this all the time in all
+kinds of things where membership or
 
 187
-00:11:02,000 --> 00:11:06,280
- But even if you're going to read a lot of data, if it's big, it slows down terribly.
+00:09:58,720 --> 00:10:02,440
+other kinds of things are necessary,
+many to many.
 
 188
-00:11:06,280 --> 00:11:10,560
- So it might seem like there's a trade off that you could debate whether this is worth it.
+00:10:02,440 --> 00:10:07,680
+So, with all that,
+there's so much to learn.
 
 189
-00:11:10,560 --> 00:11:14,520
- But if you're going to deal with a lot of data, you've got no choice.
+00:10:07,680 --> 00:10:10,560
+It's both easy and
+complex at the same time.
 
 190
-00:11:14,520 --> 00:11:18,120
- It's really not as much a trade off as you think.
+00:10:10,560 --> 00:10:12,040
+It's easy when someone
+shows you how to do it.
 
 191
-00:11:18,120 --> 00:11:21,520
- So this has been a quick romp through databases.
+00:10:12,040 --> 00:10:15,200
+But at some point, you will learn
+how to build database models.
 
 192
-00:11:21,520 --> 00:11:24,000
- We talked a little bit about indexes.
+00:10:15,200 --> 00:10:19,040
+And you realize, it wasn't so bad,
+it takes a while to get used to them.
 
 193
-00:11:24,000 --> 00:11:24,800
- There are constraints.
+00:10:19,040 --> 00:10:22,320
+And it's really just
+as a quick walk.
 
 194
-00:11:24,800 --> 00:11:26,600
- We talked a little bit about the not null stuff.
+00:10:22,320 --> 00:10:29,370
+The bottom line is, what we just
+did seems like it was, wow, that's
 
 195
-00:11:26,600 --> 00:11:27,760
- We've talked about that.
+00:10:29,370 --> 00:10:31,240
+nice. Do you really have to do that?
 
 196
-00:11:27,760 --> 00:11:29,240
- Uniqueness, that's a constraint.
+00:10:31,240 --> 00:10:35,000
+And the answer is, if you're gonna
+scale it all, you absolutely have to.
 
 197
-00:11:29,240 --> 00:11:33,000
- Another whole area is what's called transactions.
+00:10:35,000 --> 00:10:38,360
+Because you simply can't read
+and write data sequentially.
 
 198
-00:11:33,000 --> 00:11:35,480
- And that's the locking of little areas.
+00:10:38,360 --> 00:10:42,360
+You can't read through, update one
+little piece of data in a file by
 
 199
-00:11:35,480 --> 00:11:40,200
- So you can read an area, then lock it, then update it to make sure no one else reads it.
+00:10:42,360 --> 00:10:44,560
+reading all the way through and
+then writing a new copy of the file.
 
 200
-00:11:40,200 --> 00:11:45,280
- And so they make sure they either get the version before you looked at it.
+00:10:44,560 --> 00:10:46,160
+That could take seconds.
 
 201
-00:11:45,280 --> 00:11:46,960
- Or before you change it or after you change it.
+00:10:46,160 --> 00:10:50,470
+And in a system like an online system,
+you get a hundredth of a second
 
 202
-00:11:46,960 --> 00:11:51,960
- And so that's how you make sure that you can't do things having to
+00:10:50,470 --> 00:10:53,000
+to do something like that
+and the databases make it so
 
 203
-00:11:51,960 --> 00:11:57,000
- do with bank account balances and get yourself in trouble.
+00:10:53,000 --> 00:10:54,760
+that happens in a
+thousandth of a second.
 
 204
-00:11:57,000 --> 00:11:58,520
- So these are a lot of SQL.
+00:10:54,760 --> 00:10:57,880
+So, ultimately, you simply
+have to take advantage of this.
 
 205
-00:11:58,520 --> 00:11:59,480
- It's really fascinating.
+00:10:57,880 --> 00:11:01,400
+You just can't, if you're gonna
+modify data, you can read data from
 
 206
-00:11:59,480 --> 00:12:04,880
- SQL is a fascinating thing to use and learn and performance tune and enjoy.
+00:11:01,400 --> 00:11:02,080
+flat files.
 
 207
-00:12:04,880 --> 00:12:08,720
- So relational databases are cool.
+00:11:02,080 --> 00:11:05,200
+But even if you're gonna read a lot
+of data, if it's big, it slows down
 
 208
-00:12:08,720 --> 00:12:10,320
- This gets us started.
+00:11:05,200 --> 00:11:06,320
+terribly.
 
 209
-00:12:10,320 --> 00:12:15,320
- The big thing is don't allow replication vertically of string data.
+00:11:06,320 --> 00:11:09,800
+So it might seem like there's a trade
+off that you could debate whether
 
 210
-00:12:15,320 --> 00:12:17,240
- Pull that out into a separate table.
+00:11:09,800 --> 00:11:10,160
+this is
 
 211
-00:12:17,240 --> 00:12:21,200
- Establish a primary key and then have foreign keys that point to that primary key.
+00:11:10,160 --> 00:11:14,100
+worth it, but if you're gonna deal
+with a lot of data, you've got no
 
 212
-00:12:21,200 --> 00:12:23,840
- It is not just how much data you store.
+00:11:14,100 --> 00:11:18,160
+choice. It's really not as
+much a trade off as you think.
 
 213
-00:12:23,840 --> 00:12:26,920
- It's sort of a compression way, as a way of compressing data.
+00:11:18,160 --> 00:11:21,560
+So, this has been a quick
+romp through databases.
 
 214
-00:12:26,920 --> 00:12:29,880
- You might think strings take no data, but they do.
+00:11:21,560 --> 00:11:24,840
+We talked a little bit about
+indexes. There are constraints.
 
 215
-00:12:29,880 --> 00:12:31,600
- Numbers take a lot less data.
+00:11:24,840 --> 00:11:26,640
+We talked a little bit
+about the not null stuff.
 
 216
-00:12:31,600 --> 00:12:35,800
- And it's both how much data that's stored, but also how much data has to be scanned.
+00:11:26,640 --> 00:11:27,800
+We've talked about that.
 
 217
-00:12:35,800 --> 00:12:38,240
- And that way joins work.
+00:11:27,800 --> 00:11:29,280
+Uniqueness, that's a constraint.
 
 218
-00:12:38,240 --> 00:12:42,720
- That's part of the magic of why Oracle is such a successful company.
+00:11:29,280 --> 00:11:33,040
+Another whole area is
+what's called transactions.
 
 219
-00:12:42,720 --> 00:12:46,960
- It's a bit of art form and it's something that you can work your whole life.
+00:11:33,040 --> 00:11:35,520
+And that's the locking
+of little areas.
 
 220
-00:12:46,960 --> 00:12:48,320
- And always get better at.
+00:11:35,520 --> 00:11:37,360
+So you can read an area,
+then lock it, and
 
 221
-00:13:12,720 --> 00:13:15,300
- (upbeat music)
+00:11:37,360 --> 00:11:40,240
+then update it to make
+sure no one else reads it.
+
+222
+00:11:40,240 --> 00:11:45,320
+And so they make sure they either
+get the version before you looked at
+
+223
+00:11:45,320 --> 00:11:47,040
+it or before you change
+it or after you change it.
+
+224
+00:11:47,040 --> 00:11:52,120
+And so that's how you make sure that
+you can't do things having to do
+
+225
+00:11:52,120 --> 00:11:57,000
+with bank account balances
+and get yourself in trouble.
+
+226
+00:11:57,000 --> 00:11:59,520
+So these are a lot of SQL.
+It's really fascinating.
+
+227
+00:11:59,520 --> 00:12:04,340
+SQL is a fascinating thing to use
+and learn and performance tune and
+
+228
+00:12:04,340 --> 00:12:08,760
+enjoy. So, relational
+databases are cool.
+
+229
+00:12:08,760 --> 00:12:10,360
+This gets us started.
+
+230
+00:12:10,360 --> 00:12:15,360
+The big thing is don't allow
+replication vertically of string data.
+
+231
+00:12:15,360 --> 00:12:18,440
+Pull that out into a separate table,
+establish a primary key, and
+
+232
+00:12:18,440 --> 00:12:21,200
+then have foreign keys that
+point to that primary key.
+
+233
+00:12:21,200 --> 00:12:23,840
+It is not just how
+much data you store.
+
+234
+00:12:23,840 --> 00:12:26,920
+It's sort of a compression way,
+as a way of compressing data.
+
+235
+00:12:26,920 --> 00:12:29,880
+You might think strings
+take no data, but they do.
+
+236
+00:12:29,880 --> 00:12:31,640
+Numbers take a lot less data.
+
+237
+00:12:31,640 --> 00:12:33,640
+And it's both how much
+data that's stored, but
+
+238
+00:12:33,640 --> 00:12:35,800
+also how much data
+has to be scanned.
+
+239
+00:12:35,800 --> 00:12:40,960
+And that way joins work, that's part
+of the magic of why Oracle is such
+
+240
+00:12:40,960 --> 00:12:42,760
+a successful company.
+
+241
+00:12:42,760 --> 00:12:46,080
+It's a bit of art form, and it's
+something that you can work your whole
+
+242
+00:12:46,080 --> 00:12:47,320
+life and
+
+243
+00:12:47,320 --> 00:12:48,320
+always get better at.
+
+244
+00:13:05,800 --> 00:13:13,240
+[MUSIC]

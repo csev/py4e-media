@@ -1,0 +1,1031 @@
+1
+00:00:00,000 --> 00:00:10,960
+Hello everybody and welcome to Python
+for Everybody. We are going to be
+
+2
+00:00:10,960 --> 00:00:12,640
+doing some code walkthroughs.
+
+3
+00:00:12,640 --> 00:00:18,020
+If you want the sample code, you can
+download the zip from our website.
+
+4
+00:00:18,020 --> 00:00:18,480
+The work that we're
+
+5
+00:00:18,480 --> 00:00:22,960
+doing right now is we are in the
+process of building a spider and
+
+6
+00:00:22,960 --> 00:00:26,760
+visualization tool for
+
+7
+00:00:26,760 --> 00:00:31,030
+email data that came originally from
+this website, Gmane, but I've got
+
+8
+00:00:31,030 --> 00:00:31,720
+my own copy
+
+9
+00:00:31,720 --> 00:00:39,850
+of it. What we've done before is we
+ran gmane.py and I grabbed a URL. I
+
+10
+00:00:39,850 --> 00:00:42,140
+have a URL that has
+
+11
+00:00:42,140 --> 00:00:48,390
+all this data and I downloaded that
+and then I ran Gmane again to catch
+
+12
+00:00:48,390 --> 00:00:49,840
+up and so it took
+
+13
+00:00:49,840 --> 00:00:53,620
+quite a bit of catching up. But by
+the time I get to, remember how I
+
+14
+00:00:53,620 --> 00:00:54,860
+said it tries to
+
+15
+00:00:54,860 --> 00:01:02,160
+fail five times? Well, it ran out of
+data at 60,421 and then it started
+
+16
+00:01:02,160 --> 00:01:03,160
+failing and
+
+17
+00:01:03,160 --> 00:01:07,810
+then it quit. So we pretty much
+have all of our data now. We have
+
+18
+00:01:07,810 --> 00:01:09,320
+finished this process
+
+19
+00:01:09,320 --> 00:01:18,720
+in Content SQLite. If I take a look
+in the database browser, we can see
+
+20
+00:01:18,720 --> 00:01:21,800
+we've got 59,823
+
+21
+00:01:21,800 --> 00:01:25,810
+email messages and so if I look at
+any of these things, you see the
+
+22
+00:01:25,810 --> 00:01:27,040
+headers, you see
+
+23
+00:01:27,040 --> 00:01:31,620
+the subject line, you see the email
+address, you see the body of it. So
+
+24
+00:01:31,620 --> 00:01:32,320
+remember I split
+
+25
+00:01:32,320 --> 00:01:38,600
+the body in half and the headers and
+so that's, I made this as raw as I
+
+26
+00:01:38,600 --> 00:01:40,600
+possibly could because
+
+27
+00:01:40,600 --> 00:01:44,920
+as you saw, I had to spend so much
+time in the Gmane just getting the
+
+28
+00:01:44,920 --> 00:01:46,280
+data successfully
+
+29
+00:01:46,280 --> 00:01:49,700
+retrieved and so I don't like cleaning
+the data up too much and so what
+
+30
+00:01:49,700 --> 00:01:50,520
+we're gonna look
+
+31
+00:01:50,520 --> 00:01:58,020
+at next is the data cleaning process,
+okay? And so this is gmodel.py is
+
+32
+00:01:58,020 --> 00:01:59,000
+what we're gonna
+
+33
+00:01:59,000 --> 00:02:07,568
+take a look at now. So let's get
+rid of those guys and look at
+
+34
+00:02:07,568 --> 00:02:08,950
+gmodel.py.
+
+35
+00:02:08,950 --> 00:02:09,320
+I don't think
+
+36
+00:02:09,320 --> 00:02:18,700
+I need URL lib in this code. Do I
+have any URL lib? No. So I don't need
+
+37
+00:02:18,700 --> 00:02:21,000
+that, sorry.
+
+38
+00:02:21,000 --> 00:02:25,850
+Fix that. Okay, so it's gonna read
+from the database, it's gonna use
+
+39
+00:02:25,850 --> 00:02:27,360
+regular expressions
+
+40
+00:02:27,360 --> 00:02:30,230
+and zlib is a way to do some
+compression and so I'm gonna do, in this
+
+41
+00:02:30,230 --> 00:02:31,480
+one, I'm gonna compress
+
+42
+00:02:31,480 --> 00:02:34,760
+some of the data to make it so that
+I have less data to, some of the
+
+43
+00:02:34,760 --> 00:02:35,680
+text fields are
+
+44
+00:02:35,680 --> 00:02:41,450
+gonna be compressed. I wanted to
+keep these fields uncompressed inside
+
+45
+00:02:41,450 --> 00:02:43,280
+of messages and
+
+46
+00:02:43,280 --> 00:02:48,930
+so we have some cleanup messages and
+cleans things up and it turns out
+
+47
+00:02:48,930 --> 00:02:50,480
+that the way email
+
+48
+00:02:50,480 --> 00:02:57,150
+addresses in this particular mail
+corpus, they changed over time and
+
+49
+00:02:57,150 --> 00:02:58,840
+there's certain
+
+50
+00:02:58,840 --> 00:03:01,680
+kinds of things. Sometimes the
+gmane.org is the email address when
+
+51
+00:03:01,680 --> 00:03:02,600
+people want to hide
+
+52
+00:03:02,600 --> 00:03:07,150
+their address and I made all kinds
+of stuff and I split it and checked
+
+53
+00:03:07,150 --> 00:03:08,400
+to see if it would
+
+54
+00:03:08,400 --> 00:03:13,900
+end with this and I cleaned up
+things, just that thing and so I have
+
+55
+00:03:13,900 --> 00:03:15,680
+all kinds of cleanup
+
+56
+00:03:15,680 --> 00:03:19,160
+stuff going on in here and I have
+this mapping and DNS mapping that I'll
+
+57
+00:03:19,160 --> 00:03:19,960
+talk about in a
+
+58
+00:03:19,960 --> 00:03:25,020
+bit where organizations sometimes
+send email with different addresses
+
+59
+00:03:25,020 --> 00:03:26,480
+over time and people
+
+60
+00:03:26,480 --> 00:03:31,600
+send email from different time and
+we're gonna do the parsing of the
+
+61
+00:03:31,600 --> 00:03:33,400
+date and that is the
+
+62
+00:03:33,400 --> 00:03:39,230
+code for that. I'm gonna pull out
+the header information. This is sort
+
+63
+00:03:39,230 --> 00:03:40,880
+of borrowed from
+
+64
+00:03:40,880 --> 00:03:47,880
+the other code. We'll clean up the
+email addresses and the domain names
+
+65
+00:03:47,880 --> 00:03:49,440
+and we'll pull the date
+
+66
+00:03:49,440 --> 00:03:54,610
+out, pull the subject out, pull out
+the message ID, various things. So
+
+67
+00:03:54,610 --> 00:03:56,140
+here's the main body
+
+68
+00:03:56,140 --> 00:04:02,120
+of the code. We're going to go from
+content.sqlite to index.sqlite and
+
+69
+00:04:02,120 --> 00:04:03,880
+what I'm gonna do every
+
+70
+00:04:03,880 --> 00:04:08,140
+time is I'm gonna wipe out index.sqlite
+and drop the messages, senders,
+
+71
+00:04:08,140 --> 00:04:09,520
+subjects and replies.
+
+72
+00:04:09,520 --> 00:04:14,090
+So this is a normalized database and
+that it has foreign keys. So there's
+
+73
+00:04:14,090 --> 00:04:14,480
+a messages
+
+74
+00:04:14,480 --> 00:04:19,140
+table here with an integer primary
+key, the GUID for it, GUID stands
+
+75
+00:04:19,140 --> 00:04:20,440
+for global unique
+
+76
+00:04:20,440 --> 00:04:25,570
+ID sent time sender ID and it's
+gonna have a blob. These are blobs,
+
+77
+00:04:25,570 --> 00:04:27,340
+binary large objects
+
+78
+00:04:27,340 --> 00:04:31,770
+for the headers in the body because
+I'm gonna compress them in this
+
+79
+00:04:31,770 --> 00:04:33,320
+database to make them.
+
+80
+00:04:33,320 --> 00:04:38,600
+And then the senders, each sender
+has a key and then subjects, each
+
+81
+00:04:38,600 --> 00:04:40,400
+subject line is gonna
+
+82
+00:04:40,400 --> 00:04:45,140
+have a key and then replies are
+a connection from one message to
+
+83
+00:04:45,140 --> 00:04:46,880
+another and so this is
+
+84
+00:04:46,880 --> 00:04:52,080
+like a many to many. Now, I also
+have this file called mapping.sqlite
+
+85
+00:04:52,080 --> 00:04:52,800
+and so we can take
+
+86
+00:04:52,800 --> 00:05:00,510
+a look at that one. Mapping.sqlite
+and so what happened is this has two
+
+87
+00:05:00,510 --> 00:05:01,840
+tables that
+
+88
+00:05:01,840 --> 00:05:08,090
+I hand deal with and so sometimes
+this was a email address that mapped
+
+89
+00:05:08,090 --> 00:05:10,440
+to that. So indiana.edu,
+
+90
+00:05:10,440 --> 00:05:15,160
+that's a way to take an @ the email
+address and then these were a bunch
+
+91
+00:05:15,160 --> 00:05:16,280
+of people that
+
+92
+00:05:16,280 --> 00:05:20,880
+had email addresses changing throughout
+the project and I sort of kind
+
+93
+00:05:20,880 --> 00:05:21,900
+of mapped them
+
+94
+00:05:21,900 --> 00:05:26,510
+in a way. And so this is just sort
+of like a, I pull this in really
+
+95
+00:05:26,510 --> 00:05:27,520
+quick and I read
+
+96
+00:05:27,520 --> 00:05:32,330
+all this stuff from the DNS mapping
+and I, other than stripping and
+
+97
+00:05:32,330 --> 00:05:33,720
+making this lower
+
+98
+00:05:33,720 --> 00:05:39,480
+case et cetera, I just am gonna make
+a dictionary. DNS mapping which is
+
+99
+00:05:39,480 --> 00:05:41,120
+the old name to the new
+
+100
+00:05:41,120 --> 00:05:46,090
+name and the email address mapping
+from the old name to the new name
+
+101
+00:05:46,090 --> 00:05:47,760
+and a fixed sender.
+
+102
+00:05:47,760 --> 00:05:52,410
+Fixed sender is 'cause the email
+addresses even within Gmail were kind
+
+103
+00:05:52,410 --> 00:05:53,360
+of funky so don't
+
+104
+00:05:53,360 --> 00:05:58,610
+worry so much about this. Okay,
+and so now what I'm gonna do is I
+
+105
+00:05:58,610 --> 00:06:00,760
+opened up a connection
+
+106
+00:06:00,760 --> 00:06:04,370
+just to read all that stuff in and
+now I'm going to actually open the
+
+107
+00:06:04,370 --> 00:06:05,400
+main content and
+
+108
+00:06:05,400 --> 00:06:09,400
+I'm asking it to open, this is a
+little trickier, I open that read only.
+
+109
+00:06:09,400 --> 00:06:10,360
+That was so that I
+
+110
+00:06:10,360 --> 00:06:14,190
+could potentially be running the
+spider and running this at the same
+
+111
+00:06:14,190 --> 00:06:16,600
+time. I get a cursor
+
+112
+00:06:16,600 --> 00:06:21,030
+and so I'm gonna read through, so
+in the content file, this is the big
+
+113
+00:06:21,030 --> 00:06:22,440
+one, I'm gonna read
+
+114
+00:06:22,440 --> 00:06:28,100
+through and go through every one and
+write all of these things in. And
+
+115
+00:06:28,100 --> 00:06:29,320
+I'm gonna take
+
+116
+00:06:29,320 --> 00:06:36,760
+all the email addresses and I'm
+going to put those in a list. So I
+
+117
+00:06:36,760 --> 00:06:37,680
+loaded that, I've got
+
+118
+00:06:37,680 --> 00:06:42,870
+the mappings loaded and so now I'm
+going to go through every single
+
+119
+00:06:42,870 --> 00:06:44,320
+message. I got all
+
+120
+00:06:44,320 --> 00:06:49,500
+the senders, all the subjects and
+all the global unique IDs. So I read
+
+121
+00:06:49,500 --> 00:06:50,480
+in each message.
+
+122
+00:06:50,480 --> 00:07:01,410
+So now I'm going through content one
+at a time. I parse the headers. I
+
+123
+00:07:01,410 --> 00:07:03,320
+check to see
+
+124
+00:07:03,320 --> 00:07:08,310
+if the sender's name, email address,
+after it's been cleaned up is in
+
+125
+00:07:08,310 --> 00:07:10,320
+my mapping, mapping.get
+
+126
+00:07:10,320 --> 00:07:14,100
+sender and the default is I get back
+sender. That's what that's saying.
+
+127
+00:07:14,100 --> 00:07:15,240
+Lookup sender,
+
+128
+00:07:15,240 --> 00:07:18,970
+if it's in there, give me the entry
+of that key, otherwise give me
+
+129
+00:07:18,970 --> 00:07:19,310
+sender
+
+130
+00:07:19,310 --> 00:07:21,320
+back. We're
+
+131
+00:07:21,320 --> 00:07:28,150
+gonna print every 250 things we do.
+We'll complain if this is true.
+
+132
+00:07:28,150 --> 00:07:28,660
+We're
+
+133
+00:07:28,660 --> 00:07:29,360
+gonna go get
+
+134
+00:07:29,360 --> 00:07:32,900
+the mapping between the senders,
+which is a way to look up the primary
+
+135
+00:07:32,900 --> 00:07:33,760
+key. I could
+
+136
+00:07:33,760 --> 00:07:36,750
+have done this with a database thing,
+but I wanted it to be fast. So
+
+137
+00:07:36,750 --> 00:07:37,520
+that's part of
+
+138
+00:07:37,520 --> 00:07:40,840
+the reason I read all these things
+in. So I could have those mappings
+
+139
+00:07:40,840 --> 00:07:42,040
+to be really fast.
+
+140
+00:07:42,040 --> 00:07:48,290
+You'll see this takes a little while,
+even though it's, I got all this
+
+141
+00:07:48,290 --> 00:07:49,840
+stuff cached.
+
+142
+00:07:49,840 --> 00:07:53,840
+And so then, if I don't have a sender
+ID, meaning that I haven't seen
+
+143
+00:07:53,840 --> 00:07:54,880
+it yet, then I'm
+
+144
+00:07:54,880 --> 00:07:58,860
+gonna do an insert or ignore into
+senders. And then I'm gonna do a
+
+145
+00:07:58,860 --> 00:08:00,000
+select, and then you've
+
+146
+00:08:00,000 --> 00:08:03,190
+seen this, where I grab the row
+back, and I'm really just trying to
+
+147
+00:08:03,190 --> 00:08:04,320
+look at the recently
+
+148
+00:08:04,320 --> 00:08:10,560
+assigned ID. And then I'm going to
+not only set the sender ID for this
+
+149
+00:08:10,560 --> 00:08:11,960
+iteration loop,
+
+150
+00:08:11,960 --> 00:08:16,680
+but I'm also gonna store it in the
+dictionary. And so that builds this
+
+151
+00:08:16,680 --> 00:08:18,000
+dictionary up. And
+
+152
+00:08:18,000 --> 00:08:21,720
+you'll see the same thing is true
+for subject ID. I'm gonna insert it
+
+153
+00:08:21,720 --> 00:08:22,800
+into the subjects
+
+154
+00:08:22,800 --> 00:08:26,820
+table and get a primary key, if I
+don't know what it is. And then I'm
+
+155
+00:08:26,820 --> 00:08:27,960
+gonna put it into,
+
+156
+00:08:27,960 --> 00:08:32,270
+not only am I going to put it into
+the database, but I'm also gonna put
+
+157
+00:08:32,270 --> 00:08:33,880
+it into my dictionary.
+
+158
+00:08:33,880 --> 00:08:40,750
+And the same thing, I guess I didn't
+do it for the GUID. Okay. So now
+
+159
+00:08:40,750 --> 00:08:42,200
+what I have is
+
+160
+00:08:42,200 --> 00:08:45,460
+the sender ID and the subject ID,
+which are foreign keys into the sender
+
+161
+00:08:45,460 --> 00:08:46,120
+table and the
+
+162
+00:08:46,120 --> 00:08:50,320
+subject table. And I'm gonna insert
+the message with the sender ID,
+
+163
+00:08:50,320 --> 00:08:52,080
+subject ID, the sent at,
+
+164
+00:08:52,080 --> 00:08:58,580
+headers and body. And the values
+here are the GUID, sender ID, subject
+
+165
+00:08:58,580 --> 00:09:00,160
+ID, sent at.
+
+166
+00:09:00,160 --> 00:09:09,420
+Now this here is zlib compress. So
+what I'm taking is the message, the
+
+167
+00:09:09,420 --> 00:09:10,840
+header, and the
+
+168
+00:09:10,840 --> 00:09:14,850
+body, and this little bit ends up
+with a compressed version of this
+
+169
+00:09:14,850 --> 00:09:16,000
+stuff. And you'll see it in
+
+170
+00:09:16,000 --> 00:09:20,390
+a second. And this keeps the size of
+these text things down at the cost
+
+171
+00:09:20,390 --> 00:09:21,640
+of the computation
+
+172
+00:09:21,640 --> 00:09:25,988
+of, we have to, at the cost of
+the computation to compress and
+
+173
+00:09:25,988 --> 00:09:26,690
+decompress
+
+174
+00:09:26,690 --> 00:09:27,800
+when we want to
+
+175
+00:09:27,800 --> 00:09:36,330
+read it. Okay. And then I pull the
+GUIDs out, the ID, which is the GUID,
+
+176
+00:09:36,330 --> 00:09:37,640
+and I pull out
+
+177
+00:09:37,640 --> 00:09:42,850
+the primary key for this thing
+based on the GUID. And I update this
+
+178
+00:09:42,850 --> 00:09:44,640
+dictionary. Okay.
+
+179
+00:09:44,640 --> 00:09:49,820
+So let me run that code. It is doing
+a lot of cleanup. And I'll tell
+
+180
+00:09:49,820 --> 00:09:51,140
+you, it took me
+
+181
+00:09:51,140 --> 00:09:57,740
+a long time to make this work. So
+just, so this code that I'm running
+
+182
+00:09:57,740 --> 00:10:00,200
+now, oh, don't
+
+183
+00:10:00,200 --> 00:10:05,070
+forget to take a Python 3, Chuck.
+So you'll, this is gonna run every
+
+184
+00:10:05,070 --> 00:10:06,080
+250. So it did all
+
+185
+00:10:06,080 --> 00:10:10,944
+this precaching. So that's how long
+it takes to do 250. Now there's
+
+186
+00:10:10,944 --> 00:10:11,380
+60,000
+
+187
+00:10:11,380 --> 00:10:12,080
+in here. And
+
+188
+00:10:12,080 --> 00:10:16,060
+so this is really busy. The reason
+it's bouncing back and forth is that
+
+189
+00:10:16,060 --> 00:10:17,080
+every time it makes
+
+190
+00:10:17,080 --> 00:10:21,370
+this journal file, that's, and then
+does a commit. So you can kind of
+
+191
+00:10:21,370 --> 00:10:22,960
+see that it's busy
+
+192
+00:10:22,960 --> 00:10:26,560
+making journal files and committing,
+and there's a lot of activity
+
+193
+00:10:26,560 --> 00:10:29,720
+going on here. Just so happens
+
+194
+00:10:29,720 --> 00:10:40,670
+that Adam shows me these files.
+Okay. So it finished. It took about
+
+195
+00:10:40,670 --> 00:10:43,360
+three minutes to finish
+
+196
+00:10:43,360 --> 00:10:50,170
+that, right? And so if we take a look
+at the size of the files, we will
+
+197
+00:10:50,170 --> 00:10:52,040
+see that the index
+
+198
+00:10:52,040 --> 00:10:57,660
+is much smaller. It's fully normalized.
+It's still a 263 megabytes. It's
+
+199
+00:10:57,660 --> 00:10:58,880
+all compressed.
+
+200
+00:10:58,880 --> 00:11:06,629
+So let's take a look at that in the,
+in the browser. So it's 200
+
+201
+00:11:06,629 --> 00:11:07,840
+megabytes,
+
+202
+00:11:07,840 --> 00:11:08,560
+but it loads
+
+203
+00:11:08,560 --> 00:11:17,830
+up a lot faster. There we go. So we
+have a sender's table, right, which
+
+204
+00:11:17,830 --> 00:11:18,320
+is just kind
+
+205
+00:11:18,320 --> 00:11:23,540
+of a many to one table. We have a
+subjects to table, which is a many to
+
+206
+00:11:23,540 --> 00:11:24,880
+one table. And
+
+207
+00:11:24,880 --> 00:11:30,060
+we have messages, which has foreign
+keys. It takes a little bit to load
+
+208
+00:11:30,060 --> 00:11:31,680
+that up. Okay.
+
+209
+00:11:31,680 --> 00:11:36,300
+And so, so we see the foreign keys
+for sender and subject and we're,
+
+210
+00:11:36,300 --> 00:11:37,840
+and that saves us.
+
+211
+00:11:37,840 --> 00:11:41,450
+So those foreign keys save us. And
+so we have, you can kind of see that
+
+212
+00:11:41,450 --> 00:11:42,440
+I can't see the headers
+
+213
+00:11:42,440 --> 00:11:46,420
+in the body because now they're
+compressed. That saves me a whole bunch
+
+214
+00:11:46,420 --> 00:11:47,560
+of stuff, right?
+
+215
+00:11:47,560 --> 00:11:54,560
+It saved me a whole bunch of stuff.
+You know, and so, so that's what's
+
+216
+00:11:54,560 --> 00:11:55,920
+in that file. And
+
+217
+00:11:55,920 --> 00:12:01,080
+that, we've finished this process.
+Okay. And we finished modeling the
+
+218
+00:12:01,080 --> 00:12:02,460
+data and making it
+
+219
+00:12:02,460 --> 00:12:06,000
+really clean and we'll pick back up
+and the rest of the stuff we will
+
+220
+00:12:06,000 --> 00:12:07,600
+do is actually visualizing
+
+221
+00:12:07,600 --> 00:12:12,570
+pulling data out of index.sqlite.
+The idea is this can be restarted.
+
+222
+00:12:12,570 --> 00:12:13,360
+This can be run
+
+223
+00:12:13,360 --> 00:12:16,010
+over and over and over, even though
+it takes like three minutes to run
+
+224
+00:12:16,010 --> 00:12:16,760
+this. That's way
+
+225
+00:12:16,760 --> 00:12:21,560
+better than five hours to run this.
+So three minutes, five hours, and
+
+226
+00:12:21,560 --> 00:12:23,200
+then you'll see,
+
+227
+00:12:23,200 --> 00:12:27,570
+we'll see now reading this as in
+seconds because we got it all nice and
+
+228
+00:12:27,570 --> 00:12:28,840
+normalized in a quite
+
+229
+00:12:28,840 --> 00:12:47,040
+pretty way. So I hope this has
+been useful. In the next one we'll
+
+230
+00:12:47,040 --> 00:12:55,600
+actually do the visualization.

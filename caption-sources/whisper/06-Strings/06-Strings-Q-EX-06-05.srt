@@ -1,0 +1,317 @@
+1
+00:00:00,000 --> 00:00:07,200
+Hello and welcome to another code
+walkthrough for Python for Everybody.
+
+2
+00:00:07,200 --> 00:00:07,800
+In this walkthrough
+
+3
+00:00:07,800 --> 00:00:13,093
+we're in Chapter 6, Strings, and
+we're going to walk through Exercise
+
+4
+00:00:13,093 --> 00:00:13,400
+6.5,
+
+5
+00:00:13,400 --> 00:00:14,040
+and this time
+
+6
+00:00:14,040 --> 00:00:18,340
+I'm going to actually walk through
+the one that you're assigned to. Now
+
+7
+00:00:18,340 --> 00:00:18,760
+it's good for
+
+8
+00:00:18,760 --> 00:00:22,600
+you to try to work on these things
+yourself before you just give up and
+
+9
+00:00:22,600 --> 00:00:23,600
+look at the code
+
+10
+00:00:23,600 --> 00:00:26,800
+walkthrough, but I hope you learn
+something from the code walkthrough.
+
+11
+00:00:26,800 --> 00:00:28,000
+So this one's got
+
+12
+00:00:28,000 --> 00:00:34,270
+some pretty specific instructions
+from Chapter 6. "Write code using
+
+13
+00:00:34,270 --> 00:00:35,840
+find, string slicing,
+
+14
+00:00:35,840 --> 00:00:39,420
+and strip (see section 6.10 in the
+book) to extract the number at the
+
+15
+00:00:39,420 --> 00:00:40,160
+end of the line
+
+16
+00:00:40,160 --> 00:00:44,950
+below. Convert the extracted value
+to a floating point number and print
+
+17
+00:00:44,950 --> 00:00:46,440
+it out." So let me
+
+18
+00:00:46,440 --> 00:00:51,680
+show you just a little something
+here. You see the output is supposed
+
+19
+00:00:51,680 --> 00:00:53,960
+to be 0.8475. So
+
+20
+00:00:53,960 --> 00:00:59,720
+I can do this. Print 0.8475 and
+think, "Oh, that's going to be pretty
+
+21
+00:00:59,720 --> 00:01:01,520
+good, right? There's
+
+22
+00:01:01,520 --> 00:01:07,520
+my output." And it's like, "Wait,
+you didn't use the find function." So
+
+23
+00:01:07,520 --> 00:01:08,720
+it works a little
+
+24
+00:01:08,720 --> 00:01:14,080
+bit to figure out that you actually
+did it, okay? So I'm going to go
+
+25
+00:01:14,080 --> 00:01:15,160
+over into the text
+
+26
+00:01:15,160 --> 00:01:30,640
+editor, into a Python shell, and
+we're going to do "exercise 0605." And
+
+27
+00:01:30,640 --> 00:01:31,120
+we are going to
+
+28
+00:01:31,120 --> 00:01:37,258
+put this line in there. And so let's
+just sort of work through this.
+
+29
+00:01:37,258 --> 00:01:37,710
+We're
+
+30
+00:01:37,710 --> 00:01:37,920
+supposed
+
+31
+00:01:37,920 --> 00:01:48,320
+to use find. So we're going to call
+position equals text.find. Where is
+
+32
+00:01:48,320 --> 00:01:50,160
+the colon? And
+
+33
+00:01:50,160 --> 00:01:55,930
+I'm going to print pause. So I have
+to do these in a couple of steps,
+
+34
+00:01:55,930 --> 00:01:57,320
+right? So I could
+
+35
+00:01:57,320 --> 00:02:03,220
+try to mentally figure it all out,
+and then I could... Let's run it. So
+
+36
+00:02:03,220 --> 00:02:04,120
+it says that
+
+37
+00:02:04,120 --> 00:02:15,140
+the colon is in position 18. And
+so if I go like stuff equals text
+
+38
+00:02:15,140 --> 00:02:19,240
+square bracket position
+
+39
+00:02:19,240 --> 00:02:28,760
+plus one to the end. Now let's print
+stuff. So I'm going one beyond the
+
+40
+00:02:28,760 --> 00:02:29,640
+colon to the end
+
+41
+00:02:29,640 --> 00:02:33,230
+of the file. So let's run that.
+So that should... But you see that
+
+42
+00:02:33,230 --> 00:02:34,720
+space, right? That space
+
+43
+00:02:34,720 --> 00:02:41,890
+is there. I think we could probably
+do num equals... I bet this will
+
+44
+00:02:41,890 --> 00:02:43,280
+work. We'll see
+
+45
+00:02:43,280 --> 00:02:52,650
+if this works. Stuff. Float. So num
+equals float stuff, and then print
+
+46
+00:02:52,650 --> 00:02:54,640
+num. So this is
+
+47
+00:02:54,640 --> 00:03:00,560
+the floating point version of it. So
+let's run that. And it worked. But
+
+48
+00:03:00,560 --> 00:03:02,200
+we could also
+
+49
+00:03:02,200 --> 00:03:08,360
+just add a stop strip at the end,
+because it said to strip the white
+
+50
+00:03:08,360 --> 00:03:10,040
+space. Now the
+
+51
+00:03:10,040 --> 00:03:14,830
+float is smart enough to skip that
+white space, but we're being good.
+
+52
+00:03:14,830 --> 00:03:15,920
+So there we go. We've
+
+53
+00:03:15,920 --> 00:03:20,710
+done this. We've stripped it. We
+found the colon. We went one beyond
+
+54
+00:03:20,710 --> 00:03:23,080
+the colon, and then
+
+55
+00:03:23,080 --> 00:03:26,380
+we stripped it to throw away white
+space on the front and back, and
+
+56
+00:03:26,380 --> 00:03:27,360
+then we converted
+
+57
+00:03:27,360 --> 00:03:33,120
+it to a floating point number. And
+I will copy this, and I will go back
+
+58
+00:03:33,120 --> 00:03:34,840
+to the autograder,
+
+59
+00:03:34,840 --> 00:03:42,310
+and I will paste it in. Oh, well,
+that's because all my debug print is
+
+60
+00:03:42,310 --> 00:03:43,540
+still... So it's complaining
+
+61
+00:03:43,540 --> 00:03:48,330
+about the mismatch. When I print
+18 in the string version of it, and
+
+62
+00:03:48,330 --> 00:03:50,560
+then the 0.875 float
+
+63
+00:03:50,560 --> 00:03:53,750
+version of it, I get in trouble,
+because the desired output is supposed
+
+64
+00:03:53,750 --> 00:03:54,280
+to be just the
+
+65
+00:03:54,280 --> 00:03:58,720
+float. And when I was running it,
+I was testing. So I'm just going to
+
+66
+00:03:58,720 --> 00:04:00,080
+comment my debug print
+
+67
+00:04:00,080 --> 00:04:05,830
+out, and then I'm going to run it
+again. And so now I believe that it
+
+68
+00:04:05,830 --> 00:04:07,680
+should work. Great.
+
+69
+00:04:07,680 --> 00:04:13,250
+1.0, 100% sent to server. Okay? So
+there is a short walkthrough of the
+
+70
+00:04:13,250 --> 00:04:16,000
+Chapter 6, 6.5
+
+71
+00:04:16,000 --> 00:04:18,360
+example. Cheers. See you on the net.

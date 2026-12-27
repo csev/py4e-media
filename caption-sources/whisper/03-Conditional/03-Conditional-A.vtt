@@ -1,0 +1,832 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.160
+Hello and welcome to Chapter 3,
+Conditional Execution. In Conditional
+
+00:00:04.160 --> 00:00:05.280
+Execution, we meet
+
+00:00:05.280 --> 00:00:09.740
+the if statement. The if statement
+is where Python can go one way or
+
+00:00:09.740 --> 00:00:11.260
+another way and it's
+
+00:00:11.260 --> 00:00:15.970
+the beginning of sort of our way of
+making Python make decisions for us.
+
+00:00:15.970 --> 00:00:17.280
+Sequential code,
+
+00:00:17.280 --> 00:00:21.840
+we just, you know, do some things.
+Sometimes that's useful. But now we
+
+00:00:21.840 --> 00:00:22.960
+can have our code
+
+00:00:22.960 --> 00:00:27.520
+check something and then make a
+decision based on that thing. So the
+
+00:00:27.520 --> 00:00:28.580
+conditional steps in
+
+00:00:28.580 --> 00:00:32.860
+Python are pretty straightforward.
+The keyword that we're going to use
+
+00:00:32.860 --> 00:00:34.000
+is the if statement.
+
+00:00:34.000 --> 00:00:38.700
+And so if is a reserved word. And
+the if statement has as part of it a
+
+00:00:38.700 --> 00:00:40.280
+question that it asks.
+
+00:00:40.280 --> 00:00:43.900
+And this is asking if X is less
+than 10. And the colon is the end of
+
+00:00:43.900 --> 00:00:45.080
+the if statement.
+
+00:00:45.080 --> 00:00:48.560
+And then we begin an indented block
+of text. And the way this works in
+
+00:00:48.560 --> 00:00:49.480
+this particular
+
+00:00:49.480 --> 00:00:53.950
+thing is this line is the conditional
+line. If the question is true,
+
+00:00:53.950 --> 00:00:55.200
+the line executes.
+
+00:00:55.200 --> 00:00:58.590
+And if the question is false, the
+line is skipped. And you can think of
+
+00:00:58.590 --> 00:00:59.360
+it the way this
+
+00:00:59.360 --> 00:01:04.020
+is, right? X is 5, ask a question.
+Is it 10 or not? These questions do
+
+00:01:04.020 --> 00:01:04.880
+not harm the value
+
+00:01:04.880 --> 00:01:09.620
+of X. If it is, then we run this
+code and then we sort of rejoin here
+
+00:01:09.620 --> 00:01:10.840
+and then we test
+
+00:01:10.840 --> 00:01:14.620
+this next if. And if that's true, we
+do this code and then we do there.
+
+00:01:14.620 --> 00:01:15.040
+But in this case
+
+00:01:15.040 --> 00:01:18.310
+it's going to be false because X
+is not less than 20. And so it just
+
+00:01:18.310 --> 00:01:19.520
+continues down here.
+
+00:01:19.520 --> 00:01:25.400
+So if we look at how this works,
+it runs. It runs this line. Then it
+
+00:01:25.400 --> 00:01:27.200
+sees this question.
+
+00:01:27.200 --> 00:01:31.280
+It skips that line. So this line
+does not run. And so smaller prints
+
+00:01:31.280 --> 00:01:32.520
+out and funny prints
+
+00:01:32.520 --> 00:01:37.720
+out. OK? And so that's the basic
+idea of an if statement. And the
+
+00:01:37.720 --> 00:01:39.280
+indentation, when we
+
+00:01:39.280 --> 00:01:42.590
+are done with an if statement,
+we de-indent back and there's this
+
+00:01:42.590 --> 00:01:43.680
+little block. This is
+
+00:01:43.680 --> 00:01:48.350
+one sort of if statement. And this
+is another if statement. And these
+
+00:01:48.350 --> 00:01:49.240
+are the two conditional
+
+00:01:49.240 --> 00:01:53.810
+lines that either run or they don't
+run depending on the question, the
+
+00:01:53.810 --> 00:01:55.720
+answer to that question.
+
+00:01:55.720 --> 00:01:59.320
+So we have a number of different
+comparison operators that we can use
+
+00:01:59.320 --> 00:02:00.600
+to ask these true-false
+
+00:02:00.600 --> 00:02:05.090
+questions that say, is this true?
+So again, we're kind of limited to
+
+00:02:05.090 --> 00:02:06.120
+the keys that were
+
+00:02:06.120 --> 00:02:12.810
+on computer keyboards in the 1940s
+and 1950s. Less than, less than or
+
+00:02:12.810 --> 00:02:14.000
+equal to. So we didn't
+
+00:02:14.000 --> 00:02:18.280
+have fancy math characters. So we
+just concatenated less than equal to
+
+00:02:18.280 --> 00:02:19.920
+be less than or equal to.
+
+00:02:19.920 --> 00:02:24.770
+This double equals is the asking
+is this equal to? And so that's a
+
+00:02:24.770 --> 00:02:26.560
+little tricky. The equal
+
+00:02:26.560 --> 00:02:30.130
+sign is that assignment operator.
+If I was building a language today
+
+00:02:30.130 --> 00:02:30.840
+from scratch, I
+
+00:02:30.840 --> 00:02:35.390
+would probably make assignment be
+arrow and the equals question to have
+
+00:02:35.390 --> 00:02:36.280
+an equals. Or
+
+00:02:36.280 --> 00:02:41.660
+I might say somewhere I would say
+question equals. But I'm not writing
+
+00:02:41.660 --> 00:02:42.600
+this, building
+
+00:02:42.600 --> 00:02:47.820
+this language. So that's not up to
+me. So this is the question. Double
+
+00:02:47.820 --> 00:02:49.000
+equals is asking
+
+00:02:49.000 --> 00:02:53.730
+the question is equal to. Greater
+than or equal? Greater than and not
+
+00:02:53.730 --> 00:02:54.600
+equal. So this
+
+00:02:54.600 --> 00:02:58.490
+is the exclamation point is sort of
+like not equal. So that's sort of
+
+00:02:58.490 --> 00:02:59.560
+not equal. So that's
+
+00:02:59.560 --> 00:03:03.170
+how we do not equal. So we take
+a look at some of these in some
+
+00:03:03.170 --> 00:03:04.360
+examples. All of these
+
+00:03:04.360 --> 00:03:09.860
+are going to be true because of the
+way x is set. If x is equal to 5,
+
+00:03:09.860 --> 00:03:11.560
+that's the question
+
+00:03:11.560 --> 00:03:15.420
+version. That's true or false. It
+will execute that. If x is greater
+
+00:03:15.420 --> 00:03:16.760
+than 4, it's going to
+
+00:03:16.760 --> 00:03:20.230
+execute that. If x is greater than
+or equal to 5, it's going to execute
+
+00:03:20.230 --> 00:03:20.960
+that. Here's kind
+
+00:03:20.960 --> 00:03:24.100
+of a shorthand where if there's
+only one line in this block, you can
+
+00:03:24.100 --> 00:03:24.960
+kind of pull it up
+
+00:03:24.960 --> 00:03:29.190
+right on the same line after the
+equals. If x is less than 6, which it
+
+00:03:29.190 --> 00:03:30.320
+is true, execute
+
+00:03:30.320 --> 00:03:34.580
+that. And if x is less than or
+equal to 5, do that. And if x is not
+
+00:03:34.580 --> 00:03:36.200
+equal to 6, do that.
+
+00:03:36.200 --> 00:03:39.340
+Now like I said, all these questions
+have been carefully constructed so
+
+00:03:39.340 --> 00:03:39.880
+that they're
+
+00:03:39.880 --> 00:03:44.880
+true just to kind of show you the
+syntax of those comparison operators.
+
+00:03:44.880 --> 00:03:45.640
+Now you don't
+
+00:03:45.640 --> 00:03:49.420
+just have to have a single line of
+text in the indented block. And this
+
+00:03:49.420 --> 00:03:50.400
+will be something
+
+00:03:50.400 --> 00:03:57.110
+you're going to get used to. So if
+we indent more than one line, then
+
+00:03:57.110 --> 00:03:57.920
+the conditional code
+
+00:03:57.920 --> 00:04:01.560
+is actually these three lines. So
+the idea is you have an if statement.
+
+00:04:01.560 --> 00:04:02.160
+You come in.
+
+00:04:02.160 --> 00:04:05.830
+You do an indent. And as long as you
+stay indented, you stay in that if
+
+00:04:05.830 --> 00:04:06.800
+block. If it's
+
+00:04:06.800 --> 00:04:14.750
+false, it just skips all of those.
+So the way this is going to execute,
+
+00:04:14.750 --> 00:04:16.440
+x is 5. Print
+
+00:04:16.440 --> 00:04:20.560
+before 5. Is x equal 5? That's the
+question mark. And that's true. So
+
+00:04:20.560 --> 00:04:21.040
+it's going to run
+
+00:04:21.040 --> 00:04:24.990
+all these. And then come back and
+then continue on in the dindent. So
+
+00:04:24.990 --> 00:04:28.200
+all this stuff is running.
+
+00:04:28.200 --> 00:04:31.980
+And then it says if x equals 6, well,
+that was false. So that skips all
+
+00:04:31.980 --> 00:04:33.040
+of them. So none
+
+00:04:33.040 --> 00:04:38.770
+of these lines of code run. So these
+actually don't run. And it says
+
+00:04:38.770 --> 00:04:41.280
+afterwards 6. So that's
+
+00:04:41.280 --> 00:04:49.230
+a mistake. Those don't run right
+there. Because x is not equal 6. And
+
+00:04:49.230 --> 00:04:50.920
+so here is a bit of
+
+00:04:50.920 --> 00:04:55.180
+code. It's got some nested block.
+But it gives you the sense that you
+
+00:04:55.180 --> 00:04:56.640
+have to be very explicit
+
+00:04:56.640 --> 00:05:00.790
+when you're reading Python code
+of whether the indent is the same
+
+00:05:00.790 --> 00:05:02.200
+between two lines,
+
+00:05:02.200 --> 00:05:07.000
+the same, increased, or decreased.
+And every time you increase it, you
+
+00:05:07.000 --> 00:05:08.320
+mean something.
+
+00:05:08.320 --> 00:05:10.980
+And every time you decrease it, you
+mean something. And literally if it
+
+00:05:10.980 --> 00:05:12.000
+stays the same, you mean
+
+00:05:12.000 --> 00:05:15.780
+something as well. And so if we
+take a look at this, here we have a
+
+00:05:15.780 --> 00:05:16.920
+line. And the next
+
+00:05:16.920 --> 00:05:20.190
+line has the same indent. This is
+an if with a colon at the end. So we
+
+00:05:20.190 --> 00:05:21.080
+have to increase
+
+00:05:21.080 --> 00:05:25.790
+the indent. And now we're maintaining
+it. So these two lines are part
+
+00:05:25.790 --> 00:05:26.800
+of that if. But
+
+00:05:26.800 --> 00:05:31.520
+now we have deindent it. So whether
+you choose to deindent this word,
+
+00:05:31.520 --> 00:05:33.520
+or this word, or whatever,
+
+00:05:33.520 --> 00:05:37.300
+where you do this deindent affects
+the scope of how far this if
+
+00:05:37.300 --> 00:05:39.160
+statement lasts, right?
+
+00:05:39.160 --> 00:05:43.800
+It lasts up to but not including the
+line that's deindented to the same
+
+00:05:43.800 --> 00:05:44.640
+level as the
+
+00:05:44.640 --> 00:05:49.100
+if. So this is a deindent. Now we
+have a blank line, which doesn't
+
+00:05:49.100 --> 00:05:50.200
+matter. And we maintain
+
+00:05:50.200 --> 00:05:52.720
+it. And we have a for, which we'll
+learn about in the next chapter,
+
+00:05:52.720 --> 00:05:53.920
+which is a looping structure.
+
+00:05:53.920 --> 00:05:58.380
+Let's do a for. For runs this five
+times. It has a colon. And it also
+
+00:05:58.380 --> 00:05:59.640
+expects an indented
+
+00:05:59.640 --> 00:06:03.420
+block. Now we have what's called a
+nested block, where we have an if
+
+00:06:03.420 --> 00:06:04.360
+and a colon. And we go
+
+00:06:04.360 --> 00:06:08.160
+into some more. So this is like two
+indents, right? So these are one
+
+00:06:08.160 --> 00:06:09.240
+indent and these are
+
+00:06:09.240 --> 00:06:13.606
+two indents. And so this is a
+block within a block. And then we
+
+00:06:13.606 --> 00:06:14.230
+deindent.
+
+00:06:14.230 --> 00:06:15.200
+So that means
+
+00:06:15.200 --> 00:06:18.410
+this print is not part of the if
+statement, but it's still part of the
+
+00:06:18.410 --> 00:06:19.360
+for statement.
+
+00:06:19.360 --> 00:06:23.920
+And then we deindent again. And
+then that means this print is on the
+
+00:06:23.920 --> 00:06:25.200
+same level as that
+
+00:06:25.200 --> 00:06:29.480
+for statement. So if you start thinking
+about this, you want to be able
+
+00:06:29.480 --> 00:06:30.640
+to start thinking
+
+00:06:30.640 --> 00:06:35.690
+that these blocks are the start of
+the block with the colon line up to
+
+00:06:35.690 --> 00:06:37.160
+but not including
+
+00:06:37.160 --> 00:06:42.220
+this line that's been deindented.
+So the for goes this far, right? The
+
+00:06:42.220 --> 00:06:43.200
+for goes up to but
+
+00:06:43.200 --> 00:06:47.200
+not including the line that's
+deindented. The if goes up to but not
+
+00:06:47.200 --> 00:06:48.440
+including the line
+
+00:06:48.440 --> 00:06:52.580
+that's deindented. So as you do
+this, you'll sort of mentally start
+
+00:06:52.580 --> 00:06:53.800
+drawing these blocks.
+
+00:06:53.800 --> 00:06:56.990
+And pretty soon, you will start
+constructing them as blocks. And it
+
+00:06:56.990 --> 00:06:58.400
+takes a while, but
+
+00:06:58.400 --> 00:07:10.840
+doesn't take forever. But in Python,
+unlike other languages -- oops. In
+
+00:07:10.840 --> 00:07:11.960
+Python, unlike
+
+00:07:11.960 --> 00:07:17.460
+other languages, this is very important
+and it matters and you can have
+
+00:07:17.460 --> 00:07:18.600
+syntax errors
+
+00:07:18.600 --> 00:07:21.740
+if you get it wrong because you're
+really communicating the shape and
+
+00:07:21.740 --> 00:07:22.520
+structure of your
+
+00:07:22.520 --> 00:07:28.020
+code using these indents and deindents.
+We already saw a nested indent.
+
+00:07:28.020 --> 00:07:28.800
+This is a nested
+
+00:07:28.800 --> 00:07:32.770
+if. So you can put an if within an
+if and you can go as far deep as you
+
+00:07:32.770 --> 00:07:33.760
+want to go like
+
+00:07:33.760 --> 00:07:39.330
+Russian dolls. And so here we have
+x equals 42. If it's 1, we indent 1.
+
+00:07:39.330 --> 00:07:40.280
+And then with
+
+00:07:40.280 --> 00:07:43.460
+this next thing we do, these are at
+the same level of indent. But now
+
+00:07:43.460 --> 00:07:44.240
+we see an if and
+
+00:07:44.240 --> 00:07:49.760
+it has to indent further. So this
+is like 2 in 8 spaces. And then we
+
+00:07:49.760 --> 00:07:50.410
+deindent
+
+00:07:50.410 --> 00:07:51.000
+back,
+
+00:07:51.000 --> 00:07:54.290
+actually we deindent back too. And
+so if you watch this and you take a
+
+00:07:54.290 --> 00:07:55.080
+look at how this
+
+00:07:55.080 --> 00:08:00.960
+works, it runs to here. Oops. Back
+up. Comes in here. The answer is yes,
+
+00:08:00.960 --> 00:08:02.040
+x is greater than
+
+00:08:02.040 --> 00:08:06.330
+1. Prints this. Is x less than 100?
+Well, it's 42. So the answer is yes.
+
+00:08:06.330 --> 00:08:06.880
+So it runs
+
+00:08:06.880 --> 00:08:10.020
+this and then it kind of continues
+back to there. And you can also
+
+00:08:10.020 --> 00:08:11.120
+think of drawing boxes
+
+00:08:11.120 --> 00:08:16.190
+around this. This is one if box.
+And then within that if box there is
+
+00:08:16.190 --> 00:08:17.560
+another if box.
+
+00:08:17.560 --> 00:08:21.885
+And again, it's the indent block
+up to but not including where the
+
+00:08:21.885 --> 00:08:22.410
+deindent
+
+00:08:22.410 --> 00:08:23.300
+happens.
+
+00:08:23.300 --> 00:08:28.010
+And this here is like two backwards
+deindents. So it ends two blocks.
+
+00:08:28.010 --> 00:08:29.640
+So two blocks are ended
+
+00:08:29.640 --> 00:08:33.420
+by where we place this. We could move
+this in or we could move this out.
+
+00:08:33.420 --> 00:08:34.120
+We could have
+
+00:08:34.120 --> 00:08:37.600
+it all the way into here. We could
+have it to here or here. And where
+
+00:08:37.600 --> 00:08:38.440
+we put that line
+
+00:08:38.440 --> 00:08:43.940
+depends on how the ends of these
+blocks are going to work out. So one
+
+00:08:43.940 --> 00:08:45.720
+form of a, that's
+
+00:08:45.720 --> 00:08:49.030
+a one branch if that we just saw,
+but then you can also have what's
+
+00:08:49.030 --> 00:08:50.120
+called a two branch
+
+00:08:50.120 --> 00:08:53.540
+if. And the basic idea of a two
+branch if is that you're going to come
+
+00:08:53.540 --> 00:08:54.360
+in, you're going
+
+00:08:54.360 --> 00:08:57.300
+to ask a question, and you're going
+to go one direction if it's yes and
+
+00:08:57.300 --> 00:08:58.240
+another direction
+
+00:08:58.240 --> 00:09:01.730
+if it's no. We call this an if then
+else. It's kind of like a fork in
+
+00:09:01.730 --> 00:09:02.600
+the road. And
+
+00:09:02.600 --> 00:09:05.200
+the way to think about it is depending
+on the output of this question
+
+00:09:05.200 --> 00:09:05.840
+we're going to
+
+00:09:05.840 --> 00:09:08.770
+pick one or two of these. But if
+we pick one, the other one's never
+
+00:09:08.770 --> 00:09:09.720
+going to happen. So
+
+00:09:09.720 --> 00:09:12.720
+it's like an either or. We're either
+going to go one way or we're going
+
+00:09:12.720 --> 00:09:13.480
+to go the other
+
+00:09:13.480 --> 00:09:17.940
+way. But there is no path where we
+somehow go through both of them.
+
+00:09:17.940 --> 00:09:19.560
+That doesn't happen.
+
+00:09:19.560 --> 00:09:24.890
+And the syntax that we use for this
+is what we call the if then else.
+
+00:09:24.890 --> 00:09:25.840
+And so the first
+
+00:09:25.840 --> 00:09:30.110
+part is normal if with an indent.
+And then we deindent and then this is
+
+00:09:30.110 --> 00:09:31.280
+another reserved
+
+00:09:31.280 --> 00:09:35.210
+word else with a colon and then we
+reindent. And so this is really end
+
+00:09:35.210 --> 00:09:36.240
+up being part of
+
+00:09:36.240 --> 00:09:41.460
+a whole block here. And the else
+is the part that runs if it's false
+
+00:09:41.460 --> 00:09:43.080
+and this is the part
+
+00:09:43.080 --> 00:09:47.030
+that runs if it's true. The first
+branch of the if, the first indented
+
+00:09:47.030 --> 00:09:48.080
+block is what runs
+
+00:09:48.080 --> 00:09:52.650
+if it's true and the second indented
+block is the one that runs if it's
+
+00:09:52.650 --> 00:09:53.680
+false. And so
+
+00:09:53.680 --> 00:09:57.080
+here we go. If x is greater than two
+in this case it's yes. We're going
+
+00:09:57.080 --> 00:09:58.000
+to print bigger
+
+00:09:58.000 --> 00:10:01.300
+and then we're going to be all done.
+And so we do one and so this one
+
+00:10:01.300 --> 00:10:02.040
+did run and this
+
+00:10:02.040 --> 00:10:05.820
+one did not run. So basically with
+an if then else one of the two
+
+00:10:05.820 --> 00:10:07.300
+branches is going to run
+
+00:10:07.300 --> 00:10:12.210
+but there's no case in which both
+branches run. And again you sort of
+
+00:10:12.210 --> 00:10:13.320
+draw these blocks
+
+00:10:13.320 --> 00:10:17.400
+around these things mentally and in
+this one you sort of take from the
+
+00:10:17.400 --> 00:10:18.360
+if not the else
+
+00:10:18.360 --> 00:10:22.410
+is really part of the block up to
+but not including that print which is
+
+00:10:22.410 --> 00:10:23.360
+back indented
+
+00:10:23.360 --> 00:10:30.070
+deindented back to the same level as
+the if state. Okay. This Python is
+
+00:10:30.070 --> 00:10:30.360
+actually one of
+
+00:10:30.360 --> 00:10:35.060
+the more elegant languages even though
+after a while this indenting and
+
+00:10:35.060 --> 00:10:36.160
+when you get too
+
+00:10:36.160 --> 00:10:40.240
+far in it gets a little bit complex
+but this is a good way to visualize
+
+00:10:40.240 --> 00:10:41.320
+this with these
+
+00:10:41.320 --> 00:10:45.950
+indents. Coming up next we're going
+to talk about some more complex
+
+00:10:45.950 --> 00:10:48.320
+conditional structures.
+
+00:10:53.360 --> 00:11:00.360
+Thank you.

@@ -1,0 +1,841 @@
+1
+00:00:00,000 --> 00:00:05,789
+So welcome to another Python for
+Everybody walkthrough. In this
+
+2
+00:00:05,789 --> 00:00:06,800
+walkthrough
+
+3
+00:00:06,800 --> 00:00:10,150
+we're going to go into Chapter 8
+and we're going to take a look at an
+
+4
+00:00:10,150 --> 00:00:12,000
+example from the textbook.
+
+5
+00:00:12,000 --> 00:00:15,020
+So one of the things that's nice
+about the textbook is there's a little
+
+6
+00:00:15,020 --> 00:00:16,000
+debugging section.
+
+7
+00:00:16,000 --> 00:00:20,220
+Debugging is a skill on its own that
+we should look at and that's like,
+
+8
+00:00:20,220 --> 00:00:24,240
+code is not perfect but we've got
+to figure out why it's broken and
+
+9
+00:00:24,240 --> 00:00:26,000
+then slowly but surely fix it.
+
+10
+00:00:26,000 --> 00:00:31,620
+So in this fourth example of
+debugging in Chapter 8, we have this
+
+11
+00:00:31,620 --> 00:00:35,050
+situation where we're going to read
+and parse files and we're going to
+
+12
+00:00:35,050 --> 00:00:38,000
+solve a problem of looking
+at the day of the week.
+
+13
+00:00:38,000 --> 00:00:44,350
+So in this case we got a "from" from
+Steven Marquardt @UCTACZA, SAT, JAN
+
+14
+00:00:44,350 --> 00:00:50,510
+5th and so it's a very common thing
+to read a line, split it into words
+
+15
+00:00:50,510 --> 00:00:56,260
+and then index those words and we
+can see that Saturday or SAT is the
+
+16
+00:00:56,260 --> 00:01:00,330
+third word in the line, which means
+you can use bracket to bracket on a
+
+17
+00:01:00,330 --> 00:01:02,000
+list of the pieces.
+
+18
+00:01:02,000 --> 00:01:05,320
+Sometimes I use the variable pieces.
+When I split something I split it
+
+19
+00:01:05,320 --> 00:01:08,000
+into pieces. In this case
+I'll split it into words.
+
+20
+00:01:08,000 --> 00:01:15,490
+And so we have a simple solution to
+this. Let me grab this line and put
+
+21
+00:01:15,490 --> 00:01:19,000
+it in as a comment.
+Let's put it in a comment here.
+
+22
+00:01:19,000 --> 00:01:25,180
+So I have a bad version of this,
+right? So we're going to run this and
+
+23
+00:01:25,180 --> 00:01:27,000
+see what goes wrong.
+
+24
+00:01:27,000 --> 00:01:32,270
+And so it looks simple enough. We're
+going to open mboxshort.txt. We're
+
+25
+00:01:32,270 --> 00:01:36,000
+going to loop through all the lines.
+We're going to split them.
+
+26
+00:01:36,000 --> 00:01:40,890
+And if the first word is not "from,"
+so the first word would be "from,"
+
+27
+00:01:40,890 --> 00:01:44,580
+continue. Otherwise we're going to
+print word sub 2, which is the third
+
+28
+00:01:44,580 --> 00:01:45,000
+word.
+
+29
+00:01:45,000 --> 00:01:49,452
+Okay, word sub 0 is the first word.
+So let's run this and see its
+
+30
+00:01:49,452 --> 00:01:50,000
+fallacy.
+
+31
+00:01:50,000 --> 00:01:57,450
+And so you see, now here's the thing,
+you look at this. Let's make this
+
+32
+00:01:57,450 --> 00:01:58,000
+a little taller.
+
+33
+00:01:58,000 --> 00:02:01,020
+You look at this and you think, oh,
+I'm all blown up. But it turns out
+
+34
+00:02:01,020 --> 00:02:04,000
+that, look at that, it printed SAT.
+
+35
+00:02:04,000 --> 00:02:11,400
+So it did print Saturday and then it
+blew up later. And so it's blowing
+
+36
+00:02:11,400 --> 00:02:17,000
+up here in line 7,
+word sub 0 is not "from."
+
+37
+00:02:17,000 --> 00:02:23,820
+Now, one of the first things I do
+when I'm debugging is I am going to
+
+38
+00:02:23,820 --> 00:02:28,260
+put a print statement.
+
+39
+00:02:28,260 --> 00:02:33,120
+Now I'll put a silly print
+statement and I'll run it.
+
+40
+00:02:33,120 --> 00:02:39,270
+So look at this, here, sat, here,
+here, here, here, here, here, here,
+
+41
+00:02:39,270 --> 00:02:40,600
+here, blow up.
+
+42
+00:02:40,600 --> 00:02:44,680
+So something is wrong here, okay?
+
+43
+00:02:44,680 --> 00:02:46,360
+And so it's working.
+
+44
+00:02:46,360 --> 00:02:53,480
+Like, wait a sec, what is the line?
+
+45
+00:02:53,480 --> 00:02:56,280
+What line are we dealing with here?
+
+46
+00:02:56,280 --> 00:02:59,680
+So we can see, like, all it tells
+me is that reading a bunch of stuff,
+
+47
+00:02:59,680 --> 00:03:09,600
+not blowing up, and then it reads
+something and then it does blow up.
+
+48
+00:03:09,600 --> 00:03:12,200
+So now we see each
+line and it's working.
+
+49
+00:03:12,200 --> 00:03:15,120
+It's working on the first line.
+
+50
+00:03:15,120 --> 00:03:21,938
+Let's put a line counter on here,
+just for yucks, count equals zero,
+
+51
+00:03:21,938 --> 00:03:22,440
+we'll
+
+52
+00:03:22,440 --> 00:03:23,320
+wipe all
+
+53
+00:03:23,320 --> 00:03:33,520
+this stuff out, count equals count
+plus one, we're going to put comma
+
+54
+00:03:33,520 --> 00:03:35,000
+count.
+
+55
+00:03:35,000 --> 00:03:40,200
+So let's run,
+let's clear it and run it again.
+
+56
+00:03:40,200 --> 00:03:44,230
+Okay, so on line one it's working
+and line two, and line one says
+
+57
+00:03:44,230 --> 00:03:45,600
+Saturday because it
+
+58
+00:03:45,600 --> 00:03:48,260
+does start with from, right?
+
+59
+00:03:48,260 --> 00:03:52,100
+But line two doesn't start with
+from, line three doesn't start with
+
+60
+00:03:52,100 --> 00:03:53,160
+from, on and on
+
+61
+00:03:53,160 --> 00:03:54,160
+and on.
+
+62
+00:03:54,160 --> 00:03:58,280
+But then we get to line 47, well
+let's go take a look at line 47.
+
+63
+00:03:58,280 --> 00:04:01,780
+What's weird about line 47?
+
+64
+00:04:01,780 --> 00:04:04,120
+There you go, look at line 47.
+
+65
+00:04:04,120 --> 00:04:07,560
+Line 47 is a blank line.
+
+66
+00:04:07,560 --> 00:04:11,040
+So that, if we look,
+that's the first blank line we hit.
+
+67
+00:04:11,040 --> 00:04:18,180
+So something about this code does
+not happy about what's going on here.
+
+68
+00:04:18,180 --> 00:04:22,330
+And so we're going to print the
+words out now because that's the list
+
+69
+00:04:22,330 --> 00:04:25,900
+of words that we got
+back from split, okay?
+
+70
+00:04:25,900 --> 00:04:29,870
+So instead of printing the text of
+the line out, we're going to print
+
+71
+00:04:29,870 --> 00:04:30,880
+the words out.
+
+72
+00:04:30,880 --> 00:04:37,160
+Let me clear it and run it again.
+
+73
+00:04:37,160 --> 00:04:39,440
+So now, this is what we expected.
+
+74
+00:04:39,440 --> 00:04:47,080
+A split will give us words from Steven
+Marquardt, UCZA, Sat, Jan, five.
+
+75
+00:04:47,080 --> 00:04:51,560
+And so you see the word sub zero is
+from and the word sub three is sat,
+
+76
+00:04:51,560 --> 00:04:55,080
+right? And so now you're getting
+these other things parsed.
+
+77
+00:04:55,080 --> 00:04:59,550
+And because we're just continuing
+every time it's not from, including
+
+78
+00:04:59,550 --> 00:05:03,440
+by the way, from colon is not from.
+
+79
+00:05:03,440 --> 00:05:07,080
+But now we get no words, okay?
+
+80
+00:05:07,080 --> 00:05:11,800
+So the place where we're
+blowing up is here on line 10.
+
+81
+00:05:11,800 --> 00:05:18,920
+So it turns out you cannot ask for
+words sub zero if there are no words.
+
+82
+00:05:18,920 --> 00:05:25,520
+So the thing we do is we do what's
+called a guardian because, wait,
+
+83
+00:05:25,520 --> 00:05:26,440
+that's dangerous.
+
+84
+00:05:26,440 --> 00:05:30,000
+What are the conditions in which
+word sub zero is going to blow up?
+
+85
+00:05:30,000 --> 00:05:32,320
+Call this the guardian pattern.
+
+86
+00:05:36,760 --> 00:05:47,640
+If len words less than one continue.
+
+87
+00:05:47,640 --> 00:05:52,640
+So that means that before
+we check word sub zero,
+
+88
+00:05:52,640 --> 00:05:58,000
+if the word's length is less
+than one, we'll continue.
+
+89
+00:05:58,000 --> 00:06:02,160
+So let's clear our shell
+output and then run it.
+
+90
+00:06:02,160 --> 00:06:09,710
+So now it ran a bunch and the way
+this works is that the output is
+
+91
+00:06:09,710 --> 00:06:12,760
+limited. So let's go up to
+the top and take a look.
+
+92
+00:06:12,760 --> 00:06:14,520
+So line one, we get it.
+
+93
+00:06:14,520 --> 00:06:17,760
+Line two, let's see,
+look at line 47.
+
+94
+00:06:17,760 --> 00:06:22,120
+And it just blows
+right by line 47, okay?
+
+95
+00:06:22,120 --> 00:06:24,280
+And so then it works.
+
+96
+00:06:24,280 --> 00:06:29,880
+So let's comment this debug
+print out and then run it again.
+
+97
+00:06:31,880 --> 00:06:33,720
+Now let's clear it
+and then run it again.
+
+98
+00:06:33,720 --> 00:06:42,500
+So this in browser system limits the
+lines to about 100,000 characters
+
+99
+00:06:42,500 --> 00:06:43,760
+and truncates it.
+
+100
+00:06:43,760 --> 00:06:45,120
+But now it's working, right?
+
+101
+00:06:45,120 --> 00:06:49,520
+And so you see it makes it all the
+way through the file and away we go.
+
+102
+00:06:49,520 --> 00:06:55,720
+Now, just take a quick static
+look at this and ask yourself,
+
+103
+00:06:55,720 --> 00:06:58,920
+is there any other
+dangerous condition?
+
+104
+00:06:58,920 --> 00:07:02,920
+We didn't experience the
+dangerous condition, okay?
+
+105
+00:07:02,920 --> 00:07:10,680
+But I can introduce something into
+this file that's gonna mess it up.
+
+106
+00:07:10,680 --> 00:07:17,920
+And so remember, so these two lines,
+we have protected line 12,
+
+107
+00:07:17,920 --> 00:07:20,240
+but we also need to protect line 13.
+
+108
+00:07:20,240 --> 00:07:24,120
+I'll pause just for a second
+if you wanna pause it and
+
+109
+00:07:24,120 --> 00:07:26,600
+think what else needs protecting.
+
+110
+00:07:28,080 --> 00:07:32,400
+And then you would also think,
+what kind of line would mess it up?
+
+111
+00:07:32,400 --> 00:07:37,800
+And so I will tell you.
+
+112
+00:07:37,800 --> 00:07:43,840
+So the problem is, is if the word,
+length of words is less than one,
+
+113
+00:07:43,840 --> 00:07:50,680
+but we could have one word and
+then the third word doesn't exist.
+
+114
+00:07:50,680 --> 00:07:55,600
+So I can blow this up by
+introducing a bad line.
+
+115
+00:07:55,600 --> 00:07:57,800
+I'll just introduce it here.
+
+116
+00:07:59,080 --> 00:08:04,600
+I'm gonna say from, Yada.
+
+117
+00:08:04,600 --> 00:08:09,640
+And so it's gonna split it,
+it's gonna get two words, and
+
+118
+00:08:09,640 --> 00:08:14,440
+it is going to not get the third word,
+cuz I don't have a Saturday here.
+
+119
+00:08:14,440 --> 00:08:19,080
+So now, let's clear this and run it,
+and it's gonna blow up pretty fast.
+
+120
+00:08:19,080 --> 00:08:23,800
+It'd be good to say it
+was on a certain line, but
+
+121
+00:08:23,800 --> 00:08:29,080
+I can tell you that this
+was on line 6, from Yada.
+
+122
+00:08:29,080 --> 00:08:35,170
+And so it made it past the first
+guardian, length of words less than
+
+123
+00:08:35,170 --> 00:08:35,320
+one,
+
+124
+00:08:35,320 --> 00:08:42,280
+word sub 0 worked, but because word
+sub 0 was from in this particular
+
+125
+00:08:42,280 --> 00:08:46,920
+case, I picked from,
+if I just change this to Bob.
+
+126
+00:08:50,440 --> 00:08:53,840
+And then I run it again, it works.
+
+127
+00:08:53,840 --> 00:08:58,440
+But when I make this specifically
+be from, and this is the kind of
+
+128
+00:08:58,440 --> 00:08:59,000
+thing that leads
+
+129
+00:08:59,000 --> 00:09:02,570
+to security holes in systems, right,
+is you didn't think it all the way
+
+130
+00:09:02,570 --> 00:09:03,200
+through.
+
+131
+00:09:03,200 --> 00:09:08,800
+But what's nice, and actually if you
+use AI as good at thinking through
+
+132
+00:09:08,800 --> 00:09:12,600
+these guardians,
+you say like, words sub 2.
+
+133
+00:09:12,600 --> 00:09:16,540
+Well, we could say we need at least
+three words, so if it's less than
+
+134
+00:09:16,540 --> 00:09:19,880
+three, continue.
+
+135
+00:09:19,880 --> 00:09:25,880
+So now let's run this one,
+it's gonna work, right?
+
+136
+00:09:25,880 --> 00:09:27,160
+So it does work.
+
+137
+00:09:27,160 --> 00:09:31,000
+And now what's happening is this
+one here from Yada is being skipped,
+
+138
+00:09:31,000 --> 00:09:32,820
+right?
+
+139
+00:09:32,820 --> 00:09:39,160
+Now if there are three words and
+
+140
+00:09:39,160 --> 00:09:44,330
+I run it again, then we're gonna
+see that, and we're going to see the
+
+141
+00:09:44,330 --> 00:09:44,880
+date.
+
+142
+00:09:45,880 --> 00:09:52,150
+Clear it, run, there you go, let
+me show you another thing we can do
+
+143
+00:09:52,150 --> 00:09:55,600
+here. Paging means to pause,
+so we'll run it.
+
+144
+00:09:55,600 --> 00:10:00,070
+So we can see that it says Saturday,
+ZZZ, then Friday, Friday, Friday,
+
+145
+00:10:00,070 --> 00:10:05,560
+Friday, Friday. And I'll just type
+Q here to get out of it, okay?
+
+146
+00:10:05,560 --> 00:10:09,240
+So that's better, okay?
+
+147
+00:10:11,240 --> 00:10:16,120
+And so that is a way to protect,
+let me move this down a little bit.
+
+148
+00:10:16,120 --> 00:10:20,840
+That is a way to protect this fact
+that we're about to use a sub 2, so
+
+149
+00:10:20,840 --> 00:10:26,640
+we better make sure that
+the words are less than 3.
+
+150
+00:10:26,640 --> 00:10:31,440
+Now another way to do this is to
+combine these with an or, okay?
+
+151
+00:10:31,440 --> 00:10:35,720
+So I'm gonna take this if statement,
+if len words is less than 3.
+
+152
+00:10:37,600 --> 00:10:42,520
+We can put it on the second if
+statement and then, oops, what's going
+
+153
+00:10:42,520 --> 00:10:45,800
+on here? I need to quit out of this,
+there we go.
+
+154
+00:10:45,800 --> 00:10:47,880
+If len words is less than 3, or.
+
+155
+00:10:47,880 --> 00:10:55,880
+Or, I can delete this.
+
+156
+00:10:55,880 --> 00:11:02,560
+So now I have if len
+words is less than 3, or
+
+157
+00:11:02,560 --> 00:11:07,120
+words sub 0 is not equal to from,
+I'm doing this in an order.
+
+158
+00:11:07,120 --> 00:11:14,200
+Because the way the or resolves is
+if len words less than 3 is true,
+
+159
+00:11:14,200 --> 00:11:16,680
+it doesn't evaluate the second half.
+
+160
+00:11:16,680 --> 00:11:22,560
+This is a very precise definition
+of the Python language.
+
+161
+00:11:22,560 --> 00:11:25,200
+So words less than 3 is evaluated.
+
+162
+00:11:25,200 --> 00:11:30,770
+And if len words less than 3 is
+false, then the second part is
+
+163
+00:11:30,770 --> 00:11:33,000
+evaluated, okay?
+
+164
+00:11:33,000 --> 00:11:37,200
+But words less than 3 means it's
+true and it doesn't even check the
+
+165
+00:11:37,200 --> 00:11:38,200
+second one.
+
+166
+00:11:38,200 --> 00:11:44,720
+So that is collapsing a
+guardian pattern into one if.
+
+167
+00:11:44,720 --> 00:11:48,560
+I'm gonna turn off paging, I'm gonna
+write clear, and I'm gonna run it.
+
+168
+00:11:48,560 --> 00:11:49,840
+And so it works.
+
+169
+00:11:49,840 --> 00:11:55,990
+And my little introduced weird line
+that I added from yada zzz, that is
+
+170
+00:11:55,990 --> 00:11:57,000
+working.
+
+171
+00:11:57,000 --> 00:12:01,080
+And I'll just take that line out so
+I have my file back the way it was.
+
+172
+00:12:01,080 --> 00:12:07,230
+So now I can clear it and I can
+run it again, and it gives me the
+
+173
+00:12:07,230 --> 00:12:08,720
+correct out.
+
+174
+00:12:08,720 --> 00:12:14,000
+So I hope that you found this little
+section from the debugging and
+
+175
+00:12:14,000 --> 00:12:15,120
+how debugging happens.
+
+176
+00:12:15,120 --> 00:12:22,760
+So I cover this in the book, but I
+want you to see it happen live in
+
+177
+00:12:22,760 --> 00:12:23,280
+front of you.
+
+178
+00:12:23,280 --> 00:12:27,200
+So you see how debugging is an
+iterative process that goes round and
+
+179
+00:12:27,200 --> 00:12:27,800
+round.
+
+180
+00:12:27,800 --> 00:12:31,842
+So again, I hope you found this
+Python for everybody debugging
+
+181
+00:12:31,842 --> 00:12:32,560
+walkthrough
+
+182
+00:12:32,560 --> 00:12:33,980
+helpful. Cheers.

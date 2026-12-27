@@ -1,0 +1,280 @@
+1
+00:00:00,000 --> 00:00:08,030
+Hello and welcome to a walkthrough
+on Python for Everybody. I'm Dr.
+
+2
+00:00:08,030 --> 00:00:11,000
+Chuck, I'm your instructor and I'd
+like to welcome you to the course.
+
+3
+00:00:11,000 --> 00:00:14,990
+So the topic for today's walkthrough
+is at some point you have to do an
+
+4
+00:00:14,990 --> 00:00:16,000
+assignment.
+
+5
+00:00:16,000 --> 00:00:20,090
+The first ten chapters use this
+autograder to help you do your
+
+6
+00:00:20,090 --> 00:00:21,000
+assignment.
+
+7
+00:00:21,000 --> 00:00:24,690
+And so you have three areas here.
+On some assignments you'll have a
+
+8
+00:00:24,690 --> 00:00:27,000
+fourth area which is the
+input to the program.
+
+9
+00:00:27,000 --> 00:00:31,510
+And then you have the desired output,
+you have the output that your
+
+10
+00:00:31,510 --> 00:00:35,000
+program is creating,
+and you have your code.
+
+11
+00:00:35,000 --> 00:00:40,090
+And so if you check the code, it
+runs an internal compiler inside this
+
+12
+00:00:40,090 --> 00:00:41,000
+web page.
+
+13
+00:00:41,000 --> 00:00:44,610
+Check code. And you got an error.
+Print queue is not defined on line
+
+14
+00:00:44,610 --> 00:00:45,000
+two.
+
+15
+00:00:45,000 --> 00:00:49,260
+And so you're watching the lecture
+and you're like, "Oh, that should be
+
+16
+00:00:49,260 --> 00:00:54,000
+a print." So you check your code
+and you say, "Hello, world."
+
+17
+00:00:54,000 --> 00:00:56,970
+And so now you got a grade that's
+sent to the server and you finish
+
+18
+00:00:56,970 --> 00:00:58,000
+that assignment.
+
+19
+00:00:58,000 --> 00:01:01,190
+Of course, the very first assignment
+is a traditional "Hello, world"
+
+20
+00:01:01,190 --> 00:01:02,000
+assignment.
+
+21
+00:01:02,000 --> 00:01:05,850
+While you're doing this, I'd like
+to call your attention to this, the
+
+22
+00:01:05,850 --> 00:01:09,000
+Python Shell integrated
+development environment.
+
+23
+00:01:09,000 --> 00:01:13,490
+A big problem we've had throughout
+the life of the course was having a
+
+24
+00:01:13,490 --> 00:01:17,000
+easy-to-use text editor where
+you could experiment with Python.
+
+25
+00:01:17,000 --> 00:01:21,520
+And so this is Python Shell. I've
+developed it specifically for this
+
+26
+00:01:21,520 --> 00:01:25,000
+course, but you can really
+use anything you like.
+
+27
+00:01:25,000 --> 00:01:28,710
+It's a simple integrated development
+environment, but you'll notice it's
+
+28
+00:01:28,710 --> 00:01:30,000
+running in the Shell.
+
+29
+00:01:30,000 --> 00:01:33,180
+It is saved in the browser. The
+data is not actually saved on your
+
+30
+00:01:33,180 --> 00:01:34,000
+computer.
+
+31
+00:01:34,000 --> 00:01:39,000
+And so I've got a bunch of files.
+There's some that it puts in.
+
+32
+00:01:39,000 --> 00:01:45,100
+So this one says, "Hello, world 123."
+And so there is a file area with
+
+33
+00:01:45,100 --> 00:01:48,000
+upload and download,
+delete, or create new.
+
+34
+00:01:48,000 --> 00:01:52,020
+And then there's the top that has
+the files. We're looking at hello.py
+
+35
+00:01:52,020 --> 00:01:53,000
+right now.
+
+36
+00:01:53,000 --> 00:01:57,000
+And then there's a little shell
+down here where you can type help.
+
+37
+00:01:57,000 --> 00:02:06,350
+And you can take "python hello.py"
+and this will -- oops, doesn't have
+
+38
+00:02:06,350 --> 00:02:12,000
+one -- "python hello.py"
+and it runs Python.
+
+39
+00:02:12,000 --> 00:02:16,080
+And then this is real Python if
+there is a syntax error like in that
+
+40
+00:02:16,080 --> 00:02:17,000
+other one.
+
+41
+00:02:17,000 --> 00:02:24,000
+If I say "print q" and then I say
+"python hello.py," this is the real
+
+42
+00:02:24,000 --> 00:02:26,000
+error message from Python.
+
+43
+00:02:26,000 --> 00:02:36,000
+Let's see if I got Python minus
+my subversion. Does that work?
+
+44
+00:02:36,000 --> 00:02:42,000
+Well, it's not. Oh,
+no. I got the typo.
+
+45
+00:02:42,000 --> 00:02:48,000
+There we go. This is Python 3.1. Now,
+through the miracle of WebAssembly
+
+46
+00:02:48,000 --> 00:02:49,000
+and many other things,
+
+47
+00:02:49,000 --> 00:02:53,420
+Python is in this web page. There
+is nothing on your computer, et
+
+48
+00:02:53,420 --> 00:02:55,000
+cetera, et cetera.
+
+49
+00:02:55,000 --> 00:03:00,560
+And so you can do an assignment. So
+let's do the assignment where we're
+
+50
+00:03:00,560 --> 00:03:03,000
+supposed to do print hello world.
+
+51
+00:03:03,000 --> 00:03:06,780
+I would rather you spent a little
+time with this because it's more like
+
+52
+00:03:06,780 --> 00:03:09,000
+running real code in the real world.
+
+53
+00:03:09,000 --> 00:03:12,680
+The autograder -- so now I like --
+there you go. That's hello.py and it
+
+54
+00:03:12,680 --> 00:03:13,000
+works.
+
+55
+00:03:13,000 --> 00:03:18,960
+And then you can copy and paste
+back here and paste it in and check
+
+56
+00:03:18,960 --> 00:03:22,000
+your code and get your grade.
+
+57
+00:03:22,000 --> 00:03:30,420
+So that is a quick tour of the
+autograder for Python for everybody and
+
+58
+00:03:30,420 --> 00:03:32,000
+Python Shell.
+
+59
+00:03:32,000 --> 00:03:35,000
+I'll see you in the next demo for
+the autograder and Python Shell.
+
+60
+00:03:35,000 --> 00:03:37,000
+Cheers.

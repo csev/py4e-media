@@ -1,0 +1,685 @@
+1
+00:00:00,000 --> 00:00:06,000
+Hello and welcome to another Screen
+Recording for Python for Everybody.
+
+2
+00:00:06,000 --> 00:00:11,273
+Now we are in Chapter 9,
+Dictionaries, but we are going to do a
+
+3
+00:00:11,273 --> 00:00:12,110
+throwback,
+
+4
+00:00:12,110 --> 00:00:14,000
+and we are going to
+go back to Chapter 1.
+
+5
+00:00:14,000 --> 00:00:18,300
+So if you remember from the Chapter
+1 lecture, I didn't explain this
+
+6
+00:00:18,300 --> 00:00:21,620
+program, but we are now, now that
+you've watched all the dictionary
+
+7
+00:00:21,620 --> 00:00:27,180
+lectures and done all the lectures
+in between, it is literally time to
+
+8
+00:00:27,180 --> 00:00:28,000
+do this.
+
+9
+00:00:28,000 --> 00:00:31,880
+Okay? And yes, I could just copy
+this from this slide, but what I'm
+
+10
+00:00:31,880 --> 00:00:36,000
+going to do is I'm going to build it
+slowly but surely in front of you.
+
+11
+00:00:36,000 --> 00:00:42,450
+Okay? So let's go into Python Shell,
+and we have the Clown data, and so
+
+12
+00:00:42,450 --> 00:00:52,000
+let's start a new program.
+Let's call it Chapter 1.py.
+
+13
+00:00:52,000 --> 00:01:08,110
+Okay. So let's do this. Let's hand
+equals openClown.txt. Let's for line
+
+14
+00:01:08,110 --> 00:01:17,000
+in hand, colon, print, line.strip.
+
+15
+00:01:17,000 --> 00:01:24,870
+So let's just run it. Oh, sorry. That
+is actually printing the built-in
+
+16
+00:01:24,870 --> 00:01:29,290
+method of the strip. That strip is
+actually like an attribute, but if I
+
+17
+00:01:29,290 --> 00:01:32,000
+call it as a function, then
+it's going to run as a function.
+
+18
+00:01:32,000 --> 00:01:35,870
+See, I told you I'd make mistakes
+right in front of you. So there are
+
+19
+00:01:35,870 --> 00:01:44,000
+lines there. So let's split.
+Let's go words equals line.split.
+
+20
+00:01:44,000 --> 00:01:55,400
+And then print words. Okay. So let's
+run that one. Print words. There
+
+21
+00:01:55,400 --> 00:01:58,560
+we go. We've got two lines. Actually,
+we've got three lines. There's a
+
+22
+00:01:58,560 --> 00:02:00,000
+blank line at the end.
+
+23
+00:02:00,000 --> 00:02:07,620
+Okay. So let's get rid of this print
+statement and just print the words.
+
+24
+00:02:07,620 --> 00:02:14,790
+Now, I'm going to write a second
+loop, an inside loop, a nested loop,
+
+25
+00:02:14,790 --> 00:02:19,000
+for word in wds, colon, print word.
+
+26
+00:02:19,000 --> 00:02:28,069
+I'm going to run that. Let's clear
+it. Let's make it big and run it.
+
+27
+00:02:28,069 --> 00:02:28,870
+Uh-oh.
+
+28
+00:02:28,870 --> 00:02:34,610
+Yeah. Word in wds. Oh, that's
+supposed to be wds. For word in wds,
+
+29
+00:02:34,610 --> 00:02:36,000
+print word.
+
+30
+00:02:36,000 --> 00:02:41,430
+So let's run that. Yeah, let's make
+it big. Let's clear it. Let's run
+
+31
+00:02:41,430 --> 00:02:44,000
+it again. So you see
+I've got two lines.
+
+32
+00:02:44,000 --> 00:02:48,790
+First, that's the split. And then
+I'm going to use my inner loop. The
+
+33
+00:02:48,790 --> 00:02:56,770
+clown ran after the car and ran
+into the tent. Okay. So let's clear
+
+34
+00:02:56,770 --> 00:02:59,000
+that.
+
+35
+00:02:59,000 --> 00:03:05,010
+So I'm just going to take. Okay.
+Let's go ahead and just comment that
+
+36
+00:03:05,010 --> 00:03:10,610
+out. So now what I'm doing is I've
+got two loops that read each line
+
+37
+00:03:10,610 --> 00:03:14,000
+and then read the words in the line.
+
+38
+00:03:14,000 --> 00:03:22,870
+And away we go. Okay. So let's just
+for now count the words. So let's
+
+39
+00:03:22,870 --> 00:03:30,000
+say count equals zero and then
+count equals count plus one.
+
+40
+00:03:30,000 --> 00:03:44,520
+And then we'll print count word,
+comma word. So this is and then let's
+
+41
+00:03:44,520 --> 00:03:49,000
+print print.
+
+42
+00:03:49,000 --> 00:03:58,060
+So print how many words? Let's print
+how many words? Let's run it and
+
+43
+00:03:58,060 --> 00:04:01,000
+make it big. So word one,
+two, three, four, five, six.
+
+44
+00:04:01,000 --> 00:04:09,400
+So we've got 24 words and there's
+a total of 24 words. Okay. So we're
+
+45
+00:04:09,400 --> 00:04:11,000
+not we don't really
+need to count them.
+
+46
+00:04:11,000 --> 00:04:16,250
+What we want to do is we want to
+do word frequency. Like what is the
+
+47
+00:04:16,250 --> 00:04:22,000
+most common word? So we are going
+to create a variable called counts.
+
+48
+00:04:22,000 --> 00:04:32,000
+See how mnemonic that is and
+make an empty dictionary. Okay.
+
+49
+00:04:32,000 --> 00:04:46,520
+And what we're going to do is we
+are going to say because it's a
+
+50
+00:04:46,520 --> 00:04:49,000
+dictionary.
+
+51
+00:04:49,000 --> 00:04:58,660
+So I'm going to use the word as a
+key in my dictionary and then set
+
+52
+00:04:58,660 --> 00:05:03,000
+counts to to word equal 42.
+
+53
+00:05:03,000 --> 00:05:08,100
+We'll see. You'll see the method in
+my madness. Let's clear it and run
+
+54
+00:05:08,100 --> 00:05:19,330
+it. So now we have now there's
+duplicates here. Right. So we're not
+
+55
+00:05:19,330 --> 00:05:24,000
+counting how many times,
+but we do have only one key.
+
+56
+00:05:24,000 --> 00:05:29,380
+The clown ran after a car. All of
+those. There's only one key in each
+
+57
+00:05:29,380 --> 00:05:32,000
+dictionary because
+we're setting it to 42.
+
+58
+00:05:32,000 --> 00:05:40,000
+Okay. So how about we do this?
+
+59
+00:05:40,000 --> 00:05:48,000
+If we say counts word equals
+counts word plus one. Okay.
+
+60
+00:05:48,000 --> 00:05:55,340
+And so now the counts starts. We'll
+run this because we want to have a
+
+61
+00:05:55,340 --> 00:05:57,000
+separate counter for each word.
+
+62
+00:05:57,000 --> 00:06:00,290
+So that will be the count of the
+times the word is there. So we're
+
+63
+00:06:00,290 --> 00:06:01,000
+going to do that.
+
+64
+00:06:01,000 --> 00:06:10,000
+So let's run that clear run and
+it's like, oh, wait, oh, I typo.
+
+65
+00:06:10,000 --> 00:06:16,000
+It'll still blow up.
+Let's clear it and run it again.
+
+66
+00:06:16,000 --> 00:06:24,000
+Okay. So what it's saying here
+is saying there is no key.
+
+67
+00:06:24,000 --> 00:06:29,400
+The. So what we've got to do now is
+we've got to say we have to put a
+
+68
+00:06:29,400 --> 00:06:31,000
+guardian here.
+
+69
+00:06:31,000 --> 00:06:48,700
+Remember we talked about guardians
+if word is not in counts counts word
+
+70
+00:06:48,700 --> 00:06:51,000
+equals zero.
+
+71
+00:06:51,000 --> 00:06:55,000
+So it's kind of like when we set
+count to zero at the beginning.
+
+72
+00:06:55,000 --> 00:06:59,950
+But now what we're seeing is the
+first time we see a word, we're going
+
+73
+00:06:59,950 --> 00:07:02,000
+to set its count to zero.
+
+74
+00:07:02,000 --> 00:07:09,350
+So let's see what happens there for.
+Oh, oh, oh, I think the is is
+
+75
+00:07:09,350 --> 00:07:14,000
+wrong. There we go.
+I was just writing English.
+
+76
+00:07:14,000 --> 00:07:17,480
+Now, I would have caught that for
+me, but I'm not AI. We're doing it
+
+77
+00:07:17,480 --> 00:07:18,000
+without AI.
+
+78
+00:07:18,000 --> 00:07:24,990
+There we go. So we see now that the
+is seven clown is two ran into fell
+
+79
+00:07:24,990 --> 00:07:26,000
+on one.
+
+80
+00:07:26,000 --> 00:07:29,000
+Right. And so so there we go.
+
+81
+00:07:29,000 --> 00:07:35,000
+We have we have counts and we
+have a frequency of the word.
+
+82
+00:07:35,000 --> 00:07:38,000
+We have no don't give me that.
+
+83
+00:07:38,000 --> 00:07:41,000
+We have the frequency of the words.
+That's pretty cool.
+
+84
+00:07:41,000 --> 00:07:43,000
+You don't really need this anymore.
+
+85
+00:07:43,000 --> 00:08:04,000
+So now we do is want to find
+the largest, find the largest.
+
+86
+00:08:04,000 --> 00:08:07,000
+So first, we're going to
+find the largest count.
+
+87
+00:08:07,000 --> 00:08:19,000
+And we're going to say for
+word count in counts items.
+
+88
+00:08:19,000 --> 00:08:24,000
+And then we're going to do a we're
+just going to that's just one.
+
+89
+00:08:24,000 --> 00:08:29,000
+And then we're going to
+print WD comma count.
+
+90
+00:08:29,000 --> 00:08:34,000
+So now we're going to loop
+through this dictionary.
+
+91
+00:08:34,000 --> 00:08:39,000
+And we're going to separately on
+separate lines, print them all out.
+
+92
+00:08:39,000 --> 00:08:42,000
+So let's see if I
+got that right. Yeah.
+
+93
+00:08:42,000 --> 00:08:49,000
+So now we see this same dictionary,
+but now we're seeing them on a line.
+
+94
+00:08:49,000 --> 00:08:58,600
+So I want to find the largest count.
+And this comes back to the
+
+95
+00:08:58,600 --> 00:09:05,000
+iterations chapter.
+Max count equals none.
+
+96
+00:09:05,000 --> 00:09:15,750
+And then we say is if Max count
+is none. And again, this is the
+
+97
+00:09:15,750 --> 00:09:29,000
+guardian pattern or Max or
+count is greater than Max count.
+
+98
+00:09:29,000 --> 00:09:36,340
+So that's like the Max Max count
+is none or count greater than Max
+
+99
+00:09:36,340 --> 00:09:37,000
+count.
+
+100
+00:09:37,000 --> 00:09:54,540
+We are going to record the new Max
+count. So I'm going to take this
+
+101
+00:09:54,540 --> 00:10:04,200
+print statement out. And after that,
+after it's done, so I'm indented
+
+102
+00:10:04,200 --> 00:10:05,000
+back out.
+
+103
+00:10:05,000 --> 00:10:12,000
+So I have a simple loop that's going
+to go through all of the items.
+
+104
+00:10:12,000 --> 00:10:19,340
+So the maximum count is seven. But
+now we also need to know what the
+
+105
+00:10:19,340 --> 00:10:26,500
+Max word is. And so we're going to
+also outside the loop, start Max
+
+106
+00:10:26,500 --> 00:10:33,080
+word at none. So it's empty.
+And then we're going to say Max word
+
+107
+00:10:33,080 --> 00:10:35,000
+equals word.
+
+108
+00:10:35,000 --> 00:10:49,520
+So we're going to capture the Max
+word. And so we're going to simply
+
+109
+00:10:49,520 --> 00:11:03,000
+say Max word occurred
+Max count times.
+
+110
+00:11:03,000 --> 00:11:07,750
+OK, so we're going to go through
+we're going to find the Max loop. So
+
+111
+00:11:07,750 --> 00:11:13,000
+let's clear this.
+
+112
+00:11:13,000 --> 00:11:20,340
+The occurred seven times. So now
+I'm even going to comment the print
+
+113
+00:11:20,340 --> 00:11:25,000
+statement out and then clear
+the shell and then run it again.
+
+114
+00:11:25,000 --> 00:11:36,000
+occurred seven times. So clown is
+pretty simple. Let's take a look at.
+
+115
+00:11:36,000 --> 00:11:40,400
+Let's take a look at mbox short dot
+txt just for oh let's go about dot
+
+116
+00:11:40,400 --> 00:11:44,810
+text. Right. So we got these. It
+will figure this out. So we're going
+
+117
+00:11:44,810 --> 00:11:49,000
+to switch it to read about dot txt.
+
+118
+00:11:49,000 --> 00:11:54,650
+Let's run it again. This is a file
+that's big and long. And whenever
+
+119
+00:11:54,650 --> 00:11:59,000
+let's see what the most common
+word in about dot txt is.
+
+120
+00:11:59,000 --> 00:12:08,000
+So a occurred four times. So let's
+do the same thing for mbox short.
+
+121
+00:12:08,000 --> 00:12:13,250
+So change it so it opens mbox short
+dot txt and then reads the lines,
+
+122
+00:12:13,250 --> 00:12:19,060
+cuts the correct word frequency,
+then finds the Max word frequency. So
+
+123
+00:12:19,060 --> 00:12:22,000
+January occurred three hundred
+and fifty two times as a word.
+
+124
+00:12:22,000 --> 00:12:31,950
+So this is a throwback to how to
+do the maximum word frequency of a
+
+125
+00:12:31,950 --> 00:12:37,000
+word in a file, splitting it.
+
+126
+00:12:37,000 --> 00:12:40,950
+Splitting it on a white space, then
+looping through all the words with
+
+127
+00:12:40,950 --> 00:12:43,000
+an inner loop and then fixing it.
+
+128
+00:12:43,000 --> 00:12:47,040
+Now, the one thing that you're probably
+jumping up and down and saying,
+
+129
+00:12:47,040 --> 00:12:50,000
+why don't you get because
+you spent all this time.
+
+130
+00:12:50,000 --> 00:12:54,770
+So it turns out that this pattern
+of in line seven, eight and nine of
+
+131
+00:12:54,770 --> 00:12:59,850
+if we're not in counts counts subword
+equals zero counts subword equals
+
+132
+00:12:59,850 --> 00:13:02,000
+counts subword plus one.
+
+133
+00:13:02,000 --> 00:13:10,420
+And so we can use the get. And so
+instead of just adding one, we can
+
+134
+00:13:10,420 --> 00:13:13,000
+say counts subword.
+
+135
+00:13:13,000 --> 00:13:21,420
+We can say counts dot get word
+comma zero. So let's let's run this,
+
+136
+00:13:21,420 --> 00:13:29,500
+make sure I got a syntax right,
+which usually I do get right. But
+
+137
+00:13:29,500 --> 00:13:34,000
+counts. Now I can delete
+line seven and eight.
+
+138
+00:13:34,000 --> 00:13:39,110
+Let's hope I got. So I had a syntax
+error. So to go over counts dot get
+
+139
+00:13:39,110 --> 00:13:44,330
+right counts dot get basically says
+if the word key is in counts, then
+
+140
+00:13:44,330 --> 00:13:45,000
+we get it.
+
+141
+00:13:45,000 --> 00:13:50,900
+That's the old count. If it's not
+there, we return a zero and then we
+
+142
+00:13:50,900 --> 00:13:56,000
+add one to it. So it does
+basically the exact same thing.
+
+143
+00:13:56,000 --> 00:14:03,340
+OK, so I hope you like this little
+throwback to chapter one for Python
+
+144
+00:14:03,340 --> 00:14:06,000
+for everybody. Cheers.

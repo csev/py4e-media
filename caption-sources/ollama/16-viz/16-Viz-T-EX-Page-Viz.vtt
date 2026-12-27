@@ -1,0 +1,329 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.608
+Hello and welcome to Python for
+Everybody. We're doing some code
+
+00:00:09.608 --> 00:00:11.560
+walkthroughs.
+
+00:00:11.560 --> 00:00:15.180
+If you want to follow along, we've
+got a sample code zip that you can
+
+00:00:15.180 --> 00:00:18.000
+download and take a
+look at all the code.
+
+00:00:18.000 --> 00:00:22.020
+What we are in the middle of is
+we're in the middle of the PageRank
+
+00:00:22.020 --> 00:00:26.630
+code, and we just got done running
+the PageRank, and so we have spidered
+
+00:00:26.630 --> 00:00:30.000
+the code, we've run
+PageRank a bunch of times.
+
+00:00:30.000 --> 00:00:33.229
+Spreset allows us to restart the
+PageRank algorithm if we want, but
+
+00:00:33.229 --> 00:00:33.470
+we're
+
+00:00:33.470 --> 00:00:37.060
+not going to play with that. We're
+just going to play with spdump and
+
+00:00:37.060 --> 00:00:40.000
+spjson and do the visualization,
+which is the fun part.
+
+00:00:40.000 --> 00:00:45.710
+I'll go into spdump. This is simple
+code, because it's really just
+
+00:00:45.710 --> 00:00:50.700
+running a SQL query and then
+printing stuff out. We connect to our
+
+00:00:50.700 --> 00:00:55.000
+database, create a cursor,
+and then just do a select count.
+
+00:00:55.000 --> 00:01:00.140
+We're going to just show the number
+of links. We're going to order by
+
+00:01:00.140 --> 00:01:03.450
+the number of inbound links
+descending, so we see the most linked
+
+00:01:03.450 --> 00:01:06.000
+things, and we'll see
+the top 50 of that.
+
+00:01:06.000 --> 00:01:10.150
+This is just a sample. You'll tend
+to write little helpers like this
+
+00:01:10.150 --> 00:01:14.240
+that make your life easier just to
+show you the kinds of things that
+
+00:01:14.240 --> 00:01:15.000
+you want.
+
+00:01:15.000 --> 00:01:20.110
+Spdump.py. You just kind of test
+to make sure. It's like, "Oh, this
+
+00:01:20.110 --> 00:01:25.160
+looks right to me." Here is the number
+of inbound links. That's my blog
+
+00:01:25.160 --> 00:01:30.300
+that has the most inbound links,
+followed by my uncategorized, whatever
+
+00:01:30.300 --> 00:01:35.180
+that is. These are the number of
+inbound links within my own blog
+
+00:01:35.180 --> 00:01:36.000
+somehow.
+
+00:01:36.000 --> 00:01:41.730
+This is not looking at the whole
+internet at all. There we go. That's
+
+00:01:41.730 --> 00:01:47.200
+spdump. Pretty straightforward.
+Now we're going to go through the
+
+00:01:47.200 --> 00:01:49.000
+visualization process.
+
+00:01:49.000 --> 00:01:55.000
+This is going to look at all that
+data and produce a JavaScript file.
+
+00:01:55.000 --> 00:01:59.030
+It's going to write a JavaScript
+file that will then be fed into my
+
+00:01:59.030 --> 00:02:01.000
+visualization using D3.
+
+00:02:01.000 --> 00:02:09.890
+spjson is going to do a big, long
+join. It joins the links with the
+
+00:02:09.890 --> 00:02:15.010
+thing, and where HTML is not null
+and error is not null, ordered by the
+
+00:02:15.010 --> 00:02:19.610
+number of inbound links. We're
+looking at the things that have the
+
+00:02:19.610 --> 00:02:22.000
+highest number of inbound links.
+
+00:02:22.000 --> 00:02:28.250
+We're going to read all this stuff.
+We're going to read through all
+
+00:02:28.250 --> 00:02:33.940
+those rows and pull out the page
+rank for each one. We are looking for
+
+00:02:33.940 --> 00:02:38.000
+the highest and lowest rank because
+these numbers can vary quite widely.
+
+00:02:38.000 --> 00:02:44.580
+They go all the way from 0.000 to
+20 or 30. It asks how many do you
+
+00:02:44.580 --> 00:02:50.300
+want to do, so it only does the top,
+like 20 or something, and you'll
+
+00:02:50.300 --> 00:02:54.000
+see why we need that
+in the visualization.
+
+00:02:54.000 --> 00:03:04.360
+We're going to write out a file.
+We'll see what the format of this is.
+
+00:03:04.360 --> 00:03:09.570
+It's just a JavaScript file. We're
+basically normalizing the rank. We're
+
+00:03:09.570 --> 00:03:13.220
+subtracting the minimum rank because
+we're going to turn this into line
+
+00:03:13.220 --> 00:03:15.000
+weight, the thickness of the line.
+
+00:03:15.000 --> 00:03:25.690
+We're normalizing the rank to be the
+thickness of the line and the size
+
+00:03:25.690 --> 00:03:30.360
+of the ball. You'll see all this.
+This is really just writing some
+
+00:03:30.360 --> 00:03:33.000
+JavaScript with the little
+strings and stuff like that.
+
+00:03:33.000 --> 00:03:36.980
+Then we're going to finish the
+JavaScript. Then we're going to write
+
+00:03:36.980 --> 00:03:41.240
+all the links out. These are the
+balls that you'll see. This is showing
+
+00:03:41.240 --> 00:03:44.980
+what this is drawing all the lines.
+This is again normalizing things
+
+00:03:44.980 --> 00:03:48.000
+for thickness and
+printing these things out.
+
+00:03:48.000 --> 00:03:56.667
+I don't want to go through this
+in tremendous detail, so I'll do
+
+00:03:56.667 --> 00:03:58.970
+python spjson.py.
+
+00:03:58.970 --> 00:04:06.000
+Let's do the top 20 nodes. If I
+take a look at this file, spider.js,
+
+00:04:06.000 --> 00:04:11.120
+you can see that it's some objects
+that basically put the page rank in,
+
+00:04:11.120 --> 00:04:15.680
+which ID it is, and that's a way
+for me to be able to link back and
+
+00:04:15.680 --> 00:04:16.000
+forth.
+
+00:04:16.000 --> 00:04:20.090
+Weight is how big the little circle
+is, and then I have the links. I
+
+00:04:20.090 --> 00:04:26.100
+only asked for the top 20, and then
+this is the thickness of the line,
+
+00:04:26.100 --> 00:04:30.000
+where the line starts,
+where the line ends.
+
+00:04:30.000 --> 00:04:41.030
+This is read by this HTML file, and
+it's going to read somewhere, this
+
+00:04:41.030 --> 00:04:50.760
+force.js file, and my own spider.js
+code. This is some JavaScript. The
+
+00:04:50.760 --> 00:04:55.150
+force.js is the visualization code,
+and this is D3, the visualization
+
+00:04:55.150 --> 00:04:56.000
+library.
+
+00:04:56.000 --> 00:05:00.030
+I'm using this D3.js, which is a
+really great visualization library,
+
+00:05:00.030 --> 00:05:03.760
+and this is just drawing the circles,
+and making the circles colors,
+
+00:05:03.760 --> 00:05:07.670
+and making the circles bigger and
+smaller, and then connecting all the
+
+00:05:07.670 --> 00:05:09.000
+lines in between it.
+
+00:05:09.000 --> 00:05:14.050
+This is just there, this data feeds
+that thing, and so when we're all
+
+00:05:14.050 --> 00:05:18.847
+done, you simply say open,
+you don't have to do anything,
+
+00:05:18.847 --> 00:05:20.110
+open force.html.
+
+00:05:20.110 --> 00:05:26.000
+All this beautiful JavaScript stuff
+is like, oh wow, that's really cool,
+
+00:05:26.000 --> 00:05:27.000
+because you can move
+these things around.
+
+00:05:27.000 --> 00:05:32.190
+Whoa, you can see the circles are
+bigger. If you hover over it for a
+
+00:05:32.190 --> 00:05:37.610
+while, it shows you the big ones.
+You can see these things, and it's
+
+00:05:37.610 --> 00:05:41.780
+kind of cool. I gave you all this
+force.js and force.html, and so that
+
+00:05:41.780 --> 00:05:44.000
+kind of visualizes the page rank.
+
+00:05:44.000 --> 00:05:51.860
+You could use this to visualize quite
+a bit of stuff. It'll take you a
+
+00:05:51.860 --> 00:05:55.750
+while to pull down enough data from
+a real website, but after you pull
+
+00:05:55.750 --> 00:06:00.590
+down 400 or 500 pages, if you have
+some time, then the visualization is
+
+00:06:00.590 --> 00:06:04.600
+quite interesting, but you can see
+why we had to pull down several
+
+00:06:04.600 --> 00:06:11.000
+hundred pages just to get this
+much page rank information.
+
+00:06:11.000 --> 00:06:17.470
+Okay, so that gives you a sense of
+how to run the page rank code in
+
+00:06:17.470 --> 00:06:23.000
+Python for Everybody, so thanks for listening.
+
+00:06:41.000 --> 00:06:42.380
+(gentle music)
