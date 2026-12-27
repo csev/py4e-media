@@ -550,11 +550,11 @@ through that loop data. The other way
 
 123
 00:05:51,710 --> 00:05:52,840
-is to use a determinant
+is to use a definite loop
 
 124
 00:05:52,840 --> 00:05:57,640
-loop, a for loop. And generally when
+, a for loop. And generally when
 we are able to use a while loop or
 
 125
@@ -662,12 +662,12 @@ time through. Each
 
 148
 00:06:59,160 --> 00:07:03,200
-of these loops runs five times.
-But you can see how the determinant
+of these loops runs five times. But
+you can see how the definite loop
 
 149
 00:07:03,200 --> 00:07:04,480
-loop, the for loop,
+, the for loop,
 
 150
 00:07:04,480 --> 00:07:08,160

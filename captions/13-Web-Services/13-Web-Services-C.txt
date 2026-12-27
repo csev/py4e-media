@@ -180,7 +180,7 @@ so the xml would come from some server on the other side of the network
 we would get this xml
 so that's that's how it would normally work okay so this is the xml
 right there and we parse a
-string of data and we call et from string so we're passing in the less
+string of data and we call ET.fromstring so we're passing in the less
 than's the new lines the
 greater than's all of this stuff we're passing in and this could have
 syntax errors in it so

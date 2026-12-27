@@ -279,14 +279,14 @@ So here's how the code runs.
 So the input runs.
 We type in a good file name.
 It comes in here.
-This works and so it skips the accept
+This works and so it skips the except
 and so it runs the code and prints out the count.
 So that's the good pattern.
 The bad pattern is here, we type in a bad file name.
 It comes in the try except.
 This file name is nanabubu and it's gonna blow up.
 So this line blows up.
-So it jumps down into the accept code,
+So it jumps down into the except code,
 prints out, file cannot be open.
 So it prints this out.
 Now this quit is really important

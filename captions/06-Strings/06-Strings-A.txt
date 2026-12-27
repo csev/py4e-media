@@ -120,8 +120,8 @@ through strings. That is
 a basic indeterminate loop, but we construct carefully an iteration
 value, construct an
 iteration value and work our way through that loop data. The other way
-is to use a determinant
-loop, a for loop. And generally when we are able to use a while loop or
+is to use a definite loop
+, a for loop. And generally when we are able to use a while loop or
 a for loop, all
 else being equal, we generally prefer a for loop. And so here we have
 the for keyword
@@ -145,8 +145,8 @@ of Jeff and Alan. So here are just two equivalent, so you can have the
 while loop. They sort
 of both do the same thing. They both just print the letters out one
 time through. Each
-of these loops runs five times. But you can see how the determinant
-loop, the for loop,
+of these loops runs five times. But you can see how the definite loop
+, the for loop,
 is a prettier loop unless you truly somehow need to know this number as
 you're going through
 the loop. But if all you're doing is going through and you wanna touch

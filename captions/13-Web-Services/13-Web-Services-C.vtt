@@ -638,8 +638,8 @@ normally work okay so this is the xml
 right there and we parse a
 
 00:09:23.280 --> 00:09:28.590
-string of data and we call et from
-string so we're passing in the less
+string of data and we call ET.fromstring
+so we're passing in the less
 
 00:09:28.590 --> 00:09:30.240
 than's the new lines the

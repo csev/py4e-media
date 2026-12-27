@@ -429,10 +429,10 @@ iteration value and work our way
 through that loop data. The other way
 
 00:05:51.710 --> 00:05:52.840
-is to use a determinant
+is to use a definite loop
 
 00:05:52.840 --> 00:05:57.640
-loop, a for loop. And generally when
+, a for loop. And generally when
 we are able to use a while loop or
 
 00:05:57.640 --> 00:05:58.800
@@ -516,11 +516,11 @@ both just print the letters out one
 time through. Each
 
 00:06:59.160 --> 00:07:03.200
-of these loops runs five times.
-But you can see how the determinant
+of these loops runs five times. But
+you can see how the definite loop
 
 00:07:03.200 --> 00:07:04.480
-loop, the for loop,
+, the for loop,
 
 00:07:04.480 --> 00:07:08.160
 is a prettier loop unless you truly

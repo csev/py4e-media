@@ -1005,7 +1005,7 @@ It comes in here.
 
 00:11:30.460 --> 00:11:32.720
 This works and so
-it skips the accept
+it skips the except
 
 00:11:32.720 --> 00:11:34.840
 and so it runs the code
@@ -1030,7 +1030,7 @@ So this line blows up.
 
 00:11:48.720 --> 00:11:50.620
 So it jumps down
-into the accept code,
+into the except code,
 
 00:11:50.620 --> 00:11:52.640
 prints out, file cannot be open.

@@ -51,7 +51,7 @@ XML parser in Python called
 
 00:00:53.120 --> 00:00:58.310
 element-tree. And when we say
-import xml.etree.element-tree as et,
+import xml.etree.ElementTree as ET,
 
 00:00:58.310 --> 00:01:00.400
 this as et gives us basically
@@ -71,8 +71,8 @@ information. And it is. But really, at
 this point, it's only a string.
 
 00:01:11.840 --> 00:01:15.950
-Now we have to call this et.from
-string to read this and give us back a
+Now we have to call this ET.fromstring
+to read this and give us back a
 
 00:01:15.950 --> 00:01:17.120
 tree object.

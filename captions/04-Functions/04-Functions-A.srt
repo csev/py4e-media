@@ -1045,7 +1045,7 @@ trace backs,
 224
 00:09:59,220 --> 00:10:02,100
 and you can, of course,
-deal with that with try and accept,
+deal with that with try and except,
 
 225
 00:10:02,100 --> 00:10:03,780

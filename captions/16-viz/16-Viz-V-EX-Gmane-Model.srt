@@ -846,7 +846,7 @@ going on here. Just so happens
 
 189
 00:10:29,720 --> 00:10:40,670
-that Adam shows me these files.
+that Atom shows me these files.
 Okay. So it finished. It took about
 
 190

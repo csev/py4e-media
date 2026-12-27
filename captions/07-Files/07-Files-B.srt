@@ -1285,7 +1285,7 @@ It comes in here.
 282
 00:11:30,460 --> 00:11:32,720
 This works and so
-it skips the accept
+it skips the except
 
 283
 00:11:32,720 --> 00:11:34,840
@@ -1317,7 +1317,7 @@ So this line blows up.
 289
 00:11:48,720 --> 00:11:50,620
 So it jumps down
-into the accept code,
+into the except code,
 
 290
 00:11:50,620 --> 00:11:52,640

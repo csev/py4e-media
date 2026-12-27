@@ -186,7 +186,7 @@ this journal file, that's, and then does a commit. So you can kind of
 see that it's busy
 making journal files and committing, and there's a lot of activity
 going on here. Just so happens
-that Adam shows me these files. Okay. So it finished. It took about
+that Atom shows me these files. Okay. So it finished. It took about
 three minutes to finish
 that, right? And so if we take a look at the size of the files, we will
 see that the index
