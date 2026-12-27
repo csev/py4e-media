@@ -1,24 +1,40 @@
 # High-priority Whisper vocabulary; the prompt is truncated in this order.
-Tsugi
+try and except
+try except
+elif
+except block
 Thonny
+Tsugi
 Gmane
 gmane.py
+mbox.dr-chuck.net
 Geoapify
-OpenStreetMap
-BeautifulSoup
+Atom
 urllib
-urllib.request
 urlopen
+urllib.request
+urlwords.py
 sqlite3
+trackdb.sqlite
 mbox-short.txt
 X-DSPAM-Confidence
 X-DSPAM-Result
+ET.fromstring
+xml.etree.ElementTree
+json.loads
+geoload.py
+str.maketrans
+gword.js
+BeautifulSoup
+OpenStreetMap
 fhand
 ipos
+re.findall
+
+# Additional vocabulary for Whisper and Ollama
 PartyAnimal
 FootballFan
 __init__
-re.findall
 re.search
 minOccurs
 maxOccurs
@@ -30,8 +46,6 @@ shell.py4e.com
 Parsons problem
 Pyodide
 WebAssembly
-
-# Additional vocabulary for Whisper and Ollama
 data.pr4e.org
 Python Shell
 PythonShell
@@ -42,7 +56,6 @@ Coursera
 Udemy
 Visual Studio Code
 VS Code
-Atom
 Notepad++
 jEdit
 TextEdit
@@ -122,7 +135,6 @@ X-DSPAM-Probability
 X-DSPAM-Processed
 X-Authentication-Warning
 ET.findall
-ET.fromstring
 tree.find
 tree.findall
 xml1.py
@@ -137,12 +149,10 @@ xs:string
 xs:sequence
 json1.py
 json2.py
-json.loads
 json.dumps
 opengeo.py
 opengeo.zip
 geodata.sqlite
-geoload.py
 geodump.py
 where.data
 where.html
@@ -168,7 +178,6 @@ gline.htm
 gline.js
 gword.py
 gword.htm
-gword.js
 gyear.py
 content.sqlite
 content.sqlite-journal
@@ -187,7 +196,6 @@ emaildb.py
 emaildb.sqlite
 tracks.csv
 tracks.py
-trackdb.sqlite
 roster.py
 rosterdb.sqlite
 roster_data_sample.json
@@ -230,7 +238,6 @@ conditional execution
 Boolean expression
 comparison operator
 logical operator
-try and except
 short-circuit evaluation
 function call
 function definition
@@ -361,7 +368,6 @@ XML schema
 XSD
 W3C
 complexType
-xml.etree.ElementTree
 JSON
 JavaScript Object Notation
 serialize
@@ -433,3 +439,18 @@ JavaScript visualization
 www.py4e.com
 py4e-data.dr-chuck.net
 Ann Arbor
+trackdb
+urllinks2.py
+except clause
+elif statement
+python --version
+www.py4e.com/editors.php
+www.py4e.com/code3
+python3 roster.py
+python3 gmane.py
+python spjson.py
+python gbasic.py
+xml.etree.ElementTree as ET
+str.translate
+roster_data_sample
+emaildb
